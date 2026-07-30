@@ -1,0 +1,48 @@
+{
+  "city": "Lisbon",
+  "checkedOn": "2026-07-29",
+  "hotels": [
+    {
+      "name": "Four Seasons Hotel Ritz Lisbon",
+      "area": "Avenida da Liberdade",
+      "priceBand": "luxury",
+      "why": "Spacious 40m² rooms from Lisbon's grand boulevard address.",
+      "bookAhead": false
+    },
+    {
+      "name": "Santiago de Alfama",
+      "area": "Alfama",
+      "priceBand": "luxury",
+      "why": "Boutique palace conversion with rooftop views over Alfama's rooftops and the river.",
+      "bookAhead": false
+    },
+    {
+      "name": "Vincci Baixa",
+      "area": "Baixa",
+      "priceBand": "mid",
+      "why": "Central Baixa base a few steps from Armazens do Chiado.",
+      "bookAhead": false
+    },
+    {
+      "name": "Sheraton Lisboa Hotel & Spa",
+      "area": "Marques de Pombal",
+      "priceBand": "mid",
+      "why": "Modern rooms with spa and gym near Edward VII Park.",
+      "bookAhead": false
+    },
+    {
+      "name": "Hotel Gat Rossio",
+      "area": "Rossio / Baixa",
+      "priceBand": "budget",
+      "why": "Design-forward budget stay right on Rossio Square.",
+      "bookAhead": false
+    },
+    {
+      "name": "Bacalhoeiros 125",
+      "area": "Border of Alfama",
+      "priceBand": "budget",
+      "why": "Central budget pick on the edge of Alfama, walkable to everything.",
+      "bookAhead": false
+    }
+  ]
+}

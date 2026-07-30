@@ -1,0 +1,1983 @@
+{
+  "city": "Los Angeles",
+  "country": "United States",
+  "checkedOn": "2026-07-29",
+  "entries": [
+    {
+      "name": "Park's BBQ",
+      "kind": "restaurant",
+      "area": "Koreatown",
+      "why": "The quality of the meat here holds up under the higher prices, which is why I steer people to this counter over the all you can eat rooms nearby. Order a la carte cuts and let the panchan do the rest.",
+      "tag": "EVENING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "mid",
+      "timeOfDay": "evening",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed currently operating through multiple restaurant directories and a current Michelin guide listing this year."
+    },
+    {
+      "name": "Soban",
+      "kind": "restaurant",
+      "area": "Koreatown",
+      "why": "This is the Koreatown kitchen I trust for the soy marinated raw crab, a dish that unsettles newcomers and rewards everyone who tries it anyway. A mother and daughter still run the room, which shows in how the side dishes rotate.",
+      "tag": "EVENING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "mid",
+      "timeOfDay": "evening",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed through the restaurant's own site and independent guides listing current hours and long running ownership."
+    },
+    {
+      "name": "Han Bat Sul Lung Tang",
+      "kind": "restaurant",
+      "area": "Koreatown",
+      "why": "The menu here is basically one soup, and that focus is the whole appeal over the sprawling Koreatown menus around it. Add the rice yourself and season with scallions until the broth tastes like your own decision.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "cheap",
+      "timeOfDay": "any",
+      "durationHours": 1,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed via current review platforms and a Koreatown dining directory both listing active hours this year."
+    },
+    {
+      "name": "Mariscos Jalisco",
+      "kind": "restaurant",
+      "area": "Boyle Heights",
+      "why": "This is still a truck parked on a Boyle Heights corner, not a restaurant with a dining room, and that is the whole point of the shrimp taco. Eat standing up and do not overthink the salsa.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 0.5,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed operating through a recent neighbourhood news feature and current listings confirming the original truck location."
+    },
+    {
+      "name": "Guisados",
+      "kind": "restaurant",
+      "area": "Boyle Heights",
+      "why": "The original Boyle Heights counter still runs the same small tortilla format that made this chain worth copying, before it copied itself across the city. Order a sampler and let the cochinita pibil decide whether you come back.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first",
+        "With kids"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "cheap",
+      "timeOfDay": "any",
+      "durationHours": 0.75,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed through the company's own locations page and current listings across several Los Angeles branches."
+    },
+    {
+      "name": "El Tepeyac Cafe",
+      "kind": "restaurant",
+      "area": "Boyle Heights",
+      "why": "The burritos here are built for two people to split, which nobody believes until the plate arrives. This is a neighbourhood institution rather than a discovery, so go with an appetite and low expectations of finishing.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "morning",
+      "durationHours": 1,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed through a local television feature and neighbourhood news coverage of continued family run operation."
+    },
+    {
+      "name": "Chengdu Taste",
+      "kind": "restaurant",
+      "area": "Alhambra, San Gabriel Valley",
+      "why": "The boiled fish and dan dan noodles here are the reason San Gabriel Valley Sichuan food gets talked about the way it does. Go on the earlier side, because the wait outgrew the room years ago.",
+      "tag": "EVENING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "mid",
+      "timeOfDay": "evening",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed via the current Michelin guide listing and multiple restaurant directories showing active Alhambra service."
+    },
+    {
+      "name": "Newport Seafood",
+      "kind": "restaurant",
+      "area": "San Gabriel, San Gabriel Valley",
+      "why": "This is a family run seafood house rather than a banquet hall, and the garlic crab is the reason people drive across the valley for it. Bring a group so you can order beyond just the crab.",
+      "tag": "EVENING",
+      "styles": [
+        "Food first",
+        "With kids"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "mid",
+      "timeOfDay": "evening",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed through the restaurant's own site and current listings showing operating hours this year."
+    },
+    {
+      "name": "Jitlada",
+      "kind": "restaurant",
+      "area": "Thai Town, East Hollywood",
+      "why": "The southern Thai menu here is longer and hotter than almost anywhere else in the city, and it rewards asking the server what to skip. Walk in rather than trying to book ahead, since reservations are not really how this place works.",
+      "tag": "EVENING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "mid",
+      "timeOfDay": "evening",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed via the restaurant's own site and independent listings showing current walk in only service."
+    },
+    {
+      "name": "Sapp Coffee Shop",
+      "kind": "cafe",
+      "area": "Thai Town, East Hollywood",
+      "why": "This is a coffee shop in name only, and the boat noodles are the actual reason to come. It is a counter operation, so treat it as a stop between other things rather than an event.",
+      "tag": "MORNING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "cheap",
+      "timeOfDay": "morning",
+      "durationHours": 1,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed through current review platforms and a listings service both showing active operating hours."
+    },
+    {
+      "name": "Meals by Genet",
+      "kind": "restaurant",
+      "area": "Little Ethiopia, Mid-City",
+      "why": "Little Ethiopia has several strong kitchens, and this is the one I send people to first for the injera and the doro wat. Reservations are worth making since the room is small and popular on weekend nights.",
+      "tag": "BOOK AHEAD",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "mid",
+      "timeOfDay": "evening",
+      "durationHours": 1.5,
+      "bookAhead": true,
+      "opener": false,
+      "evidence": "Confirmed through the restaurant's own site and a city dining guide listing current weekend hours."
+    },
+    {
+      "name": "Rahel",
+      "kind": "restaurant",
+      "area": "Little Ethiopia, Mid-City",
+      "why": "This is the vegan option in Little Ethiopia rather than an afterthought, and the mushroom tibs prove it. Bring your own bottle, since there is no corkage fee to argue about.",
+      "tag": "EVENING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "mid",
+      "timeOfDay": "evening",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed via current restaurant guides and listings noting daily hours and the founder's continued ownership."
+    },
+    {
+      "name": "Grand Central Market",
+      "kind": "market",
+      "area": "Downtown LA, Historic Core",
+      "why": "This is a public market with a long memory rather than a food hall built to look like one, and that history changes how it feels to eat here. Graze across a few stalls instead of committing to one meal.",
+      "tag": "RAINY DAY",
+      "styles": [
+        "Food first",
+        "With kids"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "any",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "opener": true,
+      "evidence": "Confirmed through the market's own site and current visitor guides listing daily operating hours."
+    },
+    {
+      "name": "Sonoratown",
+      "kind": "restaurant",
+      "area": "Downtown LA, Historic Core",
+      "why": "The flour tortillas here are made to a Sonoran recipe you will not find at most taquerias in the city, and that is the entire reason to choose this over a more familiar taco counter. Order the vaquero and watch it get folded fresh.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "fragile",
+      "priceBand": "cheap",
+      "timeOfDay": "any",
+      "durationHours": 0.75,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed through current listings across its downtown and expanding locations, both showing active service."
+    },
+    {
+      "name": "Republique",
+      "kind": "restaurant",
+      "area": "Miracle Mile, La Brea",
+      "why": "The daytime counter service and the reservation only dinner room are really two different restaurants sharing one striking building, and both are worth understanding before you go. Come for pastries in the morning if the dinner list is full.",
+      "tag": "BOOK AHEAD",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "splurge",
+      "timeOfDay": "evening",
+      "durationHours": 2,
+      "bookAhead": true,
+      "opener": false,
+      "evidence": "Confirmed via the restaurant's reservation platform and its own site showing current daytime and dinner hours."
+    },
+    {
+      "name": "Bay Cities Italian Deli",
+      "kind": "shop",
+      "area": "Santa Monica",
+      "why": "The godmother sandwich here draws a line out the door for a reason, and it survived a health scare that briefly worried the whole Westside. Order at the counter and expect to eat it somewhere else, since seating is not really the point.",
+      "tag": "MORNING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "morning",
+      "durationHours": 0.5,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed through recent food press coverage and current listings noting the deli reopened after a temporary closure."
+    },
+    {
+      "name": "Original Farmers Market",
+      "kind": "market",
+      "area": "Fairfax District",
+      "why": "This predates the shopping centre built beside it, and the stalls here still feel like a market rather than a mall food court. Wander until something smells right instead of planning the visit in advance.",
+      "tag": "RAINY DAY",
+      "styles": [
+        "Food first",
+        "With kids"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "any",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "opener": true,
+      "evidence": "Confirmed via the market's own site and current visitor guides listing year round operating hours."
+    },
+    {
+      "name": "Brent's Deli",
+      "kind": "restaurant",
+      "area": "Northridge, San Fernando Valley",
+      "why": "This is a San Fernando Valley deli rather than a downtown one, which is exactly why it still feels like a neighbourhood spot instead of a tourist stop. The matzo ball soup alone is worth the drive out.",
+      "tag": "MORNING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "morning",
+      "durationHours": 1,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed through current restaurant directories and the deli's own site listing active operating hours."
+    },
+    {
+      "name": "Casa Vega",
+      "kind": "restaurant",
+      "area": "Sherman Oaks, San Fernando Valley",
+      "why": "This cantina has been serving the Valley since long before Ventura Boulevard got fashionable, and it recently expanded rather than fading out. Order a margarita and settle in, since the booths reward lingering.",
+      "tag": "EVENING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "evening",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed via recent local news coverage of its expansion and current listings showing continued service."
+    },
+    {
+      "name": "Gjusta",
+      "kind": "cafe",
+      "area": "Venice",
+      "why": "This bakery counter gets crowded early, and that crowd is the best evidence that the bread and pastries hold up against the hype. Order at the counter and take it to a bench rather than waiting on a table.",
+      "tag": "MORNING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "mid",
+      "timeOfDay": "morning",
+      "durationHours": 1,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed through current listings and a neighbourhood news item about the business seeking expanded alcohol service."
+    },
+    {
+      "name": "Gjelina",
+      "kind": "restaurant",
+      "area": "Venice",
+      "why": "This is the sit down counterpart to the bakery down the street, and it earns its reputation on produce driven small plates rather than the Abbot Kinney scene around it. Split several dishes instead of ordering a single entree.",
+      "tag": "EVENING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "mid",
+      "timeOfDay": "evening",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed via the restaurant's own site and current review platforms listing daily operating hours."
+    },
+    {
+      "name": "Providence",
+      "kind": "restaurant",
+      "area": "Melrose, East Hollywood",
+      "why": "This is the seafood tasting menu I recommend over flashier newer openings, because the sourcing has stayed serious for two decades running. Book weeks ahead, since the dining room is small and the reputation is not shrinking.",
+      "tag": "BOOK AHEAD",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "splurge",
+      "timeOfDay": "evening",
+      "durationHours": 2.5,
+      "bookAhead": true,
+      "opener": false,
+      "evidence": "Confirmed through the restaurant's reservation platform and its continued ranking on a major global restaurant list."
+    },
+    {
+      "name": "n/naka",
+      "kind": "restaurant",
+      "area": "Palms, Westside",
+      "why": "This kaiseki tasting menu in a quiet residential pocket of the Westside is the reservation worth planning a trip around rather than a casual dinner decision. Release times are strict, so set an alarm rather than hoping to walk in.",
+      "tag": "BOOK AHEAD",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "splurge",
+      "timeOfDay": "evening",
+      "durationHours": 2.5,
+      "bookAhead": true,
+      "opener": false,
+      "evidence": "Confirmed via the restaurant's own site and its reservation platform showing current release schedules."
+    },
+    {
+      "name": "Langer's",
+      "kind": "restaurant",
+      "area": "MacArthur Park, Westlake",
+      "why": "The pastrami here rivals the more famous version across town, and the owner has just recommitted to keeping the doors open through a run of major events in the city. Order it hot and skip the bread if you want the meat to actually be the point.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "any",
+      "durationHours": 1,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed through recent local news coverage of the owner's announcement to keep operating and current listings."
+    },
+    {
+      "name": "Musso & Frank Grill",
+      "kind": "restaurant",
+      "area": "Hollywood",
+      "why": "This is the oldest continuously operating restaurant on the boulevard, and the red booths have not been redesigned to chase a newer crowd. Order a martini from a career bartender rather than anything trendy on the menu.",
+      "tag": "EVENING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "splurge",
+      "timeOfDay": "evening",
+      "durationHours": 2,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed via the restaurant's own site and current listings noting continued daily service and a recent expansion."
+    },
+    {
+      "name": "Philippe the Original",
+      "kind": "restaurant",
+      "area": "Chinatown, Downtown LA",
+      "why": "Both this counter and its rival across town claim to have invented the French dip, but this is the one still covered in sawdust and run the way it always has been. Get the double dip and stand if the communal tables are full.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first",
+        "With kids"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "any",
+      "durationHours": 1,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed through the restaurant's own site and current news coverage confirming continued operation this year."
+    },
+    {
+      "name": "Getty Villa",
+      "kind": "museum",
+      "area": "Pacific Palisades",
+      "why": "This reopened on a limited schedule after fire came right up to its grounds, so the antiquities collection now shares the hill with a visibly recovering landscape. Check the shortened weekend window before planning around it, since it no longer runs a full week.",
+      "tag": "FREE",
+      "styles": [
+        "Museums"
+      ],
+      "hobbies": [
+        "museums"
+      ],
+      "durability": "institution",
+      "priceBand": "free",
+      "timeOfDay": "afternoon",
+      "durationHours": 2.5,
+      "bookAhead": true,
+      "opener": true,
+      "evidence": "Confirmed via recent news coverage of its reopening and the museum's own site listing current limited hours."
+    },
+    {
+      "name": "LACMA Geffen Galleries",
+      "kind": "museum",
+      "area": "Miracle Mile, Mid-Wilshire",
+      "why": "The new building finally replaced the old scattered pavilions with one long gallery hovering over the boulevard, ending a wait that outlasted most people's patience. Go for the architecture as much as the collection on your first visit.",
+      "tag": "RAINY DAY",
+      "styles": [
+        "Museums"
+      ],
+      "hobbies": [
+        "museums"
+      ],
+      "durability": "stable",
+      "priceBand": "mid",
+      "timeOfDay": "afternoon",
+      "durationHours": 2,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed through the museum's own announcement and press coverage of its public opening this year."
+    },
+    {
+      "name": "Will Rogers State Historic Park",
+      "kind": "park",
+      "area": "Pacific Palisades",
+      "why": "The ranch house that made this park famous burned down, so what remains is the polo field, the lawns, and about half the trail network rather than the house tour people remember. Treat it as a grounds and view walk rather than a museum visit.",
+      "tag": "DAY TRIP",
+      "styles": [
+        "Nature"
+      ],
+      "hobbies": [
+        "hike",
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "morning",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed via state parks agency updates and news coverage detailing the partial reopening and the ranch house loss."
+    },
+    {
+      "name": "Tiki-Ti",
+      "kind": "bar",
+      "area": "Los Feliz, East Hollywood border",
+      "why": "The same family has poured drinks in this twelve seat room since it opened, and the menu still changes based on what the bartender feels like making that night. Go early in the week if you want any hope of a seat.",
+      "tag": "LATE",
+      "styles": [
+        "Nightlife"
+      ],
+      "hobbies": [],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "late",
+      "durationHours": 1,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed through current listings and a visitor guide describing the bar's long running family ownership."
+    },
+    {
+      "name": "Frolic Room",
+      "kind": "bar",
+      "area": "Hollywood",
+      "why": "This narrow room next to the boulevard's ghost of old movie premieres has outlasted the studios that used to send stars in for a drink after screenings. Stand at the bar rather than looking for a table, because there really is not one.",
+      "tag": "LATE",
+      "styles": [
+        "Nightlife"
+      ],
+      "hobbies": [],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "late",
+      "durationHours": 1,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed via current listings and a long history entry noting continuous operation since it opened decades ago."
+    },
+    {
+      "name": "The Baked Potato",
+      "kind": "bar",
+      "area": "Studio City, San Fernando Valley",
+      "why": "This is the oldest running jazz room in the city, and the potato menu is a genuine bit rather than a gimmick added later. Sit close to the stage, since the room barely fits the band as it is.",
+      "tag": "EVENING",
+      "styles": [
+        "Nightlife"
+      ],
+      "hobbies": [
+        "music"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "evening",
+      "durationHours": 2,
+      "bookAhead": true,
+      "opener": false,
+      "evidence": "Confirmed through the venue's own site and a jazz listings service showing current weekly schedules."
+    },
+    {
+      "name": "Highland Park Bowl",
+      "kind": "experience",
+      "area": "Highland Park",
+      "why": "This is the oldest bowling alley in the city, restored inside a theatre building rather than built to look old. Book a lane if you want to bowl, but the bar alone is worth the stop even if you never pick up a ball.",
+      "tag": "EVENING",
+      "styles": [
+        "Nightlife"
+      ],
+      "hobbies": [],
+      "durability": "stable",
+      "priceBand": "mid",
+      "timeOfDay": "evening",
+      "durationHours": 2,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed via a historic preservation feature and current listings showing active hours and lane pricing."
+    },
+    {
+      "name": "Boardner's",
+      "kind": "bar",
+      "area": "Hollywood",
+      "why": "This film noir room has sat just off the boulevard since before the boulevard needed rescuing, and it still doubles as a filming location between regular nights. The patio in back is quieter than the moody front bar suggests.",
+      "tag": "LATE",
+      "styles": [
+        "Nightlife"
+      ],
+      "hobbies": [],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "late",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed through current listings and background coverage noting continuous operation since it first opened."
+    },
+    {
+      "name": "Formosa Cafe",
+      "kind": "bar",
+      "area": "West Hollywood",
+      "why": "This sat closed for years before a careful restoration brought back the old trolley car dining room next to the bar, so what you see now is new work wrapped around old bones. Ask about the building's studio neighbours if the bartender seems talkative.",
+      "tag": "EVENING",
+      "styles": [
+        "Nightlife"
+      ],
+      "hobbies": [],
+      "durability": "fragile",
+      "priceBand": "mid",
+      "timeOfDay": "evening",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed via current listings and coverage describing the venue's restoration and reopening in recent years."
+    },
+    {
+      "name": "The Short Stop",
+      "kind": "bar",
+      "area": "Echo Park",
+      "why": "This started as a police hangout and became an Eastside dive with zero pretence, which is still the appeal over the newer bars nearby. Go on a game night if you want the room at its loudest and friendliest.",
+      "tag": "LATE",
+      "styles": [
+        "Nightlife"
+      ],
+      "hobbies": [
+        "music"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "late",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed through current listings and a nightlife guide describing its long running Echo Park operation."
+    },
+    {
+      "name": "Yamashiro",
+      "kind": "bar",
+      "area": "Hollywood Hills",
+      "why": "This hilltop estate has changed hands and menus more than once, so come for the view over the city rather than any promise about what will be on the plate. Time a visit for sunset and treat dinner as optional.",
+      "tag": "EVENING",
+      "styles": [
+        "Nightlife"
+      ],
+      "hobbies": [
+        "photo"
+      ],
+      "durability": "stable",
+      "priceBand": "splurge",
+      "timeOfDay": "evening",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed via current listings and recent coverage describing the venue's new ownership and revised concept."
+    },
+    {
+      "name": "Griffith Park and Observatory",
+      "kind": "viewpoint",
+      "area": "Los Feliz, Griffith Park",
+      "why": "The observatory is free to enter and the park around it is large enough to spend a full day getting lost in, which is rare this close to the centre of the city. Go up for sunset and stay for the view of the basin lighting up.",
+      "tag": "FREE",
+      "styles": [
+        "Nature",
+        "With kids"
+      ],
+      "hobbies": [
+        "hike",
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "free",
+      "timeOfDay": "evening",
+      "durationHours": 2.5,
+      "bookAhead": false,
+      "opener": true,
+      "evidence": "Confirmed through the observatory's own site and current park hours listed by the city parks department."
+    },
+    {
+      "name": "Runyon Canyon Park",
+      "kind": "trail",
+      "area": "Hollywood Hills",
+      "why": "This is the hike people actually do rather than the one they plan, since it starts a few minutes from the boulevard and rewards even a short loop with a real view. One section stayed closed after fire damage, so check current trail status before committing to a specific loop.",
+      "tag": "MORNING",
+      "styles": [
+        "Nature"
+      ],
+      "hobbies": [
+        "hike"
+      ],
+      "durability": "institution",
+      "priceBand": "free",
+      "timeOfDay": "morning",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed via the city parks department and current news coverage noting a partial trail closure."
+    },
+    {
+      "name": "Topanga State Park",
+      "kind": "trail",
+      "area": "Topanga, Santa Monica Mountains",
+      "why": "Most of this backcountry reopened after fire swept through the range, though a few trails in the southern section are still closed while recovery work continues. Park at the main trailhead rather than the smaller fire road lot, since parking there stayed limited.",
+      "tag": "DAY TRIP",
+      "styles": [
+        "Nature"
+      ],
+      "hobbies": [
+        "hike",
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "morning",
+      "durationHours": 3,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed through the state parks agency's current trail status page and volunteer restoration coverage."
+    },
+    {
+      "name": "Descanso Gardens",
+      "kind": "park",
+      "area": "La Canada Flintridge",
+      "why": "The camellia collection here is the largest of its kind in the region, and it is worth timing a visit around whichever bloom is currently peaking rather than treating it as a single season garden. The newer restaurant on site is a reasonable lunch stop if you want to make a half day of it.",
+      "tag": "DAY TRIP",
+      "styles": [
+        "Nature"
+      ],
+      "hobbies": [
+        "hike",
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 2,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed via the garden's own site and current listings showing year round hours."
+    },
+    {
+      "name": "Franklin Canyon Park",
+      "kind": "park",
+      "area": "Beverly Hills adjacent, Santa Monica Mountains",
+      "why": "This sits closer to the centre of the city than most people expect, tucked into a canyon between the Valley and Beverly Hills with a small lake at its centre. Both gates reopened after road repairs, so the loop around the water is an easy morning walk.",
+      "tag": "FREE",
+      "styles": [
+        "Nature"
+      ],
+      "hobbies": [
+        "hike"
+      ],
+      "durability": "institution",
+      "priceBand": "free",
+      "timeOfDay": "morning",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed through the conservation authority's own listings and current park access reports."
+    },
+    {
+      "name": "Kenneth Hahn State Recreation Area",
+      "kind": "park",
+      "area": "Baldwin Hills",
+      "why": "The view from the overlook here takes in the whole basin out to the ocean, and it costs nothing but the parking fee to get to it. Bring cash for the lot, since the fee is not optional.",
+      "tag": "CHEAP",
+      "styles": [
+        "Nature",
+        "With kids"
+      ],
+      "hobbies": [
+        "hike",
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed via the state parks site and current county parks listings showing operating days and hours."
+    },
+    {
+      "name": "El Matador State Beach",
+      "kind": "sight",
+      "area": "Malibu",
+      "why": "This is the Malibu beach with the sea caves and the rock arches that actually look like the postcards, reached down a steep stair rather than a gentle path. Go early for parking, since the small lot fills before midday most weekends.",
+      "tag": "DAY TRIP",
+      "styles": [
+        "Nature"
+      ],
+      "hobbies": [
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 2,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed through the state parks listing and current visitor reports on access and parking conditions."
+    },
+    {
+      "name": "Manhattan Beach Pier and Strand",
+      "kind": "sight",
+      "area": "Manhattan Beach, South Bay",
+      "why": "This concrete pier has stood since the nineteen twenties, which makes it about as durable as a wooden feeling structure over the ocean can be. Rent a bike for the paved path along the sand rather than trying to walk the whole strand in one go.",
+      "tag": "DAY TRIP",
+      "styles": [
+        "Nature",
+        "With kids"
+      ],
+      "hobbies": [
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "free",
+      "timeOfDay": "afternoon",
+      "durationHours": 2,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed via current visitor guides and listings describing the pier's age and continued public access."
+    },
+    {
+      "name": "Hollywood Bowl",
+      "kind": "experience",
+      "area": "Cahuenga Pass, Hollywood Hills",
+      "why": "The philharmonic has played this hillside amphitheatre for over a century, and bringing a picnic to the cheap seats is still the correct way to experience it. Book tickets well ahead for anything popular, since the calendar sells out fast once it is announced.",
+      "tag": "BOOK AHEAD",
+      "styles": [
+        "Nightlife"
+      ],
+      "hobbies": [
+        "music"
+      ],
+      "durability": "institution",
+      "priceBand": "splurge",
+      "timeOfDay": "evening",
+      "durationHours": 3,
+      "bookAhead": true,
+      "opener": true,
+      "evidence": "Confirmed through the venue's own season announcement and current concert listings for this year."
+    },
+    {
+      "name": "Warner Bros Studio Tour",
+      "kind": "experience",
+      "area": "Burbank",
+      "why": "This is a working studio rather than a theme park pretending to be one, so the sets you walk through might be in use for a show the same week. Book ahead, since walk up tickets are rarely available.",
+      "tag": "BOOK AHEAD",
+      "styles": [
+        "Museums",
+        "With kids"
+      ],
+      "hobbies": [
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "splurge",
+      "timeOfDay": "morning",
+      "durationHours": 3,
+      "bookAhead": true,
+      "opener": false,
+      "evidence": "Confirmed via the studio's own site and current listings showing active daily tour schedules."
+    },
+    {
+      "name": "Watts Towers",
+      "kind": "sight",
+      "area": "Watts",
+      "why": "One man built these towers alone over decades using scavenged tile and glass, and they are still standing as a protected landmark rather than a curiosity that got demolished. Tours run on limited days, so check ahead rather than showing up and hoping.",
+      "tag": "BOOK AHEAD",
+      "styles": [
+        "Museums"
+      ],
+      "hobbies": [
+        "museums",
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": true,
+      "opener": false,
+      "evidence": "Confirmed through the city cultural affairs department's current tour schedule and reopening announcement."
+    },
+    {
+      "name": "Angels Flight Railway",
+      "kind": "experience",
+      "area": "Bunker Hill, Downtown LA",
+      "why": "This funicular has shut down more than once over the decades, so its current run should be treated as a nice surprise rather than a guaranteed fixture. Ride it once between the market below and the plaza above just to say you did.",
+      "tag": "CHEAP",
+      "styles": [
+        "With kids"
+      ],
+      "hobbies": [
+        "photo"
+      ],
+      "durability": "stable",
+      "priceBand": "cheap",
+      "timeOfDay": "any",
+      "durationHours": 0.5,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed via current transit listings and visitor guides describing active daily operation."
+    },
+    {
+      "name": "Melrose Avenue",
+      "kind": "shop",
+      "area": "Fairfax, West Hollywood border",
+      "why": "This strip has more vinyl and vintage per block than almost anywhere else in the city, and the record shops here survived long after downloading was supposed to kill them. Budget more time than you think, since the good stores are easy to walk past.",
+      "tag": "FREE",
+      "styles": [],
+      "hobbies": [
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "free",
+      "timeOfDay": "afternoon",
+      "durationHours": 2,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed through current business listings for several record and vintage shops along the strip."
+    },
+    {
+      "name": "Venice Boardwalk",
+      "kind": "neighbourhood",
+      "area": "Venice",
+      "why": "This is the most reliable people watching in the city, free to walk and never quite the same twice depending on who showed up that day. Go in the late afternoon before the street performers pack up for the night.",
+      "tag": "FREE",
+      "styles": [
+        "With kids"
+      ],
+      "hobbies": [
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "free",
+      "timeOfDay": "afternoon",
+      "durationHours": 2,
+      "bookAhead": false,
+      "opener": true,
+      "evidence": "Confirmed via current visitor guides and listings describing the boardwalk's daily public hours."
+    },
+    {
+      "name": "Al & Bea's Mexican Food",
+      "kind": "restaurant",
+      "area": "Boyle Heights",
+      "why": "This is the bean and cheese burrito that started the whole East LA burrito conversation, and the counter still runs the same short menu the founders built decades ago. Order it red or green and eat it in the car, since there is nowhere to sit.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 0.5,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed through current listings and food press coverage describing continuous family ownership since the sixties."
+    },
+    {
+      "name": "Otomisan Restaurant",
+      "kind": "restaurant",
+      "area": "Boyle Heights",
+      "why": "This is the last Japanese restaurant left in a neighbourhood that used to have many, and the homestyle teriyaki and udon still taste like a diner rather than a destination. A new owner took over recently, but the counter and the recipes stayed the same.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed via recent public radio and press coverage of new ownership and its historic landmark designation."
+    },
+    {
+      "name": "Ruen Pair",
+      "kind": "restaurant",
+      "area": "Thai Town, East Hollywood",
+      "why": "This family run kitchen has anchored Thai Town for decades without chasing the spotlight the way its more famous neighbour does. Go for the boat noodles or the crispy pork over rice and expect a short wait on weekend nights.",
+      "tag": "EVENING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "cheap",
+      "timeOfDay": "evening",
+      "durationHours": 1,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed through current listings and review platforms showing active weekly hours and long family ownership."
+    },
+    {
+      "name": "Palms Thai",
+      "kind": "restaurant",
+      "area": "Thai Town, East Hollywood",
+      "why": "The bronze statue out front tells you this room built its name on a singing Elvis tribute act, even though the current lineup has moved on to other performers. Come for the seafood and the durian ice cream and treat any live music as a bonus.",
+      "tag": "EVENING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "mid",
+      "timeOfDay": "evening",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed through current restaurant listings and recent press describing its ongoing operation and history."
+    },
+    {
+      "name": "Tita Lina's",
+      "kind": "restaurant",
+      "area": "Historic Filipinotown",
+      "why": "This is a home style Filipino kitchen named after the woman who still runs it, serving adobo and sinigang to a neighbourhood that does not need convincing. Go early, since the counter closes well before dinner most days.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed through current listings showing active hours and ownership tied to the restaurant's namesake chef."
+    },
+    {
+      "name": "101 Noodle Express",
+      "kind": "restaurant",
+      "area": "Alhambra, San Gabriel Valley",
+      "why": "The beef roll here, a griddled scallion pancake wrapped around shaved steak, is the dish regulars order before anything else on the menu. Bring cash, since the counter still does not take cards.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "cheap",
+      "timeOfDay": "evening",
+      "durationHours": 1,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed via current listings and reviews noting cash only service and active daily hours this year."
+    },
+    {
+      "name": "Sea Harbour Seafood Restaurant",
+      "kind": "restaurant",
+      "area": "Rosemead, San Gabriel Valley",
+      "why": "This is made to order dim sum rather than the cart service most people picture, and the lines before opening are the best proof the kitchen still delivers. Come early on a weekend or expect a real wait for a table.",
+      "tag": "MORNING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "mid",
+      "timeOfDay": "morning",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed through the current Michelin guide listing and restaurant reviews showing active weekend service."
+    },
+    {
+      "name": "Raffi's Place",
+      "kind": "restaurant",
+      "area": "Glendale",
+      "why": "This patio kitchen blends Armenian and Persian cooking in a way that is specific to Glendale rather than either tradition on its own. Order the koobideh and let the flatbread do double duty as a plate.",
+      "tag": "EVENING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "mid",
+      "timeOfDay": "evening",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed via the restaurant's own listings and current reviews describing decades of continuous family ownership."
+    },
+    {
+      "name": "Carousel Restaurant",
+      "kind": "restaurant",
+      "area": "Glendale",
+      "why": "This is set up more like a wedding hall than a restaurant, and the meze spread is built for a table of many rather than a quiet dinner for two. Bring a group if you can, since the room rewards noise and sparklers over intimacy.",
+      "tag": "EVENING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "evening",
+      "durationHours": 2,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed through current listings and press coverage describing continuous family ownership since it opened decades ago."
+    },
+    {
+      "name": "Shaherzad Restaurant",
+      "kind": "restaurant",
+      "area": "Westwood",
+      "why": "This is the Persian dining room that predates most of the Tehrangeles businesses around it, and the koobideh and tahdig still draw families back for anniversaries. Come hungry, since portions run generous by design.",
+      "tag": "EVENING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "evening",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed via current listings showing continuous operation since it opened in the neighbourhood decades ago."
+    },
+    {
+      "name": "Attari Sandwich Shop",
+      "kind": "restaurant",
+      "area": "Westwood",
+      "why": "This sits inside a small Persian plaza where the courtyard tables fill with regulars drinking tea long after they finish eating. Order the kubideh sandwich and expect to eat it standing if the shade runs out.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed through current listings and reviews describing continuous operation in the same Westwood plaza."
+    },
+    {
+      "name": "Canter's Deli",
+      "kind": "restaurant",
+      "area": "Fairfax",
+      "why": "This bakery case and deli counter has outlasted nearly everything else that once anchored the Fairfax district, and the family that opened it still owns it. Order the matzo ball soup and settle in, since the room is built for lingering.",
+      "tag": "LATE",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "late",
+      "durationHours": 1,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed via current listings and a historic preservation entry describing continuous family ownership since it opened."
+    },
+    {
+      "name": "Nate'n Al's",
+      "kind": "restaurant",
+      "area": "Beverly Hills",
+      "why": "This deli built its name on a regular crowd of industry lifers rather than tourists, and the pastrami omelette is still the order those regulars protect. Go for breakfast, since that is when the room feels most like itself.",
+      "tag": "MORNING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "morning",
+      "durationHours": 1,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed through current listings and a historical entry describing continuous operation since it opened in Beverly Hills."
+    },
+    {
+      "name": "Original Tommy's",
+      "kind": "restaurant",
+      "area": "Rampart Village, Westlake",
+      "why": "The chili cheeseburger this stand invented spawned an entire genre of Los Angeles copycats, and the original corner stand still runs day and night. Order it messy and eat it over the wrapper, since that is the only way it works.",
+      "tag": "LATE",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "late",
+      "durationHours": 0.5,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed through recent news coverage of its anniversary celebration and current listings showing continuous service."
+    },
+    {
+      "name": "Hinano Cafe",
+      "kind": "bar",
+      "area": "Venice",
+      "why": "This dive has poured beer and ground its own burger meat a few steps from the pier since long before Abbot Kinney became a shopping strip. Order at the counter and grab a picnic table, since table service was never really the idea.",
+      "tag": "LATE",
+      "styles": [
+        "Nightlife",
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "late",
+      "durationHours": 1,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed through current listings and reviews describing continuous operation near Venice pier for decades."
+    },
+    {
+      "name": "Chez Jay",
+      "kind": "restaurant",
+      "area": "Santa Monica",
+      "why": "This tiny nautical dive has survived Santa Monica redevelopment that took out most of its old neighbours, and it earned landmark protection for exactly that reason. Sit at the bar rather than a booth if you want the best odds of a story from a regular.",
+      "tag": "EVENING",
+      "styles": [
+        "Food first",
+        "Nightlife"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "evening",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed via a landmarks commission designation and current press describing continuous ownership under the same family."
+    },
+    {
+      "name": "Leo's Tacos Truck",
+      "kind": "restaurant",
+      "area": "Mid-City",
+      "why": "The trompo out front does more work than most kitchens twice its size, and this is the truck that made vertical spit al pastor a citywide obsession rather than a niche order. Find the truck at the corner lot on La Brea and Venice for the flagship version.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "cheap",
+      "timeOfDay": "late",
+      "durationHours": 0.5,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed through the operator's own site and current press describing an expanding fleet of trucks across the city."
+    },
+    {
+      "name": "Daikokuya",
+      "kind": "restaurant",
+      "area": "Little Tokyo",
+      "why": "This is the ramen counter that helped put Little Tokyo on the citywide noodle map, and the tonkotsu broth still draws a line that spills onto the sidewalk. Expect a wait at dinner and treat it as part of the ritual.",
+      "tag": "EVENING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "cheap",
+      "timeOfDay": "evening",
+      "durationHours": 1,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed through current listings and reviews showing active daily hours at its original Little Tokyo location."
+    },
+    {
+      "name": "Harold & Belle's",
+      "kind": "restaurant",
+      "area": "West Adams, Jefferson Park",
+      "why": "This Creole kitchen has fed the neighbourhood since long before West Adams became a dining destination for anyone outside it. Order the gumbo and the crawfish etouffee together, since neither one wants to be the only dish on the table.",
+      "tag": "EVENING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "evening",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed through current listings and press coverage describing continuous family ownership over multiple decades."
+    },
+    {
+      "name": "Guelaguetza",
+      "kind": "restaurant",
+      "area": "Koreatown",
+      "why": "The Lopez family built this into the room that introduced Oaxacan mole to a much wider Los Angeles audience, and their children now run what their parents started. Order a mole sampler if you cannot decide, since the varieties on offer are the whole point.",
+      "tag": "EVENING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "evening",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed via a James Beard award citation and current listings showing continuous family ownership since it opened."
+    },
+    {
+      "name": "Furaibo",
+      "kind": "restaurant",
+      "area": "Sawtelle, West Los Angeles",
+      "why": "The twice fried chicken wings here started the Sawtelle wing obsession that other izakayas up and down the block still chase. Order a round of wings and a cold beer and treat the rest of the menu as optional.",
+      "tag": "EVENING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "mid",
+      "timeOfDay": "evening",
+      "durationHours": 1,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed through current listings and reviews showing continuous operation in Sawtelle Japantown for decades."
+    },
+    {
+      "name": "Galco's Soda Pop Stop",
+      "kind": "shop",
+      "area": "Highland Park",
+      "why": "What began as an old world Italian grocery turned into a wall of hundreds of hard to find sodas, and the same family still runs the register. Grab a few bottles you have never heard of and treat the visit like a tasting rather than a shopping trip.",
+      "tag": "FREE",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 0.5,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed through a local business journal profile and current listings describing continuous family ownership."
+    },
+    {
+      "name": "Bob's Big Boy",
+      "kind": "restaurant",
+      "area": "Toluca Lake, Burbank",
+      "why": "This is the oldest surviving location of a chain that used to be everywhere in Southern California, and the Friday night classic car meet in the lot is as much the draw as the double decker burger. Go for the show even if you are on the fence about the food.",
+      "tag": "EVENING",
+      "styles": [
+        "Food first",
+        "With kids"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "evening",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed through a historical landmark designation and current listings describing the weekly car show tradition."
+    },
+    {
+      "name": "Vitello's",
+      "kind": "restaurant",
+      "area": "Studio City",
+      "why": "This began as a sandwich counter before it became the red sauce room that hosted the Rat Pack, and the jazz still plays downstairs most nights. Book the upstairs dining room if you want quiet, and the room below if you want the music.",
+      "tag": "EVENING",
+      "styles": [
+        "Food first",
+        "Nightlife"
+      ],
+      "hobbies": [
+        "food",
+        "music"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "evening",
+      "durationHours": 2,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed through current listings and press coverage describing continuous operation across multiple decades of ownership."
+    },
+    {
+      "name": "Pie 'n Burger",
+      "kind": "restaurant",
+      "area": "Pasadena",
+      "why": "The counter and the formica have not changed since the owner first walked in as a kid brought by his grandmother, and he ended up buying the place decades later. Order a burger and a slice of pie together, since splitting the order is not really in the spirit of it.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed via current listings and press coverage describing continuous operation at its original Pasadena corner."
+    },
+    {
+      "name": "La Mascota Bakery",
+      "kind": "shop",
+      "area": "Boyle Heights",
+      "why": "The tortillas here are made fresh through the day rather than stacked in the morning and left to sit, and the pan dulce case is the reason people detour off Whittier Boulevard. Grab a bag of pan dulce and a stack of warm tortillas on the way out.",
+      "tag": "MORNING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "morning",
+      "durationHours": 0.5,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed through neighbourhood press coverage marking the bakery's anniversary and current listings showing active hours."
+    },
+    {
+      "name": "Yang Chow",
+      "kind": "restaurant",
+      "area": "Chinatown, Downtown LA",
+      "why": "The slippery shrimp here got famous enough that the staff wears shirts telling you to order it, and it is still the reason to choose this room over the newer Chinatown openings. Order it family style with rice and expect the sauce to disappear first.",
+      "tag": "EVENING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "evening",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed through current listings and press coverage describing continuous operation since the restaurant opened in Chinatown."
+    },
+    {
+      "name": "House of Pies",
+      "kind": "cafe",
+      "area": "Los Feliz",
+      "why": "This diner runs deep into the night rather than closing at a reasonable hour, and the pie case is the actual reason people show up at odd times. Order a slice to go if the counter has a line, since the room fills up fast after midnight.",
+      "tag": "LATE",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "cheap",
+      "timeOfDay": "late",
+      "durationHours": 1,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed through current listings and reviews showing active late night hours at its Los Feliz location."
+    },
+    {
+      "name": "Zankou Chicken",
+      "kind": "restaurant",
+      "area": "East Hollywood",
+      "why": "The garlic sauce here is the reason a spit roasted chicken counter turned into a citywide chain, and the recipe still comes from the family that first opened on Sunset. Order the chicken tarna plate and double the garlic sauce without asking permission.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "any",
+      "durationHours": 0.5,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed through the company's own site and current listings across its many Los Angeles area locations."
+    },
+    {
+      "name": "El Cholo",
+      "kind": "restaurant",
+      "area": "Western Avenue, Koreatown adjacent",
+      "why": "This is the room credited with introducing the burrito to a wider American audience, and the original stove from its opening years is still on site. Order the green corn tamales in season and the margaritas any time of year.",
+      "tag": "EVENING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "evening",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed via a centennial anniversary feature and current listings showing continuous operation at its original address."
+    },
+    {
+      "name": "Cassell's Hamburgers",
+      "kind": "restaurant",
+      "area": "Koreatown",
+      "why": "The original crossfire broiler and meat grinder survived a closure and now run inside a renovated hotel a few blocks from where they started. Order a burger cooked medium and a malt, since both were the point long before this became a hotel restaurant.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "mid",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed through current listings and press coverage describing its relocation and continued use of original equipment."
+    },
+    {
+      "name": "Tam O'Shanter",
+      "kind": "restaurant",
+      "area": "Atwater Village",
+      "why": "The same family that built the Lawry's steakhouse empire still owns this Scottish themed prime rib room, making it the oldest restaurant in the city under one continuous family. Order the prime rib and the Yorkshire pudding and skip trying to find anything lighter on the menu.",
+      "tag": "EVENING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "evening",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed via a historic preservation entry and current listings describing continuous ownership by the founding family."
+    },
+    {
+      "name": "Roscoe's House of Chicken and Waffles",
+      "kind": "restaurant",
+      "area": "Hollywood",
+      "why": "This is the original location of a combination that sounds strange until you taste why it caught on, and it still draws a late night crowd long after most kitchens nearby have closed. Order the chicken and waffles plate and let the syrup cross over onto the chicken.",
+      "tag": "LATE",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "late",
+      "durationHours": 1,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed through current listings and press coverage describing its continued operation at the original Hollywood location."
+    },
+    {
+      "name": "Chichen Itza",
+      "kind": "restaurant",
+      "area": "University Park, South Los Angeles",
+      "why": "This is a Yucatecan kitchen tucked inside a market food hall rather than a standalone dining room, and the cochinita pibil is worth the trip south of downtown on its own. Grab a table in the shared market seating rather than expecting anything formal.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed through current listings and reviews describing continuous family ownership inside the market food hall."
+    },
+    {
+      "name": "Tito's Tacos",
+      "kind": "restaurant",
+      "area": "Culver City",
+      "why": "This is the American style hard shell taco stand that half the county learned to crave first, run today by the founder's granddaughter rather than a chain that bought the name. Expect a line at lunch and order more tacos than you think you need.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first",
+        "With kids"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 0.5,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed through current listings and press coverage describing continuous family ownership since the stand opened."
+    },
+    {
+      "name": "Randy's Donuts",
+      "kind": "shop",
+      "area": "Inglewood",
+      "why": "The giant donut on the roof has appeared in more films and shows than most actual actors, and the counter underneath still runs around the clock. Grab a glazed dozen on the way to or from the airport, since that is when most people end up here anyway.",
+      "tag": "LATE",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food",
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "late",
+      "durationHours": 0.5,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed through a historic landmark listing and current reports describing continued around the clock operation."
+    },
+    {
+      "name": "Simply Wholesome",
+      "kind": "restaurant",
+      "area": "Leimert Park",
+      "why": "This is the health food store and Caribbean soul food counter that fed the neighbourhood before that combination had a name anyone would market. Order a veggie burger or a jerk plate depending on which mood wins.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed through current listings and community press describing continuous operation along the Slauson corridor."
+    },
+    {
+      "name": "Fugetsu-Do",
+      "kind": "shop",
+      "area": "Little Tokyo",
+      "why": "This confectionery survived the wartime incarceration of its owners and decades of neighbourhood upheaval to remain the oldest business in Little Tokyo. Pick a few mochi shapes from the case and let the family behind the counter explain what each one means.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 0.5,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed via a historic preservation profile and current listings describing continuous ownership by the founding family."
+    },
+    {
+      "name": "Apple Pan",
+      "kind": "restaurant",
+      "area": "West Los Angeles",
+      "why": "The counter stools and the hickory burger have stayed the same even after the founding family finally sold the place to new owners a few years back. Sit at the horseshoe counter if a seat opens, since that is the whole experience here.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed through recent press coverage of its ownership change and current listings showing continued daily service."
+    },
+    {
+      "name": "Yuca's Hut",
+      "kind": "restaurant",
+      "area": "Los Feliz",
+      "why": "This is a converted carport with a handful of stools that a James Beard award called out as an American classic, and the cochinita pibil is the reason it earned that. Go before the afternoon close, since this is a lunch stop rather than a dinner one.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 0.5,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed through a James Beard Foundation America's Classics citation and current listings showing active hours."
+    },
+    {
+      "name": "626 Night Market",
+      "kind": "market",
+      "area": "Arcadia, San Gabriel Valley",
+      "why": "This started as a single weekend experiment and grew into the largest Asian night market in the country, returning to the Santa Anita fairgrounds across a run of weekends each summer. Go hungry and go early, since the food lines are the whole point and they only get longer after dark.",
+      "tag": "DAY TRIP",
+      "styles": [
+        "Food first",
+        "With kids"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "cheap",
+      "timeOfDay": "evening",
+      "durationHours": 3,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed through the event's own site and current ticketing listings showing its ongoing multi weekend summer run."
+    },
+    {
+      "name": "Hollywood Farmers Market",
+      "kind": "market",
+      "area": "Hollywood",
+      "why": "This market turned a stretch of Ivar and Selma into a weekly gathering long before farmers markets became a fixture in every neighbourhood, and it still draws chefs shopping ahead of dinner service. Come on a weekend morning and expect the seasonal produce to change what ends up in your bag.",
+      "tag": "MORNING",
+      "styles": [
+        "Food first",
+        "With kids"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "morning",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed through the market's own site and current listings showing its ongoing weekly year round schedule."
+    },
+    {
+      "name": "Griffith Park Holiday Light Train Ride",
+      "kind": "experience",
+      "area": "Griffith Park, Los Feliz",
+      "why": "The little railroad that has circled this corner of the park for generations gets strung with lights each winter, turning a short kiddie train loop into a seasonal tradition families plan around. Go on a clear night and bundle up, since the open air cars do not block much wind.",
+      "tag": "EVENING",
+      "styles": [
+        "With kids",
+        "Nature"
+      ],
+      "hobbies": [
+        "photo"
+      ],
+      "durability": "stable",
+      "priceBand": "cheap",
+      "timeOfDay": "evening",
+      "durationHours": 0.5,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed through the railroad's own site and current seasonal listings describing its recurring winter light display."
+    },
+    {
+      "name": "Los Angeles County Fair",
+      "kind": "experience",
+      "area": "Pomona, San Gabriel Valley",
+      "why": "This fairground grew out of a beet and barley field into one of the largest county fairs in the country, and the livestock barns still sit alongside the fried food stalls that get all the attention now. Plan for a full day, since the grounds are large enough to make picking just one thing to eat feel like a mistake.",
+      "tag": "DAY TRIP",
+      "styles": [
+        "Food first",
+        "With kids"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "afternoon",
+      "durationHours": 3,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed through the fairground's own history archive and current listings describing its ongoing annual run."
+    }
+  ],
+  "coverage": {
+    "byStyle": {
+      "Food first": 69,
+      "With kids": 17,
+      "Museums": 4,
+      "Nature": 10,
+      "Nightlife": 12,
+      "no style chip": 1
+    },
+    "byPriceBand": {
+      "mid": 33,
+      "cheap": 48,
+      "splurge": 7,
+      "free": 7
+    },
+    "byDurability": {
+      "stable": 36,
+      "institution": 57,
+      "fragile": 2
+    },
+    "byKind": {
+      "restaurant": 55,
+      "cafe": 3,
+      "market": 4,
+      "shop": 6,
+      "museum": 2,
+      "park": 4,
+      "bar": 8,
+      "experience": 6,
+      "viewpoint": 1,
+      "trail": 2,
+      "sight": 3,
+      "neighbourhood": 1
+    },
+    "byTimeOfDay": {
+      "evening": 37,
+      "any": 9,
+      "afternoon": 24,
+      "morning": 14,
+      "late": 11
+    },
+    "byTag": {
+      "EVENING": 29,
+      "CHEAP": 24,
+      "MORNING": 9,
+      "BOOK AHEAD": 7,
+      "RAINY DAY": 3,
+      "FREE": 6,
+      "DAY TRIP": 7,
+      "LATE": 10
+    },
+    "openers": 6,
+    "bookAhead": 9,
+    "total": 95
+  },
+  "thin": [
+    "San Fernando Valley coverage still leans on a handful of anchors, though Bob's Big Boy, Vitello's, and Casa Vega now give it a deeper bench than the last pass.",
+    "No rooftop or view bar in this file has a clean unbroken operating history, so Yamashiro is doing that job while carrying a fragile-leaning stable rating rather than a confident institution one.",
+    "Watts Towers tours run on limited days only, which caps how easily this one actually gets booked around.",
+    "The Original Pantry Cafe and Ham Ji Park were both left out of this expansion despite deep name recognition, since both are only months into a post-closure reopening under new ownership as of this pass."
+  ],
+  "dropped_note": "Dropped Alta Adams: it fully closed in late February 2026 and reopened in late May 2026 under a reworked menu and concept, which made it too fresh a reboot two months later to call a stable pick, so it was left out rather than hedged around. This expansion pass also researched and dropped: Beverly Soon Tofu (multiple sources list it permanently closed), Din Tai Fung's original Arcadia location (closed in 2021 after twenty years), Cole's French Dip (closed for good in March 2026 after over a century), Papa Cristo's (closed May 2025 after decades in business), Bahay Kubo in Historic Filipinotown (Yelp lists it closed and possibly rebranded), Phillips Bar-B-Que in Leimert Park (conflicting open or closed signals across sources, not resolved cleanly enough to include), The Original Pantry Cafe (reopened April 2026 under a homelessness nonprofit after a 2025 closure, too fresh a restart to call stable), and Ham Ji Park (closed and only just reopening piecemeal under new management, status still in flux)."
+}

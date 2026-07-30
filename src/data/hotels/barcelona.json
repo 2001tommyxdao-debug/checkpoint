@@ -1,0 +1,48 @@
+{
+  "city": "Barcelona",
+  "checkedOn": "2026-07-29",
+  "hotels": [
+    {
+      "name": "Hotel Neri",
+      "area": "Gothic Quarter",
+      "priceBand": "luxury",
+      "why": "Boutique hotel inside a restored medieval palace steps from the cathedral; very few rooms.",
+      "bookAhead": true
+    },
+    {
+      "name": "Ohla Eixample",
+      "area": "Eixample",
+      "priceBand": "luxury",
+      "why": "Polished service on one of Eixample's wide modernist boulevards.",
+      "bookAhead": false
+    },
+    {
+      "name": "ME Barcelona",
+      "area": "Eixample",
+      "priceBand": "luxury",
+      "why": "Modern high-rise with a rooftop pool bar and skyline views.",
+      "bookAhead": false
+    },
+    {
+      "name": "Praktik Rambla",
+      "area": "Eixample",
+      "priceBand": "mid",
+      "why": "Boutique rooms in a restored modernist building on Passeig de Gracia.",
+      "bookAhead": false
+    },
+    {
+      "name": "Hotel Banys Orientals",
+      "area": "Born / Gothic Quarter",
+      "priceBand": "mid",
+      "why": "Minimalist, stylish rooms at an accessible rate right in the old city.",
+      "bookAhead": false
+    },
+    {
+      "name": "Generator Barcelona",
+      "area": "Gracia",
+      "priceBand": "budget",
+      "why": "Design-led hostel with a rooftop bar and city skyline views.",
+      "bookAhead": false
+    }
+  ]
+}

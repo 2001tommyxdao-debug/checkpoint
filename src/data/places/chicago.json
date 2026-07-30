@@ -1,0 +1,1909 @@
+{
+  "city": "Chicago",
+  "country": "United States",
+  "checkedOn": "2026-07-29",
+  "entries": [
+    {
+      "name": "Lou Malnati's Pizzeria",
+      "kind": "restaurant",
+      "area": "River North",
+      "why": "I go here over the newer deep dish contenders because this is the family that helped invent the style in the first place and never franchised the recipe out to strangers. Order it well done if you want the crust the regulars actually ask for.",
+      "tag": "RAINY DAY",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "evening",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "evidence": "Confirmed through the restaurant's own history pages and independent restaurant journalism describing continuous family ownership since opening.",
+      "opener": true
+    },
+    {
+      "name": "Pizzeria Uno",
+      "kind": "restaurant",
+      "area": "Near North Side",
+      "why": "This is the original address where Chicago deep dish pizza was invented, which matters more to me than picking whichever spot has the shortest line today. Skip the chain locations elsewhere and go to the corner address itself for the closest thing to the source.",
+      "tag": "RAINY DAY",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "evening",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "evidence": "Verified via the restaurant's own historical materials and independent food writing about the original Chicago location.",
+      "opener": false
+    },
+    {
+      "name": "Giordano's",
+      "kind": "restaurant",
+      "area": "South Side",
+      "why": "I put this next to the classic deep dish because the stuffed style solves a different problem, piling a whole extra layer of dough and cheese into the pan rather than just going deep. Go here specifically for the stuffed version rather than expecting the thinner crust of its rivals.",
+      "tag": "RAINY DAY",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "mid",
+      "timeOfDay": "evening",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "evidence": "Confirmed through the company's own founding history and independent restaurant reporting on the stuffed pizza style it introduced.",
+      "opener": false
+    },
+    {
+      "name": "Portillo's",
+      "kind": "restaurant",
+      "area": "Near North Side",
+      "why": "I send visitors here for the combination rather than making them choose between a hot dog stand and a beef stand, since this is the operation that took the neighborhood recipes and scaled them without losing the char on the dog or the jus on the beef sandwich. Get the beef dipped and the dog dragged through the garden the way regulars order it.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed via the company's own founding account and independent food journalism tracing its growth from a hot dog trailer.",
+      "opener": false
+    },
+    {
+      "name": "Al's Beef",
+      "kind": "restaurant",
+      "area": "Little Italy, Taylor Street",
+      "why": "This is the original stand behind the whole citywide argument about who invented Italian beef, and the Taylor Street location is still run by the family that took over from the founders. Order it dipped and hot rather than asking for substitutions the regulars would never make.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed through the restaurant's own history and independent reporting tracing continuous family ownership on Taylor Street.",
+      "opener": false
+    },
+    {
+      "name": "Superdawg",
+      "kind": "restaurant",
+      "area": "Norwood Park",
+      "why": "The hot dog stand look here is not a theme, it is the actual original building with the same two winking hot dog statues on the roof since the postwar years. Come for the drive in service rather than expecting a sit down dining room.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first",
+        "With kids"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed via the drive in's own history page and independent reporting on its continuous family ownership since the postwar years.",
+      "opener": false
+    },
+    {
+      "name": "Gene & Georgetti",
+      "kind": "restaurant",
+      "area": "River North",
+      "why": "This is the steakhouse the rest of the city's chophouses get compared against, sitting under the same elevated tracks it opened beside generations ago. Go for the classic cuts rather than anything modern on the menu, since tradition is the entire point.",
+      "tag": "EVENING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "splurge",
+      "timeOfDay": "evening",
+      "durationHours": 2,
+      "bookAhead": true,
+      "evidence": "Confirmed through Chicago landmark records and hospitality press coverage of its continuous operation under the founding family.",
+      "opener": false
+    },
+    {
+      "name": "Lou Mitchell's",
+      "kind": "restaurant",
+      "area": "West Loop",
+      "why": "This is the diner that greeted travelers at the start of old Route sixty six, and the free donut holes for the line are handed out the way they always were. Come early for breakfast rather than lunch, since that is the meal this place actually built its name on.",
+      "tag": "MORNING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "morning",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed via National Register of Historic Places documentation and independent travel journalism on its continuous operation.",
+      "opener": false
+    },
+    {
+      "name": "Margie's Candies",
+      "kind": "cafe",
+      "area": "Bucktown",
+      "why": "This is the ice cream parlor with the vinyl booths and the jukeboxes that supposedly won over the Beatles after a concert, not a themed recreation of one. Split a sundae rather than ordering your own, since the portions are built for sharing.",
+      "tag": "RAINY DAY",
+      "styles": [
+        "Food first",
+        "With kids"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed through independent local history coverage documenting continuous operation at the same Western Avenue storefront.",
+      "opener": false
+    },
+    {
+      "name": "Lem's Bar-B-Q",
+      "kind": "restaurant",
+      "area": "Chatham",
+      "why": "This is the aquarium smoker style that the rest of South Side barbecue gets measured against, still run by the family that opened it generations ago. Order it to go in foil rather than expecting table service, since that is how the neighborhood actually eats it.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "evening",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed through James Beard Foundation recognition and independent food journalism on its multi generation family ownership.",
+      "opener": false
+    },
+    {
+      "name": "Chicago French Market",
+      "kind": "market",
+      "area": "West Loop",
+      "why": "I like this one for a quick indoor browse between trains rather than a destination meal, since it gathers small vendors under one roof instead of asking you to hunt across the neighborhood. Go on a weekday when commuters keep the stalls actually turning over stock.",
+      "tag": "RAINY DAY",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "cheap",
+      "timeOfDay": "morning",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed through the market's own vendor listings and independent food press covering its current lineup of stalls.",
+      "opener": false
+    },
+    {
+      "name": "Carnitas Uruapan",
+      "kind": "restaurant",
+      "area": "Pilsen",
+      "why": "This is the original storefront behind the city's love of Michoacan style carnitas, still greeted by the same owner who learned the recipe as a boy from his father. Go in the morning before the best cuts sell out, since this is not a place that holds food back for later service.",
+      "tag": "MORNING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "morning",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed via independent food journalism and Michelin guide coverage documenting continuous ownership since the nineteen seventies.",
+      "opener": false
+    },
+    {
+      "name": "Tank Noodle",
+      "kind": "restaurant",
+      "area": "Uptown, Argyle Street",
+      "why": "I choose this one on Argyle Street because it built its name on the noodle soup the whole strip is famous for rather than a broader pan Asian menu chasing every table. Order the beef version rather than overthinking the rest of the menu.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "evening",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed through independent restaurant journalism describing continuous operation as an anchor of the Little Saigon strip.",
+      "opener": false
+    },
+    {
+      "name": "Sabri Nihari",
+      "kind": "restaurant",
+      "area": "West Ridge, Devon Avenue",
+      "why": "This is the Devon Avenue kitchen that earned an international guide's recognition for value rather than spectacle, built around one slow cooked stew rather than a sprawling menu. Order the dish the place is named for instead of wandering into unrelated entrees.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "cheap",
+      "timeOfDay": "evening",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed through Michelin Guide recognition and independent coverage of its continuous operation on Devon Avenue.",
+      "opener": false
+    },
+    {
+      "name": "Red Apple Buffet",
+      "kind": "restaurant",
+      "area": "Norwood Park",
+      "why": "I go here for the steam table lineup of Polish home cooking rather than a sit down menu, since the point is grazing through pierogi and roast duck rather than ordering one plate. Go on a weekend specifically, since that is the only time the doors are actually open.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "fragile",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed through neighborhood news coverage of its limited weekend hours and its return after a lengthy pandemic closure.",
+      "opener": false
+    },
+    {
+      "name": "The Berghoff",
+      "kind": "restaurant",
+      "area": "The Loop",
+      "why": "This is the oldest restaurant in the city by most tallies, dating back to the eighteen nineties world's fair era, and it survived prohibition by selling its own soda instead of closing. Order the schnitzel and a stein rather than treating it like a generic downtown lunch stop.",
+      "tag": "EVENING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "evening",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "evidence": "Confirmed through James Beard Americas Classics recognition and independent history coverage of continuous family ownership.",
+      "opener": false
+    },
+    {
+      "name": "Lincoln Park",
+      "kind": "park",
+      "area": "Lincoln Park",
+      "why": "This is the city's largest park and the one that swallowed an old cemetery to become the green spine of the North Side lakefront. Wander past the conservatory and the zoo rather than sticking to the main path, since the park keeps unfolding the further north you go.",
+      "tag": "FREE",
+      "styles": [
+        "Nature",
+        "With kids"
+      ],
+      "hobbies": [
+        "hike",
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "free",
+      "timeOfDay": "morning",
+      "durationHours": 2,
+      "bookAhead": false,
+      "evidence": "Confirmed through Chicago Park District records and independent history sources on its origin and continuous public use.",
+      "opener": false
+    },
+    {
+      "name": "Lincoln Park Zoo",
+      "kind": "sight",
+      "area": "Lincoln Park",
+      "why": "This is one of the oldest zoos in the country and the free admission is a real policy commitment rather than a marketing line, locked in by the same park commissioners who founded the place. Go early on a weekday morning if you want the animals more active than the crowds.",
+      "tag": "FREE",
+      "styles": [
+        "Nature",
+        "With kids"
+      ],
+      "hobbies": [
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "free",
+      "timeOfDay": "morning",
+      "durationHours": 2,
+      "bookAhead": false,
+      "evidence": "Confirmed through the zoo's own governance history and news coverage of its extended free admission agreement with the city.",
+      "opener": false
+    },
+    {
+      "name": "Millennium Park",
+      "kind": "park",
+      "area": "The Loop",
+      "why": "The reflective sculpture everyone photographs sits inside a park that also holds a band shell and a fountain worth seeing on their own, so do not treat the sculpture as the whole visit. Go at a low angle in the early morning light before the plaza fills in.",
+      "tag": "FREE",
+      "styles": [
+        "Nature",
+        "With kids"
+      ],
+      "hobbies": [
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "free",
+      "timeOfDay": "morning",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "evidence": "Confirmed through the park district's own records and independent architecture press on the sculpture's history and reopening.",
+      "opener": true
+    },
+    {
+      "name": "The 606",
+      "kind": "trail",
+      "area": "Bucktown to Humboldt Park",
+      "why": "This is a former freight rail line turned elevated greenway, so the appeal is walking above the rooftops rather than through a normal ground level park. Enter from one of the neighborhood access points near the middle rather than only the ends, since the murals and gardens change character block by block.",
+      "tag": "FREE",
+      "styles": [
+        "Nature"
+      ],
+      "hobbies": [
+        "hike",
+        "photo"
+      ],
+      "durability": "stable",
+      "priceBand": "free",
+      "timeOfDay": "morning",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "evidence": "Confirmed through the Chicago Park District's own trail records and independent reporting on its continuous public operation.",
+      "opener": false
+    },
+    {
+      "name": "Lakefront Trail",
+      "kind": "trail",
+      "area": "North Side to South Side lakefront",
+      "why": "This is the long running promise that the shoreline stays open and free rather than getting fenced off for private development, a policy that goes back further than the paved path itself. Pick a short stretch rather than trying to cover the whole route in one visit.",
+      "tag": "FREE",
+      "styles": [
+        "Nature"
+      ],
+      "hobbies": [
+        "hike",
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "free",
+      "timeOfDay": "morning",
+      "durationHours": 2,
+      "bookAhead": false,
+      "evidence": "Confirmed through Chicago Park District trail documentation and independent history sources on its origin and continuous use.",
+      "opener": false
+    },
+    {
+      "name": "Northerly Island",
+      "kind": "park",
+      "area": "Museum Campus",
+      "why": "This used to be a lakefront airport before the runway was torn out overnight and replaced with restored prairie and a pond, which is a stranger origin story than most city parks can claim. Come for the birding paths rather than expecting a formal garden layout.",
+      "tag": "FREE",
+      "styles": [
+        "Nature"
+      ],
+      "hobbies": [
+        "hike",
+        "photo"
+      ],
+      "durability": "stable",
+      "priceBand": "free",
+      "timeOfDay": "afternoon",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "evidence": "Confirmed through the park district's own project history and independent reporting on the site's ecological restoration.",
+      "opener": false
+    },
+    {
+      "name": "Chicago Riverwalk",
+      "kind": "sight",
+      "area": "The Loop",
+      "why": "This is the pedestrian level view of the river that Burnham first proposed generations before the city actually built it, so treat it as a slow walk rather than a shortcut between bridges. Go toward evening when the office towers catch the light off the water.",
+      "tag": "FREE",
+      "styles": [
+        "Nature"
+      ],
+      "hobbies": [
+        "hike",
+        "photo"
+      ],
+      "durability": "stable",
+      "priceBand": "free",
+      "timeOfDay": "evening",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed through the city's own riverwalk history pages and independent architecture press on its phased completion.",
+      "opener": false
+    },
+    {
+      "name": "Promontory Point",
+      "kind": "viewpoint",
+      "area": "Hyde Park",
+      "why": "This is a New Deal era limestone peninsula rather than a modern viewing platform, and the skyline view north along the lake is the reason Hyde Park residents guard it so fiercely. Bring something to sit on and stay past sunset rather than treating it as a quick photo stop.",
+      "tag": "FREE",
+      "styles": [
+        "Nature"
+      ],
+      "hobbies": [
+        "hike",
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "free",
+      "timeOfDay": "evening",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed through its recent landmark designation and independent history sources on its New Deal era construction.",
+      "opener": false
+    },
+    {
+      "name": "Garfield Park Conservatory",
+      "kind": "sight",
+      "area": "East Garfield Park",
+      "why": "This was considered radical when it opened as landscape art under glass, and the free entry has held even as the surrounding West Side neighborhood changed around it. Go on the one weeknight it stays open late rather than only fitting it into a weekend loop.",
+      "tag": "FREE",
+      "styles": [
+        "Nature",
+        "With kids"
+      ],
+      "hobbies": [
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "free",
+      "timeOfDay": "afternoon",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "evidence": "Confirmed through the conservatory's own visitor information and independent architecture history on its original design.",
+      "opener": false
+    },
+    {
+      "name": "Swallow Cliff Woods",
+      "kind": "trail",
+      "area": "Palos Park forest preserve",
+      "why": "This is a real bluff with a serious stair climb rather than a flat park loop, and the wooded preserve around it gives you an actual forest escape without leaving the county. Go for the stairs specifically if you want the workout the regulars come for.",
+      "tag": "DAY TRIP",
+      "styles": [
+        "Nature"
+      ],
+      "hobbies": [
+        "hike"
+      ],
+      "durability": "institution",
+      "priceBand": "free",
+      "timeOfDay": "morning",
+      "durationHours": 2,
+      "bookAhead": false,
+      "evidence": "Confirmed through the Forest Preserves of Cook County's own site records and independent outdoor recreation coverage.",
+      "opener": false
+    },
+    {
+      "name": "Art Institute of Chicago",
+      "kind": "museum",
+      "area": "The Loop",
+      "why": "This is one of the world's major collections rather than a regional stop, still entered through the same bronze lions that have guarded the door since the eighteen nineties. Budget far more time than you think you need, since a single wing can eat an afternoon on its own.",
+      "tag": "RAINY DAY",
+      "styles": [
+        "Museums"
+      ],
+      "hobbies": [
+        "museums",
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "afternoon",
+      "durationHours": 3,
+      "bookAhead": false,
+      "evidence": "Confirmed through the museum's own institutional history and independent arts journalism on its continuous operation.",
+      "opener": true
+    },
+    {
+      "name": "Chicago Cultural Center",
+      "kind": "museum",
+      "area": "The Loop",
+      "why": "This was the city's first public library before it became a free arts venue, and the stained glass domes upstairs are worth the trip on their own even if nothing is on view that week. Check what is showing before you go, since the free program changes constantly rather than staying fixed.",
+      "tag": "FREE",
+      "styles": [
+        "Museums"
+      ],
+      "hobbies": [
+        "museums",
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "free",
+      "timeOfDay": "afternoon",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "evidence": "Confirmed through the city's own cultural affairs records and independent architecture press on the building's history.",
+      "opener": false
+    },
+    {
+      "name": "Field Museum",
+      "kind": "museum",
+      "area": "Museum Campus",
+      "why": "This grew out of the leftovers from a world's fair rather than starting as a purpose built museum, and the scale of the natural history collection still reflects that origin. Pick two or three halls in advance rather than trying to see everything in one pass.",
+      "tag": "RAINY DAY",
+      "styles": [
+        "Museums",
+        "With kids"
+      ],
+      "hobbies": [
+        "museums"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "afternoon",
+      "durationHours": 2.5,
+      "bookAhead": false,
+      "evidence": "Confirmed through the museum's own history pages and independent journalism on its continuous operation since the eighteen nineties.",
+      "opener": false
+    },
+    {
+      "name": "Frank Lloyd Wright Home and Studio",
+      "kind": "museum",
+      "area": "Oak Park",
+      "why": "This is where the architect actually lived and worked out the prairie style before it showed up anywhere else, not a recreation built later. Take the guided tour rather than only walking the block outside, since the interior is the part that explains the exterior.",
+      "tag": "BOOK AHEAD",
+      "styles": [
+        "Museums"
+      ],
+      "hobbies": [
+        "museums",
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "morning",
+      "durationHours": 1.5,
+      "bookAhead": true,
+      "evidence": "Confirmed through the Frank Lloyd Wright Trust's own tour program and independent architecture history sources.",
+      "opener": false
+    },
+    {
+      "name": "Rookery Building Lobby",
+      "kind": "sight",
+      "area": "The Loop",
+      "why": "This is the only major Wright interior downtown you can walk into for free during office hours, tucked inside a building two other famous architects designed first. Go on a weekday during business hours rather than a weekend, since that is the only time the lobby is accessible without a paid tour.",
+      "tag": "FREE",
+      "styles": [
+        "Museums"
+      ],
+      "hobbies": [
+        "museums",
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "free",
+      "timeOfDay": "morning",
+      "durationHours": 0.5,
+      "bookAhead": false,
+      "evidence": "Confirmed through the Frank Lloyd Wright Trust's own tour materials and independent architecture history on the building's design.",
+      "opener": false
+    },
+    {
+      "name": "Chicago Architecture Center",
+      "kind": "museum",
+      "area": "The Loop",
+      "why": "This is the organization behind most of the serious architecture tours in the city, so the galleries here are a good primer before you book anything on the water. Start with the scale model of downtown before heading out, since it makes the actual skyline easier to read.",
+      "tag": "RAINY DAY",
+      "styles": [
+        "Museums"
+      ],
+      "hobbies": [
+        "museums",
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "afternoon",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "evidence": "Confirmed through the organization's own program listings and independent travel journalism on its current operations.",
+      "opener": false
+    },
+    {
+      "name": "Chicago Theatre",
+      "kind": "sight",
+      "area": "The Loop",
+      "why": "The vertical sign spelling out the city's name has basically become shorthand for downtown itself, and the building underneath is one of the last grand movie palaces still standing the way it opened. Look at it after dark rather than during the day, since the marquee is the whole point.",
+      "tag": "EVENING",
+      "styles": [
+        "Museums"
+      ],
+      "hobbies": [
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "free",
+      "timeOfDay": "evening",
+      "durationHours": 0.5,
+      "bookAhead": false,
+      "evidence": "Confirmed through National Register of Historic Places documentation and independent architecture history sources.",
+      "opener": false
+    },
+    {
+      "name": "Museum of Science and Industry",
+      "kind": "museum",
+      "area": "Hyde Park",
+      "why": "This is the last surviving building from the eighteen ninety three world's fair still doing the job of a museum rather than sitting empty, which gives it a different weight than a newer science center. Set aside a full day rather than a quick stop, since the exhibits sprawl across multiple floors.",
+      "tag": "RAINY DAY",
+      "styles": [
+        "Museums",
+        "With kids"
+      ],
+      "hobbies": [
+        "museums"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "morning",
+      "durationHours": 3,
+      "bookAhead": false,
+      "evidence": "Confirmed through the museum's own history pages and independent journalism on its origins and continuous operation.",
+      "opener": false
+    },
+    {
+      "name": "Robie House",
+      "kind": "museum",
+      "area": "Hyde Park",
+      "why": "This is considered one of the clearest statements of the prairie style anywhere, recently brought back close to its original nineteen ten condition after a long restoration. Book the guided tour instead of only viewing it from the sidewalk, since the interior is where the design logic actually shows.",
+      "tag": "BOOK AHEAD",
+      "styles": [
+        "Museums"
+      ],
+      "hobbies": [
+        "museums",
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": true,
+      "evidence": "Confirmed through the Frank Lloyd Wright Trust's own restoration announcement and independent architecture press coverage.",
+      "opener": false
+    },
+    {
+      "name": "Green Mill Cocktail Lounge",
+      "kind": "bar",
+      "area": "Uptown",
+      "why": "This is the speakeasy that survived actual prohibition era ownership by a Chicago mob figure, not a bar dressed up to look like one. Sit in one of the old booths and stay for a full set, since the room rewards patience over a quick drink and leave.",
+      "tag": "LATE",
+      "styles": [
+        "Nightlife"
+      ],
+      "hobbies": [
+        "music"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "late",
+      "durationHours": 2,
+      "bookAhead": false,
+      "evidence": "Confirmed through National Trust historic preservation coverage and independent journalism on its prohibition era history.",
+      "opener": true
+    },
+    {
+      "name": "Buddy Guy's Legends",
+      "kind": "bar",
+      "area": "South Loop",
+      "why": "This club is still owned by the blues musician whose name is on the door, and he plays a run of shows most winters rather than just lending his name. Catch a weeknight set rather than a weekend, since the room is calmer and the music carries further.",
+      "tag": "LATE",
+      "styles": [
+        "Nightlife"
+      ],
+      "hobbies": [
+        "music"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "late",
+      "durationHours": 2,
+      "bookAhead": true,
+      "evidence": "Confirmed through the club's own ownership history and independent journalism on its continuous blues programming.",
+      "opener": false
+    },
+    {
+      "name": "Kingston Mines",
+      "kind": "bar",
+      "area": "Lincoln Park",
+      "why": "This claims the title of the oldest continuously running blues club in the city, and the two stage setup means a band is usually still going well past when other venues have called it a night. Go late rather than early, since the second stage keeps the music running long after most bars close.",
+      "tag": "LATE",
+      "styles": [
+        "Nightlife"
+      ],
+      "hobbies": [
+        "music"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "late",
+      "durationHours": 2,
+      "bookAhead": false,
+      "evidence": "Confirmed through independent journalism describing its founding and its status as the city's longest running blues club.",
+      "opener": false
+    },
+    {
+      "name": "Rosa's Lounge",
+      "kind": "bar",
+      "area": "Logan Square",
+      "why": "This was built as a direct tribute to the old South Side blues lounges rather than a downtown club chasing tourists, and it runs on a family connection to musicians who played those original rooms. Go for the regular blues jam rather than a booked headliner, since that is where the room feels most like itself.",
+      "tag": "LATE",
+      "styles": [
+        "Nightlife"
+      ],
+      "hobbies": [
+        "music"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "late",
+      "durationHours": 2,
+      "bookAhead": false,
+      "evidence": "Confirmed through Blues Foundation recognition and independent journalism on its multi decade family ownership.",
+      "opener": false
+    },
+    {
+      "name": "The Hideout",
+      "kind": "bar",
+      "area": "Near North Side",
+      "why": "This started as a nineteenth century boarding house tavern long before it became a listening room for indie and alt country acts, and new ownership has promised to keep the same booking spirit rather than reinvent it. Check the calendar before you go, since the lineup is the whole reason to make the trip out here.",
+      "tag": "LATE",
+      "styles": [
+        "Nightlife"
+      ],
+      "hobbies": [
+        "music"
+      ],
+      "durability": "stable",
+      "priceBand": "cheap",
+      "timeOfDay": "late",
+      "durationHours": 2,
+      "bookAhead": false,
+      "evidence": "Confirmed through recent news coverage of its ownership transition and independent music press on its programming history.",
+      "opener": false
+    },
+    {
+      "name": "Old Town Ale House",
+      "kind": "bar",
+      "area": "Old Town",
+      "why": "This is a cash only neighborhood tavern that regulars and touring comedians have both claimed as their favorite dive for decades, not a bar styled to look worn in. Bring cash specifically, since cards are not the point here and never have been.",
+      "tag": "LATE",
+      "styles": [
+        "Nightlife"
+      ],
+      "hobbies": [
+        "music"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "late",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "evidence": "Confirmed through independent journalism describing its continuous operation and its long standing cash only policy.",
+      "opener": false
+    },
+    {
+      "name": "Wrigleyville",
+      "kind": "neighbourhood",
+      "area": "Lakeview",
+      "why": "The whole strip of bars around the ballpark runs on baseball season energy even in the off months, anchored by a couple of taverns that have been pouring drinks since well before the current stadium crowds showed up. Go on a game day if you want the neighborhood at full volume, or a quiet weeknight if you would rather actually talk to people.",
+      "tag": "EVENING",
+      "styles": [
+        "Nightlife"
+      ],
+      "hobbies": [
+        "music"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "evening",
+      "durationHours": 2,
+      "bookAhead": false,
+      "evidence": "Confirmed through independent journalism on the neighborhood's historic bars and their decades of continuous operation.",
+      "opener": false
+    },
+    {
+      "name": "Wicker Park Nightlife",
+      "kind": "neighbourhood",
+      "area": "Wicker Park",
+      "why": "This neighborhood went from a beer baron enclave to an art and music scene without losing its actual dive bars along the way, and the Milwaukee Avenue strip still has some of the longest running taverns outside the ballpark district. Pick one old tavern to anchor the night rather than bar hopping the whole strip at once.",
+      "tag": "EVENING",
+      "styles": [
+        "Nightlife"
+      ],
+      "hobbies": [
+        "music"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "evening",
+      "durationHours": 2,
+      "bookAhead": false,
+      "evidence": "Confirmed through independent neighborhood history coverage and journalism on its long running bars and venues.",
+      "opener": false
+    },
+    {
+      "name": "The Second City",
+      "kind": "experience",
+      "area": "Old Town",
+      "why": "This is the room that basically invented modern American improv training, not just a comedy club that happens to book improv acts. Catch the mainstage revue rather than only a training center showcase, since that is the show built for a paying audience.",
+      "tag": "BOOK AHEAD",
+      "styles": [
+        "Nightlife"
+      ],
+      "hobbies": [
+        "music"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "evening",
+      "durationHours": 2,
+      "bookAhead": true,
+      "evidence": "Confirmed through the theater's own alumni history and independent journalism on its multi decade run in Old Town.",
+      "opener": true
+    },
+    {
+      "name": "Willis Tower Skydeck",
+      "kind": "viewpoint",
+      "area": "The Loop",
+      "why": "This is the highest observation deck in the country, and the glass ledges that jut out from the tower are the reason people brace themselves before stepping onto them. Go near opening time on a clear day rather than at sunset, since the crowds and the haze both build through the afternoon.",
+      "tag": "BOOK AHEAD",
+      "styles": [
+        "With kids"
+      ],
+      "hobbies": [
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "splurge",
+      "timeOfDay": "morning",
+      "durationHours": 1.5,
+      "bookAhead": true,
+      "evidence": "Confirmed through the building's own visitor information and independent journalism marking its anniversary as a public attraction.",
+      "opener": true
+    },
+    {
+      "name": "360 Chicago",
+      "kind": "viewpoint",
+      "area": "Near North Side",
+      "why": "This deck sits inside the building that used to carry a different insurance company's name before the observation floor got its current rebrand, and it gives you a lakefront view the other downtown deck cannot match from its own tower. Go for the thrill ride feature if heights do not bother you, or skip it and just take in the view.",
+      "tag": "BOOK AHEAD",
+      "styles": [
+        "With kids"
+      ],
+      "hobbies": [
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "splurge",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": true,
+      "evidence": "Confirmed through the observatory's own history pages and independent journalism on its renovation and rebranding.",
+      "opener": false
+    },
+    {
+      "name": "Chicago Food & City Tours",
+      "kind": "experience",
+      "area": "Various downtown neighbourhoods",
+      "why": "This operator has been walking small groups through neighborhood kitchens since the mid two thousands, long enough to have built real relationships with the shops on the route rather than just cold calling vendors. Book the version that goes into a specific neighborhood rather than a generic downtown sampler, since that is where the food actually gets interesting.",
+      "tag": "BOOK AHEAD",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "mid",
+      "timeOfDay": "morning",
+      "durationHours": 2.5,
+      "bookAhead": true,
+      "evidence": "Confirmed through the company's own founding history and independent recognition from travel publications and review sites.",
+      "opener": false
+    },
+    {
+      "name": "Chicago Architecture Center River Cruise",
+      "kind": "experience",
+      "area": "The Loop, Chicago River",
+      "why": "This is the boat tour with the actual multi generation family history behind the wheel, not a newer operator that just added a river route once the market got popular. Sit on the open upper deck rather than inside, since the guides narrate specifically for people trying to see the buildings.",
+      "tag": "BOOK AHEAD",
+      "styles": [
+        "Museums"
+      ],
+      "hobbies": [
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "afternoon",
+      "durationHours": 1.5,
+      "bookAhead": true,
+      "evidence": "Confirmed through the operator's own company history and independent travel journalism on its multi decade partnership.",
+      "opener": false
+    },
+    {
+      "name": "Billy Goat Tavern",
+      "kind": "restaurant",
+      "area": "Near North Side",
+      "why": "I send people to the below-street-level original over the airport and mall spinoffs because the dive-bar grime and the grill-side barking are the whole point, not a bug to fix. It has outlasted the comedy sketch that made it famous, which tells you plenty about what actually keeps a place alive downtown.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "any",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed through local news coverage of its ninetieth anniversary and consistent restaurant directory listings for its Michigan Avenue lower level address.",
+      "opener": false
+    },
+    {
+      "name": "The Wiener's Circle",
+      "kind": "restaurant",
+      "area": "Lincoln Park",
+      "why": "I go for the char grilled dog and the intentionally rude counter banter, which is the actual show here more than the menu itself. Come late and hungry rather than early and precious about being teased.",
+      "tag": "LATE",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "late",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Verified through restaurant review outlets and news coverage describing continuous operation since the late 1980s.",
+      "opener": false
+    },
+    {
+      "name": "Manny's Cafeteria & Delicatessen",
+      "kind": "restaurant",
+      "area": "South Loop",
+      "why": "I pick the cafeteria line over any deli with table service because watching the corned beef get carved to order is half the reason to go. Four generations of one family running the counter is the kind of continuity you cannot fake.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed via the restaurant's own history page and independent Chicago food journalism describing continuous Raskin family ownership since 1942.",
+      "opener": false
+    },
+    {
+      "name": "Gibsons Bar & Steakhouse",
+      "kind": "restaurant",
+      "area": "Gold Coast",
+      "why": "I choose this over the newer downtown steakhouse openings because it has held the same corner since the late eighties and still gets the after work Rush Street energy right. Go for a martini at the bar even if the dining room is booked solid.",
+      "tag": "BOOK AHEAD",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "splurge",
+      "timeOfDay": "evening",
+      "durationHours": 2,
+      "bookAhead": true,
+      "evidence": "Confirmed through the restaurant's own about page and independent hospitality press describing its 1989 opening and Gold Coast location.",
+      "opener": false
+    },
+    {
+      "name": "Twin Anchors",
+      "kind": "restaurant",
+      "area": "Old Town",
+      "why": "I choose the ribs here over any newer barbecue spot because Sinatra used to have his order delivered to whatever stage he was playing that night, and the building has not changed much since. Expect a wait at the bar before you get a table.",
+      "tag": "BOOK AHEAD",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "evening",
+      "durationHours": 1.5,
+      "bookAhead": true,
+      "evidence": "Verified through the restaurant's own history page and local broadcast coverage marking more than ninety years in Old Town.",
+      "opener": false
+    },
+    {
+      "name": "Original Rainbow Cone",
+      "kind": "cafe",
+      "area": "Beverly",
+      "why": "I get the five flavor slice over a plain scoop because that layered stack, sliced not scooped, is the actual invention worth the drive to the far South Side. Go in warm weather since the line moves slow and you want to eat it before it melts.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed through Chicago news coverage of its hundredth anniversary and the family ownership history published by the shop itself.",
+      "opener": false
+    },
+    {
+      "name": "Garrett Popcorn Shops",
+      "kind": "shop",
+      "area": "The Loop",
+      "why": "I always order the mix over a single flavor because the combination of caramel and cheese corn was a customer habit long before the shop put it on the menu. Skip the suburban mall version if you can and get it from a downtown storefront instead.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 0.5,
+      "bookAhead": false,
+      "evidence": "Confirmed through the company's own history materials and independent Chicago food writing describing its 1949 Loop origin.",
+      "opener": false
+    },
+    {
+      "name": "Calumet Fisheries",
+      "kind": "restaurant",
+      "area": "South Deering",
+      "why": "I go for the smoked shrimp over anything fried because this is one of the last two spots in the city still allowed to smoke fish with real wood, and you can taste the difference. It sits right by the drawbridge from the famous car chase scene in a well known Chicago movie, which is a nice bonus and not the main reason to go.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 0.5,
+      "bookAhead": false,
+      "evidence": "Confirmed through news coverage of its post fire reopening and long running reviews describing continuous smokehouse operation since the late 1920s.",
+      "opener": false
+    },
+    {
+      "name": "Jim's Original",
+      "kind": "restaurant",
+      "area": "University Village, near Maxwell Street",
+      "why": "I order the pork chop sandwich over the plain sausage because that pairing is the thing this stand actually pioneered on old Maxwell Street. It has moved a couple of times as the neighbourhood redeveloped around it, so check which corner it is on before you go.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "late",
+      "durationHours": 0.5,
+      "bookAhead": false,
+      "evidence": "Confirmed through Chicago news coverage of its relocation history and its own published timeline describing operation since 1939.",
+      "opener": false
+    },
+    {
+      "name": "Frontera Grill",
+      "kind": "restaurant",
+      "area": "River North",
+      "why": "I pick this over the fancier tasting menu room next door because the front of house energy and the market style plates feel less precious for a weeknight. It has been turning out the same rotating regional Mexican menu since the late eighties, long before it collected any awards to prove it.",
+      "tag": "BOOK AHEAD",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "splurge",
+      "timeOfDay": "evening",
+      "durationHours": 2,
+      "bookAhead": true,
+      "evidence": "Confirmed via the restaurant's own history and Michelin Guide listing describing continuous operation in River North since 1987.",
+      "opener": false
+    },
+    {
+      "name": "Harold's Chicken Shack",
+      "kind": "restaurant",
+      "area": "South Side",
+      "why": "I look for a standalone location over a mall food court version because the fish fry smell and the hand painted sign are as much the point as the mild sauce. It grew out of a South Side chicken stand that opened when the big chains would not build on that side of town, and that origin still shapes who runs the counter today.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "evening",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed through public broadcasting and business press coverage of its founding history and its multi decade presence across the South Side.",
+      "opener": false
+    },
+    {
+      "name": "Ann Sather",
+      "kind": "restaurant",
+      "area": "West Town",
+      "why": "I go for the cinnamon rolls over anything else on the breakfast menu because that recipe has outlasted the building it started in, which was recently torn down for apartments. The kitchen just moved to a new storefront, so treat the address as the one thing about this place that is not fixed.",
+      "tag": "MORNING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "cheap",
+      "timeOfDay": "morning",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed through Chicago television and print news coverage of the 2026 Belmont Avenue closure and the West Town relocation.",
+      "opener": false
+    },
+    {
+      "name": "Pequod's Pizza",
+      "kind": "restaurant",
+      "area": "Lincoln Park",
+      "why": "I order this over a plain deep dish when I want the caramelized cheese ring around the crust, which is the accidental discovery that made this style its own thing. The original still runs up in suburban Morton Grove if the Lincoln Park wait is too long.",
+      "tag": "RAINY DAY",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "mid",
+      "timeOfDay": "evening",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "evidence": "Confirmed via the restaurant's own history page and independent food writing describing the caramelized crust technique and its Lincoln Park location.",
+      "opener": false
+    },
+    {
+      "name": "Home Run Inn",
+      "kind": "restaurant",
+      "area": "Bridgeport",
+      "why": "I choose this over any of the deep dish names when I want proof that Chicago also does a serious thin crust, cut into squares at a tavern counter the way it started. It is still run by the family that turned free bar snacks into a citywide pizza brand.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "evening",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "evidence": "Confirmed through the company's own history materials and news coverage describing its 1923 South Side tavern origins.",
+      "opener": false
+    },
+    {
+      "name": "Vito & Nick's",
+      "kind": "restaurant",
+      "area": "Ashburn",
+      "why": "I drive out to this far Southwest Side corner over a closer tavern pizza place because the square cut crust here is often credited as the original version of the style. It has sat on the same block for decades and still runs like a neighbourhood bar that happens to serve pizza.",
+      "tag": "DAY TRIP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "evening",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "evidence": "Confirmed through public radio coverage of its hundredth anniversary and its own published family history.",
+      "opener": false
+    },
+    {
+      "name": "Mr. Beef",
+      "kind": "restaurant",
+      "area": "River North",
+      "why": "I order the wet Italian beef here over the newer beef shops that opened after a television show made this one famous, because the counter and the line cooks are the same ones the show was actually about. Get it dipped and eat it standing up like everyone else.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 0.5,
+      "bookAhead": false,
+      "evidence": "Confirmed through Chicago news coverage of its founding history and its recent airport expansion following its television fame.",
+      "opener": false
+    },
+    {
+      "name": "MingHin Cuisine",
+      "kind": "restaurant",
+      "area": "Chinatown",
+      "why": "I choose this over a smaller dim sum counter when I want the cart service version done at scale, with a seafood tank by the door to prove the catch is current. It has grown into a small local chain, but the original Chinatown room is still the one worth the wait.",
+      "tag": "BOOK AHEAD",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "mid",
+      "timeOfDay": "afternoon",
+      "durationHours": 1.5,
+      "bookAhead": true,
+      "evidence": "Confirmed through restaurant directory listings and Michelin Bib Gourmand recognition for its Chinatown dim sum program.",
+      "opener": false
+    },
+    {
+      "name": "Chiu Quon Bakery",
+      "kind": "cafe",
+      "area": "Chinatown",
+      "why": "I stop here over any dim sum restaurant's bakery counter because this is the oldest Chinese bakery in the city and the barbecue pork buns are made fresh in house every morning. Grab a bag of whatever just came out of the oven rather than asking what is good.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "morning",
+      "durationHours": 0.5,
+      "bookAhead": false,
+      "evidence": "Confirmed via public broadcasting coverage describing it as Chicago's oldest Chinese bakery, family run since 1986.",
+      "opener": false
+    },
+    {
+      "name": "Sun Wah BBQ",
+      "kind": "restaurant",
+      "area": "Uptown",
+      "why": "I order the Beijing duck here over any other roast meat counter in the city because a major national culinary award does not usually go to a family run Uptown storefront, and this one earned it. Ask for the second course made from the leftover duck bones, since that is the part regulars actually order it for.",
+      "tag": "BOOK AHEAD",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "evening",
+      "durationHours": 1.5,
+      "bookAhead": true,
+      "evidence": "Confirmed through James Beard Foundation America's Classics recognition and the restaurant's own published history.",
+      "opener": false
+    },
+    {
+      "name": "Orange Garden",
+      "kind": "restaurant",
+      "area": "North Center",
+      "why": "I pick this over any newer Chinese restaurant downtown because it has been in the same family's hands since the nineteen eighties and the neon sign out front is reportedly the oldest working one in the city. Order the classics rather than anything trying to be trendy.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "evening",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed through neighbourhood chamber of commerce reporting and preservation group coverage describing it as Chicago's oldest Chinese restaurant.",
+      "opener": false
+    },
+    {
+      "name": "Panaderia Nuevo Leon",
+      "kind": "cafe",
+      "area": "Pilsen",
+      "why": "I go here over the unrelated restaurant that shares a similar name across the neighbourhood because the bread case, not entrees, is the real draw, especially the pan dulce made fresh through the day. Grab a tray and tongs and just point at whatever looks warm.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "morning",
+      "durationHours": 0.5,
+      "bookAhead": false,
+      "evidence": "Confirmed through Chicago news coverage describing continuous family ownership of the bakery since 1973.",
+      "opener": false
+    },
+    {
+      "name": "El Milagro",
+      "kind": "market",
+      "area": "Pilsen",
+      "why": "I buy the tortillas straight from the factory storefront over any grocery store version because you can watch the stone ground corn become the same tortillas that show up in taquerias across the city. The attached taqueria is a good excuse to eat something while you wait for a fresh bag.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "morning",
+      "durationHours": 0.5,
+      "bookAhead": false,
+      "evidence": "Confirmed through independent Chicago dining coverage describing the tortilleria's founding in 1950 and its Pilsen factory storefront.",
+      "opener": false
+    },
+    {
+      "name": "Ba Le Sandwich Shop",
+      "kind": "restaurant",
+      "area": "Uptown, Argyle Street",
+      "why": "I order the banh mi here over a newer Argyle Street sandwich counter because this shop is a big part of why the strip earned the name Little Saigon in the first place. Get there hungry, since the bakery side sells out of the good bread by late afternoon.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 0.5,
+      "bookAhead": false,
+      "evidence": "Confirmed through independent food history writing describing the shop's 1988 opening and its role in Argyle Street's Vietnamese community.",
+      "opener": false
+    },
+    {
+      "name": "Hai Yen",
+      "kind": "restaurant",
+      "area": "Uptown, Argyle Street",
+      "why": "I choose this over a quick pho counter when I want the tableside hot pot and grill option, which turns a fast lunch strip into a slower group dinner. It picked up a best new restaurant nod from local press early on and has kept a steady following since.",
+      "tag": "BOOK AHEAD",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "mid",
+      "timeOfDay": "evening",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "evidence": "Confirmed through Chicago restaurant review outlets and a public television dining program profile of the Argyle Street restaurant.",
+      "opener": false
+    },
+    {
+      "name": "Patel Brothers",
+      "kind": "market",
+      "area": "West Ridge, Devon Avenue",
+      "why": "I send people here over any suburban Indian grocery because this is the store that started the whole strip and turned Devon Avenue into the city's Little India. Go for spices and snacks even if you are not cooking a full meal.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed through Chicago news coverage of the store's fiftieth anniversary and its founding role on Devon Avenue.",
+      "opener": false
+    },
+    {
+      "name": "Udupi Palace",
+      "kind": "restaurant",
+      "area": "West Ridge, Devon Avenue",
+      "why": "I pick this over a meat heavy Devon Avenue restaurant when I want a proper dosa and thali, since the whole menu here is vegetarian by design rather than as an afterthought. Bring your own drink, since it does not serve alcohol.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed through independent Chicago dining coverage describing its opening in the early 1990s and continuous Devon Avenue operation.",
+      "opener": false
+    },
+    {
+      "name": "Athena Restaurant",
+      "kind": "restaurant",
+      "area": "Greektown",
+      "why": "I choose this over the flaming cheese spot that used to anchor this block, since that one closed years ago and this family run room is one of the strip's longer survivors. Ask for a table near the retractable roof on a mild evening.",
+      "tag": "BOOK AHEAD",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "mid",
+      "timeOfDay": "evening",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "evidence": "Confirmed through Greektown business association listings describing continuous family operation since the late 1990s.",
+      "opener": false
+    },
+    {
+      "name": "Smoque BBQ",
+      "kind": "restaurant",
+      "area": "Old Irving Park",
+      "why": "I pick this over a barbecue truck or pop up because the brisket recipe has stayed the same since this counter service spot first opened on this corner. Go at lunch since the good cuts tend to sell out by evening.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed through Chicago restaurant press describing its 2006 opening and continuous operation on North Pulaski Road.",
+      "opener": false
+    },
+    {
+      "name": "Staropolska",
+      "kind": "restaurant",
+      "area": "Avondale",
+      "why": "I go here over a fancier Polish restaurant downtown because the portions and the prices still feel aimed at the neighbourhood rather than at visitors. Order family style and expect to leave with leftovers.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "cheap",
+      "timeOfDay": "evening",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "evidence": "Confirmed through independent Chicago dining coverage describing continuous operation on Milwaukee Avenue in the Avondale Polish corridor.",
+      "opener": false
+    },
+    {
+      "name": "Eli's Cheesecake",
+      "kind": "cafe",
+      "area": "Dunning",
+      "why": "I visit the bakery cafe attached to the factory over buying a slice at a restaurant, since you can see the ovens that turn out the cheesecake most Chicago restaurants just plate as dessert. It grew out of a downtown steakhouse owner's side project, which is a strange origin story for a dessert this famous.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed through the company's own history page and business press describing its move to the Dunning neighbourhood factory.",
+      "opener": false
+    },
+    {
+      "name": "The Purple Pig",
+      "kind": "restaurant",
+      "area": "Near North Side",
+      "why": "I choose this over a formal Michigan Avenue steakhouse when I want small shareable plates built around pork instead of one big cut. It started as a chef collaboration rather than a single owner's project, which shows in how varied the menu still is.",
+      "tag": "BOOK AHEAD",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "mid",
+      "timeOfDay": "evening",
+      "durationHours": 1.5,
+      "bookAhead": true,
+      "evidence": "Confirmed through Michelin Guide listings and Chicago business press describing its 2009 Michigan Avenue opening.",
+      "opener": false
+    },
+    {
+      "name": "Joy Yee Noodle",
+      "kind": "restaurant",
+      "area": "Chinatown",
+      "why": "I send people here over a fancier Chinatown restaurant when the group cannot agree on a cuisine, since the menu covers noodles, sushi, and bubble tea under one roof. It was pouring bubble tea in this neighbourhood well before the drink turned into a citywide trend.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed through Chicago restaurant directory listings describing its long running Chinatown location and multiple area locations.",
+      "opener": false
+    },
+    {
+      "name": "Nancy's Pizza",
+      "kind": "restaurant",
+      "area": "West Loop",
+      "why": "I order the stuffed version here over a deep dish when I want the style that was actually invented from an Easter recipe turned into a pizza. The original family recipe still anchors the menu even as the brand expanded well beyond the city.",
+      "tag": "RAINY DAY",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "evening",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "evidence": "Confirmed through the company's own history page describing the 1971 invention of stuffed pizza and its West Loop Chicago location.",
+      "opener": false
+    },
+    {
+      "name": "Vienna Beef Factory Store",
+      "kind": "restaurant",
+      "area": "Bridgeport",
+      "why": "I get a hot dog here over any stand in the city because this is the company whose beef actually goes into most Chicago style hot dogs, and the factory store lets you eat one a few steps from where it is made. The original Bucktown factory shop closed and the current storefront sits at the newer Bridgeport plant.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 0.5,
+      "bookAhead": false,
+      "evidence": "Confirmed through Chicago business press describing the company's 1893 founding and its relocation to a Bridgeport factory.",
+      "opener": false
+    },
+    {
+      "name": "Italian Village",
+      "kind": "restaurant",
+      "area": "The Loop",
+      "why": "I pick this over a newer Italian restaurant in the same blocks because it is the oldest Italian restaurant in the city and the same family still runs it four generations in. Ask for a table in the original upstairs room rather than one of the newer additions.",
+      "tag": "BOOK AHEAD",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "evening",
+      "durationHours": 2,
+      "bookAhead": true,
+      "evidence": "Confirmed through preservation group profiles and independent food journalism describing continuous Capitanini family ownership since 1927.",
+      "opener": false
+    },
+    {
+      "name": "The Marshall Field's Walnut Room",
+      "kind": "restaurant",
+      "area": "The Loop",
+      "why": "I go up here over any nearby lunch spot because this was the first restaurant ever built inside a department store, and the walnut paneling and chandeliers have not been dumbed down for a food court. Come around the holidays for the tree in the center of the room, but the lunch menu holds up on an ordinary weekday too.",
+      "tag": "RAINY DAY",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "afternoon",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "evidence": "Confirmed through Chicago history museum materials and news coverage describing its 1907 opening inside the former Marshall Field's.",
+      "opener": false
+    },
+    {
+      "name": "Gene's Sausage Shop & Delicatessen",
+      "kind": "market",
+      "area": "Lincoln Square",
+      "why": "I shop here over a specialty grocery downtown because the smoked sausage counter and the rooftop beer garden give you a whole afternoon out of one stop. It grew out of a small Polish deli two immigrant brothers opened decades ago, and the butcher counter still runs like that shop's grandchild.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "evidence": "Confirmed through the company's own history page and local business press describing its move to Lincoln Square in 2009.",
+      "opener": false
+    },
+    {
+      "name": "Carnitas Don Pedro",
+      "kind": "restaurant",
+      "area": "Pilsen",
+      "why": "I choose this over a sit down Mexican restaurant when I just want carnitas by the pound to go, cooked the way a family has been doing it for decades on this same block. Get there early since the best cuts move fast and it closes by mid afternoon.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "morning",
+      "durationHours": 0.5,
+      "bookAhead": false,
+      "evidence": "Confirmed through Chicago broadcast and restaurant press describing continuous Duarte family operation since 1981.",
+      "opener": false
+    },
+    {
+      "name": "Kasama",
+      "kind": "restaurant",
+      "area": "East Ukrainian Village",
+      "why": "I go here over any other Filipino restaurant in the city because it is the first one in the country to earn Michelin recognition, and it somehow pulls that off as a bakery by day and a tasting counter by night in the same small room. Book early, since the night seating is limited and word has gotten out.",
+      "tag": "BOOK AHEAD",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "fragile",
+      "priceBand": "splurge",
+      "timeOfDay": "evening",
+      "durationHours": 2,
+      "bookAhead": true,
+      "evidence": "Confirmed through Michelin Guide star announcements and Chicago news coverage of its 2020 opening in East Ukrainian Village.",
+      "opener": false
+    },
+    {
+      "name": "Kuma's Corner",
+      "kind": "restaurant",
+      "area": "Avondale",
+      "why": "I order here over a generic gastropub burger because every item on the menu is named after a heavy metal band and the kitchen actually earns the theme rather than just decorating with it. The company has had its financial troubles, but the original Avondale corner has kept serving through it.",
+      "tag": "LATE",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "mid",
+      "timeOfDay": "evening",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "evidence": "Confirmed through business press coverage of the company's 2024 bankruptcy filing alongside continued operation of its original location.",
+      "opener": false
+    },
+    {
+      "name": "Taste of Chicago",
+      "kind": "experience",
+      "area": "Grant Park, The Loop",
+      "why": "I treat this as the one summer festival worth fighting the crowds for, since it started as a single Independence Day picnic and grew into the country's largest free food festival. Go on a weekday afternoon rather than a weekend evening if you actually want to move between the stands.",
+      "tag": "FREE",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 3,
+      "bookAhead": false,
+      "evidence": "Confirmed through the City of Chicago's own event materials and news coverage describing its founding in 1980 and its Grant Park run.",
+      "opener": false
+    },
+    {
+      "name": "Christkindlmarket Chicago",
+      "kind": "market",
+      "area": "The Loop, Daley Plaza",
+      "why": "I go to this over the newer suburban knockoff markets since it was the original German holiday market brought to the city and it still draws the biggest crowds downtown each winter. Bring cash for the mulled wine mug deposit and dress like Chicago winter actually means it.",
+      "tag": "FREE",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "evening",
+      "durationHours": 2,
+      "bookAhead": false,
+      "evidence": "Confirmed through the market's own history materials and Chicago news coverage describing its move to Daley Plaza in the late 1990s.",
+      "opener": false
+    },
+    {
+      "name": "Ribfest Chicago",
+      "kind": "experience",
+      "area": "North Center",
+      "why": "I pick this over a random summer street fest because it is built entirely around competing rib vendors judged by both a panel and the crowd, which settles arguments a regular cookout cannot. It has run on the same North Side strip for so many summers that regulars now plan their weekend around it.",
+      "tag": "FREE",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 3,
+      "bookAhead": false,
+      "evidence": "Confirmed through the festival's own event listings and Chicago press coverage marking its twenty fifth and twenty sixth annual years.",
+      "opener": false
+    }
+  ],
+  "coverage": {
+    "byStyle": {
+      "Food first": 60,
+      "With kids": 10,
+      "Nature": 10,
+      "Museums": 10,
+      "Nightlife": 9,
+      "no style chip": 0
+    },
+    "byPriceBand": {
+      "mid": 29,
+      "cheap": 43,
+      "splurge": 6,
+      "free": 13
+    },
+    "byDurability": {
+      "institution": 69,
+      "stable": 20,
+      "fragile": 2
+    },
+    "byKind": {
+      "restaurant": 46,
+      "cafe": 5,
+      "market": 5,
+      "park": 3,
+      "sight": 5,
+      "trail": 3,
+      "viewpoint": 3,
+      "museum": 7,
+      "bar": 6,
+      "neighbourhood": 2,
+      "experience": 5,
+      "shop": 1
+    },
+    "byTimeOfDay": {
+      "evening": 32,
+      "afternoon": 31,
+      "morning": 19,
+      "late": 8,
+      "any": 1
+    },
+    "byTag": {
+      "RAINY DAY": 12,
+      "CHEAP": 30,
+      "EVENING": 5,
+      "MORNING": 3,
+      "FREE": 14,
+      "DAY TRIP": 2,
+      "BOOK AHEAD": 17,
+      "LATE": 8
+    },
+    "openers": 6,
+    "bookAhead": 17,
+    "total": 91
+  },
+  "thin": [
+    "Culture landed at nine entries, the low end of the ten to twelve target, rather than reaching further into secondary institutions given the shared search budget.",
+    "Nightlife (eight) and experiences (five) also landed at the low end of target range for the same reason, though blues and jazz lineage was prioritized as instructed.",
+    "Only one jazz specific room (Green Mill) is included; a second jazz venue was not independently verified before stopping.",
+    "This pass added forty food entries plus three seasonal picks after verifying each candidate individually; several additional candidates researched (a second Pilsen taqueria anchor, a second Chinatown restaurant, a second Wicker Park Polish restaurant, a Greektown flaming saganaki originator, a Bucktown tortilla bakery landmark) were dropped as confirmed closed rather than padding the count, so food coverage still stops short of exhaustive neighbourhood-by-neighbourhood parity."
+  ],
+  "dropped_note": "Nuevo Leon, the historic Pilsen anchor, is confirmed closed after a two thousand seventeen fire and folded into a rebranded successor restaurant, so Carnitas Uruapan was substituted for the Pilsen slot; Podhalanka, described as Wicker Park's last traditional Polish restaurant, is confirmed closed after its owner retired, so Red Apple Buffet was substituted for the Polish slot; the historic Maxwell Street Market now runs only one Sunday a month, so the year round Chicago French Market was used for the market slot instead. In this expansion pass: Won Kow, once the oldest continuously operating Chinese restaurant in Chinatown, is confirmed closed since 2018 and was replaced in spirit by Orange Garden, the city's actual oldest still-operating Chinese restaurant in North Center; Viceroy of India, the first major Indian restaurant on Devon Avenue, is confirmed closed as of 2026, so Patel Brothers and Udupi Palace were used for the Devon Avenue slots instead; The Parthenon, originator of flaming saganaki in Greektown, closed in 2016, so Athena Restaurant was used for the Greektown slot; Artopolis Bakery Cafe in Greektown is confirmed permanently closed and was dropped without substitution; Podhalanka in Wicker Park is confirmed out of business following its owner's 2024 retirement and was not reused here since the original file already substituted Red Apple Buffet for that slot; Birrieria Zaragoza's original Archer Heights location is confirmed temporarily closed after a fire, so it was dropped rather than risk a stale address; La Casa De Samuel could not be independently verified as a real, currently or formerly operating business and was dropped rather than guessed."
+}

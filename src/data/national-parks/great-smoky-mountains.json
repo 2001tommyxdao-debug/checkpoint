@@ -1,0 +1,108 @@
+{
+  "park": "Great Smoky Mountains National Park",
+  "states": [
+    "Tennessee",
+    "North Carolina"
+  ],
+  "checkedOn": "2026-07-29",
+  "overview": "Great Smoky Mountains National Park straddles the Tennessee-North Carolina border in the southern Appalachians and is the most-visited national park in the US, drawing over 12 million visitors a year with zero entrance fee. First-time visitors should know it's a forested, mountainous park rather than a single marquee vista, with black bears present throughout, frequent fog and rain, and an access system built around a required parking tag rather than a gate fee.",
+  "importantToKnow": [
+    "There is no entrance fee, but any vehicle parked longer than 15 minutes needs a parking tag: $5/day, $15/week, or $40/year, sold at visitor centers, kiosks, and online.",
+    "Black bears are active throughout the park; stay at least 50 yards away, never feed them, and keep food and scented items locked in a hard-sided vehicle or on backcountry bear cables.",
+    "Hurricane Helene (September 2024) caused lasting damage on the North Carolina side: Caldwell Fork, Gunter Fork, and Swallow Fork trails remain officially closed and Upper Cataloochee Valley Road is still not drivable as of this check, so verify NC-side backcountry access before you go.",
+    "Laurel Falls Trail, normally the park's single most-hiked trail, has been closed since January 6, 2025 for an approximately 18-month rehabilitation and repaving project and is still listed closed on the NPS conditions page as of this write-up.",
+    "Fall color (late September into October, peaking mid-to-late October) and spring wildflowers (April into May) are the two signature seasons and also the most crowded times to visit."
+  ],
+  "hikes": [
+    {
+      "name": "Cataract Falls",
+      "trailhead": "Sugarlands Visitor Center (via Fighting Creek Nature Trail)",
+      "distanceMiles": 0.7,
+      "type": "out-and-back",
+      "difficulty": "easy",
+      "elevationGainFeet": 30,
+      "estimatedTimeHours": 0.5,
+      "why": "With Laurel Falls closed for rehab, this is the park's best short, no-planning waterfall walk: it starts right behind the busiest visitor center and needs no car shuttle or drive.",
+      "importantToKnow": "A parking tag is required at Sugarlands Visitor Center. The path includes some roots and a stream crossing; stay off the rocks around the falls, where visitors have been seriously injured climbing.",
+      "evidence": "NPS official park page for Cataract Falls cross-checked against AllTrails' Cataract Falls Short Route listing, which independently reports a near-identical distance and elevation gain."
+    },
+    {
+      "name": "Cades Cove Loop Road",
+      "trailhead": "Cades Cove Loop Road entrance near Cades Cove Visitor Center",
+      "distanceMiles": 11,
+      "type": "loop",
+      "difficulty": "easy",
+      "elevationGainFeet": 734,
+      "estimatedTimeHours": 2.5,
+      "why": "This is the park's best low-effort way to see historic homesteads, open fields, and wildlife (deer and black bears are common) without a backcountry hike. On summer Wednesdays it's closed to cars, making it a flat, scenic ride or walk.",
+      "importantToKnow": "A parking tag applies at trailhead pull-offs and the picnic area. The loop is one-way for vehicles; cyclists and walkers share the road with cars except on car-free Wednesday mornings from early May through late September.",
+      "evidence": "NPS official description of the loop road cross-checked against AllTrails aggregate data and cycling-guide sources reporting consistent distance and ride-time estimates."
+    },
+    {
+      "name": "Rainbow Falls Trail",
+      "trailhead": "Rainbow Falls Trailhead, Cherokee Orchard Road",
+      "distanceMiles": 5.4,
+      "type": "out-and-back",
+      "difficulty": "moderate",
+      "elevationGainFeet": 1500,
+      "estimatedTimeHours": 4,
+      "why": "This is the classic moderate Smokies waterfall hike: a steady, well-graded climb through hardwood forest to one of the park's tallest single-drop falls (about 80 feet), without the crowd bottleneck of Laurel Falls.",
+      "importantToKnow": "A parking tag is required at the trailhead lot, which fills early on weekends. The trail is rocky and can be slick near stream crossings, especially after rain.",
+      "evidence": "NPS trail description cross-checked against AllTrails aggregate data; both sources agree on roughly 5.3-5.4 miles round trip with about 1,500-1,600 feet of gain."
+    },
+    {
+      "name": "Abrams Falls Trail",
+      "trailhead": "Abrams Falls Trailhead, Cades Cove Loop Road (near stop #10)",
+      "distanceMiles": 5,
+      "type": "out-and-back",
+      "difficulty": "moderate",
+      "elevationGainFeet": 650,
+      "estimatedTimeHours": 3,
+      "why": "Rather than a tall falls, Abrams Falls is a wide, powerful low-drop waterfall on a real creek, reached via a gently rolling trail that's a nice complement to the flat Cades Cove Loop Road for the same day.",
+      "importantToKnow": "Requires the Cades Cove Loop Road parking tag setup or a valid park parking tag. The current is deceptively strong; swimming below the falls has caused fatalities, so stay on the bank.",
+      "evidence": "AllTrails aggregate data cross-checked against multiple independent hiking-guide write-ups; sources converge on approximately 5 miles round trip with elevation gain in the 650-700 foot range."
+    },
+    {
+      "name": "Alum Cave Trail to Alum Cave Bluffs",
+      "trailhead": "Alum Cave Trailhead, Newfound Gap Road (US-441)",
+      "distanceMiles": 4.6,
+      "type": "out-and-back",
+      "difficulty": "moderate",
+      "elevationGainFeet": 1150,
+      "estimatedTimeHours": 3.5,
+      "why": "Turning around at the Bluffs instead of continuing to Mount LeConte gives a shorter, still-scenic moderate day that passes Arch Rock and Inspiration Point, the two most photographed features on this trail.",
+      "importantToKnow": "Parking is extremely limited and a tag is required; arrive early. The trail crosses a stream on log bridges and has a short cable-assisted rock scramble before the Bluffs.",
+      "evidence": "NPS official trail page cross-checked against AllTrails and multiple hiking-guide sources, all reporting approximately 4.6 miles round trip with roughly 1,100-1,200 feet of elevation gain."
+    },
+    {
+      "name": "Alum Cave Trail to Mount LeConte",
+      "trailhead": "Alum Cave Trailhead, Newfound Gap Road (US-441)",
+      "distanceMiles": 10,
+      "type": "out-and-back",
+      "difficulty": "strenuous",
+      "elevationGainFeet": 2763,
+      "estimatedTimeHours": 7,
+      "why": "This is the shortest of the five routes up Mount LeConte and the most direct way to earn the summit views and LeConte Lodge, at the cost of a genuinely strenuous full-day climb.",
+      "importantToKnow": "Parking tag and an early start are essential; the lot fills before sunrise in season. Weather at the 6,593-foot summit can be 20+ degrees colder and windier than the trailhead.",
+      "evidence": "NPS official trail page (stating 10 miles round trip from the trailhead) cross-checked against AllTrails and guidebook sources reporting the same elevation gain figure and a roughly consistent, slightly longer round-trip distance."
+    },
+    {
+      "name": "Chimney Tops",
+      "trailhead": "Chimney Tops Trailhead, Newfound Gap Road (US-441)",
+      "distanceMiles": 3.5,
+      "type": "out-and-back",
+      "difficulty": "strenuous",
+      "elevationGainFeet": 1400,
+      "estimatedTimeHours": 3.5,
+      "why": "Short but punishingly steep, this trail packs a full mountain climb's worth of stairs and elevation into 3.5 miles, ending at a rebuilt observation point with views of Mount LeConte and the rocky Chimney Tops pinnacles.",
+      "importantToKnow": "The final quarter-mile scramble to the actual summit pinnacles has been permanently closed and gated since the 2016 wildfire due to unstable rock; the trail now ends at a constructed observation point instead of the true summit.",
+      "evidence": "NPS official trail page cross-checked against AllTrails aggregate data and news coverage of the post-2016-wildfire reroute and permanent summit closure."
+    }
+  ],
+  "thin": [
+    "Elevation-gain figures for Abrams Falls and Chimney Tops vary by a few hundred feet between sources depending on how each surveyor measured rolling terrain; the figures used here reflect the middle of the reported range rather than a single authoritative number.",
+    "Cataract Falls does not have a dedicated NPS 'things to do' page with a stated elevation figure; its numbers rely on the NPS park-feature page plus AllTrails cross-check rather than two independent primary sources.",
+    "Coverage of North Carolina-side (Cataloochee, Deep Creek, Bryson City-area) trails is thin in this file; the Hurricane Helene closures noted here reflect what the NPS temporary-closures page listed at the time of this check and should be re-verified before a NC-side backcountry trip."
+  ],
+  "dropped_note": "Laurel Falls Trail, the park's single most-hiked trail, was dropped because the NPS official conditions page still listed it closed for an 18-month rehabilitation project that began January 6, 2025; Cataract Falls was substituted as the easy, low-effort pick instead."
+}

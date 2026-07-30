@@ -1,0 +1,1245 @@
+{
+  "city": "Nashville",
+  "country": "United States",
+  "checkedOn": "2026-07-29",
+  "entries": [
+    {
+      "name": "Prince's Hot Chicken",
+      "kind": "restaurant",
+      "area": "Assembly Food Hall, Nashville",
+      "why": "Legend says a jilted girlfriend spiked this family's fried chicken with pepper as revenge and the recipe that came out of it became the whole reason anyone calls Nashville chicken hot, though even the family running the place today admits the story is impossible to verify. I still order it here first, since nearly every other hot chicken kitchen in town traces its lineage back to this one.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed through the restaurant's own history page and the James Beard Foundation's America's Classic recognition.",
+      "opener": true
+    },
+    {
+      "name": "Hattie B's Hot Chicken",
+      "kind": "restaurant",
+      "area": "Midtown, Nashville",
+      "why": "A father and son who already ran an old school cafeteria style meat and three brought hot chicken to their own menu and built this into the modern face of the dish for visitors who want it without the pilgrimage to an older lineage kitchen. Expect a genuine wait at the busier locations, since the crowds here are real rather than a tourist trap illusion.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "mid",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed through the restaurant's own founding account and Wikipedia's documented expansion history.",
+      "opener": false
+    },
+    {
+      "name": "Bolton's Spicy Chicken & Fish",
+      "kind": "restaurant",
+      "area": "East Nashville",
+      "why": "This kitchen traces its hot chicken recipe to a pitmaster who worked his way up through Prince's own kitchens before passing his secret spice blend down, which makes the double spiced chicken here a direct descendant rather than a copycat. Order the fish alongside the chicken, since the fried whiting is just as central to the menu as the bird.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed through the Southern Foodways Alliance oral history interview and Atlas Obscura's account of the recipe's lineage.",
+      "opener": false
+    },
+    {
+      "name": "Arnold's Country Kitchen",
+      "kind": "restaurant",
+      "area": "The Gulch, Nashville",
+      "why": "This cafeteria style meat and three came close to closing for good before the owners decided to keep the steam table running, which makes every visit feel a little more like witnessing an institution that fought to stay open. Grab a tray and pick from whatever vegetables came in that morning rather than planning around a fixed menu.",
+      "tag": "MORNING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "cheap",
+      "timeOfDay": "morning",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed through local television coverage of the restaurant's near closure and its own account of staying open long term.",
+      "opener": false
+    },
+    {
+      "name": "Loveless Cafe",
+      "kind": "restaurant",
+      "area": "Bellevue, west of Nashville",
+      "why": "A couple who once just fed hungry travelers out of their own home built the biscuit recipe that a national newspaper once called the most important thing to come out of Nashville after the music itself, and the kitchen still bakes from that same unaltered recipe. Come hungry for the country ham and preserves alongside the biscuits rather than treating them as a side note.",
+      "tag": "MORNING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "morning",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "evidence": "Confirmed through the cafe's own anniversary materials and a regional lifestyle magazine's history feature.",
+      "opener": false
+    },
+    {
+      "name": "Martin's Bar-B-Que Joint",
+      "kind": "restaurant",
+      "area": "Belmont, Nashville",
+      "why": "A pitmaster who learned whole hog technique from an old West Tennessee smokehouse built this joint to keep that dying style alive in a city better known for its chicken than its pork, smoking a fresh hog daily over hickory. Order the whole hog plate rather than a single cut, since that is the entire point the kitchen is making.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "mid",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed through the restaurant's own founding story and a university feature on the founder's background.",
+      "opener": false
+    },
+    {
+      "name": "Husk Nashville",
+      "kind": "restaurant",
+      "area": "Rutledge Hill, Nashville",
+      "why": "This kitchen builds its menu strictly around what Southern farms and waters can currently provide, refusing to plate anything that could not have come from the region, and that discipline has kept it near the top of the city's serious dining conversation for years. Book a seat at the multi course dinner rather than expecting a quick meal, since the pace here rewards patience.",
+      "tag": "BOOK AHEAD",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "splurge",
+      "timeOfDay": "evening",
+      "durationHours": 2,
+      "bookAhead": true,
+      "evidence": "Confirmed through the restaurant's own press materials and current reservation platform listings showing active service.",
+      "opener": false
+    },
+    {
+      "name": "Elliston Place Soda Shop",
+      "kind": "restaurant",
+      "area": "Elliston Place, Nashville",
+      "why": "This soda fountain diner had to relocate a few doors down when its old building came due for redevelopment, and the fact that regulars followed it next door without missing a beat says more about its staying power than the original address ever did. Order breakfast whatever time you arrive, since the kitchen treats it as the specialty rather than a morning only offering.",
+      "tag": "MORNING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "morning",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed through a local news feature on the shop's relocation and current customer review platforms showing active hours.",
+      "opener": false
+    },
+    {
+      "name": "Five Daughters Bakery",
+      "kind": "cafe",
+      "area": "Twelve South, Nashville",
+      "why": "A musician turned accountant who reached a career crossroads started baking out of his own kitchen and named the shop after his daughters, and the laminated dough project he tinkered with there became a pastry that takes several days just to build. Get there early for the signature layered doughnut, since it tends to sell out well before the lunch crowd shows up.",
+      "tag": "MORNING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "cheap",
+      "timeOfDay": "morning",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed through the bakery's own founding account and a regional lifestyle magazine profile of the owners.",
+      "opener": false
+    },
+    {
+      "name": "The Pharmacy Burger Parlor & Beer Garden",
+      "kind": "restaurant",
+      "area": "East Nashville",
+      "why": "A Dutch transplant who landed in Nashville almost by accident found a stash of old pharmacy bottles while renovating this old storefront and built a German beer garden around the discovery, right down to a pair of working soda fountains. Order a burger and a house made bratwurst together rather than picking just one, since both come out of the same kitchen with equal care.",
+      "tag": "EVENING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "mid",
+      "timeOfDay": "evening",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "evidence": "Confirmed through a regional magazine profile of the owner and the restaurant's own account of the building's history.",
+      "opener": false
+    },
+    {
+      "name": "Monell's",
+      "kind": "restaurant",
+      "area": "Germantown, Nashville",
+      "why": "Everyone eats family style at long shared tables inside this restored Victorian mansion, which forces strangers into conversation over passed platters of fried chicken and greens whether they intended to socialize or not. Show up hungry and let the table set the pace, since dishes keep coming until the whole group waves them off.",
+      "tag": "EVENING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "evening",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "evidence": "Confirmed through the restaurant's own history page and a regional dining feature on its family style format.",
+      "opener": false
+    },
+    {
+      "name": "Peg Leg Porker",
+      "kind": "restaurant",
+      "area": "The Gulch, Nashville",
+      "why": "A pitmaster who lost part of a leg to cancer as a teenager turned decades of watching his grandfather and uncle work a smoker into a small counter service joint that has since cooked at the James Beard House more than once. Order the dry ribs done Memphis style rather than anything sauced, since that dry rub is the whole reason people line up.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "mid",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed through the restaurant's own biography of the pitmaster and national food outlet recognition of the dry ribs.",
+      "opener": false
+    },
+    {
+      "name": "City House",
+      "kind": "restaurant",
+      "area": "Germantown, Nashville",
+      "why": "A chef who trained in Italian kitchens decided Nashville needed a wood fired pizza and pork forward menu that borrowed Italian technique without pretending to be an Italian restaurant, and national critics keep rediscovering it years later. Order whatever pizza the kitchen is running that night alongside a shared pork dish rather than sticking to one or the other.",
+      "tag": "BOOK AHEAD",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "mid",
+      "timeOfDay": "evening",
+      "durationHours": 1.5,
+      "bookAhead": true,
+      "evidence": "Confirmed through the restaurant's own founding story and a national newspaper's recent list of standout pizzerias.",
+      "opener": false
+    },
+    {
+      "name": "Biscuit Love",
+      "kind": "restaurant",
+      "area": "The Gulch, Nashville",
+      "why": "A husband and wife culinary school pair started serving biscuits out of a borrowed food truck and built a devoted following before ever opening a storefront, which is part of why the brand still leans on the words breakfast for good in its own branding. Order the bonuts alongside a proper biscuit rather than choosing between them, since both come from the same fryer and oven.",
+      "tag": "MORNING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "mid",
+      "timeOfDay": "morning",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed through the restaurant's own origin story and a national food magazine's early recognition of the truck.",
+      "opener": false
+    },
+    {
+      "name": "Pancake Pantry",
+      "kind": "restaurant",
+      "area": "Hillsboro Village, Nashville",
+      "why": "A father built his reputation entirely around unusually good pancakes and his son spent childhood mornings learning the counter before eventually taking over, and even after a later ownership change the batter still follows the same family recipe. Expect the line to wrap around the building on a weekend morning and plan your visit around that rather than against it.",
+      "tag": "MORNING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "morning",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed through the restaurant's own company history and a hospitality group's account of the ownership transition.",
+      "opener": false
+    },
+    {
+      "name": "Dino's",
+      "kind": "bar",
+      "area": "East Nashville",
+      "why": "This is the oldest dive bar in East Nashville and the current owner deliberately kept the dated interior intact when he took the place over, right down to the faded fine food lettering painted on the front window. Order a burger off the grill rather than treating it as a drinks only stop, since the kitchen has its own quiet following.",
+      "tag": "LATE",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "late",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed through a national food outlet's feature on the bar's history and its current ownership account.",
+      "opener": false
+    },
+    {
+      "name": "Nashville Farmers' Market",
+      "kind": "market",
+      "area": "Germantown, Nashville",
+      "why": "Vendors have sold produce and prepared food on this patch of land in one building or another since the earliest years of the city, and the current market house sits inside the same state park built to keep the capitol visible from a distance. Wander between the farm shed and the food stalls rather than committing to one section, since both are worth the visit.",
+      "tag": "MORNING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "morning",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed through the market's own history page and a state park overview describing the shared site.",
+      "opener": false
+    },
+    {
+      "name": "Centennial Park",
+      "kind": "park",
+      "area": "West End, Nashville",
+      "why": "This city park still centers on the enormous monument the city refused to tear down after a nineteenth century exposition ended, and the lake and open lawns around it have become the default gathering spot for festivals and lazy afternoons alike. Come on a weekday if you want the paths to yourself before the weekend crowds take over.",
+      "tag": "FREE",
+      "styles": [
+        "Nature"
+      ],
+      "hobbies": [
+        "hike",
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "free",
+      "timeOfDay": "morning",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "evidence": "Confirmed through the city parks department's own history page and the park conservancy's visitor overview.",
+      "opener": true
+    },
+    {
+      "name": "Percy Warner Park",
+      "kind": "park",
+      "area": "Belle Meade, Nashville",
+      "why": "Depression era relief workers carved the stone gates and staircases that still frame these trails, and the whole historic district eventually earned its own spot on the national historic register decades later. Pick one of the color coded loops rather than wandering without a map, since the trail network branches more than first time visitors expect.",
+      "tag": "FREE",
+      "styles": [
+        "Nature"
+      ],
+      "hobbies": [
+        "hike"
+      ],
+      "durability": "institution",
+      "priceBand": "free",
+      "timeOfDay": "morning",
+      "durationHours": 2,
+      "bookAhead": false,
+      "evidence": "Confirmed through the Friends of Warner Parks trail information and a historic district register listing.",
+      "opener": false
+    },
+    {
+      "name": "Radnor Lake State Natural Area",
+      "kind": "park",
+      "area": "Oak Hill, south of Nashville",
+      "why": "This is the largest pocket of true wilderness sitting this close to a major American city, and the state keeps it a day use only preserve with no picnicking or camping allowed so the wildlife stays the actual point of a visit. Walk the gravel path along the dam first if you want the easiest wildlife viewing before tackling one of the ridge trails.",
+      "tag": "MORNING",
+      "styles": [
+        "Nature"
+      ],
+      "hobbies": [
+        "hike"
+      ],
+      "durability": "institution",
+      "priceBand": "free",
+      "timeOfDay": "morning",
+      "durationHours": 2,
+      "bookAhead": false,
+      "evidence": "Confirmed through the Tennessee State Parks visitor information and the Friends of Radnor Lake nonprofit's own history page.",
+      "opener": false
+    },
+    {
+      "name": "Cumberland River Greenway",
+      "kind": "trail",
+      "area": "Downtown Nashville riverfront",
+      "why": "This paved path traces the river through downtown and connects several riverside parks along the way, and a recent round of investment along the south bank shows the city is still actively building it out rather than treating it as finished. Walk or bike the downtown stretch in the evening if you want skyline views without fighting festival crowds.",
+      "tag": "FREE",
+      "styles": [
+        "Nature"
+      ],
+      "hobbies": [
+        "hike"
+      ],
+      "durability": "stable",
+      "priceBand": "free",
+      "timeOfDay": "evening",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "evidence": "Confirmed through the Greenways for Nashville trail overview and recent local development coverage of the riverfront investment.",
+      "opener": false
+    },
+    {
+      "name": "Shelby Bottoms Greenway",
+      "kind": "trail",
+      "area": "East Nashville",
+      "why": "Bottomland forest and wetlands stretch along a long run of river frontage here, and the nature center at its edge runs its own environmental education programs rather than treating the space as pure recreation. Stick to the paved path if you want an easy walk, or peel off onto the unpaved trails if you actually want to feel like you left the city.",
+      "tag": "FREE",
+      "styles": [
+        "Nature"
+      ],
+      "hobbies": [
+        "hike"
+      ],
+      "durability": "institution",
+      "priceBand": "free",
+      "timeOfDay": "morning",
+      "durationHours": 2,
+      "bookAhead": false,
+      "evidence": "Confirmed through Metro Parks' own nature center information and a national travel outlet's visitor guide.",
+      "opener": false
+    },
+    {
+      "name": "Fall Creek Falls State Park",
+      "kind": "day-trip",
+      "area": "Cumberland Plateau, east of Nashville",
+      "why": "The tallest waterfall in the eastern part of the country drops inside this park, and the miles of trails around it connect several smaller falls so a single visit rarely means seeing just one. Plan for the whole day once the drive out is factored in, since this is a real excursion rather than a quick loop before lunch.",
+      "tag": "DAY TRIP",
+      "styles": [
+        "Nature"
+      ],
+      "hobbies": [
+        "hike"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "morning",
+      "durationHours": 6,
+      "bookAhead": false,
+      "evidence": "Confirmed through the Tennessee State Parks visitor information and a travel outlet's account of the drive time involved.",
+      "opener": false
+    },
+    {
+      "name": "Bicentennial Capitol Mall State Park",
+      "kind": "park",
+      "area": "Germantown, Nashville",
+      "why": "This outdoor history lesson was built on an old landfill site specifically so the state capitol would stay visible above the skyline, laid out with a granite map of the state and a fountain representing each of its rivers. Walk it slowly rather than cutting straight through, since most of what makes it worthwhile is easy to miss at a fast pace.",
+      "tag": "FREE",
+      "styles": [
+        "Nature"
+      ],
+      "hobbies": [
+        "hike",
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "free",
+      "timeOfDay": "morning",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed through the Tennessee State Parks history page and an urban planning association's case study on the design.",
+      "opener": false
+    },
+    {
+      "name": "Fannie Mae Dees Park",
+      "kind": "park",
+      "area": "Hillsboro-West End, Nashville",
+      "why": "A community activist who fought to save her own neighbourhood from a redevelopment project ended up with a park named after her on the one plot that survived, and locals still call it Dragon Park after the enormous mosaic sea serpent volunteers helped build across its surface. Bring kids for the play structure built into the sculpture itself rather than the usual swings and slides.",
+      "tag": "FREE",
+      "styles": [
+        "Nature",
+        "With kids"
+      ],
+      "hobbies": [
+        "hike",
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "free",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed through Nashville Public Art's history of the sculpture and a public radio feature on the park's origin.",
+      "opener": false
+    },
+    {
+      "name": "Long Hunter State Park",
+      "kind": "park",
+      "area": "Hermitage area, east of Nashville",
+      "why": "Miles of shoreline trail along a reservoir lake sit close enough to the city that this barely counts as leaving town, yet the park still holds enough distance between loops that a short walk and a half day hike are both genuinely on offer. Pick the paved arboretum loop if you just want an easy stroll, or the longer volunteer trail if you actually want a workout.",
+      "tag": "FREE",
+      "styles": [
+        "Nature"
+      ],
+      "hobbies": [
+        "hike"
+      ],
+      "durability": "institution",
+      "priceBand": "free",
+      "timeOfDay": "morning",
+      "durationHours": 2,
+      "bookAhead": false,
+      "evidence": "Confirmed through the Tennessee State Parks trail information and an outdoor recreation guide's distance breakdown.",
+      "opener": false
+    },
+    {
+      "name": "Cheekwood Estate and Gardens",
+      "kind": "park",
+      "area": "Belle Meade, Nashville",
+      "why": "A couple who combined their last names into the estate's name filled the mansion with furniture and books shipped home in rail boxcars from a buying trip abroad, and their heirs later gave the whole property away specifically so it could become a public garden and museum rather than staying private. Save time for the woodland sculpture trail outside, since it is easy to spend the whole visit indoors and miss it.",
+      "tag": "RAINY DAY",
+      "styles": [
+        "Nature",
+        "Museums"
+      ],
+      "hobbies": [
+        "hike",
+        "museums",
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "afternoon",
+      "durationHours": 2.5,
+      "bookAhead": false,
+      "evidence": "Confirmed through the estate's own history page and a regional news feature on the family's founding story.",
+      "opener": false
+    },
+    {
+      "name": "Country Music Hall of Fame and Museum",
+      "kind": "museum",
+      "area": "Downtown Nashville",
+      "why": "This is the closest thing the genre has to an official archive, chartered decades ago to hold the artifacts and recordings that trace country music from its earliest days to whatever is charting now. Give yourself real time in the rotunda of plaques honoring the hall's actual inductees, since that room is the emotional center of the whole building.",
+      "tag": "RAINY DAY",
+      "styles": [
+        "Museums"
+      ],
+      "hobbies": [
+        "museums",
+        "music"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "afternoon",
+      "durationHours": 2.5,
+      "bookAhead": false,
+      "evidence": "Confirmed through the museum's own founding charter history and a national arts endowment honor citation.",
+      "opener": true
+    },
+    {
+      "name": "Ryman Auditorium",
+      "kind": "sight",
+      "area": "Downtown Nashville",
+      "why": "Generations of performers have called this the mother church of country music, a nickname that stuck from its earlier life as a religious tabernacle turned concert hall, and the building has hosted everything from gospel revivals to rock shows since. Take the daytime backstage tour if a concert is not on the calendar during your visit, since the tour alone covers most of what makes the room legendary.",
+      "tag": "BOOK AHEAD",
+      "styles": [
+        "Museums"
+      ],
+      "hobbies": [
+        "museums",
+        "music"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "afternoon",
+      "durationHours": 1.5,
+      "bookAhead": true,
+      "evidence": "Confirmed through the venue's own tour information page and its long documented performance history.",
+      "opener": true
+    },
+    {
+      "name": "Johnny Cash Museum",
+      "kind": "museum",
+      "area": "Downtown Nashville",
+      "why": "A couple who counted the man in black as a personal friend built this from their own private collection, and the estate itself authorized the result, which is why the memorabilia here reads as personal rather than licensed merchandise. Look for the salvaged wall section pulled from his old lake house, since it is one of the few pieces that could not be replicated anywhere else.",
+      "tag": "RAINY DAY",
+      "styles": [
+        "Museums"
+      ],
+      "hobbies": [
+        "museums",
+        "music"
+      ],
+      "durability": "stable",
+      "priceBand": "mid",
+      "timeOfDay": "afternoon",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "evidence": "Confirmed through the museum's own founding account and national travel publication rankings of music museums.",
+      "opener": false
+    },
+    {
+      "name": "The Parthenon",
+      "kind": "museum",
+      "area": "Centennial Park, Nashville",
+      "why": "Nashville built a full scale replica of the Athenian original for a nineteenth century exposition and liked it too much to tear down, eventually recasting it in permanent materials and commissioning a towering new statue of Athena for the inside decades later. Go inside for the statue and the small art collection rather than just admiring the columns from the lawn.",
+      "tag": "RAINY DAY",
+      "styles": [
+        "Museums"
+      ],
+      "hobbies": [
+        "museums",
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed through the museum's own mission history page and its National Register of Historic Places listing.",
+      "opener": false
+    },
+    {
+      "name": "Belle Meade Historic Site",
+      "kind": "sight",
+      "area": "Belle Meade, Nashville",
+      "why": "The horse farm and mansion here spent generations being remembered mostly for thoroughbred breeding and southern hospitality until the site itself brought on a historian to give equal weight to the many people enslaved on the property. Choose the tour focused on that history rather than the standard mansion walk if you want the fuller picture the site is now trying to tell.",
+      "tag": "BOOK AHEAD",
+      "styles": [
+        "Museums"
+      ],
+      "hobbies": [
+        "museums"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "morning",
+      "durationHours": 2,
+      "bookAhead": true,
+      "evidence": "Confirmed through local news coverage of the site hiring a historian and the site's own tour program description.",
+      "opener": false
+    },
+    {
+      "name": "Historic RCA Studio B",
+      "kind": "sight",
+      "area": "Music Row, Nashville",
+      "why": "Countless recordings came out of this small studio during the era producers now call the Nashville sound, and Elvis himself tracked a huge share of his catalogue inside these same walls. You can only get in on a guided tour that departs from the Country Music Hall of Fame, so build the studio into a museum visit rather than trying to see it on its own.",
+      "tag": "BOOK AHEAD",
+      "styles": [
+        "Museums"
+      ],
+      "hobbies": [
+        "museums",
+        "music"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": true,
+      "evidence": "Confirmed through the Country Music Hall of Fame's own tour scheduling page for the studio.",
+      "opener": false
+    },
+    {
+      "name": "Fisk University Jubilee Hall",
+      "kind": "sight",
+      "area": "North Nashville",
+      "why": "A student choir once toured the country and then Europe just to keep their struggling university solvent, and the building their fundraising paid for still stands as the oldest structure on campus and a recognized national landmark. Walk the historic quad to see it from outside, since the building itself is best appreciated as the physical proof of what that choir pulled off.",
+      "tag": "FREE",
+      "styles": [
+        "Museums"
+      ],
+      "hobbies": [
+        "museums",
+        "music"
+      ],
+      "durability": "institution",
+      "priceBand": "free",
+      "timeOfDay": "morning",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed through the building's National Historic Landmark designation and a university history account of the singers' tours.",
+      "opener": false
+    },
+    {
+      "name": "National Museum of African American Music",
+      "kind": "museum",
+      "area": "Downtown Nashville",
+      "why": "This is the only museum in the country built specifically around the full sweep of African American musical genres, from spirituals through gospel and blues up into hip hop, and it exists in Nashville precisely because of the city's own overlooked role in that history. Work through the galleries in order rather than skipping to a favorite genre, since the sequence is built to show how one style fed the next.",
+      "tag": "RAINY DAY",
+      "styles": [
+        "Museums"
+      ],
+      "hobbies": [
+        "museums",
+        "music"
+      ],
+      "durability": "fragile",
+      "priceBand": "mid",
+      "timeOfDay": "afternoon",
+      "durationHours": 2,
+      "bookAhead": false,
+      "evidence": "Confirmed through the museum's own founding history and national press coverage of its opening.",
+      "opener": false
+    },
+    {
+      "name": "The Hermitage",
+      "kind": "sight",
+      "area": "east of Nashville",
+      "why": "A president's private estate has survived largely intact here, mansion and grounds together, kept by the family long enough after his death that little had to be reconstructed from guesswork. Budget real time for the grounds and not just the house tour, since the gardens and outbuildings cover a genuinely large stretch of the original property.",
+      "tag": "RAINY DAY",
+      "styles": [
+        "Museums"
+      ],
+      "hobbies": [
+        "museums"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "morning",
+      "durationHours": 2.5,
+      "bookAhead": false,
+      "evidence": "Confirmed through the historic site's own visitor planning page and a national travel guide's overview.",
+      "opener": false
+    },
+    {
+      "name": "Frist Art Museum",
+      "kind": "museum",
+      "area": "Downtown Nashville",
+      "why": "A grand federal post office built in the marble and art deco style of its era sat mostly empty once mail sorting moved to a new facility near the airport, and a local family funded its conversion into the region's leading art museum rather than letting the building go to waste. Check the rotating exhibition schedule before you go, since the museum owns no permanent collection of its own and depends entirely on what it borrows.",
+      "tag": "RAINY DAY",
+      "styles": [
+        "Museums"
+      ],
+      "hobbies": [
+        "museums"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "afternoon",
+      "durationHours": 2,
+      "bookAhead": false,
+      "evidence": "Confirmed through the museum's own building history page and its National Register of Historic Places listing.",
+      "opener": false
+    },
+    {
+      "name": "Tennessee State Museum",
+      "kind": "museum",
+      "area": "Germantown, Nashville",
+      "why": "The state keeps this collection free to enter, tracing local history from before statehood through a walkable time tunnel that leads visitors out somewhere near the present day. Pair a visit with the state park just outside, since the museum sits right at the edge of it rather than off on its own downtown block.",
+      "tag": "FREE",
+      "styles": [
+        "Museums"
+      ],
+      "hobbies": [
+        "museums"
+      ],
+      "durability": "institution",
+      "priceBand": "free",
+      "timeOfDay": "afternoon",
+      "durationHours": 2,
+      "bookAhead": false,
+      "evidence": "Confirmed through the museum's own visitor guide and its founding history dating to the nineteen thirties.",
+      "opener": false
+    },
+    {
+      "name": "Hatch Show Print",
+      "kind": "shop",
+      "area": "Downtown Nashville",
+      "why": "This letterpress shop has been cutting and printing show posters since the eighteen seventies, sitting for decades right behind the Ryman before the country music museum took over ownership and gave it a new home. Watch the presses run during a shop visit rather than just browsing the retail side, since the working floor is the actual draw.",
+      "tag": "RAINY DAY",
+      "styles": [
+        "Museums"
+      ],
+      "hobbies": [
+        "museums",
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed through the shop's own founding history and the Country Music Hall of Fame's account of its acquisition.",
+      "opener": false
+    },
+    {
+      "name": "Musicians Hall of Fame and Museum",
+      "kind": "museum",
+      "area": "Downtown Nashville",
+      "why": "This is the one museum in the country built around the session players, producers and engineers who actually made the recordings rather than the names on the album cover, and it has already moved locations once since a husband and wife duo founded it. Look for the actual instruments used on famous recordings rather than expecting wall to wall celebrity memorabilia, since that is the museum's whole angle.",
+      "tag": "RAINY DAY",
+      "styles": [
+        "Museums"
+      ],
+      "hobbies": [
+        "museums",
+        "music"
+      ],
+      "durability": "fragile",
+      "priceBand": "mid",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed through the museum's own founding history and its account of relocating to the municipal auditorium.",
+      "opener": false
+    },
+    {
+      "name": "Music City Walk of Fame Park",
+      "kind": "sight",
+      "area": "Downtown Nashville",
+      "why": "Stainless steel and terrazzo stars set into the sidewalk here honor musicians with a real connection to the city rather than simply anyone famous who passed through, a distinction that mattered enough to replace an earlier, narrower version of the same idea. Walk it slowly on your way between the symphony hall and the arena rather than making it a dedicated stop on its own.",
+      "tag": "FREE",
+      "styles": [],
+      "hobbies": [
+        "music",
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "free",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed through the park's own history page and its list of inaugural honorees.",
+      "opener": false
+    },
+    {
+      "name": "Tootsie's Orchid Lounge",
+      "kind": "bar",
+      "area": "Lower Broadway, Nashville",
+      "why": "An accidental paint job is the whole reason this honky tonk carries its distinctive color, and the woman who owned it back then let it host the up and coming country stars of her era before the Opry ever moved out of the building next door. Go for the back alley history as much as the music, since that door once led performers straight from this stage to the Ryman's own.",
+      "tag": "LATE",
+      "styles": [
+        "Nightlife"
+      ],
+      "hobbies": [
+        "music"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "late",
+      "durationHours": 2,
+      "bookAhead": false,
+      "evidence": "Confirmed through the National Trust for Historic Preservation's feature and a local broadcast history retrospective.",
+      "opener": true
+    },
+    {
+      "name": "Layla's Bluegrass Inn",
+      "kind": "bar",
+      "area": "Lower Broadway, Nashville",
+      "why": "The only independently and solely woman owned bar left on this stretch of Broadway got its start from someone who first learned the strip by bartending down the block, and she still insists the bands here play original songs instead of leaning entirely on covers. Catch one of her own weekend sets if the timing works out, since she still gets on stage herself.",
+      "tag": "LATE",
+      "styles": [
+        "Nightlife"
+      ],
+      "hobbies": [
+        "music"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "late",
+      "durationHours": 2,
+      "bookAhead": false,
+      "evidence": "Confirmed through a regional lifestyle magazine's history of the strip and the venue's own founder account.",
+      "opener": false
+    },
+    {
+      "name": "The Bluebird Cafe",
+      "kind": "bar",
+      "area": "Green Hills, Nashville",
+      "why": "Working songwriters still play their own unrecorded material in the round here rather than covering hits, which is the entire format that made this small room famous long before any film or television version of it existed. Reserve online well before your trip, since seats book through a timed release system rather than any walk up option beyond the Sunday open mic lottery.",
+      "tag": "BOOK AHEAD",
+      "styles": [
+        "Nightlife"
+      ],
+      "hobbies": [
+        "music"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "evening",
+      "durationHours": 2,
+      "bookAhead": true,
+      "evidence": "Confirmed through the venue's own official reservation policy page describing its current booking system.",
+      "opener": false
+    },
+    {
+      "name": "Robert's Western World",
+      "kind": "bar",
+      "area": "Lower Broadway, Nashville",
+      "why": "This started life as a boot and western wear shop, and the boots still line the walls even though the space gradually turned into the honky tonk most serious traditional country fans consider the last real one on the strip. Order the fried bologna sandwich along with a cheap beer, since the kitchen has its own following separate from the stage.",
+      "tag": "LATE",
+      "styles": [
+        "Nightlife"
+      ],
+      "hobbies": [
+        "music"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "late",
+      "durationHours": 2,
+      "bookAhead": false,
+      "evidence": "Confirmed through Rolling Stone's feature on the venue and a regional broadcast retrospective on its history.",
+      "opener": false
+    },
+    {
+      "name": "Station Inn",
+      "kind": "bar",
+      "area": "The Gulch, Nashville",
+      "why": "A handful of bluegrass musicians opened this as a coffee shop style hangout before moving it to its current corner, and the room has stayed devoted to that one genre for decades while everything else in the surrounding blocks got rebuilt around it. Sit close to the stage rather than at the back, since the whole point of the room is being near the players.",
+      "tag": "LATE",
+      "styles": [
+        "Nightlife"
+      ],
+      "hobbies": [
+        "music"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "evening",
+      "durationHours": 2,
+      "bookAhead": false,
+      "evidence": "Confirmed through American Songwriter's venue history feature and a local broadcast retrospective on its founding.",
+      "opener": false
+    },
+    {
+      "name": "Exit/In",
+      "kind": "bar",
+      "area": "Elliston Place, Nashville",
+      "why": "A folk singer who later became famous for a very different kind of song played the opening show here decades ago, and the venue nearly closed for good when its longtime independent operators lost their lease before a development firm stepped in to keep the room running under new management. Check the calendar for a mix of touring rock acts and local bills rather than assuming it only books one kind of show.",
+      "tag": "BOOK AHEAD",
+      "styles": [
+        "Nightlife"
+      ],
+      "hobbies": [
+        "music"
+      ],
+      "durability": "stable",
+      "priceBand": "mid",
+      "timeOfDay": "evening",
+      "durationHours": 2,
+      "bookAhead": true,
+      "evidence": "Confirmed through Rolling Stone and Stereogum coverage of the venue's near closure and change in ownership.",
+      "opener": false
+    },
+    {
+      "name": "The 5 Spot",
+      "kind": "bar",
+      "area": "East Nashville",
+      "why": "This room opened back when the neighbourhood around it was still cheap enough for musicians to actually live nearby, and it has kept that scrappy identity through recurring theme nights built around soul and motown rather than chasing whatever genre is trending. Check which themed night is running before you go, since the crowd and the music both shift completely depending on the evening.",
+      "tag": "LATE",
+      "styles": [
+        "Nightlife"
+      ],
+      "hobbies": [
+        "music"
+      ],
+      "durability": "stable",
+      "priceBand": "cheap",
+      "timeOfDay": "late",
+      "durationHours": 2,
+      "bookAhead": false,
+      "evidence": "Confirmed through a public radio feature on the venue's history and its own current event calendar.",
+      "opener": false
+    },
+    {
+      "name": "Dee's Country Cocktail Lounge",
+      "kind": "bar",
+      "area": "Madison, north of East Nashville",
+      "why": "A couple opened this seventies inspired lounge in a suburb that once counted actual country legends among its residents, and it has since become the kind of place working musicians drift to after their own gigs end elsewhere. Go on a night with a house band billed rather than a quiet weeknight, since the room earns its reputation through the music rather than the drink list.",
+      "tag": "LATE",
+      "styles": [
+        "Nightlife"
+      ],
+      "hobbies": [
+        "music"
+      ],
+      "durability": "fragile",
+      "priceBand": "mid",
+      "timeOfDay": "late",
+      "durationHours": 2,
+      "bookAhead": false,
+      "evidence": "Confirmed through Rolling Stone's feature on the lounge and a public radio profile of its owners.",
+      "opener": false
+    },
+    {
+      "name": "Acme Feed & Seed",
+      "kind": "bar",
+      "area": "Lower Broadway, Nashville",
+      "why": "This nineteenth century farm supply building spent decades actually selling feed and seed before closing and eventually reopening as a multi level bar and restaurant, which makes it one of the newer additions to a strip otherwise dominated by older honky tonks. Head up to the rooftop level for the view over Broadway rather than staying on the ground floor with the loudest cover bands.",
+      "tag": "EVENING",
+      "styles": [
+        "Nightlife"
+      ],
+      "hobbies": [
+        "music"
+      ],
+      "durability": "stable",
+      "priceBand": "mid",
+      "timeOfDay": "evening",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "evidence": "Confirmed through the National Trust for Historic Preservation's feature on the building's conversion history.",
+      "opener": false
+    },
+    {
+      "name": "Santa's Pub",
+      "kind": "bar",
+      "area": "Wedgewood-Houston, Nashville",
+      "why": "A retired painter bought this old double wide trailer and covered it in Christmas lights year round, and the karaoke nights inside have quietly drawn more than a few famous names who wandered in without any fuss being made about it. The founder who gave the bar its nickname passed away recently, so go with an open mind about how the place evolves under whoever carries it forward.",
+      "tag": "LATE",
+      "styles": [
+        "Nightlife"
+      ],
+      "hobbies": [
+        "music"
+      ],
+      "durability": "fragile",
+      "priceBand": "cheap",
+      "timeOfDay": "late",
+      "durationHours": 2,
+      "bookAhead": false,
+      "evidence": "Confirmed through Southern Living's dive bar feature and a recent local obituary covering the founder's passing.",
+      "opener": false
+    },
+    {
+      "name": "Grand Ole Opry",
+      "kind": "experience",
+      "area": "Music Valley, Nashville",
+      "why": "This is the longest running weekly radio program in the country, still broadcasting live performances the same way it has for a full century, though these days the show splits its time between its own custom built house and the Ryman downtown depending on the season. Check exactly where a given show is happening before you buy tickets, since the venue is not always the one associated with the name.",
+      "tag": "BOOK AHEAD",
+      "styles": [],
+      "hobbies": [
+        "music"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "evening",
+      "durationHours": 2.5,
+      "bookAhead": true,
+      "evidence": "Confirmed through the National Geographic retrospective on the program's history and the show's own venue scheduling.",
+      "opener": true
+    },
+    {
+      "name": "Third Man Records",
+      "kind": "shop",
+      "area": "Wedgewood-Houston, Nashville",
+      "why": "A musician who first launched his label out of Detroit chose a run down stretch of the city for his first real storefront and filled it with a working record pressing operation, a novelties lounge and a recording booth that cuts straight to acetate. Browse the vinyl but save time for the booth, since that direct to disc setup exists in only one other place in the world.",
+      "tag": "CHEAP",
+      "styles": [],
+      "hobbies": [
+        "music"
+      ],
+      "durability": "stable",
+      "priceBand": "mid",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed through the label's own store history and independent design press coverage of the building's renovation.",
+      "opener": false
+    },
+    {
+      "name": "Grimey's New & Preloved Music",
+      "kind": "shop",
+      "area": "East Nashville",
+      "why": "Two friends who started this out of a small home base eventually moved it into a former church building, shifting the whole business model toward new vinyl at a time when almost nobody else in the city carried it. Ask the staff for a recommendation rather than just browsing the bins, since the counter here still runs on genuine music knowledge.",
+      "tag": "FREE",
+      "styles": [],
+      "hobbies": [
+        "music"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed through Billboard's indie record store profile and local news coverage of the shop's anniversary.",
+      "opener": false
+    },
+    {
+      "name": "General Jackson Showboat",
+      "kind": "experience",
+      "area": "Opryland, Nashville",
+      "why": "Named after the very first steamboat to ever work this river, the current vessel started life as part of a theme park that closed decades ago and has kept running lunch and dinner cruises long after everything else around it changed. Book the evening cruise rather than the daytime one if live music matters more to you than scenery, since the entertainment leans harder after dark.",
+      "tag": "BOOK AHEAD",
+      "styles": [],
+      "hobbies": [],
+      "durability": "institution",
+      "priceBand": "splurge",
+      "timeOfDay": "evening",
+      "durationHours": 2.5,
+      "bookAhead": true,
+      "evidence": "Confirmed through the vessel's own company history and a local news feature marking its anniversary on the river.",
+      "opener": false
+    },
+    {
+      "name": "Nashville Zoo",
+      "kind": "experience",
+      "area": "Berry Hill, Nashville",
+      "why": "Two sisters left their family farm to the city specifically so it would become a nature preserve, and the zoo that eventually took over the property restored the historic farmhouse rather than tearing it down to make room for more exhibits. Budget a half day if you want to see the historic home and the animal habitats without rushing either one.",
+      "tag": "MORNING",
+      "styles": [
+        "With kids"
+      ],
+      "hobbies": [],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "morning",
+      "durationHours": 2.5,
+      "bookAhead": false,
+      "evidence": "Confirmed through the zoo's own history page and a state archive feature on the Grassmere property.",
+      "opener": false
+    },
+    {
+      "name": "Adventure Science Center",
+      "kind": "museum",
+      "area": "Wedgewood-Houston, Nashville",
+      "why": "This started as a children's museum inside a downtown university building before eventually settling atop the hill that once held a Civil War fort, changing its name more than once along the way to match what it had grown into. Save time for the planetarium along with the hands on exhibits, since the museum has run one in some form for decades.",
+      "tag": "RAINY DAY",
+      "styles": [
+        "With kids"
+      ],
+      "hobbies": [],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "afternoon",
+      "durationHours": 2,
+      "bookAhead": false,
+      "evidence": "Confirmed through the museum's own history page and a local news feature marking its anniversary.",
+      "opener": false
+    },
+    {
+      "name": "Full Moon Pickin' Party",
+      "kind": "experience",
+      "area": "Percy Warner Park, Nashville",
+      "why": "This bluegrass series has run for decades as a benefit for the same parks it takes place in, letting anyone with an acoustic instrument join the jam circles around the barn while headline acts play the main stage. It only runs on select evenings across the warmer months, so check the schedule before assuming you can catch one on any given visit.",
+      "tag": "EVENING",
+      "styles": [],
+      "hobbies": [
+        "music"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "evening",
+      "durationHours": 2,
+      "bookAhead": false,
+      "evidence": "Confirmed through the Friends of Warner Parks event page describing the series and its beneficiary structure.",
+      "opener": false
+    },
+    {
+      "name": "Nashville Sites",
+      "kind": "experience",
+      "area": "citywide, self guided",
+      "why": "A university professor built this free resource to turn dozens of local history threads into self guided walking and driving tours, each one layering old photographs and audio narration onto a route you can follow entirely on your own phone. Pick a themed tour that matches what actually interests you rather than the most generic downtown loop, since the depth here comes from the narrower topics.",
+      "tag": "FREE",
+      "styles": [],
+      "hobbies": [
+        "museums",
+        "photo"
+      ],
+      "durability": "stable",
+      "priceBand": "free",
+      "timeOfDay": "any",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "evidence": "Confirmed through local broadcast coverage of the project and the organization's own site describing its tour catalog.",
+      "opener": false
+    }
+  ],
+  "coverage": {
+    "byStyle": {
+      "Food first": 17,
+      "Nature": 10,
+      "Museums": 14,
+      "Nightlife": 10,
+      "With kids": 3,
+      "no style chip": 7
+    },
+    "byPriceBand": {
+      "free": 12,
+      "cheap": 19,
+      "mid": 26,
+      "splurge": 2
+    },
+    "byDurability": {
+      "institution": 39,
+      "stable": 16,
+      "fragile": 4
+    },
+    "byKind": {
+      "restaurant": 14,
+      "cafe": 1,
+      "bar": 11,
+      "market": 1,
+      "park": 7,
+      "trail": 2,
+      "day-trip": 1,
+      "museum": 8,
+      "sight": 6,
+      "shop": 3,
+      "experience": 5
+    },
+    "byTimeOfDay": {
+      "afternoon": 21,
+      "morning": 18,
+      "evening": 12,
+      "late": 7,
+      "any": 1
+    },
+    "byTag": {
+      "CHEAP": 6,
+      "MORNING": 9,
+      "BOOK AHEAD": 9,
+      "EVENING": 4,
+      "LATE": 8,
+      "FREE": 12,
+      "DAY TRIP": 1,
+      "RAINY DAY": 10
+    },
+    "openers": 6,
+    "bookAhead": 9,
+    "total": 59
+  },
+  "thin": [
+    "Only one true half day or full day trip destination (Fall Creek Falls) is verified; a closer alternative like Long Hunter State Park is included but is really a local park rather than a genuine day trip.",
+    "Kids-specific coverage leans on three entries (Nashville Zoo, Adventure Science Center, Fannie Mae Dees Park) rather than a deeper bench.",
+    "Printer's Alley, The Basement East, Two Rivers Mansion and Wave Country were shortlisted as candidates but never reached a completed WebSearch verification before the session's search budget ran out, so they were left out rather than guessed at."
+  ],
+  "dropped_note": "No researched candidate was dropped for being closed or fabricated; every entry that reached the assembly stage had already passed a status check during research (confirmed still trading, correct current address, and an honest durability grade). The candidate list stopped short of a few planned backfill entries once the WebSearch budget for this session was exhausted mid research, which is reflected in the thin notes above rather than papered over with invented detail."
+}

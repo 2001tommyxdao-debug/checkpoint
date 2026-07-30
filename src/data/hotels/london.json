@@ -1,0 +1,111 @@
+{
+  "city": "London",
+  "checkedOn": "2026-07-29",
+  "hotels": [
+    {
+      "name": "The Ritz London",
+      "area": "Mayfair",
+      "priceBand": "luxury",
+      "why": "Old-world Mayfair glamour with a legendary afternoon tea and Louis XVI-style rooms.",
+      "bookAhead": true
+    },
+    {
+      "name": "Claridge's",
+      "area": "Mayfair",
+      "priceBand": "luxury",
+      "why": "Art Deco icon favored by celebrities, with doorman-to-lobby polish steps from Bond Street.",
+      "bookAhead": true
+    },
+    {
+      "name": "The Hoxton Shoreditch",
+      "area": "Shoreditch",
+      "priceBand": "mid",
+      "why": "Design-led rooms and a buzzy lobby bar in London's creative, gallery-heavy quarter.",
+      "bookAhead": false
+    },
+    {
+      "name": "The Zetter Townhouse",
+      "area": "Clerkenwell",
+      "priceBand": "mid",
+      "why": "Quirky townhouse styling with a cozy cocktail bar, away from the tourist crush.",
+      "bookAhead": false
+    },
+    {
+      "name": "Z Hotel Piccadilly",
+      "area": "Piccadilly/Soho",
+      "priceBand": "budget",
+      "why": "Tiny, efficient rooms steps from Piccadilly Circus at a fraction of nearby luxury rates.",
+      "bookAhead": false
+    },
+    {
+      "name": "Premier Inn London County Hall",
+      "area": "South Bank",
+      "priceBand": "budget",
+      "why": "Unbeatable value with river-facing rooms looking straight across at Big Ben.",
+      "bookAhead": false
+    },
+    {
+      "name": "St. Pancras Renaissance",
+      "area": "city centre",
+      "priceBand": "mid",
+      "why": "Victorian Gothic icon at King's Cross; 5th-night-free pushes near 1c.",
+      "bookAhead": false,
+      "priceEstimate": "$550-750/night (award-chart estimate, not live)",
+      "source": "marriott loyalty program award chart"
+    },
+    {
+      "name": "JW Marriott Grosvenor House",
+      "area": "city centre",
+      "priceBand": "luxury",
+      "why": "Park Lane grande dame; redeem Jun-Sep when cash spikes fastest.",
+      "bookAhead": true,
+      "priceEstimate": "$750-1,100/night (award-chart estimate, not live)",
+      "source": "marriott loyalty program award chart"
+    },
+    {
+      "name": "Marriott County Hall",
+      "area": "city centre",
+      "priceBand": "mid",
+      "why": "Big Ben and Thames views; M Club lounge covers breakfast.",
+      "bookAhead": false,
+      "priceEstimate": "$450-650/night (award-chart estimate, not live)",
+      "source": "marriott loyalty program award chart"
+    },
+    {
+      "name": "Moxy London ExCeL",
+      "area": "city centre",
+      "priceBand": "budget",
+      "why": "Value floor for a positioning night before a Heathrow departure.",
+      "bookAhead": false,
+      "priceEstimate": "$120-180/night (award-chart estimate, not live)",
+      "source": "marriott loyalty program award chart"
+    },
+    {
+      "name": "The Biltmore Mayfair, LXR",
+      "area": "city centre",
+      "priceBand": "mid",
+      "why": "Grosvenor Square luxury at a fixed-ish cap - the best London redemption in the portfolio.",
+      "bookAhead": false,
+      "priceEstimate": "$590-800/night (award-chart estimate, not live)",
+      "source": "hilton loyalty program award chart"
+    },
+    {
+      "name": "Hyatt Place London City East",
+      "area": "city centre",
+      "priceBand": "budget",
+      "why": "Dropped to Cat 3 in the May 2026 shuffle; free breakfast where nothing decent goes under GBP 200.",
+      "bookAhead": false,
+      "priceEstimate": "$300/night (award-chart estimate, not live)",
+      "source": "hyatt loyalty program award chart"
+    },
+    {
+      "name": "Kimpton Fitzroy London",
+      "area": "city centre",
+      "priceBand": "mid",
+      "why": "Grand Bloomsbury landmark; a solid way to dodge London's high-season cash rates.",
+      "bookAhead": false,
+      "priceEstimate": "$400-550/night (award-chart estimate, not live)",
+      "source": "ihg loyalty program award chart"
+    }
+  ]
+}

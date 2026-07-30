@@ -1,0 +1,2075 @@
+{
+  "city": "Paris",
+  "country": "France",
+  "checkedOn": "2026-07-28",
+  "entries": [
+    {
+      "name": "Marché d'Aligre",
+      "kind": "market",
+      "area": "Place d'Aligre and rue d'Aligre, 12th",
+      "why": "Still a working neighbourhood market rather than a picturesque one, with a covered hall open long hours, open-air stalls down the side street and secondhand dealers on the square who will sell you a chipped soup tureen. Go in the morning, and not on a Monday.",
+      "tag": "MORNING",
+      "styles": [
+        "Food first",
+        "With kids"
+      ],
+      "hobbies": [
+        "food",
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "morning",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "opener": true,
+      "evidence": "Merged from two research passes, both resting on the French Wikipedia entry for the market, consulted July 2026: it trades on Place d'Aligre and rue d'Aligre in the 12th every morning except Monday, comprising the covered Marché Beauvau on the west side (open all day, built 1779, rebuilt 1843), open-air stalls along rue d'Aligre and secondhand dealers on the eastern half of the square. Removed as unconfirmed: that it is cheaper than central markets, its exact municipal operating status, and the nearest metro."
+    },
+    {
+      "name": "Marché des Enfants Rouges",
+      "kind": "market",
+      "area": "39 rue de Bretagne, Le Marais, 3rd",
+      "why": "Part produce market, part covered lunch court, and busiest at midday when you eat standing and elbow to elbow. Aim for the quieter stalls at the back rather than the ones shouting at the entrance.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first",
+        "With kids"
+      ],
+      "hobbies": [
+        "food",
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed via the English Wikipedia article, consulted July 2026: located at 39 rue de Bretagne in the Marais, 3rd arrondissement, established 1628, listed as a historic monument since 1982, and described as selling produce, flowers and bread alongside stalls serving cooked meals. The claim about individual traders rotating was unsourced and removed."
+    },
+    {
+      "name": "Le Baron Rouge",
+      "kind": "bar",
+      "area": "1 rue Théophile Roussel, beside the Aligre market, 12th",
+      "why": "A standing-room wine bar right beside the market, best straight after it when the room fills with people still carrying vegetables. Oysters appear only on weekends in the colder half of the year, and they do not take bookings.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first",
+        "Nightlife"
+      ],
+      "hobbies": [
+        "food",
+        "wine"
+      ],
+      "durability": "stable",
+      "priceBand": "cheap",
+      "timeOfDay": "any",
+      "durationHours": 1,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed via the bar's own website, consulted July 2026, which lists current opening hours, the address at 1 rue Théophile Roussel in the 12th, oysters served Saturdays and Sundays from mid-September to end of April, and a stated no-reservations policy. The original claim that wine is drawn from the barrel could not be confirmed from any current source and was removed, as was the citation of Michelin, which I could not access."
+    },
+    {
+      "name": "L'As du Fallafel",
+      "kind": "restaurant",
+      "area": "34 rue des Rosiers, Le Marais, 4th",
+      "why": "The queue everyone photographs, and still worth joining. Take it away and eat it walking, and check the day before you go, because it keeps the Jewish quarter's closing days.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first",
+        "With kids"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 0.5,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed via the English Wikipedia article, consulted July 2026: currently operating at 34 rue des Rosiers in the Pletzl Jewish quarter of the Marais, closed on Shabbat, and known for long lunchtime queues. No founding date could be confirmed, so the claim that it has traded for over four decades was removed."
+    },
+    {
+      "name": "Bouillon Chartier",
+      "kind": "restaurant",
+      "area": "7 rue du Faubourg-Montmartre, Grands Boulevards, 9th",
+      "why": "A cheap set-piece dinner in a preserved Belle Époque dining room that has never quite curdled into a tourist trap. Come for the room and the ritual, not for the best version of any dish, and note that it opens every day of the year.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first",
+        "With kids"
+      ],
+      "hobbies": [
+        "food",
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "evening",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "opener": true,
+      "evidence": "Confirmed via the English Wikipedia article, consulted July 2026: still operating at 7 rue du Faubourg-Montmartre in the 9th, founded 1896 by brothers Frédéric and Camille Chartier, classified a monument historique since 1989, and open 365 days a year. The detail about waiters writing the bill on the paper tablecloth was not confirmed by the source and was removed."
+    },
+    {
+      "name": "Berthillon",
+      "kind": "shop",
+      "area": "29-31 rue Saint-Louis en l'Île, Île Saint-Louis, 4th",
+      "why": "The family ice cream shop on the island, still run by the founder's descendants. Check before you walk over, because it shuts for a long stretch of the summer and again around school holidays.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first",
+        "With kids"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 0.5,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed via the company's own website and the English Wikipedia article, both consulted July 2026: the shop is at 29-31 rue Saint-Louis en l'Île, 75004, founded 1954, and owned and operated by the Chauvin family, descendants of founder Raymond Berthillon. The company site currently posts a seasonal closure from 20 July to 1 September inclusive, meaning it is shut as of this check. The claims that every café on the island sells it and that the sorbets or non-travelling flavours are the draw could not be sourced and were removed."
+    },
+    {
+      "name": "Du Pain et des Idées",
+      "kind": "shop",
+      "area": "34 rue Yves Toudic, Canal Saint-Martin, 10th",
+      "why": "The pain des amis is the loaf to carry home, a rustic round with a thick crust and a faintly smoky smell. Go in the morning, and take a moment to look up at the painted ceiling.",
+      "tag": "MORNING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "cheap",
+      "timeOfDay": "morning",
+      "durationHours": 0.5,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed via the bakery's own website, consulted July 2026: 34 rue Yves Toudic in the 10th, founded 2002 by Christophe Vasseur, with a classified shopfront, painted ceilings and patinated marble, and Pain des Amis described as a signature loaf. The specific 1870s date for the shopfront, the pistachio snail, and the claim that they do not bake more once sold out were all unconfirmed and removed."
+    },
+    {
+      "name": "Poilâne",
+      "kind": "shop",
+      "area": "Rue du Cherche-Midi, Saint-Germain, 6th",
+      "why": "People argue about whether the sourdough is still the best in the city, which rather misses that the same method has been kept since the founder's day and that consistency is the whole trick. Buy a portion rather than a whole loaf unless you are feeding a household.",
+      "tag": "MORNING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "morning",
+      "durationHours": 0.5,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed via the English Wikipedia article and the company's own site, consulted July 2026: the original bakery is on rue du Cherche-Midi, founded 1932 by Pierre Poilâne using stone-ground flour, natural fermentation and wood-fired ovens, and the company is now led by his granddaughter Apollonia Poilâne. A second Paris shop exists on boulevard de Grenelle in the 15th."
+    },
+    {
+      "name": "Stohrer",
+      "kind": "shop",
+      "area": "51 rue Montorgueil, 2nd",
+      "why": "Worth walking past the mirror-glazed modern pastry shops for, because the rum baba was created here and they have had a very long time to get it right. The painted interior decoration alone justifies the stop.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food",
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "any",
+      "durationHours": 0.5,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed via the English Wikipedia articles for Maison Stohrer and rue Montorgueil, consulted July 2026: still trading at 51 rue Montorgueil, founded 1730 by Nicolas Stohrer, credited as the oldest pâtisserie in Paris and as the place where the rum baba was created. The interior was decorated in 1860 with frescoes by a student of Paul-Jacques-Aimé Baudry. Note the business was acquired by the Dolfi family in 2017, so it is no longer under founding ownership. I could not confirm historic-monument protection, and the description of the founder as Louis XV's own pastry chef is imprecise, so both were removed."
+    },
+    {
+      "name": "Le Bistrot Paul Bert",
+      "kind": "restaurant",
+      "area": "18 rue Paul Bert, 11th",
+      "why": "The checked-tablecloth bistro that every list promises and most fail to deliver, with steak au poivre as the signature. Reservations are taken by telephone only, so arrange it well ahead and be flexible about the hour.",
+      "tag": "BOOK AHEAD",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food",
+        "wine"
+      ],
+      "durability": "stable",
+      "priceBand": "mid",
+      "timeOfDay": "evening",
+      "durationHours": 2,
+      "bookAhead": true,
+      "opener": false,
+      "evidence": "Confirmed via the restaurant's own website, consulted July 2026: 18 rue Paul Bert, 75011, open Tuesday to Saturday for lunch and dinner, reservations by telephone only, with steak au poivre presented as the signature dish. The original entry said steak frites, which I could not confirm and have corrected. No founding year could be confirmed, so the claim that it is long-established has been softened out of the evidence."
+    },
+    {
+      "name": "Le Baratin",
+      "kind": "restaurant",
+      "area": "3 rue Jouye-Rouve, Belleville, 20th",
+      "why": "Plain cooking of the kind that only long practice produces, with a natural wine list that is a genuine reason to come on its own. It is up in Belleville and worth the walk, though the room rests heavily on one cook.",
+      "tag": "EVENING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food",
+        "wine"
+      ],
+      "durability": "stable",
+      "priceBand": "mid",
+      "timeOfDay": "evening",
+      "durationHours": 2,
+      "bookAhead": true,
+      "opener": false,
+      "evidence": "Confirmed via a current Time Out Paris listing, consulted July 2026: operating at 3 rue Jouye-Rouve, 75020, in Belleville near métro Pyrénées, established 1987, cooking by Raquel Carena, with a mostly organic and natural wine list curated by owner Philippe Pinoteau. The listing advises booking. Graded stable rather than institution because it depends on a single cook."
+    },
+    {
+      "name": "Clown Bar",
+      "kind": "restaurant",
+      "area": "114 rue Amelot, beside the Cirque d'Hiver, 11th",
+      "why": "The tiled room beside the winter circus is a listed historic interior, so the setting itself is protected in a way a restaurant almost never is. Natural wine is the whole point here, and the cellar is one of the deepest in the country.",
+      "tag": "EVENING",
+      "styles": [
+        "Food first",
+        "Nightlife"
+      ],
+      "hobbies": [
+        "food",
+        "wine"
+      ],
+      "durability": "stable",
+      "priceBand": "mid",
+      "timeOfDay": "evening",
+      "durationHours": 2,
+      "bookAhead": true,
+      "opener": false,
+      "evidence": "Confirmed from the restaurant's own current site (clownbar.fr), read July 2026: address 114 rue Amelot 75011, lunch and dinner service daily, online reservations open, and an annual August closure. The same site states the room has been classed a monument historique since 1995, with Sarreguemines ceramic murals and a Pierrots Lunaires ceiling dated 1907, and describes one of France's largest natural-wine cellars. Operating since 2013. I could NOT verify any claim about the kitchen changing hands, so that was removed."
+    },
+    {
+      "name": "Mokonuts",
+      "kind": "restaurant",
+      "area": "Rue Saint-Bernard, 11th",
+      "why": "Tiny, and cooked by the married couple who own it, which is both the charm and the fragility. Weekday lunch is the only way in for most people, and the cookies are what everyone remembers.",
+      "tag": "BOOK AHEAD",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "fragile",
+      "priceBand": "mid",
+      "timeOfDay": "afternoon",
+      "durationHours": 1.5,
+      "bookAhead": true,
+      "opener": false,
+      "evidence": "Confirmed from current listings and its active Instagram presence, checked July 2026: 5 rue Saint-Bernard 75011, open Monday to Friday for lunch only, with dinners private. Ownership by the married couple Moko Hirayama and Omar Koreitem is confirmed across multiple food-press profiles, as is the cookie reputation and the very small size. Opened 2015; tenth anniversary coverage in 2025 confirmed. I could NOT source a seat count, so that number was removed."
+    },
+    {
+      "name": "Septime",
+      "kind": "restaurant",
+      "area": "Rue de Charonne, 11th",
+      "why": "Precise cooking without ceremony, at a bill closer to a good neighbourhood bistro than the reputation suggests. Its founding chef died this month, so the kitchen is in a moment of transition even as the room keeps taking bookings.",
+      "tag": "BOOK AHEAD",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food",
+        "wine"
+      ],
+      "durability": "fragile",
+      "priceBand": "splurge",
+      "timeOfDay": "evening",
+      "durationHours": 2.5,
+      "bookAhead": true,
+      "opener": false,
+      "evidence": "Confirmed open from its own site (septime-charonne.fr), read July 2026: 80 rue de Charonne, service Monday to Friday, bookings released each morning for three weeks out. One Michelin star and a current World's 50 Best placing confirmed via guide listings. MATERIAL CHANGE: co-founder and chef Bertrand Grebaut died on 2 July 2026 at 44, reported consistently by Le Monde, Le Parisien and France24 on 4 July 2026. Durability downgraded from stable to fragile on that basis; re-check before relying on it."
+    },
+    {
+      "name": "Caveau de la Huchette",
+      "kind": "experience",
+      "area": "5 rue de la Huchette, Latin Quarter, 5th",
+      "why": "A jazz cellar that has run at the same Latin Quarter address since just after the war, and people still actually dance here rather than only watch. No reservations, so you turn up and pay at the door.",
+      "tag": "LATE",
+      "styles": [
+        "Nightlife"
+      ],
+      "hobbies": [
+        "music"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "late",
+      "durationHours": 3,
+      "bookAhead": false,
+      "opener": true,
+      "evidence": "Confirmed from the club's own site (caveaudelahuchette.fr), read July 2026: 5 rue de la Huchette 75005, live programming listed through October 2026, admission 14 to 16 euros with a student rate, and an explicit no-reservations policy. The site itself frames the room around listening or dancing. A French encyclopedia entry confirms it opened in 1948 under Maurice Goreges and has been owned by vibraphonist Dany Doriz since 1970. Price band corrected from mid to cheap on the published door price."
+    },
+    {
+      "name": "New Morning",
+      "kind": "experience",
+      "area": "Rue des Petites-Ecuries, 10th",
+      "why": "A long-running jazz, funk and world-music room in a former newspaper printworks, still run by the founding family. This is where touring musicians play when they come through, and tickets go in advance.",
+      "tag": "EVENING",
+      "styles": [
+        "Nightlife"
+      ],
+      "hobbies": [
+        "music"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "evening",
+      "durationHours": 3,
+      "bookAhead": true,
+      "opener": false,
+      "evidence": "Confirmed from the venue's own site (newmorning.com), read July 2026: 7-9 rue des Petites-Ecuries 75010, a live calendar running from July 2026 into April 2027, advance ticketing on every listing, and a 45th-anniversary festival consistent with a 1981 founding. A French encyclopedia entry confirms the former Le Parisien printworks premises and that Catherine Farhi has run it since 2010, succeeding founder Eglal Farhi. Unverifiable claims about the room's decor and crowd were removed."
+    },
+    {
+      "name": "La Cigale",
+      "kind": "experience",
+      "area": "120 boulevard de Rochechouart, 18th (Pigalle/Anvers)",
+      "why": "A Pigalle hall built as a cafe-concert and still working as a proper concert venue after a later refit by a well-known designer. Check what is playing before you commit, because the programming swings from metal to soul to stand-up.",
+      "tag": "EVENING",
+      "styles": [
+        "Nightlife"
+      ],
+      "hobbies": [
+        "music"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "evening",
+      "durationHours": 3,
+      "bookAhead": true,
+      "opener": false,
+      "evidence": "Confirmed from the venue's own site (lacigale.fr), read July 2026: 120 boulevard de Rochechouart 75018, metro Pigalle and Anvers, with ticketed dates listed into September 2026 across rock, rap, soul, electro, metal, jazz and comedy. A French encyclopedia entry confirms construction in 1887 as a cafe-concert and the 1987 reopening with an interior by Philippe Starck. Area corrected to name the 18th. A claim about tourist cabarets on the same boulevard was removed as wrong: those sit on boulevard de Clichy."
+    },
+    {
+      "name": "La Bellevilloise",
+      "kind": "experience",
+      "area": "19-21 rue Boyer, 20th (Menilmontant side, above Belleville)",
+      "why": "The building was a workers' cooperative for far longer than it has been a venue, and that history keeps it from feeling like a nightlife product. Aim for a cafe-concert or a jazz brunch; there is a rooftop and a cafe-restaurant if you want to make a night of it.",
+      "tag": "EVENING",
+      "styles": [
+        "Nightlife",
+        "Food first"
+      ],
+      "hobbies": [
+        "music",
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "mid",
+      "timeOfDay": "evening",
+      "durationHours": 3,
+      "bookAhead": true,
+      "opener": false,
+      "evidence": "Confirmed from its own site (labellevilloise.com), read July 2026: an events calendar running July through December 2026, recurring cafe-concerts and jazz brunches, plus two dining spaces (La Halle aux Oliviers cafe-restaurant, and Le Toit rooftop) with published hours. A French encyclopedia entry confirms the address 19-21 rue Boyer in the 20th, founding as a workers' cooperative in 1877, and reopening as a cultural venue in 2006. Area corrected to the 20th. An unverified claim about a 'big downstairs room' was removed."
+    },
+    {
+      "name": "Canal Saint-Martin",
+      "kind": "sight",
+      "area": "10th arrondissement, from the Bassin de la Villette down to Rue du Faubourg du Temple",
+      "why": "The good part is not the bars along it but the habit of buying a bottle and sitting on the stone edge with everybody else, between the locks and the iron footbridges. The quays close to traffic at weekends, which is when the picnicking takes over, and the southern stretch runs underground so stay on the open part.",
+      "tag": "FREE",
+      "styles": [
+        "Nightlife",
+        "Nature"
+      ],
+      "hobbies": [
+        "photo",
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "free",
+      "timeOfDay": "evening",
+      "durationHours": 2.5,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Merged from two passes. English Wikipedia (read July 2026) confirms the canal runs through the 10th from the Bassin de la Villette towards the Seine, has locks and iron bridges, is bordered by Quai de Valmy and Quai de Jemmapes, and that the stretch from Rue du Faubourg du Temple to Place de la Bastille was covered over in the mid-nineteenth century. French Wikipedia (read July 2026) confirms construction began 1822, inauguration 1825, banks very popular with Parisians for strolling and picnicking, and weekend closures to traffic. Removed as unsourced: that the northern stretch is quieter and better, tree-lined quays, and shops on the quay."
+    },
+    {
+      "name": "Belleville",
+      "kind": "neighbourhood",
+      "area": "19th and 20th arrondissements, along Rue de Belleville",
+      "why": "Steep, mixed and genuinely lived in, an arrival quarter for wave after wave of migrants, with a Chinatown to eat in, painted walls on the side streets and artists' studios that open to the public each spring. Walk up through the park on the slope, or to the terrace at the top of rue des Envierges, for the view over the city before you start drinking.",
+      "tag": "EVENING",
+      "styles": [
+        "Nightlife",
+        "Food first"
+      ],
+      "hobbies": [
+        "food",
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "evening",
+      "durationHours": 3,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Merged from two passes. French Wikipedia on the quarter (read July 2026) documents the 19th and 20th spread over the former commune, successive migrant waves, numerous artists' studios with an annual open-studio weekend, bars alongside continuing priority-neighbourhood designation, hilly terrain, and a fine terrace at the height of rue des Envierges with a very beautiful view over Paris. English Wikipedia (read July 2026) adds the Rue de Belleville spine, the hill tying with Montmartre as the highest in Paris, one of the city's two Chinatowns, street art on Rue Denoyez and Place Frehel, the Parc de Belleville panorama, and a Tuesday and Friday market on Boulevard de Belleville. The music hobby tag was dropped as unsupported."
+    },
+    {
+      "name": "Rue Oberkampf",
+      "kind": "neighbourhood",
+      "area": "Eleventh arrondissement",
+      "why": "The Paris bar crawl that does not require deciding anything in advance, a run of cafes, bars and small concert halls that filled the street once it turned fashionable. Head east toward Menilmontant, where the venues are thickest.",
+      "tag": "LATE",
+      "styles": [
+        "Nightlife",
+        "Food first"
+      ],
+      "hobbies": [
+        "food",
+        "music"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "late",
+      "durationHours": 3,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed from a French encyclopedia entry on the street, read July 2026: it lies in the 11th arrondissement, became fashionable in the 1990s with many cafes, restaurants, nightclubs and concert halls opening, former workshops converted to galleries and offices, and the venues concentrated in its eastern half near Menilmontant. 'Industrial faubourg' was corrected: the source describes a commercial street with workshops. An unverified claim about constant tenant churn was removed."
+    },
+    {
+      "name": "La Butte-aux-Cailles",
+      "kind": "neighbourhood",
+      "area": "13th arrondissement, on the hill in south-eastern Paris",
+      "why": "A hilltop pocket that has kept its village feel, where the many small bars and restaurants draw a young local crowd rather than a queue of people photographing bars. There is street art worth looking up for as you climb.",
+      "tag": "EVENING",
+      "styles": [
+        "Nightlife",
+        "Food first"
+      ],
+      "hobbies": [
+        "food",
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "evening",
+      "durationHours": 3,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed on English Wikipedia's Butte-aux-Cailles entry, read July 2026: a hilltop neighbourhood in the 13th in south-eastern Paris that has retained much of its village ambiance, noted for street art by Miss.Tic and Jef Aérosol, and for many small bars and restaurants drawing a young, trendy and festive Parisian population, which supports the evening slot. Cobbled streets and low-rise houses were not confirmed and were removed, as was the proximity to Place d'Italie."
+    },
+    {
+      "name": "Harry's New York Bar",
+      "kind": "bar",
+      "area": "Opéra, 5 rue Daunou, second arrondissement",
+      "why": "An American bar that has stayed in the same family's hands for generations and shows no interest in reinventing itself, which after the newer places is a relief. Order something classic, because several of the standards were first mixed here.",
+      "tag": "EVENING",
+      "styles": [
+        "Nightlife"
+      ],
+      "hobbies": [
+        "food",
+        "music"
+      ],
+      "durability": "institution",
+      "priceBand": "splurge",
+      "timeOfDay": "evening",
+      "durationHours": 2,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed operating from the bar's own live website, fetched July 2026: address given as 5 rue Daunou, 75002 Paris, daily opening hours listed, live music in the evenings, and current business news including a new Cannes location. English Wikipedia separately confirms it opened as an American bar in 1911, took the MacElhone name in 1923, has passed down the founding family, and is credited as the birthplace of the Bloody Mary, French 75, Sidecar and Monkey Gland. Institution grade verified against the founding date."
+    },
+    {
+      "name": "Forêt de Fontainebleau and the Gorges de Franchard",
+      "kind": "day-trip",
+      "area": "Day trip southeast into Seine-et-Marne, train to Fontainebleau-Avon then onward into the forest",
+      "why": "I send people here rather than to the château, because the sandstone is the actual attraction, a chaos of boulders you pick your way through rather than a path you stroll, and one of the homes of bouldering as a sport. It works just as well as a plain walk in the woods, though the blue-blazed Denecourt trails are genuinely uneven, so wear real shoes.",
+      "tag": "DAY TRIP",
+      "styles": [
+        "Nature"
+      ],
+      "hobbies": [
+        "hike",
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "morning",
+      "durationHours": 7,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Merged from two passes over the English and French Wikipedia articles on the Forest of Fontainebleau, read July 2026. Both place the forest southeast of Paris in Seine-et-Marne with rail access since 1849 and a Parisian day-trip habit dating from the arrival of the railway; both describe large banks of sandstone boulders favoured by boulderers, with Franchard (Franchard Isatis) named among the best-known climbing sectors and among the sanctuaries protected from 1853. Denecourt's blue-blazed marked trails, laid from 1842 and since extended, are documented in the same article. No standalone article exists for the gorges themselves. Removed as unverified: the onward bus connection, the specific Paris departure station, and the wet-sandstone caveat."
+    },
+    {
+      "name": "Château de la Madeleine and the Yvette valley, Chevreuse",
+      "kind": "day-trip",
+      "area": "Day trip southwest, RER B to its southern terminus at Saint-Rémy-lès-Chevreuse, then on foot or by bus",
+      "why": "This is the nearest thing to real countryside you can reach on a suburban train ticket, and it suits anyone who wants fields rather than palace crowds. The castle keep stands above the Yvette valley and houses the regional park's headquarters, with marked routes including the Jean Racine path leading out from the town.",
+      "tag": "DAY TRIP",
+      "styles": [
+        "Nature"
+      ],
+      "hobbies": [
+        "hike",
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "morning",
+      "durationHours": 7,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed from French Wikipedia on the Château de la Madeleine and on the Parc naturel régional de la Haute Vallée de Chevreuse, plus English Wikipedia on Saint-Rémy-lès-Chevreuse station, all read July 2026. Verified: the castle sits at Chevreuse in the Yvelines with a buttressed keep overlooking the valley of the Yvette; its Maison du Parc houses the regional park headquarters; the high court is open to visitors free of charge while the lower court stays private; the park was created in December 1985 southwest of Paris; the chemin Jean Racine runs from Chevreuse to Port-Royal des Champs among the park's marked trails; and the station is the southern terminus of RER B."
+    },
+    {
+      "name": "Auvers-sur-Oise",
+      "kind": "day-trip",
+      "area": "Day trip northwest, Transilien on the Paris-Nord line (direct trains from Gare du Nord at weekends in season)",
+      "why": "Everyone does Giverny, but Auvers is where you step off the train into the landscape the paintings were made from, wheat fields and all. Van Gogh spent his last months here under Doctor Gachet's care, and he and his brother Theo are buried in the village cemetery.",
+      "tag": "DAY TRIP",
+      "styles": [
+        "Nature",
+        "Museums"
+      ],
+      "hobbies": [
+        "hike",
+        "photo",
+        "museums"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "morning",
+      "durationHours": 6,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed from the English Wikipedia entry for Auvers-sur-Oise, read July 2026: a commune in Val-d'Oise on the northwestern outskirts of Paris, with two stations (Auvers-sur-Oise and Chaponval) on the Transilien Paris-Nord line, the eleventh-century church of Notre-Dame de l'Assomption, Van Gogh's stay under Dr Paul Gachet and his wheat field paintings, and the burial of both Vincent and Theo in the local cemetery. Important correction: direct trains from Gare du Nord run only at weekends between April and October, so the original area field overstated the connection; it has been qualified."
+    },
+    {
+      "name": "The ramparts of Provins",
+      "kind": "day-trip",
+      "area": "Day trip southeast, Transilien line P from Gare de l'Est",
+      "why": "A walled medieval town you can circle on foot, which makes a far better outdoor day than the châteaux where you shuffle through rooms. The fortifications and the Tour César survive from the era of the great fairs, which is what UNESCO listed it for, and the upper town sits distinctly above the lower.",
+      "tag": "DAY TRIP",
+      "styles": [
+        "Museums",
+        "With kids"
+      ],
+      "hobbies": [
+        "photo",
+        "museums",
+        "hike"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "morning",
+      "durationHours": 7,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed from the English Wikipedia article on Provins, read July 2026: UNESCO World Heritage listing in 2001 as 'Provins, Town of Medieval Fairs', well-preserved twelfth-century fortifications including the Tour César, the division into an upper and lower town, the Provins rose tradition, a location roughly 85 km east-southeast of Paris in Seine-et-Marne, and Transilien line P service connecting to Paris-Est."
+    },
+    {
+      "name": "Domaine de Chantilly (Musée Condé)",
+      "kind": "day-trip",
+      "area": "Chantilly, Oise, about fifty kilometres north of Paris",
+      "why": "For a château day I would take this over Versailles, because the paintings are extraordinary and the hang has been left exactly as its last owner insisted it must be. Ask about the manuscript library, and keep something in reserve for the great stables on the estate.",
+      "tag": "DAY TRIP",
+      "styles": [
+        "Museums",
+        "Nature"
+      ],
+      "hobbies": [
+        "museums",
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "morning",
+      "durationHours": 6,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed on Wikipedia's Château de Chantilly, Musée Condé and Grandes Écuries entries: the estate is in Chantilly, Oise, about fifty kilometres north-north-east of Paris. The Musée Condé is open, and the Duc d'Aumale's bequest forbids lending works or altering the display rooms, so the arrangement is essentially unchanged since it opened. The library holds illuminated manuscripts including the Très Riches Heures, and the Grandes Écuries on the estate house a living horse museum. The estate's own site could not be read: it failed on a TLS certificate error when checked, so this rests on reference sources."
+    },
+    {
+      "name": "Grande Terrasse, Domaine national de Saint-Germain-en-Laye",
+      "kind": "viewpoint",
+      "area": "Western suburbs, RER A to Saint-Germain-en-Laye",
+      "why": "Better than Montmartre for a wide view, because you get the whole Seine valley with Paris laid out in the distance. Le Nôtre's long stone terrace runs level along the edge of the plateau, and the state forest picks up where it ends.",
+      "tag": "FREE",
+      "styles": [
+        "Nature",
+        "With kids"
+      ],
+      "hobbies": [
+        "photo",
+        "hike"
+      ],
+      "durability": "institution",
+      "priceBand": "free",
+      "timeOfDay": "afternoon",
+      "durationHours": 3,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed from the English Wikipedia article on the Château de Saint-Germain-en-Laye, read July 2026: André Le Nôtre redesigned the gardens between 1669 and 1673 and built a 2.4 km stone terrace giving a view over the valley of the Seine with Paris in the distance; the Forest of Saint-Germain-en-Laye adjoins the town; and the château stands at the centre of town close by its RER A station. The original entry's description of the surface as gravel conflicts with the source, which calls it a stone terrace, and has been removed."
+    },
+    {
+      "name": "Parc des Buttes-Chaumont",
+      "kind": "park",
+      "area": "Nineteenth arrondissement, northeast Paris",
+      "why": "The Luxembourg is for sitting and this is for walking, a worked-out quarry rebuilt into cliffs, a lake and a temple perched on a rock. The paths are properly steep in places, with long stairways and no way around them, so it suits legs better than wheels.",
+      "tag": "MORNING",
+      "styles": [
+        "Nature",
+        "With kids"
+      ],
+      "hobbies": [
+        "hike",
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "free",
+      "timeOfDay": "any",
+      "durationHours": 2,
+      "bookAhead": false,
+      "opener": true,
+      "evidence": "Confirmed from the English Wikipedia article on the Parc des Buttes-Chaumont, read July 2026, which supported every claim in the description without amendment: opened 1 April 1867 in the nineteenth arrondissement on a former limestone and gypsum quarry, the Temple de la Sibylle standing on the Belvedere island atop a 50-metre cliff above the artificial lake, a suspension bridge designed by Gustave Eiffel, and a steep stairway of 173 steps running from the clifftop through the grotto down to the lake. This was the only entry in the batch that needed no claims stripped."
+    },
+    {
+      "name": "Lac Daumesnil, Bois de Vincennes",
+      "kind": "park",
+      "area": "Eastern edge of Paris, twelfth arrondissement",
+      "why": "I point people east rather than to the Bois de Boulogne because Vincennes is the largest park in the city and feels like somewhere Parisians actually use on a Sunday. Lac Daumesnil has wooded islands out in the middle, joined by a suspension bridge and reachable by boat, which gives the walk a focus.",
+      "tag": "FREE",
+      "styles": [
+        "Nature",
+        "With kids"
+      ],
+      "hobbies": [
+        "hike",
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "free",
+      "timeOfDay": "any",
+      "durationHours": 3,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed from the English Wikipedia article on the Bois de Vincennes, read July 2026: the largest public park in Paris, on the eastern edge of the city, with Lac Daumesnil holding two islands connected by a suspension bridge and accessible by boat, Lac des Minimes to the north-east, and the Parc Floral de Paris within the grounds. The original claim that the lakeside loop is flat, wide and suitable for anyone is not supported by the source and has been removed."
+    },
+    {
+      "name": "Allée des Cygnes, Île aux Cygnes",
+      "kind": "trail",
+      "area": "Fifteenth arrondissement, between Bir-Hakeim and Grenelle",
+      "why": "The only place in the city where you walk down the middle of the Seine with water on either side, which is a welcome change for anyone who has already done the quays. A tree-lined walkway runs the length of the artificial island, finishing at Bartholdi's small Statue of Liberty.",
+      "tag": "FREE",
+      "styles": [
+        "Nature"
+      ],
+      "hobbies": [
+        "photo",
+        "hike"
+      ],
+      "durability": "institution",
+      "priceBand": "free",
+      "timeOfDay": "morning",
+      "durationHours": 1,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed from the English Wikipedia article on the Île aux Cygnes, read July 2026: an artificial island in the Seine in the fifteenth arrondissement, the tree-lined Allée des Cygnes running its length, the Bartholdi Statue of Liberty replica standing 11.5 m and inaugurated on 4 July 1889, and the Pont de Grenelle, Pont Rouelle and Pont de Bir-Hakeim crossing it. The island is served by Passy and Bir-Hakeim métro stations. The original claim that the island is reached by steps down from the bridges is not stated in the source and has been removed."
+    },
+    {
+      "name": "Coulée verte René-Dumont",
+      "kind": "trail",
+      "area": "Twelfth arrondissement, Bastille out towards Vincennes",
+      "why": "The original elevated railway park, the first anywhere to turn a disused viaduct into a garden and well ahead of the New York one everybody name-checks, and still the calmest way to cross the east of the city on foot. It runs planted along the top of the viaduct above the craft workshops of the Viaduc des Arts, then drops to street level and continues in a cutting and through tunnels heading east.",
+      "tag": "MORNING",
+      "styles": [
+        "Nature"
+      ],
+      "hobbies": [
+        "hike",
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "free",
+      "timeOfDay": "morning",
+      "durationHours": 2,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed from the English Wikipedia article on the Coulée verte René-Dumont, read July 2026: inaugurated in 1993 in the twelfth arrondissement on the former tracks of the Vincennes railway line out of Gare de la Bastille, with the Viaduc des Arts craft workshops in the arches beneath the raised western section, explicitly described as the first project in the world to repurpose an elevated railway into an urban garden, running eastward toward Vincennes and the Périphérique, and descending from roughly 10 m above ground to street level and then below street level through tunnels. The original claim that it stays easy the whole way is unsupported and has been removed."
+    },
+    {
+      "name": "Bassin de la Villette and the Canal de l'Ourcq towpath",
+      "kind": "trail",
+      "area": "Nineteenth arrondissement, Stalingrad out to Parc de la Villette",
+      "why": "Saint-Martin gets the postcards, but the water widens out here and the walking is much better, quays on either bank and a straight towpath you can follow along the Ourcq right out of the city if the mood takes you. Flat the whole way, with a footbridge linking the two quays if you want to cross mid-walk.",
+      "tag": "EVENING",
+      "styles": [
+        "Nature",
+        "Nightlife"
+      ],
+      "hobbies": [
+        "photo",
+        "hike",
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "free",
+      "timeOfDay": "evening",
+      "durationHours": 2,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "English Wikipedia article on the Bassin de la Villette, fetched July 2026: confirms it is the largest artificial lake in Paris, in the 19th arrondissement, linking the Canal de l'Ourcq to the Canal Saint-Martin, bordered by the Quai de la Seine and the Quai de la Loire with the Passerelle de la Moselle footbridge between them, water first let in 1808. Claims about path surface (tarmac) and who shares it (cyclists, skaters) were removed as unsourced."
+    },
+    {
+      "name": "Petite Ceinture",
+      "kind": "trail",
+      "area": "15th and 20th arrondissements, depending on which stretch is open",
+      "why": "The old ring railway is the stranger walk: cuttings, tunnels and overgrown track where a city usually gives you a boulevard. Only some stretches have been opened, so check which one is walkable before you set off.",
+      "tag": "FREE",
+      "styles": [
+        "Nature",
+        "With kids"
+      ],
+      "hobbies": [
+        "hike",
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "free",
+      "timeOfDay": "afternoon",
+      "durationHours": 2,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed on English Wikipedia's Petite Ceinture entry, read July 2026: a disused circular railway around Paris, closed to passengers in the nineteen-thirties and to freight in the nineteen-nineties, with sections since converted into public urban parks. As of April 2025, eight sections had public access, including a stretch in the 15th and a 20th arrondissement section opened in 2019. Nature has taken over much of the line, and tunnels and cuttings are described. Access is free. The comparison with the Coulée verte, and the back gardens detail, were removed as unverified."
+    },
+    {
+      "name": "Paris-Plages river bathing sites",
+      "kind": "experience",
+      "area": "Central Seine quays and the Bassin de la Villette",
+      "why": "Swimming in the river was the thing nobody expected to come back, and it is worth building an afternoon around if the weather is kind. Treat it as new and unproven rather than a fixture, check the city's own page before you set off, and keep a park in reserve.",
+      "tag": "FREE",
+      "styles": [
+        "Nature",
+        "With kids"
+      ],
+      "hobbies": [
+        "spa",
+        "photo"
+      ],
+      "durability": "fragile",
+      "priceBand": "free",
+      "timeOfDay": "afternoon",
+      "durationHours": 2,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "English Wikipedia article on Paris-Plages, fetched July 2026: confirms a city-run summer riverside programme administered by the Mayor's office, running since 2002 on the Seine and since 2007 at the Bassin de la Villette, expanded after the 2024 Olympics to authorised supervised open-water swimming, with free public swimming areas as of 2026 including Seine zones at the Bras Marie, Bras de Grenelle and Quai de Bercy. Fragile grade retained: whether a given site runs depends on water quality and municipal decision each season."
+    },
+    {
+      "name": "Musée de Cluny – Musée national du Moyen Âge",
+      "kind": "museum",
+      "area": "Latin Quarter, 5th arrondissement",
+      "why": "I send people here when the Louvre starts to feel like a railway station, because the medieval collection sits inside a Roman bathhouse and you can still stand quietly in front of a thing. Go to the unicorn tapestry room early, then double back to the frigidarium.",
+      "tag": "MORNING",
+      "styles": [
+        "Museums"
+      ],
+      "hobbies": [
+        "museums",
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "morning",
+      "durationHours": 2,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "English Wikipedia article on the Musée de Cluny, fetched July 2026: confirms the full name, the address at 28 rue du Sommerard in the 5th arrondissement, the incorporated Thermes de Cluny with a well-preserved frigidarium, the six Lady and the Unicorn tapestries, stained-glass panels from the Sainte-Chapelle, and reopening in May 2022 after the Cluny 4 renovation. The museum's own site returned no readable content when fetched. The claim that most visitors walk past the frigidarium was removed as unsourced."
+    },
+    {
+      "name": "Sainte-Chapelle",
+      "kind": "sight",
+      "area": "Île de la Cité, 1st arrondissement",
+      "why": "The glass is the whole point, so I would come on a bright morning rather than under a flat midday sky. If you are choosing between this and the cathedral on the same island, the upper chapel repays a short visit far more.",
+      "tag": "BOOK AHEAD",
+      "styles": [
+        "Museums"
+      ],
+      "hobbies": [
+        "museums",
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "morning",
+      "durationHours": 1,
+      "bookAhead": true,
+      "opener": true,
+      "evidence": "Official Centre des monuments nationaux site for the chapel plus the English Wikipedia article, both fetched July 2026. The CMN site confirms it is open and ticketed, calls it a jewel of Rayonnant Gothic, and names the Rose of the Apocalypse; adult admission listed at €22 with online booking, which supports the book-ahead flag. Wikipedia confirms the address on the boulevard du Palais, Île de la Cité, 1st arrondissement, the two-level lower and upper chapel layout, the great glazing in the upper chapel, and proximity to Notre-Dame."
+    },
+    {
+      "name": "Basilique cathédrale de Saint-Denis",
+      "kind": "sight",
+      "area": "Saint-Denis, northern suburb just outside the city",
+      "why": "Gothic architecture was effectively invented in this choir, and the kings of France are buried here, in a northern suburb rather than the tourist core. I would trade the Notre-Dame crush for the necropolis behind the altar without thinking twice.",
+      "tag": "MORNING",
+      "styles": [
+        "Museums"
+      ],
+      "hobbies": [
+        "museums",
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "morning",
+      "durationHours": 2,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Official Centre des monuments nationaux site for the basilica plus the English Wikipedia article, both fetched July 2026. The CMN site confirms it is open and ticketed (€17 general, €11 Mondays for the necropolis only), and features the royal necropolis, the recumbent effigies, the stained glass, Cavaillé-Coll organ concerts and the ongoing tower and north spire reconstruction. Wikipedia confirms the choir completed in the twelfth century is widely considered the first structure to use all the elements of Gothic architecture, that nearly every king from the tenth century to Louis XVIII is buried there, and that it stands in the commune of Saint-Denis outside Paris. The original area line said 'end of metro line 13'; that was removed, as the basilica's station is on line 13 but is not its terminus. An unsourced claim that hardly anyone makes the trip was also removed."
+    },
+    {
+      "name": "Musée Gustave Moreau",
+      "kind": "museum",
+      "area": "Nouvelle Athènes, 9th arrondissement",
+      "why": "A painter's house kept roughly as he arranged it tells you more about how pictures actually got made than another wing of finished masterpieces does. The ticket covers the studio floors above, which is where the visit actually pays off.",
+      "tag": "RAINY DAY",
+      "styles": [
+        "Museums"
+      ],
+      "hobbies": [
+        "museums",
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "The museum's own official site, fetched July 2026: confirms the address at 14 rue de La Rochefoucauld in the 9th arrondissement, that it is the artist's house-museum, that it opens daily except Tuesdays, and that the admission ticket grants access to the upper studio floors. The site also warns that some rooms open only when visitor numbers are low. No price was listed on the page, so the cheap band is an estimate rather than a confirmed figure. The claim that visitors can pull open flat cabinets of drawings was removed as unsourced."
+    },
+    {
+      "name": "Musée Jacquemart-André",
+      "kind": "museum",
+      "area": "8th arrondissement, Boulevard Haussmann near Miromesnil",
+      "why": "A private collection hung in the rooms it was bought for reads completely differently from the same paintings lined up in a public gallery. I would give it a slow morning, take in the winter garden and the staircase, and finish in the tea room instead of rushing the big national collections.",
+      "tag": "BOOK AHEAD",
+      "styles": [
+        "Museums"
+      ],
+      "hobbies": [
+        "museums",
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "morning",
+      "durationHours": 2,
+      "bookAhead": true,
+      "opener": false,
+      "evidence": "The museum's official site plus the English Wikipedia article, both fetched July 2026. The official site confirms the address at 158 Boulevard Haussmann in the 8th arrondissement, current exhibitions and online ticketing, the Italian Renaissance and Flemish holdings, the winter garden and staircase rooms, and an on-site restaurant and tea room (Le Nélie). Wikipedia confirms it is the former home of collectors Édouard André and Nélie Jacquemart, bequeathed to the Institut de France, and lists Tiepolo among the artists held. No source placed a Tiepolo ceiling in the tea room specifically, so that detail was removed."
+    },
+    {
+      "name": "Petit Palais",
+      "kind": "museum",
+      "area": "8th arrondissement, off the Champs-Élysées across from the Grand Palais",
+      "why": "The permanent collection asks nothing at the door and the building is frankly better than much of what hangs in it, which is a rare bargain on this avenue. I come for the semicircular planted courtyard and treat the paintings as the bonus, with the café there for when you flag.",
+      "tag": "FREE",
+      "styles": [
+        "Museums"
+      ],
+      "hobbies": [
+        "museums",
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "free",
+      "timeOfDay": "afternoon",
+      "durationHours": 2,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "The official City of Paris museum site plus the English Wikipedia article, both fetched July 2026. The official site confirms it is open Tuesday to Sunday, that access to the permanent collection is free, the Avenue Winston-Churchill address in the 8th arrondissement, and an on-site café-restaurant. Wikipedia confirms it stands across from the Grand Palais and that the building's plan forms a semicircular peristyled interior courtyard. The 'curved staircases' claim was removed as unsourced."
+    },
+    {
+      "name": "Musée Carnavalet – Histoire de Paris",
+      "kind": "museum",
+      "area": "Marais, 3rd arrondissement",
+      "why": "If you want the city to make sense before you walk it, start here rather than with a guided walk. The old shop signs and the salvaged interiors are the good part, and the permanent collection costs nothing and takes no booking.",
+      "tag": "FREE",
+      "styles": [
+        "Museums",
+        "With kids"
+      ],
+      "hobbies": [
+        "museums",
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "free",
+      "timeOfDay": "afternoon",
+      "durationHours": 2,
+      "bookAhead": false,
+      "opener": true,
+      "evidence": "The museum's official City of Paris site plus the English Wikipedia article, both fetched July 2026. The official site confirms the address at 23 rue Madame de Sévigné, 75003, that it is open Tuesday to Sunday, that it is the oldest City of Paris museum, and states explicitly that the permanent collections are free of charge and accessible without booking. Wikipedia confirms it occupies the Hôtel Carnavalet and the former Hôtel Le Peletier de Saint Fargeau in the Marais, is dedicated to the history of the city, and holds galleries of Paris shop signs (including the Chat Noir cat) and reconstructed interiors such as the Art Nouveau dining room from the Café de Paris. Nothing was stripped from this entry."
+    },
+    {
+      "name": "Musée d'Art Moderne de Paris",
+      "kind": "museum",
+      "area": "16th arrondissement, Palais de Tokyo building above the river at Iéna",
+      "why": "The city's own modern collection is free, needs no booking, and is far calmer than the contemporary art centre sharing the same building. Sit with the Dufy mural properly rather than walking the rooms at speed.",
+      "tag": "FREE",
+      "styles": [
+        "Museums"
+      ],
+      "hobbies": [
+        "museums",
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "free",
+      "timeOfDay": "afternoon",
+      "durationHours": 2,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "The museum's official City of Paris site plus the English Wikipedia article, both fetched July 2026. The official site states plainly that the permanent collections are accessible without booking and free of charge, and lists an on-site restaurant. Wikipedia confirms the address at 11 Avenue du Président Wilson in the 16th arrondissement and that the museum occupies the eastern wing of the Palais de Tokyo, built for the 1937 exhibition, and that its holdings include monumental murals by Raoul Dufy. Four things were removed as unconfirmed: the mural's title, the claim that visitors queue for the contemporary art centre and walk past this one, the specific attribution of that centre to the west wing, and the river-view terrace."
+    },
+    {
+      "name": "Bourse de Commerce – Pinault Collection",
+      "kind": "museum",
+      "area": "1st arrondissement, beside Les Halles",
+      "why": "Some seasons the building outperforms the art, and the concrete cylinder dropped inside the old grain exchange under its dome justifies the ticket by itself. It is compact enough to take in without going numb, and it stays open late on Fridays if you would rather come after the light goes.",
+      "tag": "RAINY DAY",
+      "styles": [
+        "Museums"
+      ],
+      "hobbies": [
+        "museums",
+        "photo"
+      ],
+      "durability": "stable",
+      "priceBand": "mid",
+      "timeOfDay": "afternoon",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "The Pinault Collection's official page for the venue plus the English Wikipedia article on the Bourse de Commerce, both fetched July 2026. The official page confirms the address at 2 rue de Viarmes, 75001, opening Monday to Sunday except Tuesdays, late opening on Fridays until 9 p.m., and a free late opening on the first Saturday of each month. Wikipedia confirms the building was a circular wheat exchange of 1763-67 later capped by a dome, that Tadao Ando inserted a concrete cylinder as the main exhibition gallery, that it opened as the Pinault Collection museum in May 2021, and that it is served by the Les Halles and Châtelet-Les Halles stations. The original entry was tagged EVENING with an evening time slot; because the museum closes at 7 p.m. on most days, that was corrected to afternoon, with the Friday late opening noted in the description. Durability held at stable rather than institution, since it opened as a museum only in 2021."
+    },
+    {
+      "name": "Musée des Arts et Métiers",
+      "kind": "museum",
+      "area": "3rd arrondissement, Arts et Métiers metro",
+      "why": "My best wet-afternoon answer for children who are past the petting-zoo stage. Keep the deconsecrated priory church for last, where the old aircraft hang above Foucault's pendulum.",
+      "tag": "RAINY DAY",
+      "styles": [
+        "Museums",
+        "With kids"
+      ],
+      "hobbies": [
+        "museums",
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 2.5,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed on the museum's own site and on English and French Wikipedia: it occupies the former priory of Saint-Martin-des-Champs at rue Réaumur in the 3rd, served by Arts et Métiers metro, and is open. The former church is used to display the largest objects, including Foucault's pendulum and early aircraft; the theatre of automata and Clément Ader's plane appear among the collections. No closure noted. Admission price was not verified, so the cheap band is an estimate."
+    },
+    {
+      "name": "Cité de l'architecture et du patrimoine",
+      "kind": "museum",
+      "area": "Trocadéro, 16th arrondissement, Palais de Chaillot",
+      "why": "Full-size casts of cathedral portals, indoors, which means children can get close to the good parts of buildings they would otherwise be marched around in the rain. The cast gallery on the ground floor is the reason to come, and the modern architecture rooms upstairs are where the adults slow down.",
+      "tag": "RAINY DAY",
+      "styles": [
+        "Museums",
+        "With kids"
+      ],
+      "hobbies": [
+        "museums",
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "afternoon",
+      "durationHours": 2,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed on the Cité's own English-language site, showing current opening hours, and on English Wikipedia: it occupies the Palais de Chaillot at Place du Trocadéro in the 16th and opens daily except Tuesday. Its three permanent galleries are the monumental sculpture cast gallery on the ground floor, and the murals-and-stained-glass and modern-and-contemporary architecture galleries on the floor above, which confirms the downstairs/upstairs framing. Admission price was not verified."
+    },
+    {
+      "name": "Marché aux Puces de Saint-Ouen",
+      "kind": "market",
+      "area": "Saint-Ouen, just past Porte de Clignancourt on the northern edge",
+      "why": "This is where the serious dealers and the museum-quality furniture are, spread across a series of covered markets and lanes you should expect to get lost in. It runs Saturday through Monday, so plan the day around that.",
+      "tag": "MORNING",
+      "styles": [
+        "Museums"
+      ],
+      "hobbies": [
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "free",
+      "timeOfDay": "morning",
+      "durationHours": 4,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed on English Wikipedia's Marché aux Puces de Saint-Ouen entry, read July 2026: the market began in the eighteen-eighties when junk dealers were moved out of Paris to Saint-Ouen by Porte de Clignancourt, and is normally open Saturday, Sunday and Monday. It is a cluster of separate markets including Vernaison, Biron, Malik and Paul-Bert Serpette, ranging from bric-à-brac stalls to galleries dealing museum-quality antiques. Interest revived in the twenty-tens and no closure, decline or safety issue is noted. The comparison with the Vanves market was removed as unverified."
+    },
+    {
+      "name": "Rue des Martyrs",
+      "kind": "shop",
+      "area": "9th arrondissement, running uphill from Notre-Dame-de-Lorette towards Pigalle and Montmartre",
+      "why": "A long-established Paris street lined with food shops and restaurants, climbing from a church at the bottom to the edge of Montmartre at the top. Walk it in the morning with an empty bag and no plan, and buy whatever looks good on the day.",
+      "tag": "MORNING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "morning",
+      "durationHours": 2,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "English Wikipedia article on the Rue des Martyrs, fetched directly 28 July 2026. Confirms the street exists, passes through the 9th and 18th arrondissements, is an old historic route linking the church of Notre-Dame-de-Lorette with the Sacre-Coeur via Pigalle, and is lined with shops and restaurants. Also confirms Elaine Sciolino's 2015 book about the street. Specific trades (cheesemongers, bakers, wine merchants) were NOT confirmed and have been removed."
+    },
+    {
+      "name": "Hammam de la Mosquée de Paris",
+      "kind": "experience",
+      "area": "5th arrondissement, rue Geoffroy-Saint-Hilaire, beside the Jardin des Plantes",
+      "why": "I send people here instead of a hotel spa, and you finish with mint tea in the courtyard rather than in a lobby. Note before you build an afternoon around it that the baths admit women only.",
+      "tag": "RAINY DAY",
+      "styles": [],
+      "hobbies": [
+        "spa"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "afternoon",
+      "durationHours": 3,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed on the Grande Mosquée de Paris's own current site and on Wikipedia: the complex at rue Geoffroy-Saint-Hilaire in the 5th, beside the Jardin des Plantes, operates a hammam, a tea room serving mint tea and pastries, and a restaurant. The official site states the hammam is reserved for women and taken without reservation, which is why bookAhead is false and why the original entry's vague 'check who it admits' has been replaced with the actual restriction. No closure is posted. The mosque was completed in the nineteen-twenties. Prices were not verified."
+    },
+    {
+      "name": "Piscine Molitor",
+      "kind": "experience",
+      "area": "16th arrondissement, by the Bois de Boulogne",
+      "why": "If you are going to spend real money on something that is not dinner, the rebuilt art deco pools are absurd in the best way: an outdoor pool and a covered pool, in a building that was saved from demolition. Getting in runs through the hotel and club side rather than a municipal ticket window.",
+      "tag": "BOOK AHEAD",
+      "styles": [],
+      "hobbies": [
+        "spa",
+        "photo"
+      ],
+      "durability": "stable",
+      "priceBand": "splurge",
+      "timeOfDay": "afternoon",
+      "durationHours": 3,
+      "bookAhead": true,
+      "opener": false,
+      "evidence": "Confirmed on the Molitor's own current Accor listing, which shows it operating year-round in the 16th with its heated outdoor pool and its indoor pool, and a Club and Spa open to members as well as hotel guests, which supports the non-municipal access and the book-ahead flag. English Wikipedia confirms it was built in nineteen twenty-nine by Lucien Pollet near the Bois de Boulogne between Roland Garros and the Parc des Princes, listed as a monument historique in nineteen ninety after closing, saved from demolition by a campaign, and reopened in May twenty fourteen as a hotel and leisure complex. The durability grade stays below institution because the current business dates only from that reopening. The comparison with generic hotel spas was removed."
+    },
+    {
+      "name": "La Cuisine Paris",
+      "kind": "experience",
+      "area": "4th arrondissement, on the Seine quai near the Hotel de Ville",
+      "why": "Croissant lamination is something you understand with your hands or not at all, and this is a working cooking school on the river that runs pastry and French cuisine classes. Book a named date rather than turning up, and reconfirm before you build a day around it.",
+      "tag": "BOOK AHEAD",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "fragile",
+      "priceBand": "splurge",
+      "timeOfDay": "morning",
+      "durationHours": 3,
+      "bookAhead": true,
+      "opener": false,
+      "evidence": "The school's own website, fetched directly 28 July 2026. Confirms it is currently trading and taking bookings, with class slots listed for 29-30 July 2026, at 80 Quai de l'Hotel de Ville, 75004 Paris, and advertising croissant, French pastry and tarte classes plus a cuisine masterclass. No closure or relocation notice. Language of instruction was NOT stated on the page fetched, and the claim that classes are taught in English has been removed. Kept as fragile rather than stable: single-site independent business, no founding date confirmed."
+    },
+    {
+      "name": "Brasserie Lipp",
+      "kind": "restaurant",
+      "area": "151 boulevard Saint-Germain, 6th arrondissement",
+      "why": "The brasserie every Left Bank writer claims as their office, sauerkraut and cold beer served in the same generous style since the eighteen eighties. Sit downstairs among the mirrors rather than upstairs, because the ground floor is where the room actually happens.",
+      "tag": "EVENING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "evening",
+      "durationHours": 2,
+      "bookAhead": true,
+      "opener": false,
+      "evidence": "Confirmed via the brasserie's own current website and multiple current food-press profiles, searched July 2026: trading since 1880 at 151 boulevard Saint-Germain in the 6th, serving Alsatian dishes, and currently owned by Groupe Bertrand with daily opening hours listed."
+    },
+    {
+      "name": "La Coupole",
+      "kind": "restaurant",
+      "area": "102 boulevard du Montparnasse, Montparnasse, 14th arrondissement",
+      "why": "Art deco dining hall from the Montparnasse years when the whole quarter was one long cafe crawl for painters and exiles, and the room itself is a protected monument rather than a themed replica. Go for the setting and the shellfish tower, not for a quiet meal.",
+      "tag": "EVENING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food",
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "evening",
+      "durationHours": 2,
+      "bookAhead": true,
+      "opener": false,
+      "evidence": "Confirmed via English Wikipedia and the brasserie's own current site, searched July 2026: opened December 1927 by Ernest Fraux and Rene Lafon at 102 boulevard du Montparnasse, dining room classified a historical monument since 1988, still trading with published hours."
+    },
+    {
+      "name": "Bofinger",
+      "kind": "restaurant",
+      "area": "5 rue de la Bastille, 4th arrondissement",
+      "why": "Paris's oldest Alsatian brasserie, opened when draught beer itself was a novelty in the city, and the cupola dining room still does what it always did, which is oysters and choucroute under stained glass. Ask for a table under the dome rather than in the newer side rooms.",
+      "tag": "EVENING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food",
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "evening",
+      "durationHours": 2,
+      "bookAhead": true,
+      "opener": false,
+      "evidence": "Confirmed via multiple current food-press histories and the brasserie's own site, searched July 2026: opened in 1864 by Frederic Bofinger near Place de la Bastille, credited as the first Paris brewery to serve draught beer and as the oldest Alsatian brasserie in the city, still operating with a stained-glass cupola dining room."
+    },
+    {
+      "name": "Bouillon Julien",
+      "kind": "restaurant",
+      "area": "16 rue du Faubourg Saint-Denis, 10th arrondissement",
+      "why": "A working-class soup hall turned protected Art Nouveau interior, with glass panels of the four seasons that alone are worth the cheap set menu. It belongs to the same affordable bouillon revival as the old Chartier down the road, so come hungry and expect to queue.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food",
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "evening",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed via English Wikipedia and current restaurant-press profiles, searched July 2026: opened in the early 1900s as a bouillon at 16 rue du Faubourg Saint-Denis, listed as a historical monument for its Art Nouveau decor including Louis Trezel's stained-glass seasons panels, and currently trading under the Bouillon Julien name."
+    },
+    {
+      "name": "Le Procope",
+      "kind": "restaurant",
+      "area": "13 rue de l'Ancienne Comedie, Saint-Germain-des-Pres, 6th arrondissement",
+      "why": "The oldest cafe in the city, and the place where the Encyclopedie effectively got its start over coffee and conversation. Go for the history rather than the cooking, which plays a distant second to the room.",
+      "tag": "EVENING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food",
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "evening",
+      "durationHours": 1.5,
+      "bookAhead": true,
+      "opener": false,
+      "evidence": "Confirmed via English Wikipedia and multiple current heritage-travel sources, searched July 2026: founded in 1686 by Francesco Procopio dei Coltelli at 13 rue de l'Ancienne Comedie, credited as the oldest cafe in Paris and a meeting place for Enlightenment writers, and listed as a monument historique since 1962."
+    },
+    {
+      "name": "Le Grand Colbert",
+      "kind": "restaurant",
+      "area": "2 rue Vivienne, beside the Galerie Colbert, 2nd arrondissement",
+      "why": "Empire decor under a restored high ceiling, in a room that has been a brasserie since the turn of the last century and a shopping gallery before that. Come for the setting first and treat the food as the ticket price.",
+      "tag": "EVENING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food",
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "evening",
+      "durationHours": 2,
+      "bookAhead": true,
+      "opener": false,
+      "evidence": "Confirmed via Sortiraparis and the restaurant's own current site, searched July 2026: the building dates to 1828 as the Galerie Colbert, converted into a restaurant in 1900, restored in 1985 at the instigation of the Bibliotheque nationale de France, and listed as a historic monument."
+    },
+    {
+      "name": "Bouillon Racine",
+      "kind": "restaurant",
+      "area": "3 rue Racine, Latin Quarter, 6th arrondissement",
+      "why": "Curved Art Nouveau woodwork and bevelled mirrors from the era when bouillons fed the working population of the old Halles, saved by a full restoration after decades as a university canteen. The cheap set menu is the honest way to see the room.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food",
+        "photo"
+      ],
+      "durability": "stable",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed via the restaurant's own current site and English-language design coverage, searched July 2026: built in 1906 in Art Nouveau style at 3 rue Racine, later used as a Sorbonne staff canteen until 1993, restored and reopened as a restaurant in 1996, and classified a historical monument."
+    },
+    {
+      "name": "Chez Georges",
+      "kind": "restaurant",
+      "area": "1 rue du Mail, 2nd arrondissement",
+      "why": "Mirrored walls and small tight tables in a bistro that has not tried to modernise itself, with steak frites as the reason people keep coming back. Sources disagree on exactly when it opened, so take the long history as broadly true rather than precisely dated.",
+      "tag": "BOOK AHEAD",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food",
+        "wine"
+      ],
+      "durability": "stable",
+      "priceBand": "mid",
+      "timeOfDay": "evening",
+      "durationHours": 2,
+      "bookAhead": true,
+      "opener": false,
+      "evidence": "Confirmed via current restaurant reviews and food-press profiles, searched July 2026, that it is trading at 1 rue du Mail in the 2nd with a mid-century bistro interior and steak frites as the noted dish, though founding dates given ranged between the 1940s and 1960s across sources, so no single year is asserted."
+    },
+    {
+      "name": "Chez L'Ami Jean",
+      "kind": "restaurant",
+      "area": "27 rue Malar, 7th arrondissement",
+      "why": "Basque cooking in a room that kept its tiled floor and marble bar from the original nineteen thirties pub even after the current chef took it over. Portions are generous rather than elegant, so come hungry and expect a wait at the bar.",
+      "tag": "BOOK AHEAD",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "mid",
+      "timeOfDay": "evening",
+      "durationHours": 2,
+      "bookAhead": true,
+      "opener": false,
+      "evidence": "Confirmed via current restaurant profiles and reviews, searched July 2026: the address at 27 rue Malar traded as a Basque bistro from 1931, reopened under chef Stephane Jego in 2002 keeping the original tiled floor, marble bar and red banquettes, and continues to serve Basque-inflected cooking."
+    },
+    {
+      "name": "Le Grenier a Pain (Abbesses)",
+      "kind": "shop",
+      "area": "38 rue des Abbesses, Montmartre, 18th arrondissement",
+      "why": "The only bakery to have won the best baguette in the city twice, which for a year also makes the baker the official supplier to the presidential palace. Go early, because the queue up the hill from Abbesses metro builds fast on weekend mornings.",
+      "tag": "MORNING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "cheap",
+      "timeOfDay": "morning",
+      "durationHours": 0.5,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed via current food-press coverage, searched July 2026: the branch at 38 rue des Abbesses under baker Djibril Bodian won the Grand Prix de la Baguette in 2010 and 2015, the only bakery to win twice, with the winner supplying bread to the Elysee Palace for a year."
+    },
+    {
+      "name": "Fromagerie Barthelemy",
+      "kind": "shop",
+      "area": "51 rue de Grenelle, Saint-Germain, 7th arrondissement",
+      "why": "A third-generation cheese counter that once supplied the presidential palace and still runs on the same handpicked selection rather than a shelf of everything. Ask what is at its best that week rather than naming a cheese yourself.",
+      "tag": "MORNING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "afternoon",
+      "durationHours": 0.5,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed via current food-press profiles, searched July 2026: the shop opened in 1959 at 51 rue de Grenelle in the 7th, formerly a supplier to the Elysee Palace, and is currently run by third-generation cheesemonger Claire Griffon."
+    },
+    {
+      "name": "Fromagerie Quatrehomme",
+      "kind": "shop",
+      "area": "62 rue de Sevres, 7th arrondissement",
+      "why": "Run by the first woman ever named a Meilleur Ouvrier de France in cheesemongering, which tells you the counter is judged on more than presentation. Four generations in, the shop still trades from the same corner near Le Bon Marche.",
+      "tag": "MORNING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "afternoon",
+      "durationHours": 0.5,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed via the shop's own current site and food-press profiles, searched July 2026: founded as a Maison du Fromage at 62 rue de Sevres in 1949, purchased by Marie and Alain Quatrehomme in 1983, and Marie Quatrehomme became the first woman awarded Meilleur Ouvrier de France in fromagerie in 2000."
+    },
+    {
+      "name": "Marche Saint-Quentin",
+      "kind": "market",
+      "area": "85 bis boulevard Magenta, 10th arrondissement",
+      "why": "The largest covered hall left in the city, built by the same architect who gave Paris its old central market and still trading under the original glass and iron roof. It sits between the two big northern stations, so fold it into a station morning rather than a special trip.",
+      "tag": "MORNING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food",
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "morning",
+      "durationHours": 1,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed via current food-press profiles and market guides, searched July 2026: opened in 1866 at 85 bis boulevard Magenta designed by architect Victor Baltard, described as the largest covered market in Paris, and located between Gare de l'Est and Gare du Nord."
+    },
+    {
+      "name": "Marche des Batignolles",
+      "kind": "market",
+      "area": "Boulevard des Batignolles, 17th arrondissement",
+      "why": "An all-organic market on the central strip of a boulevard in a quarter that still feels like the separate village it once was. Come on the one morning a week it runs and buy direct from growers rather than resellers.",
+      "tag": "MORNING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "mid",
+      "timeOfDay": "morning",
+      "durationHours": 1,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed via current market-guide listings, searched July 2026: an all-organic market held on the median of boulevard des Batignolles in the 17th on Saturday mornings, described as the second largest organic market in the city and running for more than two decades."
+    },
+    {
+      "name": "Marche Saint-Germain",
+      "kind": "market",
+      "area": "Rue Lobineau, Saint-Germain-des-Pres, 6th arrondissement",
+      "why": "Food shopping on the site of a fair that ran here since the abbey owned the land, though the current stone-arcaded hall is a much later rebuild. Come for fishmongers and grocers rather than for atmosphere, since the market sits inside a modern shopping complex now.",
+      "tag": "MORNING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "morning",
+      "durationHours": 1,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed via current market-guide sources, searched July 2026: the market occupies part of the historic Foire Saint-Germain site dating to the twelfth century, with the present arcaded hall built in stages between 1813 and 1817, and today holds fruit, vegetable, fish and grocery stalls open six days a week."
+    },
+    {
+      "name": "Willi's Wine Bar",
+      "kind": "bar",
+      "area": "13 rue des Petits Champs, 1st arrondissement",
+      "why": "An English wine merchant opened this between the Louvre and the Palais Royal when wine bars barely existed in the city, and it is largely responsible for making Rhone wines fashionable in Paris. Order off the blackboard rather than the printed list.",
+      "tag": "EVENING",
+      "styles": [
+        "Food first",
+        "Nightlife"
+      ],
+      "hobbies": [
+        "food",
+        "wine"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "evening",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed via the bar's own current site and English-language wine-press histories, searched July 2026: opened on 13 October 1980 by Mark Williamson at 13 rue des Petits Champs, credited with popularising Rhone wines in Paris, and still trading under his ownership."
+    },
+    {
+      "name": "Taverne Henri IV",
+      "kind": "bar",
+      "area": "13 place du Pont Neuf, Ile de la Cite, 1st arrondissement",
+      "why": "One of the oldest wine bars still pouring in the city, facing the equestrian statue at the western tip of the island, and the sort of place where a plate of charcuterie is the whole meal. Simenon and his fictional inspector both drank here, and the room still feels like their era.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first",
+        "Nightlife"
+      ],
+      "hobbies": [
+        "food",
+        "wine"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed via current food and wine-press profiles, searched July 2026: opened in 1885 at 13 place du Pont Neuf on the Ile de la Cite, facing the statue of Henri IV, and noted as a haunt of writer Georges Simenon in the 1930s, still serving wine, charcuterie and cheese plates."
+    },
+    {
+      "name": "Le Rubis",
+      "kind": "bar",
+      "area": "10 rue du Marche Saint-Honore, 1st arrondissement",
+      "why": "A standing bar with room for barely a handful of tables, tucked into a smart quarter near Place Vendome where it has no business surviving and somehow still does. Stand at the counter with a glass of Beaujolais and a plate of cheese rather than trying to sit down.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first",
+        "Nightlife"
+      ],
+      "hobbies": [
+        "food",
+        "wine"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed via current bistro-guide profiles, searched July 2026: trading since 1946 at 10 rue du Marche Saint-Honore in the 1st, described as a standing wine bar with a handful of tables and house-bottled Beaujolais, Bordeaux, Burgundy and Cotes-du-Rhone."
+    },
+    {
+      "name": "Chez Omar",
+      "kind": "restaurant",
+      "area": "47 rue de Bretagne, Le Marais, 3rd arrondissement",
+      "why": "One of the first Algerian restaurants in the city, and the menu has apparently not changed once since it opened, which is either stubbornness or confidence depending on how the couscous lands. They take no bookings, so arrive and wait like everyone else.",
+      "tag": "EVENING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "evening",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed via current restaurant-press profiles, searched July 2026: opened in 1979 at 47 rue de Bretagne in the Marais by Omar Guerda, described as one of the first Algerian restaurants in Paris, still not taking reservations and serving a largely unchanged couscous menu."
+    },
+    {
+      "name": "Le Mansouria",
+      "kind": "restaurant",
+      "area": "Rue Faidherbe, 11th arrondissement",
+      "why": "A Moroccan kitchen founded and named for her own mother by a chef who has since handed the stoves to her daughter, so the recipes are now on their second generation rather than frozen in a founder's memory. Tagines and couscous are cooked to order, so allow the evening to run long.",
+      "tag": "BOOK AHEAD",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "evening",
+      "durationHours": 2,
+      "bookAhead": true,
+      "opener": false,
+      "evidence": "Confirmed via current restaurant profiles and food-press interviews, searched July 2026: opened in the mid-1980s on rue Faidherbe in the 11th by chef Fatema Hal, who named it after her mother and later passed the restaurant to her daughter Soraya Lolli, with Hal separately awarded the Legion d'honneur."
+    },
+    {
+      "name": "Le 404",
+      "kind": "restaurant",
+      "area": "69 rue des Gravilliers, Le Marais, 3rd arrondissement",
+      "why": "Berber decor inside a genuinely old building, named after a car rather than anything more poetic, and still one of the liveliest Maghreb dining rooms in the Marais after decades of trading. Go with a group and order the tagine for the table rather than eating alone.",
+      "tag": "EVENING",
+      "styles": [
+        "Food first",
+        "Nightlife"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "mid",
+      "timeOfDay": "evening",
+      "durationHours": 2,
+      "bookAhead": true,
+      "opener": false,
+      "evidence": "Confirmed via current restaurant-press profiles, searched July 2026: opened in 1990 at 69 rue des Gravilliers in a sixteenth-century Marais building reputedly once a coaching inn, founded by Mourad Mazous and named after the Peugeot 404, serving Moroccan and Berber dishes."
+    },
+    {
+      "name": "Sacha Finkelsztajn",
+      "kind": "shop",
+      "area": "27 rue des Rosiers, Le Marais, 4th arrondissement",
+      "why": "The yellow-fronted Ashkenazi deli that everyone in the quarter calls by its shopfront colour rather than its actual name, three generations into the same family recipes. Buy the cheesecake and the strudel to take away rather than trying to eat in.",
+      "tag": "MORNING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "morning",
+      "durationHours": 0.5,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed via current food-press profiles, searched July 2026: trading since 1946 at 27 rue des Rosiers in the Marais under three generations of the Finkelsztajn family, known locally as the yellow bakery, selling bagels, pletzel, rugelach, strudel and cheesecake."
+    },
+    {
+      "name": "Chez Marianne",
+      "kind": "restaurant",
+      "area": "Corner of rue des Rosiers and rue des Hospitalieres-Saint-Gervais, Le Marais, 4th arrondissement",
+      "why": "A Sephardic table from back when the whole street was still the Pletzl rather than a fashion strip, serving hummus and stuffed vine leaves at a corner address rather than the more photographed end of the street. Go for a mixed plate rather than a single dish, since sampling is the point.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed via current restaurant-press profiles, searched July 2026: trading since 1984 at the corner of rue des Rosiers and rue des Hospitalieres-Saint-Gervais in the Marais, serving Sephardic dishes including hummus and stuffed vine leaves, described as one of the older established restaurants on the street."
+    },
+    {
+      "name": "Florence Kahn",
+      "kind": "shop",
+      "area": "24 rue des Ecouffes, Le Marais, 4th arrondissement",
+      "why": "A blue-mosaic shopfront from the nineteen thirties that is itself a protected monument, selling the puffy oniony pletzel bread piled with pastrami rather than the falafel the street is known for. Come for the Ashkenazi side of the neighbourhood's food history rather than the version everyone already knows.",
+      "tag": "MORNING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "cheap",
+      "timeOfDay": "morning",
+      "durationHours": 0.5,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed via current food-press profiles, searched July 2026: the blue-mosaic shopfront at rue des Ecouffes dates to 1932 and is a listed monument historique, taken over and renamed by Florence Kahn in 1988, selling pletzel, strudel, bagels and other Ashkenazi Jewish specialities."
+    },
+    {
+      "name": "Debauve & Gallais",
+      "kind": "shop",
+      "area": "30 rue des Saints-Peres, Saint-Germain, 7th arrondissement",
+      "why": "Chocolate first sold as a way to disguise the taste of medicine for a queen, in a shop designed by Napoleon's own architects and still classified as a historic building. Buy the coin-shaped pistoles rather than anything more elaborate, since that is the piece with the actual history.",
+      "tag": "RAINY DAY",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food",
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "splurge",
+      "timeOfDay": "afternoon",
+      "durationHours": 0.5,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed via English Wikipedia and current chocolate-press profiles, searched July 2026: founded by Sulpice Debauve in 1800, took its current name after nephew Antoine Gallais joined in 1823, moved into its present shop at 30 rue des Saints-Peres in 1819 in a building designed by Percier and Fontaine, and the shop is classified a historic monument."
+    },
+    {
+      "name": "A la Mere de Famille",
+      "kind": "shop",
+      "area": "35 rue du Faubourg Montmartre, 9th arrondissement",
+      "why": "The oldest chocolate and confectionery shop in the city, trading from the same corner since well before the Revolution and settling on its present name a few decades in. The painted shopfront alone is worth a look even if you buy nothing.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 0.5,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed via English-language food-heritage profiles and the company's own site, searched July 2026: founded in 1761 by Pierre-Jean Bernard at 35 rue du Faubourg Montmartre, renamed A la Mere de Famille in the early 1800s, listed as a historical monument since 1984, and described as the oldest chocolate shop in Paris."
+    },
+    {
+      "name": "La Maison du Chocolat",
+      "kind": "shop",
+      "area": "225 rue du Faubourg Saint-Honore, 8th arrondissement",
+      "why": "The first shop in the city built entirely around chocolate rather than treating it as a sideline to pastry, opened by a chocolatier nicknamed for his ganache. The founder died a decade ago, but the house he built continues under the same name and standards.",
+      "tag": "MORNING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "splurge",
+      "timeOfDay": "afternoon",
+      "durationHours": 0.5,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed via English Wikipedia and current chocolate-press profiles, searched July 2026: opened in 1977 at 225 rue du Faubourg Saint-Honore by Robert Linxe, credited with rehabilitating chocolate as a category of its own in Paris, with Linxe's death in December 2014 confirmed by multiple obituaries."
+    },
+    {
+      "name": "Laduree",
+      "kind": "shop",
+      "area": "16 rue Royale, 8th arrondissement",
+      "why": "The double-shelled macaron as everyone now knows it was invented here, decades after the shop itself opened as a plain bakery on this street. Go to the original address rather than a newer branch, if only to see the ceiling painted after the fire.",
+      "tag": "MORNING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food",
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "afternoon",
+      "durationHours": 0.5,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed via English-language pastry-heritage profiles, searched July 2026: founded in 1862 by Louis-Ernest Laduree at 16 rue Royale, redecorated after a fire by artist Jules Cheret, and credited with inventing the modern double-shelled macaron in 1930 through Pierre Desfontaines."
+    },
+    {
+      "name": "Angelina",
+      "kind": "cafe",
+      "area": "226 rue de Rivoli, 1st arrondissement",
+      "why": "The thick hot chocolate under the arcades has not changed since a family of Austro-Hungarian pastry makers opened this room, and the unaltered interior is as much the point as the drink. Come out of season if you want a table without a wait.",
+      "tag": "RAINY DAY",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food",
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed via English Wikipedia and current tea-room profiles, searched July 2026: opened in 1903 by Antoine Rumpelmayer at 226 rue de Rivoli, interior designed by Edouard-Jean Niermans and left largely unaltered, known for the hot chocolate called chocolat l'Africain and the Mont Blanc dessert."
+    },
+    {
+      "name": "Au Pied de Cochon",
+      "kind": "restaurant",
+      "area": "6 rue Coquilliere, beside Les Halles, 1st arrondissement",
+      "why": "The onion soup institution for the old market quarter, open around the clock since the year it first got a licence to do so, back when the porters of the old Halles were the regular clientele. Order the gratinee at an hour when nothing else in the city is serving food.",
+      "tag": "LATE",
+      "styles": [
+        "Food first",
+        "Nightlife"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "late",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed via current food-press profiles, searched July 2026: opened in 1947 by Clement Blanc at 6 rue Coquilliere near the former Les Halles market, credited as the first Paris restaurant licensed to open around the clock, and still known for its baked onion soup, the gratinee des Halles."
+    },
+    {
+      "name": "Le Relais de Venise L'Entrecote",
+      "kind": "restaurant",
+      "area": "Porte Maillot, 17th arrondissement",
+      "why": "One dish only, a green herb butter sauce nobody outside the family has ever confirmed the exact recipe for, and a queue that forms because they still will not take a booking. Order the same thing everyone else does, because there is nothing else on the menu to order.",
+      "tag": "EVENING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "evening",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed via current restaurant-press profiles, searched July 2026: opened in 1959 by Paul Gineste de Saurs near Porte Maillot as Le Relais de Venise, serving a single dish of steak and fries with a closely guarded green sauce, with no reservations taken at the original address."
+    },
+    {
+      "name": "La Maison de l'Aubrac",
+      "kind": "restaurant",
+      "area": "37 rue Marbeuf, 8th arrondissement",
+      "why": "A steakhouse that owns its own farm in the Aubrac region, so the beef in the glass-fronted ageing cabinet is not a marketing line but the actual supply chain. It runs deep into the night several days a week, which makes it the fallback when everything else nearby has closed.",
+      "tag": "LATE",
+      "styles": [
+        "Food first",
+        "Nightlife"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "splurge",
+      "timeOfDay": "late",
+      "durationHours": 2,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed via the restaurant's own current site and current restaurant-press profiles, searched July 2026: located at 37 rue Marbeuf in the 8th, run by a family that owns the supplying farm La Ferme des Vialars, dry-ages its own beef on site, and stays open into the early morning on several nights of the week."
+    },
+    {
+      "name": "Huitrerie Regis",
+      "kind": "restaurant",
+      "area": "3 rue de Montfaucon, Saint-Germain, 6th arrondissement",
+      "why": "A tiny room devoted entirely to oysters, with nothing on the menu to distract from a dozen and a glass of something cold. It changed hands from its founding owner a few years back, so treat the current form as recent rather than unbroken.",
+      "tag": "EVENING",
+      "styles": [
+        "Food first",
+        "Nightlife"
+      ],
+      "hobbies": [
+        "food",
+        "wine"
+      ],
+      "durability": "stable",
+      "priceBand": "mid",
+      "timeOfDay": "evening",
+      "durationHours": 1,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed via current restaurant-press profiles, searched July 2026: trading at 3 rue de Montfaucon in Saint-Germain-des-Pres since the early 2000s under founder Regis, who sold the business to new owners in 2019, sourcing oysters from the Marennes-Oleron basin."
+    },
+    {
+      "name": "Cafe de Flore",
+      "kind": "cafe",
+      "area": "172 boulevard Saint-Germain, 6th arrondissement",
+      "why": "Sartre reportedly wrote a large part of his major philosophy at a table here, and the room has been trading on that association ever since without needing to change much else. Come for coffee and the history rather than expecting a bargain.",
+      "tag": "MORNING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food",
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "splurge",
+      "timeOfDay": "morning",
+      "durationHours": 1,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed via current heritage-travel profiles, searched July 2026: opened in 1885 at 172 boulevard Saint-Germain, became a centre of Surrealist and later existentialist life, with Jean-Paul Sartre and Simone de Beauvoir noted as regulars who worked there after the Second World War."
+    },
+    {
+      "name": "Les Deux Magots",
+      "kind": "cafe",
+      "area": "6 place Saint-Germain-des-Pres, 6th arrondissement",
+      "why": "The rival cafe across the square from Flore, named for two carved figures still watching over the room, with its own literary prize handed out every year since the nineteen thirties. Order simply and treat the seat itself as the thing you are paying for.",
+      "tag": "MORNING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food",
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "splurge",
+      "timeOfDay": "morning",
+      "durationHours": 1,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed via current heritage-travel profiles, searched July 2026: became a cafe in 1884 at what is now place Saint-Germain-des-Pres, named for two carved Chinese figures on its central pillar, hosted writers including Hemingway, Breton and Sartre, and has awarded the Prix des Deux Magots annually since 1933."
+    },
+    {
+      "name": "Fauchon",
+      "kind": "shop",
+      "area": "Place de la Madeleine, 8th arrondissement",
+      "why": "A grocer who started by peddling fruit from a cart outside the church built this into the byword for French luxury food, and the shop across from the Madeleine is still where the name means the most. Look rather than buy if the prices put you off, since the window displays alone are the draw.",
+      "tag": "MORNING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food",
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "splurge",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed via English Wikipedia and current luxury-retail profiles, searched July 2026: founded by Auguste Felix Fauchon, who opened his first shop in 1886 across from the Madeleine church, expanding into pastry and a tea salon by the turn of the century, and still trading at the same square."
+    },
+    {
+      "name": "La Grande Epicerie de Paris",
+      "kind": "shop",
+      "area": "Rue de Sevres, beside Le Bon Marche, 7th arrondissement",
+      "why": "The food hall attached to the oldest department store in the city, grown from a single counter of teas and preserves into the most ambitious grocery under one roof in the capital. Go hungry and browse rather than shop with a list, because the range is the point.",
+      "tag": "RAINY DAY",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "splurge",
+      "timeOfDay": "afternoon",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed via the store's own current site and the Le Bon Marche company history page, searched July 2026: the food counter dates to 1923 inside Le Bon Marche, expanded into a standalone Grande Epicerie in 1978, and reopened in its current large-scale form in 2013 with an on-site wine bar and restaurant."
+    },
+    {
+      "name": "Mariage Freres",
+      "kind": "shop",
+      "area": "30 rue du Bourg-Tibourg, Le Marais, 4th arrondissement",
+      "why": "Two brothers built a tea import house on centuries of family trading before either of them ran a shop themselves, and the tea salon that came later still deals in hundreds of blends rather than a curated few. Order a pot and sit rather than buying loose leaf to take home.",
+      "tag": "RAINY DAY",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food",
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed via the company's own current site and English Wikipedia, searched July 2026: founded by Henri and Edouard Mariage on 1 June 1854 as a tea and vanilla import firm, with the Marais tea salon at rue du Bourg-Tibourg opened in 1986 in the same building the brothers once used as offices."
+    },
+    {
+      "name": "Le Petit Fer a Cheval",
+      "kind": "bar",
+      "area": "Rue Vieille du Temple, Le Marais, 4th arrondissement",
+      "why": "Named for the horseshoe-shaped zinc bar running through the middle of the room, a fixture that predates the current owner by decades and gives the place its whole personality. Stand at the bar for an aperitif rather than booking the small dining room behind it.",
+      "tag": "EVENING",
+      "styles": [
+        "Food first",
+        "Nightlife"
+      ],
+      "hobbies": [
+        "food",
+        "wine"
+      ],
+      "durability": "stable",
+      "priceBand": "cheap",
+      "timeOfDay": "evening",
+      "durationHours": 1,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed via current bar-press profiles, searched July 2026: the horseshoe-shaped zinc bar at the Marais address dates to 1903, the cafe was reworked into its current retro form in 1989 by owner Xavier Denamur, and it still serves classic bistro dishes into the early hours."
+    },
+    {
+      "name": "La Palette",
+      "kind": "cafe",
+      "area": "43 rue de Seine, Saint-Germain, 6th arrondissement",
+      "why": "Art students from the Beaux-Arts down the street have been drinking here since the early nineteen hundreds, and the walls are still covered in the actual painters' palettes people left behind. Take the terrace if the weather allows it, since that is where the art crowd used to sit.",
+      "tag": "MORNING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food",
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed via English Wikipedia and current cafe-heritage profiles, searched July 2026: opened in 1902 near the Ecole des Beaux-Arts, facade and one room listed as historical monuments since 1984, and known for a wall of painters' palettes collected as gifts from artist regulars since 1960."
+    },
+    {
+      "name": "Marche Bastille",
+      "kind": "market",
+      "area": "Boulevard Richard-Lenoir, 11th arrondissement",
+      "why": "One of the largest markets left in the city, laid out on the median above the old canal that still runs underneath the boulevard. It only runs two mornings a week, so check which one before you build a walk around it.",
+      "tag": "MORNING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food",
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "morning",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed via the City of Paris official market page and current market-guide sources, searched July 2026: located on the central median of boulevard Richard-Lenoir in the 11th, running Thursday and Sunday mornings above the buried route of the Canal Saint-Martin, with around a hundred traders in produce, cheese, meat and fish."
+    },
+    {
+      "name": "Fete de la Musique",
+      "kind": "experience",
+      "area": "City-wide, every neighbourhood and square",
+      "why": "A free music night invented by the culture ministry that turned into the one evening when every street corner and courtyard in the city puts out a band or a speaker. It falls on the longest day of the year, so treat it as a summer solstice habit rather than something tied to any other visit.",
+      "tag": "FREE",
+      "styles": [
+        "Nightlife",
+        "Food first"
+      ],
+      "hobbies": [
+        "music",
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "free",
+      "timeOfDay": "evening",
+      "durationHours": 3,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed via current cultural-affairs profiles, searched July 2026: created by the French Ministry of Culture under Jack Lang and Maurice Fleuret, first held in Paris in 1982 on the summer solstice, now a free annual city-wide street-music event that has spread to more than a hundred countries."
+    },
+    {
+      "name": "Beaujolais Nouveau release",
+      "kind": "experience",
+      "area": "Wine bars and bistros city-wide",
+      "why": "A young wine released at one minute past midnight on the same day every autumn, more custom than serious drinking, and Paris bars still make a small ritual of pouring the first glass. Treat it as a night to pick a bar with a crowd rather than a wine worth ageing.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first",
+        "Nightlife"
+      ],
+      "hobbies": [
+        "food",
+        "wine"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "evening",
+      "durationHours": 2,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed via English-language wine-heritage profiles, searched July 2026: the release date was fixed by decree to the third Thursday of November in 1985, following an earlier fixed date set in 1951, with bars and bistros across Paris and France marking the midnight release each year."
+    }
+  ],
+  "coverage": {
+    "byStyle": {
+      "Food first": 63,
+      "Nightlife": 22,
+      "Museums": 15,
+      "With kids": 14,
+      "Nature": 13,
+      "(no style chip)": 2
+    },
+    "byPriceBand": {
+      "mid": 37,
+      "cheap": 33,
+      "free": 14,
+      "splurge": 11
+    },
+    "byDurability": {
+      "institution": 71,
+      "stable": 20,
+      "fragile": 4
+    },
+    "byKind": {
+      "restaurant": 24,
+      "shop": 17,
+      "experience": 10,
+      "museum": 9,
+      "market": 7,
+      "bar": 6,
+      "day-trip": 5,
+      "trail": 4,
+      "cafe": 4,
+      "sight": 3,
+      "neighbourhood": 3,
+      "park": 2,
+      "viewpoint": 1
+    },
+    "byTimeOfDay": {
+      "afternoon": 31,
+      "evening": 30,
+      "morning": 26,
+      "any": 4,
+      "late": 4
+    },
+    "byTag": {
+      "MORNING": 24,
+      "EVENING": 20,
+      "CHEAP": 13,
+      "BOOK AHEAD": 10,
+      "FREE": 10,
+      "RAINY DAY": 9,
+      "DAY TRIP": 5,
+      "LATE": 4
+    },
+    "openers": [
+      "Marché d'Aligre",
+      "Bouillon Chartier",
+      "Caveau de la Huchette",
+      "Parc des Buttes-Chaumont",
+      "Sainte-Chapelle",
+      "Musée Carnavalet – Histoire de Paris"
+    ]
+  },
+  "thin": [
+    "Late night improved but is still narrow: Caveau de la Huchette and Rue Oberkampf remain the only nightlife-flavoured late entries, and the food expansion added only two food-led late options (Au Pied de Cochon, La Maison de l'Aubrac), so a late brief for someone who does not drink, dance or want a steak still has little to offer.",
+    "Splurge grew from four entries to eleven but stayed almost entirely food and drink (Debauve & Gallais, La Maison du Chocolat, Cafe de Flore, Les Deux Magots, Fauchon, La Grande Epicerie de Paris, La Maison de l'Aubrac, Septime, Harry's, La Cuisine Paris), leaving Piscine Molitor as the only non-food splurge and still nothing under Nature, Museums or With kids at that price band.",
+    "Two entries still carry no style chip at all (Hammam de la Mosquee, Piscine Molitor), unchanged by this pass, so they can never surface from a style-filtered brief; the set has no wellness or sport chip to hold them.",
+    "Rainy day is better stocked now that Debauve & Gallais, Angelina, La Grande Epicerie de Paris and Mariage Freres give indoor food fallbacks, but there is still no free indoor option after dark and no wet-weather fallback for a day trip.",
+    "Bars and cafes were the thinnest category before this pass and are now well covered (six new bars, four new cafes across wine bars, an oyster bar and Saint-Germain literary cafes), closing the old afternoon-sit-down gap between market and dinner.",
+    "With kids still has nothing purpose-built for young children and nothing in the evening or late slots; this food pass did not target that gap and it remains open.",
+    "Seasonal and ownership fragility to re-check before publishing: Berthillon is closed from late July to early September, Clown Bar closes for August, Paris-Plages runs only in summer, Septime is in transition after its chef's death, Huitrerie Regis and Le Petit Fer a Cheval both changed hands within the last four decades so their current form is younger than their fixtures suggest, and Chez L'Ami Jean and Le 404 each rest on a single chef-owner."
+  ],
+  "dropped_note": "Verification merged four duplicate pairs (Marche d'Aligre, Belleville, Canal Saint-Martin, and the Fontainebleau and Gorges de Franchard day trip) and stripped every colourful detail no current source would carry, including barrel-drawn wine at Le Baron Rouge, Chartier's tablecloth bill, Mokonuts' seat count, gravel underfoot on the Grande Terrasse, tarmac and skaters on the Ourcq towpath, and several 'nobody goes there' claims, while correcting price, area and time-of-day fields that the sources contradicted. A food-expansion pass added forty-three new entries (historic bistros and bouillons, fromageries, covered markets, wine bars, Maghreb and Jewish-Marais institutions, chocolatiers and patisseries, an onion-soup and a steak-frites institution, an oyster bar, Saint-Germain literary cafes, a luxury grocer, a tea house and two recurring seasonal customs) and dropped Hediard's Place de la Madeleine flagship after search confirmed it has permanently closed, plus a considered but unused Champs-Elysees Christmas market candidate that was cancelled by the city in 2017 and is no longer a stable annual fixture at that address."
+}

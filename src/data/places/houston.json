@@ -1,0 +1,1900 @@
+{
+  "city": "Houston",
+  "country": "United States",
+  "checkedOn": "2026-07-29",
+  "entries": [
+    {
+      "name": "Ninfa's on Navigation",
+      "kind": "restaurant",
+      "area": "Second Ward / East End",
+      "why": "Mama Ninfa invented the fajita here and the original dining room still feels like her restaurant rather than a chain trying to copy it. Skip the newer Ninfa's outposts around town and come to the one on Navigation for the real thing.",
+      "tag": "BOOK AHEAD",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "evening",
+      "durationHours": 1.5,
+      "bookAhead": true,
+      "evidence": "Verified via Yelp, the restaurant's own site, and travel guides confirming continuous operation since the seventies.",
+      "opener": true
+    },
+    {
+      "name": "Kim Son",
+      "kind": "restaurant",
+      "area": "Bellaire (Chinatown)",
+      "why": "This is where generations of Houston's Vietnamese and Chinese families have gathered for dim sum carts and banquet dinners rather than newer spots chasing a trend. I like it over flashier newcomers because the recipes and the crowd both go back decades.",
+      "tag": "RAINY DAY",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "mid",
+      "timeOfDay": "afternoon",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "evidence": "Confirmed through Houston Public Media coverage, Wikipedia, and current restaurant listings describing its Vietnamese community history.",
+      "opener": false
+    },
+    {
+      "name": "Goode Company Barbecue",
+      "kind": "restaurant",
+      "area": "Upper Kirby",
+      "why": "Jim Goode built this place out of an old barn and the smoked brisket still draws the same kind of line it always has. I prefer it to the trendier pitmaster spots because the format and the pit have barely changed.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed through the company's own history page, Yelp reviews, and current Houston restaurant guides.",
+      "opener": false
+    },
+    {
+      "name": "Christie's Seafood & Steaks",
+      "kind": "restaurant",
+      "area": "Uptown / Galleria",
+      "why": "This is Houston's oldest running restaurant and the fried fish sandwich is still the reason people drive across town for it. I would pick it over the newer seafood houses for the plain, unfussy way it treats a Gulf catch.",
+      "tag": "EVENING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "evening",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "evidence": "Verified via the National Trust for Historic Preservation, US Chamber of Commerce feature, and current Yelp listings.",
+      "opener": false
+    },
+    {
+      "name": "Fung's Kitchen",
+      "kind": "restaurant",
+      "area": "Chinatown, Southwest Houston",
+      "why": "The Fung family has been rolling dim sum carts here since Houston's Chinatown moved out to the southwest side, and the pushcart service came back after a long closure rather than disappearing for good. I would choose it over the newer hot pot spots nearby for that continuity.",
+      "tag": "BOOK AHEAD",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "mid",
+      "timeOfDay": "afternoon",
+      "durationHours": 1.5,
+      "bookAhead": true,
+      "evidence": "Confirmed through Houstonia Magazine's history feature and current Yelp and restaurant listings.",
+      "opener": false
+    },
+    {
+      "name": "The Breakfast Klub",
+      "kind": "restaurant",
+      "area": "Midtown",
+      "why": "Marcus Davis built a soul food spot in Midtown that still has a line out the door for catfish and grits rather than fading into just another brunch stop. I like it over the newer brunch rooms because the menu has stayed the same.",
+      "tag": "MORNING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "cheap",
+      "timeOfDay": "morning",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Verified through Yelp, Tripadvisor, and the restaurant's own site confirming current operating hours.",
+      "opener": false
+    },
+    {
+      "name": "Safari Restaurant",
+      "kind": "restaurant",
+      "area": "Westchase",
+      "why": "This is the oldest Nigerian restaurant in Houston and still feels like a family living room more than a restaurant chasing a food trend. I would send someone here before the newer West African spots for that sense of history.",
+      "tag": "EVENING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "evening",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "evidence": "Confirmed through the Southern Foodways Alliance feature and current Yelp and Tripadvisor listings.",
+      "opener": false
+    },
+    {
+      "name": "El Bolillo Bakery",
+      "kind": "cafe",
+      "area": "Greater Heights",
+      "why": "Kirk Michaelis built this out of a single Heights panaderia into a citywide staple for pan dulce, and the ovens still run on the same recipes rather than a scaled down version of them. I would pick it over a supermarket bakery for that reason alone.",
+      "tag": "MORNING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "cheap",
+      "timeOfDay": "morning",
+      "durationHours": 0.5,
+      "bookAhead": false,
+      "evidence": "Verified through Texas Highways, City Cast Houston, and the bakery's own site and history page.",
+      "opener": false
+    },
+    {
+      "name": "The Original Kolache Shoppe",
+      "kind": "cafe",
+      "area": "East End (Telephone Road)",
+      "why": "This is where the Houston kolache habit basically started and it is still run by the same family rather than a franchise. I would choose it over the newer kolache chains for the plain, old school version of the pastry.",
+      "tag": "MORNING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "morning",
+      "durationHours": 0.5,
+      "bookAhead": false,
+      "evidence": "Confirmed through ABC13 coverage, Yelp listings, and the bakery's own about page describing three generations.",
+      "opener": false
+    },
+    {
+      "name": "Pappas Bros. Steakhouse",
+      "kind": "restaurant",
+      "area": "Galleria / Downtown",
+      "why": "The Pappas family runs this as a proper dry aged steakhouse rather than another link in a national chain, and the wine list backs it up. I would pick it over a hotel steakhouse for how seriously it treats both the meat and the cellar.",
+      "tag": "BOOK AHEAD",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food",
+        "wine"
+      ],
+      "durability": "institution",
+      "priceBand": "splurge",
+      "timeOfDay": "evening",
+      "durationHours": 2,
+      "bookAhead": true,
+      "evidence": "Verified through OpenTable, the restaurant's own site, and current Yelp reviews confirming operation.",
+      "opener": false
+    },
+    {
+      "name": "El Taconazo",
+      "kind": "restaurant",
+      "area": "Northside (Fulton Street)",
+      "why": "This truck has been parked on Fulton Street doing Monterrey style tacos since long before food trucks were a trend, and it still only takes cash. I would send someone here over a sit down taqueria for the same reason people have kept coming back for years.",
+      "tag": "LATE",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "cheap",
+      "timeOfDay": "late",
+      "durationHours": 0.75,
+      "bookAhead": false,
+      "evidence": "Confirmed through CultureMap Houston history feature and current Yelp reviews of the Fulton location.",
+      "opener": false
+    },
+    {
+      "name": "Phoenicia Specialty Foods",
+      "kind": "market",
+      "area": "Montrose",
+      "why": "A Lebanese immigrant family turned a small Montrose deli into the import grocery and pita bakery that half of Houston's home cooks rely on. I would choose it over a regular grocery store for the sheer range of Middle Eastern and Mediterranean goods on the shelves.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Verified through PaperCity Magazine's anniversary feature and current Yelp listings for both locations.",
+      "opener": false
+    },
+    {
+      "name": "Aladdin Mediterranean Cuisine",
+      "kind": "restaurant",
+      "area": "Montrose",
+      "why": "This counter service spot at Montrose and Westheimer has been doing the same halal kabobs and hummus plates for a couple of decades without turning into a bigger production. I would pick it over a newer Mediterranean chain for how little has changed about the menu.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed via the restaurant's own site and current Yelp and OpenTable listings for the Montrose location.",
+      "opener": false
+    },
+    {
+      "name": "Abu Omar Halal",
+      "kind": "restaurant",
+      "area": "Downtown / multiple locations",
+      "why": "This started as Houston's first halal food truck and grew into a wider chain without losing the shawarma that made it famous in the first place. I would choose the original over a newer halal cart for that origin story.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 0.75,
+      "bookAhead": false,
+      "evidence": "Verified through QSR Magazine coverage and the company's own franchise history page.",
+      "opener": false
+    },
+    {
+      "name": "Blood Bros. BBQ",
+      "kind": "restaurant",
+      "area": "Bellaire",
+      "why": "Two Chinese American brothers and a Vietnamese American friend built a barbecue joint that puts brisket fried rice and guava glazed ribs next to the usual smoked meats. I would pick it over a traditional pit for the way it treats Houston's mix of cultures as the whole point rather than a gimmick.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "fragile",
+      "priceBand": "mid",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed through Texas Monthly coverage and the restaurant's Wikipedia page and current Yelp listings.",
+      "opener": false
+    },
+    {
+      "name": "Buffalo Bayou Park Cistern",
+      "kind": "sight",
+      "area": "Downtown / Sixth Ward",
+      "why": "This old underground reservoir sat forgotten for years before it reopened as one of the strangest and quietest rooms in the city. I would send a visitor down here before almost any other indoor stop when the heat outside gets unbearable.",
+      "tag": "RAINY DAY",
+      "styles": [
+        "Nature"
+      ],
+      "hobbies": [
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Verified through Texas Highways, Texas Monthly, and the Buffalo Bayou Partnership's own tour page.",
+      "opener": true
+    },
+    {
+      "name": "Buffalo Bayou Park",
+      "kind": "park",
+      "area": "Downtown / Montrose",
+      "why": "The hike and bike trail, the dog park, and the skate park all sit inside the same stretch of restored bayou parkland rather than being scattered across town. I would choose this over a gym for anyone who wants to run, skate, or just walk a dog along the water.",
+      "tag": "FREE",
+      "styles": [
+        "Nature"
+      ],
+      "hobbies": [
+        "hike"
+      ],
+      "durability": "institution",
+      "priceBand": "free",
+      "timeOfDay": "morning",
+      "durationHours": 2,
+      "bookAhead": false,
+      "evidence": "Confirmed through the Buffalo Bayou Partnership's own site and multiple current visitor guides.",
+      "opener": false
+    },
+    {
+      "name": "Memorial Park",
+      "kind": "park",
+      "area": "Memorial",
+      "why": "The eastern end of the park was rebuilt around a new lake and wetlands after years of drought damage, and it now sits alongside the old running loop rather than replacing it. I would pick a walk through the Eastern Glades over the busier loop if quiet is what someone wants.",
+      "tag": "FREE",
+      "styles": [
+        "Nature"
+      ],
+      "hobbies": [
+        "hike"
+      ],
+      "durability": "institution",
+      "priceBand": "free",
+      "timeOfDay": "morning",
+      "durationHours": 2,
+      "bookAhead": false,
+      "evidence": "Verified through Metropolis Magazine and the Memorial Park Conservancy's own project pages.",
+      "opener": false
+    },
+    {
+      "name": "Brazos Bend State Park",
+      "kind": "park",
+      "area": "Needville (Fort Bend County)",
+      "why": "This state park outside the city is about as close to a guaranteed alligator sighting as Texas offers, without needing a boat or a guide. I would choose it over a wildlife park for how wild the animals actually are.",
+      "tag": "DAY TRIP",
+      "styles": [
+        "Nature"
+      ],
+      "hobbies": [
+        "hike",
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "morning",
+      "durationHours": 4,
+      "bookAhead": false,
+      "evidence": "Confirmed through Texas Parks and Wildlife Department's own park page and Tripadvisor reviews.",
+      "opener": true
+    },
+    {
+      "name": "Hermann Park",
+      "kind": "park",
+      "area": "Museum District",
+      "why": "A Japanese garden, a pioneer memorial, and a miniature train all sit inside the same park near the museum district rather than requiring separate trips. I would choose this over a single attraction for how much fits into one visit.",
+      "tag": "FREE",
+      "styles": [
+        "Nature",
+        "With kids"
+      ],
+      "hobbies": [
+        "hike",
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "free",
+      "timeOfDay": "afternoon",
+      "durationHours": 2,
+      "bookAhead": false,
+      "evidence": "Verified through the Hermann Park Conservancy's own site and the Texas Recreation and Park Society feature.",
+      "opener": false
+    },
+    {
+      "name": "Houston Arboretum and Nature Center",
+      "kind": "park",
+      "area": "Memorial",
+      "why": "Five miles of trails wind through prairie and wetland habitat inside the city rather than requiring a drive out to the countryside. I would pick this over a city park for anyone who actually wants a quiet trail rather than a lawn.",
+      "tag": "FREE",
+      "styles": [
+        "Nature"
+      ],
+      "hobbies": [
+        "hike"
+      ],
+      "durability": "institution",
+      "priceBand": "free",
+      "timeOfDay": "morning",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "evidence": "Confirmed through the arboretum's own visitor page and current AllTrails and Tripadvisor listings.",
+      "opener": false
+    },
+    {
+      "name": "Armand Bayou Nature Center",
+      "kind": "park",
+      "area": "Pasadena",
+      "why": "Most visitors drive right past this urban wilderness on the way to somewhere else, which is exactly why the birding and the pontoon rides still feel undisturbed. I would send someone here over a busier park for that sense of being forgotten by the crowds.",
+      "tag": "MORNING",
+      "styles": [
+        "Nature"
+      ],
+      "hobbies": [
+        "hike"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "morning",
+      "durationHours": 2,
+      "bookAhead": false,
+      "evidence": "Verified through Houstonia Magazine's feature and the nature center's own visitor information page.",
+      "opener": false
+    },
+    {
+      "name": "Terry Hershey Park",
+      "kind": "trail",
+      "area": "Energy Corridor / West Houston",
+      "why": "A conservationist fought to keep this stretch of Buffalo Bayou from being paved over, and the paved and dirt trails that resulted now run for miles along the water. I would choose it over the downtown bayou trail for the quieter, more residential feel.",
+      "tag": "FREE",
+      "styles": [
+        "Nature"
+      ],
+      "hobbies": [
+        "hike"
+      ],
+      "durability": "institution",
+      "priceBand": "free",
+      "timeOfDay": "morning",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "evidence": "Confirmed through the park's Wikipedia entry and current AllTrails reviews of the trail system.",
+      "opener": false
+    },
+    {
+      "name": "Galveston Strand & Seawall",
+      "kind": "day-trip",
+      "area": "Galveston Island",
+      "why": "An hour down the highway gets a visitor from Houston to a historic downtown of old commercial buildings and a beachfront boulevard that runs for miles along the Gulf. I would treat this as a full day rather than a quick stop given how much separates the Strand from the seawall.",
+      "tag": "DAY TRIP",
+      "styles": [
+        "Nature"
+      ],
+      "hobbies": [
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "any",
+      "durationHours": 7,
+      "bookAhead": false,
+      "evidence": "Verified through AAA's trip guide and multiple current Houston day trip features.",
+      "opener": false
+    },
+    {
+      "name": "Buffalo Bayou Kayak Tours",
+      "kind": "experience",
+      "area": "Downtown (Buffalo Bayou)",
+      "why": "One of the two outfitters actually running trips on the bayou itself, with guides who talk through the history and the wildlife along the way. I would book ahead rather than show up, since reviews suggest availability and water conditions both vary.",
+      "tag": "BOOK AHEAD",
+      "styles": [
+        "Nature"
+      ],
+      "hobbies": [
+        "hike",
+        "photo"
+      ],
+      "durability": "fragile",
+      "priceBand": "mid",
+      "timeOfDay": "afternoon",
+      "durationHours": 2,
+      "bookAhead": true,
+      "evidence": "Confirmed through Tripadvisor and Yelp reviews of the outfitter's current tours and meeting point.",
+      "opener": false
+    },
+    {
+      "name": "Houston Botanic Garden",
+      "kind": "park",
+      "area": "East End (Sims Bayou)",
+      "why": "A former golf course on Sims Bayou became a proper botanic garden only recently, so it still feels new next to the city's older green spaces. I would choose it over a more manicured garden for how much of the site still reads as reclaimed land rather than landscaping.",
+      "tag": "MORNING",
+      "styles": [
+        "Nature"
+      ],
+      "hobbies": [
+        "hike",
+        "photo"
+      ],
+      "durability": "stable",
+      "priceBand": "cheap",
+      "timeOfDay": "morning",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "evidence": "Verified through Rice Magazine's feature and the garden's own history and visitor pages.",
+      "opener": false
+    },
+    {
+      "name": "Museum of Fine Arts Houston",
+      "kind": "museum",
+      "area": "Museum District",
+      "why": "This is the oldest art museum in Texas and the collection is broad enough that a single visit rarely covers all of it. I would pick it over a smaller gallery for the sheer range, from old masters to rotating fashion exhibitions.",
+      "tag": "RAINY DAY",
+      "styles": [
+        "Museums"
+      ],
+      "hobbies": [
+        "museums"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "afternoon",
+      "durationHours": 2.5,
+      "bookAhead": false,
+      "evidence": "Confirmed through the museum's own site and current Yelp and Houston Museum District listings.",
+      "opener": false
+    },
+    {
+      "name": "Houston Museum of Natural Science",
+      "kind": "museum",
+      "area": "Museum District",
+      "why": "A planetarium, a butterfly center, and one of the largest dinosaur halls in North America all sit under one roof here rather than requiring separate museums. I would choose this over a single specialty museum for how much a family can cover in one visit.",
+      "tag": "RAINY DAY",
+      "styles": [
+        "Museums",
+        "With kids"
+      ],
+      "hobbies": [
+        "museums"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "afternoon",
+      "durationHours": 2.5,
+      "bookAhead": false,
+      "evidence": "Verified through the museum's own exhibits page and Wikipedia entry describing its permanent collections.",
+      "opener": false
+    },
+    {
+      "name": "The Menil Collection",
+      "kind": "museum",
+      "area": "Montrose",
+      "why": "The Menil family gave this collection to the public for free and it has stayed that way rather than adding an admission fee over time. I would choose it over a ticketed museum for the quiet campus of buildings and green space around it.",
+      "tag": "FREE",
+      "styles": [
+        "Museums"
+      ],
+      "hobbies": [
+        "museums"
+      ],
+      "durability": "institution",
+      "priceBand": "free",
+      "timeOfDay": "afternoon",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "evidence": "Confirmed through the museum's own visitor page and Houston on the Cheap's feature on free admission.",
+      "opener": true
+    },
+    {
+      "name": "Rothko Chapel",
+      "kind": "sight",
+      "area": "Montrose",
+      "why": "A small nondenominational chapel built around a set of Rothko paintings has survived hurricane damage and a major restoration without losing the hush of the room itself. I would send someone here before a louder museum for a few quiet minutes.",
+      "tag": "FREE",
+      "styles": [
+        "Museums"
+      ],
+      "hobbies": [
+        "museums",
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "free",
+      "timeOfDay": "afternoon",
+      "durationHours": 0.5,
+      "bookAhead": false,
+      "evidence": "Verified through ArtNews and Texas Highways coverage of the chapel's restoration and current hours.",
+      "opener": false
+    },
+    {
+      "name": "Cy Twombly Gallery",
+      "kind": "museum",
+      "area": "Montrose",
+      "why": "This is the only permanent home anywhere for a full retrospective of Twombly's work, tucked onto the same campus as the Menil Collection. I would pair it with the main collection rather than treating it as a separate trip.",
+      "tag": "FREE",
+      "styles": [
+        "Museums"
+      ],
+      "hobbies": [
+        "museums"
+      ],
+      "durability": "institution",
+      "priceBand": "free",
+      "timeOfDay": "afternoon",
+      "durationHours": 0.5,
+      "bookAhead": false,
+      "evidence": "Confirmed through the Menil's own campus page and current Yelp and Tripadvisor listings.",
+      "opener": false
+    },
+    {
+      "name": "Asia Society Texas Center",
+      "kind": "museum",
+      "area": "Museum District",
+      "why": "Rotating exhibitions on Asian art and culture run out of a purpose built building in the museum district rather than a converted space. I would choose this over a broader survey museum for how focused the programming stays.",
+      "tag": "RAINY DAY",
+      "styles": [
+        "Museums"
+      ],
+      "hobbies": [
+        "museums"
+      ],
+      "durability": "stable",
+      "priceBand": "mid",
+      "timeOfDay": "afternoon",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "evidence": "Verified through the center's own site and current Yelp listings describing its exhibition schedule.",
+      "opener": false
+    },
+    {
+      "name": "Contemporary Arts Museum Houston",
+      "kind": "museum",
+      "area": "Museum District",
+      "why": "One of the oldest non collecting contemporary art museums in the country still runs out of the same distinctive building rather than a generic gallery space. I would pick it over a commercial gallery for the way the shows rotate without a permanent collection to lean on.",
+      "tag": "FREE",
+      "styles": [
+        "Museums"
+      ],
+      "hobbies": [
+        "museums"
+      ],
+      "durability": "institution",
+      "priceBand": "free",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed through the museum's own site and Wikipedia entry describing its founding and format.",
+      "opener": false
+    },
+    {
+      "name": "Miller Outdoor Theatre",
+      "kind": "sight",
+      "area": "Hermann Park",
+      "why": "Free professional performances have been running out of this outdoor stage in Hermann Park for most of a century, funded so that no one pays for a ticket. I would choose this over a paid venue for how much the free format shapes the whole experience.",
+      "tag": "FREE",
+      "styles": [
+        "Museums",
+        "With kids"
+      ],
+      "hobbies": [
+        "music"
+      ],
+      "durability": "institution",
+      "priceBand": "free",
+      "timeOfDay": "evening",
+      "durationHours": 2,
+      "bookAhead": false,
+      "evidence": "Verified through the theatre's own site and current City of Houston event listings.",
+      "opener": false
+    },
+    {
+      "name": "Bayou Bend Collection and Gardens",
+      "kind": "museum",
+      "area": "River Oaks",
+      "why": "This is the Museum of Fine Arts' house museum for American decorative arts, sitting on landscaped grounds in River Oaks rather than a downtown gallery. I would book a tour ahead of time rather than dropping by, since the house itself runs on a set visiting schedule.",
+      "tag": "BOOK AHEAD",
+      "styles": [
+        "Museums"
+      ],
+      "hobbies": [
+        "museums",
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "morning",
+      "durationHours": 1.5,
+      "bookAhead": true,
+      "evidence": "Confirmed through the museum's own events page and Wikipedia entry describing the property and collection.",
+      "opener": false
+    },
+    {
+      "name": "La Carafe",
+      "kind": "bar",
+      "area": "Downtown (Market Square)",
+      "why": "This is the oldest bar in the oldest commercial building still standing in Houston, and the owner has kept the same staff and an antique cash register rather than modernizing it. I would choose it over a newer wine bar for how little the room has changed.",
+      "tag": "LATE",
+      "styles": [
+        "Nightlife"
+      ],
+      "hobbies": [
+        "wine"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "late",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "evidence": "Verified through the National Trust for Historic Preservation and City Cast Houston's history feature.",
+      "opener": true
+    },
+    {
+      "name": "The Continental Club",
+      "kind": "bar",
+      "area": "Midtown",
+      "why": "The Houston branch of the Austin original has been booking roots rock, rockabilly, and gulf coast soul out of a converted drugstore for a couple of decades. I would choose it over a bigger arena venue for the small room and the red velvet stage curtain.",
+      "tag": "EVENING",
+      "styles": [
+        "Nightlife"
+      ],
+      "hobbies": [
+        "music"
+      ],
+      "durability": "stable",
+      "priceBand": "mid",
+      "timeOfDay": "evening",
+      "durationHours": 2.5,
+      "bookAhead": false,
+      "evidence": "Confirmed through the venue's own about page and Houston music press coverage of its history.",
+      "opener": false
+    },
+    {
+      "name": "The Big Easy Social and Pleasure Club",
+      "kind": "bar",
+      "area": "Rice Village / Upper Kirby",
+      "why": "This is Houston's real home for blues most nights of the week and zydeco on the night it usually gets skipped elsewhere. I would pick it over a tourist blues bar for how consistently local musicians actually play here.",
+      "tag": "LATE",
+      "styles": [
+        "Nightlife"
+      ],
+      "hobbies": [
+        "music"
+      ],
+      "durability": "stable",
+      "priceBand": "mid",
+      "timeOfDay": "late",
+      "durationHours": 2.5,
+      "bookAhead": false,
+      "evidence": "Verified through the venue's own site and current Yelp listings describing its weekly schedule.",
+      "opener": false
+    },
+    {
+      "name": "Poison Girl",
+      "kind": "bar",
+      "area": "Montrose",
+      "why": "A Montrose dive bar with a back patio strung in lights and a wall of pinball machines rather than a polished cocktail list. I would choose it over a newer bar on the same strip for how unpretentious the whole place still feels.",
+      "tag": "EVENING",
+      "styles": [
+        "Nightlife"
+      ],
+      "hobbies": [],
+      "durability": "stable",
+      "priceBand": "cheap",
+      "timeOfDay": "evening",
+      "durationHours": 2,
+      "bookAhead": false,
+      "evidence": "Confirmed through Yelp and current Montrose nightlife guides describing its history and atmosphere.",
+      "opener": false
+    },
+    {
+      "name": "Washington Avenue",
+      "kind": "neighbourhood",
+      "area": "First Ward / Washington Corridor",
+      "why": "This strip used to be the city's main nightlife corridor before Midtown and EaDo pulled away the younger crowd, and it still runs on bigger bars built for dancing rather than quiet conversation. I would choose it over Montrose for anyone who wants a bigger, louder night out.",
+      "tag": "EVENING",
+      "styles": [
+        "Nightlife"
+      ],
+      "hobbies": [],
+      "durability": "stable",
+      "priceBand": "mid",
+      "timeOfDay": "evening",
+      "durationHours": 3,
+      "bookAhead": false,
+      "evidence": "Verified through 365 Houston and current Houston nightlife guides describing the corridor's bars.",
+      "opener": false
+    },
+    {
+      "name": "White Oak Music Hall",
+      "kind": "bar",
+      "area": "Near Northside / Heights",
+      "why": "Three stages under one roof, including an outdoor lawn, host a wider range of touring acts than most single room venues in the city. I would pick this over a smaller club when the artist is big enough to need the extra space.",
+      "tag": "EVENING",
+      "styles": [
+        "Nightlife"
+      ],
+      "hobbies": [
+        "music"
+      ],
+      "durability": "stable",
+      "priceBand": "mid",
+      "timeOfDay": "evening",
+      "durationHours": 2.5,
+      "bookAhead": false,
+      "evidence": "Confirmed through the venue's own site and current concert listings describing its capacity and history.",
+      "opener": false
+    },
+    {
+      "name": "Montrose",
+      "kind": "neighbourhood",
+      "area": "Montrose",
+      "why": "This has been Houston's queer and artistic neighbourhood since the sixties, and even with gentrification chipping away at it, a handful of the old gay bars are still standing among the newer ones. I would walk this neighbourhood over a single bar for the sense of layered history along the same few blocks.",
+      "tag": "EVENING",
+      "styles": [
+        "Nightlife",
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "evening",
+      "durationHours": 3,
+      "bookAhead": false,
+      "evidence": "Verified through Texas Monthly and Rice University's Kinder Institute feature on the district's history.",
+      "opener": false
+    },
+    {
+      "name": "Warehouse Live",
+      "kind": "bar",
+      "area": "Midtown",
+      "why": "This venue helped kick off the East Downtown entertainment district before eventually moving itself to a new space in Midtown. I would choose it over a generic club for the three separate rooms, which let a small act and a bigger touring name play the same building on different nights.",
+      "tag": "EVENING",
+      "styles": [
+        "Nightlife"
+      ],
+      "hobbies": [
+        "music"
+      ],
+      "durability": "stable",
+      "priceBand": "mid",
+      "timeOfDay": "evening",
+      "durationHours": 2.5,
+      "bookAhead": false,
+      "evidence": "Confirmed through Wikipedia and current concert archive listings describing its history and current location.",
+      "opener": false
+    },
+    {
+      "name": "Space Center Houston",
+      "kind": "sight",
+      "area": "Clear Lake / NASA area",
+      "why": "This is the official visitor center for the working NASA campus next door, not a replica space museum somewhere else. I would book the tram tour ahead of time rather than hope for a walk up spot, since availability is limited.",
+      "tag": "BOOK AHEAD",
+      "styles": [
+        "Museums",
+        "With kids"
+      ],
+      "hobbies": [
+        "museums",
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "morning",
+      "durationHours": 4,
+      "bookAhead": true,
+      "evidence": "Verified through the center's own site and current Tripadvisor and Viator listings of its tour options.",
+      "opener": true
+    },
+    {
+      "name": "Fantastic Little Saigon Food Tour",
+      "kind": "experience",
+      "area": "Midtown (Little Saigon)",
+      "why": "A walking tour through Houston's original Vietnamese business strip stops at family run restaurants rather than a single restaurant's own telling of the neighbourhood. I would book this ahead of a solo wander for the context a guide adds to the murals and mosaics along the way.",
+      "tag": "BOOK AHEAD",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "fragile",
+      "priceBand": "mid",
+      "timeOfDay": "afternoon",
+      "durationHours": 3,
+      "bookAhead": true,
+      "evidence": "Confirmed through Tripadvisor reviews and the tour company's own current listings and itinerary.",
+      "opener": false
+    },
+    {
+      "name": "Houston Farmers Market",
+      "kind": "market",
+      "area": "Near Northside (Airline Drive)",
+      "why": "An eighteen acre market that has run on Airline Drive for most of a century is now being rebuilt around new restaurants and vendors rather than left to fade. I would come for the produce stalls before the new additions fully take over the character of the place.",
+      "tag": "MORNING",
+      "styles": [
+        "Food first",
+        "With kids"
+      ],
+      "hobbies": [
+        "food",
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "morning",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "evidence": "Verified through the market's own site and current Yelp and Newquest coverage of its renovation.",
+      "opener": false
+    },
+    {
+      "name": "Houston Zoo",
+      "kind": "experience",
+      "area": "Hermann Park",
+      "why": "A century of expansion turned a small city park attraction into one of the larger zoos in the country, most recently with a new Galapagos habitat. I would choose it over a smaller wildlife park for the sheer number of species on one site.",
+      "tag": "MORNING",
+      "styles": [
+        "With kids"
+      ],
+      "hobbies": [
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "morning",
+      "durationHours": 3,
+      "bookAhead": false,
+      "evidence": "Confirmed through the zoo's own site and Wikipedia entry describing its history and recent expansions.",
+      "opener": false
+    },
+    {
+      "name": "Galveston Island Historic Pleasure Pier",
+      "kind": "experience",
+      "area": "Galveston Island",
+      "why": "This amusement pier has been rebuilt more than once after hurricane damage and keeps coming back rather than staying closed. I would pick it over a mainland fair for the novelty of rides built out over open water.",
+      "tag": "DAY TRIP",
+      "styles": [
+        "With kids"
+      ],
+      "hobbies": [
+        "photo"
+      ],
+      "durability": "stable",
+      "priceBand": "mid",
+      "timeOfDay": "afternoon",
+      "durationHours": 2.5,
+      "bookAhead": false,
+      "evidence": "Verified through the pier's own history page and Wikipedia entry describing past storm damage and rebuilds.",
+      "opener": false
+    },
+    {
+      "name": "Kemah Boardwalk",
+      "kind": "experience",
+      "area": "Kemah / Seabrook",
+      "why": "A waterfront boardwalk of restaurants and amusement rides on Galveston Bay has run under the same ownership for most of three decades. I would pick this over the Galveston pier for families who want a wider mix of dining options alongside the rides.",
+      "tag": "EVENING",
+      "styles": [
+        "With kids"
+      ],
+      "hobbies": [
+        "photo"
+      ],
+      "durability": "stable",
+      "priceBand": "mid",
+      "timeOfDay": "evening",
+      "durationHours": 3,
+      "bookAhead": false,
+      "evidence": "Confirmed through the boardwalk's own site and current Tripadvisor listings describing its attractions.",
+      "opener": false
+    },
+    {
+      "name": "Crawfish & Noodles",
+      "kind": "restaurant",
+      "area": "Asiatown / Chinatown, Southwest Houston (Bellaire Boulevard)",
+      "why": "A home cook turned family recipe into the dish that put Houston on the map for Viet-Cajun crawfish, and chefs still point to this kitchen as the one that started the whole style. I would pick it over the newer crawfish shacks that copied the format for the place where the format actually began.",
+      "tag": "EVENING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "mid",
+      "timeOfDay": "evening",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "evidence": "Confirmed through Houstonia Magazine, James Beard Foundation recognition, and current Yelp listings showing continued operation in Asiatown.",
+      "opener": false
+    },
+    {
+      "name": "Huynh Restaurant",
+      "kind": "restaurant",
+      "area": "East Downtown (EaDo)",
+      "why": "This family has run a straightforward Vietnamese kitchen behind the convention center for a couple of decades without chasing the fusion trends going on elsewhere in the city. I would choose it over a flashier EaDo newcomer for the plain, home style cooking that has not changed.",
+      "tag": "EVENING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "cheap",
+      "timeOfDay": "evening",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Verified through the restaurant's own site, Yelp, and OpenTable listings confirming its East Downtown location and current hours.",
+      "opener": false
+    },
+    {
+      "name": "Thien An Sandwiches",
+      "kind": "restaurant",
+      "area": "Midtown",
+      "why": "This counter service spot treats banh mi and pho like a daily habit rather than a special occasion, in a room that still feels like a family run diner. I would pick it over a sit down Vietnamese restaurant for how fast and unfussy the whole thing is.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 0.75,
+      "bookAhead": false,
+      "evidence": "Confirmed through current Yelp and Tripadvisor listings describing its Midtown location and continued daily operation.",
+      "opener": false
+    },
+    {
+      "name": "Cali Sandwich and Pho",
+      "kind": "restaurant",
+      "area": "Downtown (Travis Street)",
+      "why": "A strip center storefront downtown has been quietly turning out banh mi and pho while flashier Vietnamese spots opened and closed around it. I would send someone here before a newer banh mi shop for how little the sandwich itself has changed.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 0.75,
+      "bookAhead": false,
+      "evidence": "Verified through Houston Press coverage of its banh mi and current Yelp listings under its Cali Sandwich and Pho name.",
+      "opener": false
+    },
+    {
+      "name": "El Tiempo Cantina",
+      "kind": "restaurant",
+      "area": "Upper Kirby (Richmond Avenue)",
+      "why": "The Laurenzo family took the fajita recipe from the original Ninfa's and built a second Tex-Mex chain around it rather than resting on the first one. I would choose the Richmond Avenue location over the newer outposts for being the one that started this particular branch of the family business.",
+      "tag": "EVENING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "mid",
+      "timeOfDay": "evening",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "evidence": "Confirmed through the restaurant's own site and CultureMap Houston coverage of the Laurenzo family history and current locations.",
+      "opener": false
+    },
+    {
+      "name": "Molina's Cantina",
+      "kind": "restaurant",
+      "area": "Galleria (Westheimer Road)",
+      "why": "The Molina family has run this as Houston's oldest family owned Tex-Mex restaurant since long before air conditioning was standard in local dining rooms. I would choose it over a newer Tex-Mex spot for the third generation still running the kitchen.",
+      "tag": "BOOK AHEAD",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "evening",
+      "durationHours": 1.5,
+      "bookAhead": true,
+      "evidence": "Verified through Houstonia Magazine's history feature, Wikipedia, and current Yelp listings for the Westheimer location.",
+      "opener": false
+    },
+    {
+      "name": "Merida Restaurant",
+      "kind": "restaurant",
+      "area": "East End (Navigation Boulevard)",
+      "why": "A Yucatecan family recipe for cochinita pibil sits on the same menu as standard Tex-Mex plates here, which is not something most East End restaurants bother to offer. I would pick it over a straightforward Tex-Mex spot for the black beans and Yucatan dishes that first set it apart.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed through the restaurant's own site and current Yelp and Tripadvisor listings describing its Navigation Boulevard location.",
+      "opener": false
+    },
+    {
+      "name": "Pappas Bar-B-Q",
+      "kind": "restaurant",
+      "area": "Near Downtown (Pierce Street)",
+      "why": "The Pappas family's barbecue arm started as a single restaurant near downtown before growing into the wider Pappas empire that now runs half the restaurants in this book. I would choose the Pierce Street original over the newer outposts for the place where the brand actually began.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Verified through Wikipedia's entry on Pappas Restaurants and current Yelp listings for the Pierce Street location.",
+      "opener": false
+    },
+    {
+      "name": "Truth BBQ",
+      "kind": "restaurant",
+      "area": "Houston Heights",
+      "why": "A small town pitmaster moved his barbecue operation into a sprawling Heights building and the smoker room still runs on the same country recipes rather than a scaled up version of them. I would choose this over a downtown barbecue spot for the line that forms before the doors even open.",
+      "tag": "MORNING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "fragile",
+      "priceBand": "mid",
+      "timeOfDay": "morning",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed through the pitmaster's own site and Houston Press coverage of the Heights location's opening and history.",
+      "opener": false
+    },
+    {
+      "name": "Killen's Barbecue",
+      "kind": "restaurant",
+      "area": "Pearland",
+      "why": "A fine dining trained chef turned an old school cafeteria across from his former high school into a barbecue destination rather than opening somewhere more obvious. I would drive the extra distance to Pearland over a closer pit for the fine dining background he brings to the smoker.",
+      "tag": "DAY TRIP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "mid",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Verified through Texas Monthly's interview with the owner and current Yelp and OpenTable listings for the Pearland location.",
+      "opener": false
+    },
+    {
+      "name": "Gatlin's BBQ",
+      "kind": "restaurant",
+      "area": "Oak Forest / Garden Oaks",
+      "why": "A family built their barbecue business up from a tiny Heights storefront to its current Oak Forest home without losing the trailer mounted pit that started it all. I would choose it over a bigger chain barbecue joint for how much of the operation is still just family running the smoker.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed through Foodways Texas oral history and current Yelp listings for the Oak Forest location.",
+      "opener": false
+    },
+    {
+      "name": "The Pit Room",
+      "kind": "restaurant",
+      "area": "Montrose",
+      "why": "This kitchen was one of the first inside Houston's city limits to run proper wood fired offset smokers, back when the city's hood requirements made that a genuine hassle to pull off. I would pick it over a newer Montrose barbecue spot for being the one that solved that problem first.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "fragile",
+      "priceBand": "mid",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Verified through the Houston BBQ Guide and the Michelin Guide's current listing for the Montrose location.",
+      "opener": false
+    },
+    {
+      "name": "Barbecue Inn",
+      "kind": "restaurant",
+      "area": "Greater Heights / Garden Oaks (Crosstimbers)",
+      "why": "Four generations of the same family have run this house turned restaurant on Crosstimbers since shortly after the Second World War, and the fried chicken gets as much attention as the barbecue itself. I would choose it over a pure barbecue joint for the old fashioned Southern combination of both on one menu.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed through the restaurant's own history page and current Yelp listings describing its Crosstimbers location.",
+      "opener": false
+    },
+    {
+      "name": "Gaido's",
+      "kind": "restaurant",
+      "area": "Galveston Island (Seawall Boulevard)",
+      "why": "An orphaned Italian immigrant built this seafront restaurant into Galveston's first year round dining spot, and four generations of the same family have kept it running since. I would treat this as the anchor of a Galveston day trip rather than a quick stop for how much history sits inside one dining room.",
+      "tag": "DAY TRIP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "evening",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "evidence": "Verified through Texas Highways, the James Beard Foundation's America's Classics recognition, and the restaurant's own history page.",
+      "opener": false
+    },
+    {
+      "name": "Captain Benny's Half Shell Oyster Bar",
+      "kind": "restaurant",
+      "area": "South Main / Braeswood",
+      "why": "This boat shaped oyster bar has been shucking Gulf oysters in front of customers since the sixties, and the handful of locations still run on the same family recipes rather than a corporate seafood menu. I would choose it over a fancier seafood house for the plain, no frills version of a Gulf oyster bar.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed through the restaurant's own site and current Yelp and Tripadvisor listings for the South Main location.",
+      "opener": false
+    },
+    {
+      "name": "Airline Seafood",
+      "kind": "market",
+      "area": "Upper Kirby (Richmond Avenue)",
+      "why": "Three generations of the same family have run this Gulf seafood market since it first opened on Airline Drive, and local chefs still buy their catch here rather than from a big box grocery seafood counter. I would choose it over a supermarket fish counter for how much the sourcing has stayed a family operation.",
+      "tag": "MORNING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "morning",
+      "durationHours": 0.5,
+      "bookAhead": false,
+      "evidence": "Verified through PaperCity Magazine's feature and current Yelp listings describing the market's Richmond Avenue location.",
+      "opener": false
+    },
+    {
+      "name": "Antone's Famous Po-Boys",
+      "kind": "restaurant",
+      "area": "Houston Heights / Galleria",
+      "why": "A Lebanese immigrant built a Houston version of the New Orleans po boy rather than trying to sell the city on falafel before it was ready for it, and the sandwich has barely changed since. I would choose this over a newer sandwich shop for the chow chow sauce that made the original famous.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 0.75,
+      "bookAhead": false,
+      "evidence": "Confirmed through the company's own history and Wikipedia entry describing its founding and current Houston locations.",
+      "opener": false
+    },
+    {
+      "name": "Sinh Sinh",
+      "kind": "restaurant",
+      "area": "Chinatown, Southwest Houston (Bellaire Boulevard)",
+      "why": "This Vietnamese Chinese kitchen keeps serving fresh seafood and pushcart style dishes into the small hours, long after most Chinatown restaurants have closed for the night. I would choose it over an earlier dinner spot for anyone who wants a proper meal at an hour when few kitchens are still open.",
+      "tag": "LATE",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "mid",
+      "timeOfDay": "late",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Verified through current Yelp listings describing its late night hours and continued operation on Bellaire Boulevard.",
+      "opener": false
+    },
+    {
+      "name": "Mala Sichuan Bistro",
+      "kind": "restaurant",
+      "area": "Chinatown, Southwest Houston (Bellaire Boulevard)",
+      "why": "A husband and wife team built the first proper Sichuan peppercorn menu in a Houston strip center and it grew into a small regional group without losing the original Bellaire location. I would choose this over a milder Chinese restaurant for the kind of heat that most kitchens tone down for a general audience.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "mid",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed through the Southern Foodways Alliance interview with the owners and current Michelin Guide and Yelp listings.",
+      "opener": false
+    },
+    {
+      "name": "Asia Market Thai Food",
+      "kind": "market",
+      "area": "Near Northside / Houston Heights (North Main Street)",
+      "why": "This is the only dedicated Thai grocery in the city, and the small kitchen in back has been turning out Thai and Lao food since long before Houston had a proper Thai food scene. I would come here before a Thai restaurant chain for the actual import goods stacked on the shelves around the tables.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Verified through the market's own site and current Yelp and DoorDash listings confirming its ongoing operation.",
+      "opener": false
+    },
+    {
+      "name": "99 Ranch Market",
+      "kind": "market",
+      "area": "Chinatown, Southwest Houston / Memorial",
+      "why": "The largest pan Asian grocer in the city keeps full butcher and seafood counters running alongside a hot food bar, which turns a grocery run into most of an afternoon. I would choose this over a smaller Chinatown market for the sheer range of Korean, Vietnamese, and Chinese goods under one roof.",
+      "tag": "MORNING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "cheap",
+      "timeOfDay": "morning",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed through current Yelp and Tripadvisor listings describing its Houston locations and hot food offerings.",
+      "opener": false
+    },
+    {
+      "name": "Frenchy's Chicken",
+      "kind": "restaurant",
+      "area": "Third Ward",
+      "why": "A New Orleans transplant turned a po boy shop into a fried chicken institution using an old family recipe, and the founding family still runs the original Scott Street location. I would choose it over a newer fried chicken chain for the dirty rice and jambalaya that came along with the original recipe.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 0.75,
+      "bookAhead": false,
+      "evidence": "Verified through the Houston Chronicle's coverage and the restaurant's own site describing its Scott Street history.",
+      "opener": false
+    },
+    {
+      "name": "Cleburne Cafeteria",
+      "kind": "restaurant",
+      "area": "Upper Kirby / West University (Bissonnet)",
+      "why": "This cafeteria line has served the same scratch made Southern dishes since before Pearl Harbor, and the family that bought it decades ago still runs it without a freezer or a microwave in the kitchen. I would choose it over a modern Southern restaurant for the steam table format that has not changed.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed through Houstonia Magazine's anniversary feature and the cafeteria's own history page.",
+      "opener": false
+    },
+    {
+      "name": "Lankford Grocery & Market",
+      "kind": "restaurant",
+      "area": "Midtown",
+      "why": "A Fourth Ward grocery store that fed a formerly enslaved community turned into a burger joint decades ago, and the same family still runs it out of the original wood frame building with its famously slanted floor. I would choose it over a newer Midtown burger spot for the building alone.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Verified through Houstonia Magazine's feature and Community Impact's coverage of the family running it across generations.",
+      "opener": false
+    },
+    {
+      "name": "Taste of Nigeria",
+      "kind": "restaurant",
+      "area": "Westchase / Galleria (Richmond Avenue)",
+      "why": "A husband and wife team built this out of a gap they noticed in the neighbourhood rather than an existing restaurant group, serving oxtail and goat in a rich tomato stew alongside jollof rice. I would choose it over Safari for a newer, more casual take on the same West African tradition.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "fragile",
+      "priceBand": "cheap",
+      "timeOfDay": "evening",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed through the restaurant's own site and current Yelp and Tripadvisor listings describing its Richmond Avenue location.",
+      "opener": false
+    },
+    {
+      "name": "La Guadalupana Bakery & Cafe",
+      "kind": "cafe",
+      "area": "Montrose",
+      "why": "A baker who once worked the ovens at a country club started this as a bakery for working people heading to jobs before sunrise, long before it grew into a full breakfast and lunch spot. I would choose it over a supermarket panaderia for the cakes and pan dulce that built its early reputation.",
+      "tag": "MORNING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "cheap",
+      "timeOfDay": "morning",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Verified through Community Impact's history feature and current Yelp listings describing its Montrose location.",
+      "opener": false
+    },
+    {
+      "name": "Kolache Factory",
+      "kind": "cafe",
+      "area": "Houston (multiple locations)",
+      "why": "A Houston couple built this out of church and school deliveries into a nationwide franchise, and the kolache recipe is still the same one that started the whole thing. I would choose it over a gas station kolache case for a version made by the company that basically invented the modern drive through kolache.",
+      "tag": "MORNING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "morning",
+      "durationHours": 0.5,
+      "bookAhead": false,
+      "evidence": "Confirmed through ABC13 coverage of the company's anniversary and the company's own history page.",
+      "opener": false
+    },
+    {
+      "name": "Taste of Texas",
+      "kind": "restaurant",
+      "area": "Memorial (Town and Country Village)",
+      "why": "A husband and wife built one of the largest independent steakhouses in the country around Certified Angus Beef, and a Texas history museum sits inside the same building rather than being an afterthought. I would choose it over a hotel steakhouse for the sheer scale of both the dining room and the collection on the walls.",
+      "tag": "BOOK AHEAD",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "splurge",
+      "timeOfDay": "evening",
+      "durationHours": 2,
+      "bookAhead": true,
+      "evidence": "Verified through Houstonia Magazine's history feature and the restaurant's own site describing its founding and museum.",
+      "opener": false
+    },
+    {
+      "name": "Vic & Anthony's Steakhouse",
+      "kind": "restaurant",
+      "area": "Downtown (near the ballpark)",
+      "why": "A Houston restaurant family built this after touring steakhouses around the country together, and it has run across the street from the Astros ballpark ever since. I would choose it over a hotel steakhouse downtown for the wine list, which runs past a thousand selections.",
+      "tag": "BOOK AHEAD",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food",
+        "wine"
+      ],
+      "durability": "stable",
+      "priceBand": "splurge",
+      "timeOfDay": "evening",
+      "durationHours": 2,
+      "bookAhead": true,
+      "evidence": "Confirmed through Wikipedia's entry and the restaurant's own site describing its downtown location and history.",
+      "opener": false
+    },
+    {
+      "name": "Abdallah's Lebanese Cafe",
+      "kind": "cafe",
+      "area": "Houston Heights (Lower Heights)",
+      "why": "Two Lebanese brothers opened a pita bakery in their own backyard and it grew into a Houston institution before the original location eventually closed and the family relaunched a smaller cafe nearby. I would choose it over a supermarket pita for the same recipes that started the whole thing, even in the more modest new room.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "fragile",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 0.75,
+      "bookAhead": false,
+      "evidence": "Verified through Community Impact and Hoodline coverage of the cafe's closure and relaunch in a new Heights location.",
+      "opener": false
+    },
+    {
+      "name": "India's Restaurant",
+      "kind": "restaurant",
+      "area": "Gulfton / Mahatma Gandhi District (Richmond Avenue corridor)",
+      "why": "This is one of the oldest Indian restaurants in the city, running a North Indian buffet since long before Houston had the depth of South Asian dining it has today. I would choose it over a newer Indian buffet for the sheer number of years it has been doing the same thing.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed through Houstonia Magazine's roundup and current Yelp and OpenTable listings for the restaurant.",
+      "opener": false
+    },
+    {
+      "name": "Himalaya Restaurant",
+      "kind": "restaurant",
+      "area": "Hillcroft (Mahatma Gandhi District)",
+      "why": "A chef trained in Houston's own hospitality program built this out of a takeout only counter into the Indo Pakistani restaurant that both Anthony Bourdain and Andrew Zimmern filmed. I would choose it over a standard Indian buffet for the fusion between the two cuisines that this kitchen treats as normal rather than a novelty.",
+      "tag": "EVENING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "mid",
+      "timeOfDay": "evening",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "evidence": "Verified through NPR's feature and Houston Food Finder's coverage of the restaurant's history and recognition.",
+      "opener": false
+    },
+    {
+      "name": "Niko Niko's",
+      "kind": "restaurant",
+      "area": "Montrose",
+      "why": "Greek immigrants opened a walk up window here and barely covered their costs on the first day, and the same family still runs what grew into a takeout empire of Greek plates. I would choose it over a newer Mediterranean counter for the family that has watched the whole neighbourhood change around them.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed through the restaurant's own history page and PaperCity Magazine's feature on Houston's legacy restaurants.",
+      "opener": false
+    },
+    {
+      "name": "James Coney Island",
+      "kind": "restaurant",
+      "area": "Downtown / multiple locations",
+      "why": "Greek immigrant brothers opened a hot dog stand near downtown after a coin toss decided whose name would go on the sign, and the Coney Dog recipe has outlived several ownership changes since. I would choose it over a newer hot dog stand for the sheer number of decades this one has been arguing with itself over chili recipes.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 0.5,
+      "bookAhead": false,
+      "evidence": "Verified through Texas Monthly's feature and Wikipedia's entry describing the chain's founding and ownership history.",
+      "opener": false
+    },
+    {
+      "name": "Prince's Hamburgers",
+      "kind": "restaurant",
+      "area": "Sharpstown (inside the golf course clubhouse)",
+      "why": "A Houston hamburger chain that once ran dozens of drive ins closed for good after storm damage before being revived inside a municipal golf course clubhouse. I would visit this version for the same old recipe rather than expect the old drive in scale that the original chain once had.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "fragile",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 0.75,
+      "bookAhead": false,
+      "evidence": "Confirmed through ABC13 coverage and the Texas State Historical Association's entry on the chain's history and revival.",
+      "opener": false
+    },
+    {
+      "name": "Hobbit Cafe",
+      "kind": "restaurant",
+      "area": "Montrose (Richmond Avenue)",
+      "why": "One of Houston's first vegetarian restaurants started out with no meat on the menu at all before eventually relenting for the sake of mixed groups of diners. I would choose this over a standard burger joint for the Tolkien themed patio that has stuck around even as the menu has grown to include meat.",
+      "tag": "RAINY DAY",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Verified through Texas Monthly's anniversary feature and current Yelp and OpenTable listings for the Richmond Avenue location.",
+      "opener": false
+    },
+    {
+      "name": "Star Pizza",
+      "kind": "restaurant",
+      "area": "Montrose / Rice Military (Norfolk Street)",
+      "why": "Two Chicago transplants noticed Houston had no real deep dish scene and bought a two story house to fix that rather than opening a standard delivery shop. I would choose it over a chain pizza delivery order for the same recipe that has run since the original Norfolk Street house opened.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "evening",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed through the restaurant's own site and current Yelp listings describing its history and Norfolk Street location.",
+      "opener": false
+    },
+    {
+      "name": "House of Pies",
+      "kind": "restaurant",
+      "area": "Upper Kirby / Montrose (Kirby Drive)",
+      "why": "This diner switched to a full menu and a round the clock schedule after struggling as a pie only shop, and it became the city's default late night stop for exactly that reason. I would choose it over a normal diner for the pecan fudge and Bayou Goo pies that nobody else makes quite the same way.",
+      "tag": "LATE",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "late",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Verified through City Cast Houston's history feature and Wikipedia's entry describing its founding and ownership.",
+      "opener": false
+    },
+    {
+      "name": "85C Bakery Cafe",
+      "kind": "cafe",
+      "area": "Chinatown, Southwest Houston (Bellaire Boulevard)",
+      "why": "This Taiwanese bakery chain chose Houston's Chinatown for an early Texas location rather than a wealthier suburb, and the sea salt coffee still draws a line most afternoons. I would choose it over a generic coffee chain for the mix of Asian bakery items sitting next to the espresso machine.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 0.5,
+      "bookAhead": false,
+      "evidence": "Confirmed through CultureMap Houston's opening coverage and current Yelp listings for the Bellaire Boulevard location.",
+      "opener": false
+    },
+    {
+      "name": "Ragin' Cajun",
+      "kind": "restaurant",
+      "area": "Galleria (Westheimer Road)",
+      "why": "A po boy shop started boiling crawfish in its own parking lot back in the seventies and basically kicked off the Houston tradition of a proper spring crawfish boil. I would time a visit for whenever crawfish season is running rather than any other stretch of the year, since that is when this place is actually in its element.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Verified through ABC7 and ABC13 history coverage and current Yelp listings confirming the restaurant's continued operation.",
+      "opener": false
+    },
+    {
+      "name": "Houston Rodeo World's Championship Bar-B-Que Contest",
+      "kind": "experience",
+      "area": "NRG Park",
+      "why": "Hundreds of teams still camp out in a temporary city of trailers and smokers for a barbecue contest that grew out of a small parking lot competition decades ago. I would go for the cook off grounds themselves rather than the main rodeo, since the smoke and the competition are the actual draw for a lot of locals.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 3,
+      "bookAhead": false,
+      "evidence": "Confirmed through the rodeo's own site and multiple news features describing the contest's history and current scale.",
+      "opener": false
+    },
+    {
+      "name": "Uptown Houston Holiday Lighting",
+      "kind": "sight",
+      "area": "Uptown (Post Oak Boulevard)",
+      "why": "Hundreds of custom trees strung with lights turn a regular shopping boulevard into a walkable holiday display for a single stretch of the year rather than a permanent attraction. I would treat this as a once a year detour rather than something to plan around at any other time.",
+      "tag": "FREE",
+      "styles": [
+        "With kids"
+      ],
+      "hobbies": [
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "free",
+      "timeOfDay": "evening",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Verified through Visit Houston's event listings and Uptown Houston's own site describing the annual scale of the display.",
+      "opener": false
+    }
+  ],
+  "coverage": {
+    "byStyle": {
+      "Food first": 59,
+      "Nature": 11,
+      "With kids": 9,
+      "Museums": 10,
+      "Nightlife": 8,
+      "no style chip": 0
+    },
+    "byPriceBand": {
+      "mid": 34,
+      "cheap": 43,
+      "splurge": 3,
+      "free": 11
+    },
+    "byDurability": {
+      "institution": 51,
+      "stable": 32,
+      "fragile": 8
+    },
+    "byKind": {
+      "restaurant": 45,
+      "cafe": 6,
+      "market": 5,
+      "sight": 5,
+      "park": 7,
+      "trail": 1,
+      "day-trip": 1,
+      "experience": 6,
+      "museum": 7,
+      "bar": 6,
+      "neighbourhood": 2
+    },
+    "byTimeOfDay": {
+      "evening": 23,
+      "afternoon": 43,
+      "morning": 19,
+      "late": 5,
+      "any": 1
+    },
+    "byTag": {
+      "BOOK AHEAD": 10,
+      "RAINY DAY": 6,
+      "CHEAP": 29,
+      "EVENING": 13,
+      "MORNING": 12,
+      "LATE": 5,
+      "FREE": 11,
+      "DAY TRIP": 5
+    },
+    "openers": 6,
+    "bookAhead": 10,
+    "total": 91
+  },
+  "thin": [
+    "Vietnamese banh mi coverage was thin after Les Givral's, Van Loc, and the original Pho Binh trailer all closed; this pass adds Cali Sandwich and Pho as a still-operating dedicated banh mi counter, though it is a smaller, less storied fill-in than those closed institutions, and Thien An Sandwiches covers banh mi as part of a wider Vietnamese diner menu rather than a dedicated shop.",
+    "West African representation now rests on two restaurants, Safari and Taste of Nigeria; Safari carries the deeper institutional history while Taste of Nigeria is a younger, single-location addition, so a third durable Nigerian or West African institution would still round this out.",
+    "Buffalo Soldiers National Museum and Art Car Museum were dropped for closure reasons noted below and are not reflected in Culture coverage.",
+    "Middle Eastern coverage gained Abdallah's Lebanese Cafe, but that entry is graded fragile: the original Hillcroft location closed after decades and the business only recently relaunched as a smaller cafe in a new Heights location, so its long-term durability is unproven in the new format."
+  ],
+  "dropped_note": "Dropped Buffalo Soldiers National Museum (mid-renovation with an uncertain reopening date), Art Car Museum (permanently shuttered with any revival years out), Alice's Tall Texan (closed in 2020), Van Loc and Les Givral's (both closed), the Pho Binh original trailer (closed in 2023, brand continues elsewhere), Canino's Produce (closed 2019, folded into the broader Houston Farmers Market instead), POST Houston food hall (insufficient verification of durability), and a rodeo-adjacent experience at Sam Houston Race Park (a newly announced one-off event rather than a durable fixture). This expansion pass additionally verified and dropped: This Is It Bar-B-Q / Soul Food (the Third Ward original closed in 2025 after sixty six years, with the brand continuing only at a Humble location outside the city), Kanomwan Thai (closed since 2021), Cafe TH (closed, former owner now cooks at a different Bellaire restaurant), Diho Market (the standalone grocery is closed, though the surrounding Diho Square shopping center remains), Turkey Leg Hut (closed in 2024 after a bankruptcy and foreclosure), El Real Tex-Mex Cafe (closed in 2019), Pico's Mex-Mex (closed in the fall of 2025 after more than four decades), Rudi Lechner's German restaurant (permanently closed in 2025), and Berryhill Baja Grill (multiple Houston locations show as closed on current listings, making its remaining footprint too uncertain to verify as a single durable entry). The rodeo cookoff itself is now represented as a durable annual tradition (the World's Championship Bar-B-Que Contest and its cook-off grounds), distinct from the one-off Sam Houston Race Park event dropped above."
+}

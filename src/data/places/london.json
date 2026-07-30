@@ -1,0 +1,2178 @@
+{
+  "city": "London",
+  "country": "United Kingdom",
+  "checkedOn": "2026-07-28",
+  "entries": [
+    {
+      "name": "Borough Market",
+      "kind": "market",
+      "area": "Southwark, by London Bridge",
+      "why": "I send people here for the cheesemongers and fishmongers rather than the toasties everyone queues for. Come on a weekday morning and it reads as a working market again.",
+      "tag": "MORNING",
+      "styles": [
+        "Food first",
+        "With kids"
+      ],
+      "hobbies": [
+        "food",
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "morning",
+      "durationHours": 2,
+      "bookAhead": false,
+      "opener": true,
+      "evidence": "Confirmed on the market's own site, boroughmarket.org.uk, read July 2026: located at 8 Southwark Street SE1, run by a charitable trust, closed Mondays, and listing cheesemongers, fishmongers and produce traders. Wikipedia corroborates a market on the site for centuries and retail trading six days a week."
+    },
+    {
+      "name": "Maltby Street Market",
+      "kind": "market",
+      "area": "Bermondsey, on the Ropewalk",
+      "why": "Smaller and scrappier than Borough, which is the point, because you can actually reach the counters and talk to whoever is cooking. It runs under the railway arches and only at weekends plus Friday evening, so plan around that.",
+      "tag": "MORNING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food",
+        "photo"
+      ],
+      "durability": "stable",
+      "priceBand": "mid",
+      "timeOfDay": "morning",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed via current listings read July 2026 showing it trading at Arch 46, Ropewalk, Maltby Street SE1 on Friday evenings, Saturdays and Sundays, with no closure or relocation reported. Wikipedia corroborates its start in the Bermondsey arches around 2009 after Monmouth Coffee began opening its arch on Saturdays."
+    },
+    {
+      "name": "Brixton Village and Market Row",
+      "kind": "market",
+      "area": "Brixton, Lambeth, south London",
+      "why": "The listed arcades are the draw, and I would browse them in daylight rather than at night when they turn into a queue for dinner, because most of the units inside are kitchens now. The fish and produce are out on the street market along Electric Avenue and Atlantic Road, a short wander from the station.",
+      "tag": "RAINY DAY",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food",
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "any",
+      "durationHours": 3,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Merged from two overlapping research entries, one filed as the arcades and one as the Brixton neighbourhood, since both described the same market. Confirmed on brixtonvillage.com, read July 2026, which carries a live events programme dated this year and describes over a hundred independent traders. Wikipedia's Brixton Market article, read the same day, confirms a street market on Atlantic Road and Brixton Road plus three covered arcades, Reliance Arcade, Market Row and Granville Arcade (rebranded Brixton Village in 2009), all Grade II listed in April 2010, and Electric Avenue dating from the 1880s. That source also states arcade units have increasingly become cafes and restaurants since 2011, which is why the produce and fish claim now sits with the street market rather than inside the arcades. A 2022 fire damaged part of the market but it is trading."
+    },
+    {
+      "name": "Green Lanes, Harringay",
+      "kind": "neighbourhood",
+      "area": "Harringay, north London",
+      "why": "This is where I go for Turkish food, a long run of ocakbasi charcoal grills, bakeries and grocers along the same stretch of road. Pick whichever grill has the busiest coals and you will do fine.",
+      "tag": "EVENING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "evening",
+      "durationHours": 2,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed via Wikipedia's Harringay article, read July 2026, describing Green Lanes as a busy cosmopolitan high street with a large number of Turkish bakeries, grocers and cafes and a growing cluster of restaurants. Current 2026 listings confirm Turkish ocakbasi charcoal-grill restaurants trading on Green Lanes in the Harringay Ladder."
+    },
+    {
+      "name": "E Pellicci",
+      "kind": "cafe",
+      "area": "Bethnal Green, east London",
+      "why": "The room is the reason, all warm panelled wood and steam, and the same family has fed this stretch of road since long before anyone was photographing it. I come for that more than the fry up, though the fry up is honest.",
+      "tag": "MORNING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food",
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "morning",
+      "durationHours": 1,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed via Wikipedia plus current 2026 review listings, read July 2026: a family-run British-Italian cafe on Bethnal Green Road founded in 1900 by a Tuscan family, its Art Deco interior Grade II listed in 2005, trading Monday to Saturday and closed Sundays, still under Maria Pellicci, who was made a Knight of the Order of the Star of Italy in 2025."
+    },
+    {
+      "name": "Regency Cafe",
+      "kind": "cafe",
+      "area": "Westminster, near Pimlico",
+      "why": "An art deco room with its original tiling that film crews keep borrowing and that still works as a plain cafe the rest of the time. They shout your order across the room and I find that oddly reassuring.",
+      "tag": "MORNING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food",
+        "photo"
+      ],
+      "durability": "stable",
+      "priceBand": "cheap",
+      "timeOfDay": "morning",
+      "durationHours": 1,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed via Wikipedia plus current 2026 listings, read July 2026: opened 1946 at 17-19 Regency Street SW1, original art deco tiling, a well-used film and television location, and the shouted order calls are noted in current descriptions. Ownership passed to the Gungor family in 2024 after a short closure and it is trading again, weekdays and Saturday mornings, closed Sundays. Downgraded from institution to stable because of that 2024 closure and change of hands."
+    },
+    {
+      "name": "Bar Italia",
+      "kind": "cafe",
+      "area": "Soho, Frith Street",
+      "why": "Everyone knows it, which normally puts me off, but the same family have held this counter while Soho reinvented itself around them. Stand at the bar like a local rather than taking a table.",
+      "tag": "LATE",
+      "styles": [
+        "Food first",
+        "Nightlife"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "late",
+      "durationHours": 0.5,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed via Wikipedia plus current 2026 listings, read July 2026: opened as a cafe in 1949 by the Polledri family at 22 Frith Street, Soho W1D, still owned by Veronica and Anthony Polledri, and still trading into the early hours with no closure or sale reported."
+    },
+    {
+      "name": "Beigel Bake",
+      "kind": "shop",
+      "area": "Brick Lane, Spitalfields",
+      "why": "The salt beef beigel is the whole argument, and the counter is open whatever hour you turn up. Order it hot with mustard and eat it standing outside.",
+      "tag": "LATE",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "late",
+      "durationHours": 0.5,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed via Wikipedia plus current 2026 listings, read July 2026: a twenty-four hour bakery at 159 Brick Lane, Spitalfields E1, founded in the mid-1970s, known for hot salt beef with mustard, chopped herring, and cream cheese and salmon. Sources differ on the founding year (1974 or 1977). Important correction: the neighbouring yellow-fronted Beigel Shop at 155 Brick Lane has closed following an eviction notice, so the old rivalry between the two counters no longer holds."
+    },
+    {
+      "name": "Tayyabs",
+      "kind": "restaurant",
+      "area": "Whitechapel, east London",
+      "why": "Bring your own bottle and get the lamb chops in before you order anything else. It is a Punjabi grill room that has held the same Whitechapel street a long time, and it fills up, so call ahead.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "evening",
+      "durationHours": 1.5,
+      "bookAhead": true,
+      "opener": false,
+      "evidence": "Confirmed on the restaurant's own site, tayyabs.co.uk, read July 2026: 83-89 Fieldgate Street, Whitechapel E1 1JU, described as purveyors of traditional Punjabi cuisine since 1972, an explicit bring-your-own-bottle policy, live opening hours seven days a week, online booking and a phone line, and the lamb chops named as their signature."
+    },
+    {
+      "name": "M. Manze",
+      "kind": "restaurant",
+      "area": "Bermondsey, Tower Bridge Road",
+      "why": "Pie, mash and liquor is a London thing that is genuinely disappearing, and this is the shop I would take someone to before the rest go. The parsley liquor divides people and I think that is fair.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 0.75,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed via Wikipedia's pie and mash article plus current 2026 listings, read July 2026: M. Manze has served pie, mash and parsley liquor from Tower Bridge Road, Bermondsey since 1892, current daily opening hours are posted, and the business has publicly stated it is fully open and not closing. Note the separate L. Manze in Walthamstow, an unrelated business, has shut, which has caused confusion. The pie and mash trade has fallen from 87 shops in 1995 to about 34 in 2024, which is why this is worth catching."
+    },
+    {
+      "name": "The Golden Hind",
+      "kind": "restaurant",
+      "area": "Marylebone",
+      "why": "Fish fried properly and served on a plate in a quiet side street room, rather than a chippy positioned near a landmark. I would rather send someone here than to the places with the neon and the tour groups.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first",
+        "With kids"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "evening",
+      "durationHours": 1.25,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed on the restaurant's own website, read July 2026: 71a-73 Marylebone Lane, London W1U 2PN, stating it has been in Marylebone since 1914, with live opening hours for lunch and dinner Monday to Saturday and continuous Sunday service, and an online booking system. Bookings are available though walk-ins are normal."
+    },
+    {
+      "name": "St John",
+      "kind": "restaurant",
+      "area": "Smithfield, Clerkenwell",
+      "why": "Nose to tail cooking, offal and all, holding a Michelin star for exactly that rather than for fuss. Get the roast bone marrow with parsley salad and an Eccles cake with Lancashire cheese, and do not overthink the rest.",
+      "tag": "BOOK AHEAD",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food",
+        "wine"
+      ],
+      "durability": "institution",
+      "priceBand": "splurge",
+      "timeOfDay": "evening",
+      "durationHours": 2,
+      "bookAhead": true,
+      "opener": true,
+      "evidence": "Confirmed on stjohnrestaurant.com, read July 2026, with a live reservation system listing the restaurant at 26 St John Street, London EC1M 4AY. Wikipedia corroborates the October 1994 opening by Fergus Henderson, Trevor Gulliver and Jon Spiteri in a former bacon smokehouse, nose-to-tail cooking, and a Michelin star from 2009. Roast bone marrow with parsley salad and Eccles cake with Lancashire cheese are confirmed by current sources as standing menu fixtures."
+    },
+    {
+      "name": "Sweetings",
+      "kind": "restaurant",
+      "area": "City of London, Queen Victoria Street",
+      "why": "A City fish room that has outlasted every trend. It takes no bookings and serves weekday lunchtimes only, which is inconvenient and also the reason it still feels like itself.",
+      "tag": "LUNCH ONLY",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food",
+        "wine"
+      ],
+      "durability": "institution",
+      "priceBand": "splurge",
+      "timeOfDay": "afternoon",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Wikipedia's Sweetings article, read July 2026: traditional British seafood restaurant at 39 Queen Victoria Street EC4, on that site since 1889, open weekday lunchtimes only, does not take reservations, current owner named, no closure indicated. The restaurant's own website failed to respond on two fetch attempts (TLS handshake failure), so this rests on the encyclopedic source alone rather than first-party confirmation."
+    },
+    {
+      "name": "A. Wong",
+      "kind": "restaurant",
+      "area": "Pimlico, near Victoria",
+      "why": "The splurge I would actually defend, because Andrew Wong builds the menu around China's regional cooking and historical recipes rather than around a tasting-menu formula, and lunch is served as dim sum. If you are going to spend big anywhere in London, spend it here.",
+      "tag": "BOOK AHEAD",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food",
+        "wine"
+      ],
+      "durability": "stable",
+      "priceBand": "splurge",
+      "timeOfDay": "afternoon",
+      "durationHours": 2,
+      "bookAhead": true,
+      "opener": false,
+      "evidence": "Restaurant's own site awong.co.uk and its menus page, fetched July 2026: 70 Wilton Road, Pimlico SW1V 1DE, lunch and dinner service, a dim sum a la carte lunch menu, cooking framed around China's regional and historical recipes, reservations essential. IMPORTANT: the site states the Pimlico restaurant is temporarily closed 18 August to 26 September 2026 for a refresh, running a residency at Mandarin Oriental Mayfair, reopening 29 September 2026, check dates before recommending. Wikipedia corroborates opening in 2012 and two Michelin stars from 2021."
+    },
+    {
+      "name": "Neal's Yard Dairy",
+      "kind": "shop",
+      "area": "Covent Garden and Borough Market",
+      "why": "They buy from British and Irish farmhouse cheesemakers and mature the cheese themselves, so what you taste has been chosen rather than merely ordered in. The Covent Garden and Borough Market shops are the easy ones to reach.",
+      "tag": "MORNING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food",
+        "wine"
+      ],
+      "durability": "stable",
+      "priceBand": "mid",
+      "timeOfDay": "morning",
+      "durationHours": 0.5,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Company's own site nealsyarddairy.co.uk, fetched July 2026: describes itself as selecting and maturing British cheese, with live product listings, prices, seasonal promotions and a working shop, clearly an actively maintained trading site. Wikipedia corroborates founding in 1979, the retailer-and-maturer role, and shops at Shorts Gardens (Covent Garden), Borough Market, Bermondsey, Islington and Barons Court."
+    },
+    {
+      "name": "Kiln",
+      "kind": "restaurant",
+      "area": "Soho, Brewer Street",
+      "why": "Thai food cooked over charcoal and in clay pots, walk-ins only, so turn up rather than plan around it. It is younger than most of this list, so worth a check before you make a special trip.",
+      "tag": "EVENING",
+      "styles": [
+        "Food first",
+        "Nightlife"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "fragile",
+      "priceBand": "mid",
+      "timeOfDay": "evening",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Restaurant's own site kilnsoho.com, home and contact pages fetched July 2026: 58 Brewer Street W1F 9TL, billed as Thai grill, seafood and claypots, current hours listed (noon to 11pm Mon-Sat, noon to 9pm Sun), and an explicit no-pre-booked-reservations walk-in policy. Caveat on currency: the homepage still carries a stale notice about closure for works in January 2025, so the site is not updated aggressively. No claim about seating layout or the chef could be sourced."
+    },
+    {
+      "name": "Ronnie Scott's",
+      "kind": "experience",
+      "area": "Frith Street, Soho",
+      "why": "Famous and priced like it, but it has run continuously in Soho since long before jazz became heritage, and the booking is serious enough to be worth doing well in advance.",
+      "tag": "BOOK AHEAD",
+      "styles": [
+        "Nightlife"
+      ],
+      "hobbies": [
+        "music"
+      ],
+      "durability": "institution",
+      "priceBand": "splurge",
+      "timeOfDay": "late",
+      "durationHours": 3,
+      "bookAhead": true,
+      "opener": false,
+      "evidence": "Wikipedia's Ronnie Scott's Jazz Club article, read July 2026: founded 1959, at 47 Frith Street since 1965, continuous operation in Soho, still trading, no closure indicated. The venue's own site returned HTTP 403 to automated fetching and a ticketing subdomain did not resolve, so this is encyclopedic rather than first-party confirmation. Room capacity and set times could not be sourced."
+    },
+    {
+      "name": "The 100 Club",
+      "kind": "experience",
+      "area": "Oxford Street, West End",
+      "why": "Punk and blues have both come through this room, and it has been putting on live music at the same Oxford Street address since the war. Go for the room itself and a crowd that turned up for the band rather than the photo.",
+      "tag": "EVENING",
+      "styles": [
+        "Nightlife"
+      ],
+      "hobbies": [
+        "music"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "evening",
+      "durationHours": 3,
+      "bookAhead": true,
+      "opener": false,
+      "evidence": "Official site the100club.co.uk, fetched July 2026: 100 Oxford Street W1D 1LL, live music at the address since 1942 (as the Feldman Jazz Club and other names), under the current name since 1964, self-described as the oldest independent venue worldwide, with a live listings page showing named upcoming acts. Genre claims beyond punk and blues, and any description of the room as a basement, could not be sourced."
+    },
+    {
+      "name": "Wilton's Music Hall",
+      "kind": "experience",
+      "area": "Graces Alley, east London, near Tower Hill and Whitechapel",
+      "why": "A surviving Victorian music hall down an east London alley, listed and still working as a theatre, with silent film scored live and opera on the programme. There are bars on site, so it rewards arriving early.",
+      "tag": "EVENING",
+      "styles": [
+        "Nightlife",
+        "Museums"
+      ],
+      "hobbies": [
+        "music",
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "evening",
+      "durationHours": 3,
+      "bookAhead": true,
+      "opener": true,
+      "evidence": "Official site wiltons.org.uk, fetched July 2026: Graces Alley, London E1 8JB, Grade II* listed, over 300 performances a year, and dated upcoming events including silent films with live score on 29, 30 and 31 July 2026 and productions running into September 2026, an actively programmed venue. The site's visitor pages confirm bars and food on site. The building's conservation philosophy could not be sourced from the pages fetched."
+    },
+    {
+      "name": "Cafe OTO",
+      "kind": "experience",
+      "area": "Dalston, Hackney",
+      "why": "Where to send someone who thinks they are tired of live music, because the programming leans experimental and improvised and you rarely know what you are walking into. There is a record shop attached, which softens the gamble.",
+      "tag": "EVENING",
+      "styles": [
+        "Nightlife"
+      ],
+      "hobbies": [
+        "music"
+      ],
+      "durability": "stable",
+      "priceBand": "mid",
+      "timeOfDay": "evening",
+      "durationHours": 3,
+      "bookAhead": true,
+      "opener": false,
+      "evidence": "Official site cafeoto.co.uk, fetched July 2026: Dalston location, programming described as experimental and avant-garde across jazz, improvisation, contemporary classical and electronic, an integrated record shop selling vinyl, CDs and its own OTOROKU releases, and dated gig listings running from late July 2026 through to a Fred Frith residency in early November 2026, clear evidence of active current operation."
+    },
+    {
+      "name": "Royal Vauxhall Tavern",
+      "kind": "bar",
+      "area": "Kennington Lane, Vauxhall, south London",
+      "why": "Drag and cabaret here go back generations, and the building carries a heritage listing granted for its queer history rather than its architecture. It still runs cabaret and club nights through the week, and nobody in the room is performing for a phone camera.",
+      "tag": "LATE",
+      "styles": [
+        "Nightlife"
+      ],
+      "hobbies": [
+        "music"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "late",
+      "durationHours": 3,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Official site vauxhalltavern.com, fetched July 2026: 372 Kennington Lane, London SE11 5HY, with a dated programme of upcoming nights including a tribute night on 30 July 2026, a club night on 31 July and Sunday cabaret on 2 August 2026, currently trading. Wikipedia corroborates construction in the early 1860s, Grade II listing granted 8 September 2015, and its status as the first UK building listed in recognition of LGBTQ community history."
+    },
+    {
+      "name": "The French House",
+      "kind": "bar",
+      "area": "Dean Street, Soho",
+      "why": "No music, no machines, no television and no mobile phones, which sounds like a pose until you notice everybody is genuinely talking to each other. Treat it as the opening of an evening rather than the whole of it; there is a restaurant as well as the bar.",
+      "tag": "EVENING",
+      "styles": [
+        "Nightlife"
+      ],
+      "hobbies": [
+        "wine",
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "evening",
+      "durationHours": 2,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Official site frenchhousesoho.com, fetched July 2026: 49 Dean Street, Soho, W1D 5BG, house rules stated as no music, no machines, no television and no mobile phones, current bar and restaurant opening hours listed, a daily-changing menu and reservations opening in advance, clearly trading. The founding year could not be verified from a reachable source and has been left out."
+    },
+    {
+      "name": "Nightjar",
+      "kind": "bar",
+      "area": "City Road, on the Old Street and Shoreditch borders, east London",
+      "why": "It built its name on putting a band in the room every night instead of a playlist, and the drinks get the same care as the music. There is a cover charge that goes straight to the musicians, and it sits below street level, so it is a place to settle into rather than pass through.",
+      "tag": "BOOK AHEAD",
+      "styles": [
+        "Nightlife"
+      ],
+      "hobbies": [
+        "music"
+      ],
+      "durability": "stable",
+      "priceBand": "splurge",
+      "timeOfDay": "late",
+      "durationHours": 3,
+      "bookAhead": true,
+      "opener": false,
+      "evidence": "Confirmed on the venue's own site (barnightjar.com), fetched July 2026: trading at 129 City Road, London EC1V 1JB, with live jazz, blues, swing and funk nightly from 9pm, a cover charge paid to the musicians, walk-ins taken and advance booking recommended. Area corrected: the EC1V postcode is Old Street/Finsbury, on the edge of Shoreditch rather than in it."
+    },
+    {
+      "name": "Brilliant Corners",
+      "kind": "bar",
+      "area": "Kingsland Road, Dalston, east London",
+      "why": "A music-led bar on the Dalston stretch of Kingsland Road that also serves food, so you can stay put for the evening instead of scrambling to move on. It opens in the late afternoon and runs late at the weekend.",
+      "tag": "EVENING",
+      "styles": [
+        "Nightlife",
+        "Food first"
+      ],
+      "hobbies": [
+        "music",
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "mid",
+      "timeOfDay": "evening",
+      "durationHours": 3,
+      "bookAhead": true,
+      "opener": false,
+      "evidence": "Confirmed on the venue's own site (brilliantcornerslondon.co.uk), contact page fetched July 2026: trading at 470-472 Kingsland Rd, London E8 4AE, with current hours listed (from 5pm weekdays, later at weekends), open reservations, and food and drink menus. A live audio stream and Mixcloud presence on the site support the music-led billing. No independent source was found for its sound system or volume policy, so those claims were removed."
+    },
+    {
+      "name": "Hampstead Heath",
+      "kind": "park",
+      "area": "Hampstead and Highgate, north London",
+      "why": "I point people here instead of Primrose Hill because the Heath is big enough to get properly lost in, and the skyline from Parliament Hill feels earned after the climb rather than handed to you at the roadside. The ground is uneven and turns boggy after rain, so wear something you do not mind ruining.",
+      "tag": "MORNING",
+      "styles": [
+        "Nature"
+      ],
+      "hobbies": [
+        "hike",
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "free",
+      "timeOfDay": "morning",
+      "durationHours": 3,
+      "bookAhead": false,
+      "opener": true,
+      "evidence": "Confirmed from an encyclopedic reference entry fetched July 2026: managed by the City of London Corporation since 1989, mostly within Camden, with Parliament Hill offering legally protected panoramic views over the City, St Paul's and Canary Wharf, and separate men's, ladies' and mixed bathing ponds on the eastern side. Terrain is described as hilly, on a sandy ridge with swampy hollows, which supports the uneven-and-muddy note. The bathing ponds are filed as their own entry, so the swim detail was moved there to keep the two distinct."
+    },
+    {
+      "name": "Richmond Park",
+      "kind": "park",
+      "area": "Richmond upon Thames, southwest London",
+      "why": "The scale is the point: you can walk a whole morning without repeating yourself, among deer herds that have grazed here since the park was royal hunting ground. Isabella Plantation is tucked into the middle and rewards anyone who bothers to find it, the view of St Paul's from King Henry's Mound is worth the detour, and a perimeter trail gives you a set route if you would rather not improvise.",
+      "tag": "FREE",
+      "styles": [
+        "Nature",
+        "With kids"
+      ],
+      "hobbies": [
+        "hike",
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "free",
+      "timeOfDay": "morning",
+      "durationHours": 3,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed on the official Royal Parks page for Richmond Park, fetched July 2026: red and fallow deer roaming since 1637, Isabella Plantation azaleas, the St Paul's view from King Henry's Mound, and the Tamsin Trail perimeter route. The page describes rolling hills and ancient woods; no source was found for the original claim of flat gravel tracks suiting buggies, nor for the Bushy Park comparison, so both were removed."
+    },
+    {
+      "name": "Royal Botanic Gardens, Kew",
+      "kind": "park",
+      "area": "Kew, London Borough of Richmond upon Thames, southwest London by the river",
+      "why": "It charges admission when the parks around it do not, and the Victorian glasshouses are what you are paying for: the Palm House and Temperate House give you somewhere warm and green to duck into when the weather turns. The canopy walkway puts you up among the treetops, which children tend to remember longer than the borders.",
+      "tag": "RAINY DAY",
+      "styles": [
+        "Nature",
+        "With kids"
+      ],
+      "hobbies": [
+        "photo",
+        "museums"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "any",
+      "durationHours": 4,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed from an encyclopedic reference entry fetched July 2026: Royal Botanic Gardens, Kew, in the London Borough of Richmond upon Thames, a UNESCO World Heritage Site since July 2003, with the Victorian Palm House and Temperate House and a canopy walkway opened in 2008. Paid admission to the gardens is confirmed. The official kew.org site blocked automated fetching. The absolute claim that nothing else in London has tropical glasshouses, and the claim that all paths are level and paved, were unsourced and removed."
+    },
+    {
+      "name": "Greenwich Park",
+      "kind": "viewpoint",
+      "area": "Greenwich, southeast London",
+      "why": "The paid viewing decks sell you a version of this skyline; the hill by the Royal Observatory gives it away, with the river bend and the towers laid out in front of you. If the top is busy there are quieter high points elsewhere in the park, and the gates stay open into the evening so you can stay for the light.",
+      "tag": "EVENING",
+      "styles": [
+        "Nature",
+        "Museums",
+        "With kids"
+      ],
+      "hobbies": [
+        "photo",
+        "museums",
+        "hike"
+      ],
+      "durability": "institution",
+      "priceBand": "free",
+      "timeOfDay": "evening",
+      "durationHours": 2,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed on the official Royal Parks page for Greenwich Park, fetched July 2026: sweeping views over London's skyline from the park's highest hill, the Royal Observatory and Greenwich Prime Meridian at the centre, One Tree Hill as a quieter alternative viewpoint, and pedestrian gates open 6am to 9.30pm. Name corrected from the invented compound 'Greenwich Park and the Observatory hill' to the actual park name. No source described the climb as steep, so that was removed."
+    },
+    {
+      "name": "Regent's Canal towpath",
+      "kind": "trail",
+      "area": "Little Venice through Camden and east London to Limehouse Basin",
+      "why": "Everyone walks the Thames, but the canal is the quieter line across the city, running from the Grand Union link in the west, round the edge of Regent's Park, through Camden and on past Victoria Park until it reaches the basin at Limehouse and meets the river. The towpath is shared with commuting cyclists and forms part of a national cycle route at the eastern end, so treat it as a stroll rather than a wilderness.",
+      "tag": "FREE",
+      "styles": [
+        "Nature"
+      ],
+      "hobbies": [
+        "hike",
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "free",
+      "timeOfDay": "any",
+      "durationHours": 3,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed from an encyclopedic reference entry fetched July 2026: the canal runs from the Paddington Arm of the Grand Union in the west to Limehouse Basin and the Thames in the east, curving round Regent's Park, through Camden Town and meeting the Hertford Union Canal at Victoria Park, and includes the Islington Tunnel. The towpath from Limehouse Basin to Mile End carries National Cycle Route 1 and is used by walkers and cyclists. The source did not confirm that the towpath diverts onto streets around the Islington Tunnel, nor the path surface, so both claims were removed."
+    },
+    {
+      "name": "Walthamstow Wetlands",
+      "kind": "park",
+      "area": "Walthamstow and the Lea Valley, London Borough of Waltham Forest, northeast London",
+      "why": "Reservoirs sound dull until you are standing among them under all that east London sky, with breeding herons on the wooded islands and cormorants over the water. It still reads as working Victorian waterworks rather than a manicured park, and the Lea Valley carries you on if you want to keep walking.",
+      "tag": "MORNING",
+      "styles": [
+        "Nature"
+      ],
+      "hobbies": [
+        "hike",
+        "photo"
+      ],
+      "durability": "stable",
+      "priceBand": "free",
+      "timeOfDay": "morning",
+      "durationHours": 2.5,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed from an encyclopedic reference entry fetched July 2026: a 211-hectare reserve beside the River Lea in the London Borough of Waltham Forest, run by London Wildlife Trust with Thames Water and the council, opened to the public in October 2017 after a £10.6m restoration. Ten water bodies built 1853-1904, and a heronry on Reservoir No. 1 ranked in the country's top five. Downgraded from institution to stable: public access dates only from 2017. Area corrected from Tottenham to Waltham Forest. Claims about gravel path surface and lack of shade or shelter were unsourced and removed."
+    },
+    {
+      "name": "Epping Forest",
+      "kind": "trail",
+      "area": "Chingford and the Greater London / Essex border, northeast",
+      "why": "It genuinely feels like countryside without leaving the transport map, with a greater concentration of ancient trees than anywhere else in the country and hornbeam pollards left uncut since the Victorian act that saved the forest. It beats the Heath when you want distance rather than a view, and Queen Elizabeth's Hunting Lodge at Chingford is the obvious place to start.",
+      "tag": "FREE",
+      "styles": [
+        "Nature"
+      ],
+      "hobbies": [
+        "hike"
+      ],
+      "durability": "institution",
+      "priceBand": "free",
+      "timeOfDay": "morning",
+      "durationHours": 4,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed from an encyclopedic reference entry fetched July 2026: circa 5,900 acres (2,400 ha) straddling the Greater London and Essex boundary, owned and managed by the City of London Corporation, with 55,000 ancient trees, more than any other single UK site, and pollards uncut since the Epping Forest Act of 1878. Queen Elizabeth's Hunting Lodge stands at Chingford, and Central line stations between Leytonstone and Epping serve the forest. The City of London site blocked automated fetching. Claims that paths are largely unsigned and boggy through winter were unsourced and removed, as was the Connaught Water reference, which this source did not confirm."
+    },
+    {
+      "name": "Tooting Bec Lido",
+      "kind": "experience",
+      "area": "Tooting Bec Common, London Borough of Wandsworth, south London",
+      "why": "The bigger, plainer, more serious of London's open-air pools, and the largest freshwater pool by surface area in the country, which leaves you cheerful for the rest of the afternoon. It opens to the general public only across the summer months, because the swimming club has it the rest of the year, so expect no fuss and bring a towel you can actually get warm in.",
+      "tag": "CHEAP",
+      "styles": [
+        "Nature"
+      ],
+      "hobbies": [
+        "spa"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "morning",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed from an encyclopedic reference entry fetched July 2026: opened as the Tooting Bathing-Lake on 28 July 1906, on Tooting Bec Common in Wandsworth, 100yd by 33yd, the largest freshwater swimming pool by surface area in the United Kingdom. Public opening runs late May to the end of September; in winter the South London Swimming Club has exclusive use, 7am to 2pm. That seasonal restriction was missing from the original entry and has been added. No source confirmed the pool is unheated, nor the Brockwell Lido comparison, so both were removed."
+    },
+    {
+      "name": "Bold Tendencies",
+      "kind": "experience",
+      "area": "Peckham, south London",
+      "why": "A disused multi-storey car park handed over to art for the summer, run as a not-for-profit that makes a point of keeping the space free to enjoy. It is entirely seasonal, so check the season is actually running before you build a day around it, and Frank's Cafe is up there if you want a drink while you are.",
+      "tag": "EVENING",
+      "styles": [
+        "Nightlife"
+      ],
+      "hobbies": [
+        "museums",
+        "photo"
+      ],
+      "durability": "fragile",
+      "priceBand": "free",
+      "timeOfDay": "evening",
+      "durationHours": 2,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed on the organisation's own site (boldtendencies.com), fetched July 2026: a not-for-profit arts organisation on the roof of Peckham Multi-Storey Car Park since 2007, with Frank's Cafe listed as a facility and a 2026 season announced for 15 May to 12 September, so it is currently open. The site describes celebrating the free enjoyment of public space. No source confirmed the skyline-view claims, so they were removed and the kind was corrected from viewpoint to experience; the concrete-and-wind detail was also unsourced."
+    },
+    {
+      "name": "Seven Sisters, Seaford to Eastbourne",
+      "kind": "day-trip",
+      "area": "East Sussex coast, reached by train from London Victoria to Seaford or Eastbourne",
+      "why": "Everyone photographs these cliffs from the car park at Birling Gap, but walking them from Seaford over the tops is where they make sense, chalk hill after chalk hill with the sea on your right. The clifftop path is undulating and completely exposed, so it suits people who want a proper day on their legs, and the chalk edges are fragile enough that the landowner warns you to stay well back.",
+      "tag": "DAY TRIP",
+      "styles": [
+        "Nature"
+      ],
+      "hobbies": [
+        "hike",
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "free",
+      "timeOfDay": "morning",
+      "durationHours": 8,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Encyclopedia entry plus the National Trust's own current Birling Gap and Seven Sisters visitor page, both read July 2026. Confirmed: chalk cliffs running from the Cuckmere mouth near Seaford to Beachy Head outside Eastbourne, Seven Sisters Country Park inside the South Downs National Park, the South Downs Way following an undulating course along the cliff edge, and a pay-and-display car park with cafe and toilets at Birling Gap. The Trust page carries a live warning that the cliffs can collapse without warning, so it is a maintained, current source."
+    },
+    {
+      "name": "Box Hill and the North Downs Way",
+      "kind": "day-trip",
+      "area": "Surrey Hills, under an hour by train from London Victoria",
+      "why": "This is the nearest escape from London that still climbs, and the stepping stones across the Mole followed by the pull up to the memorial viewpoint make it a hill day rather than a park stroll. It has its own station, so you never need a car.",
+      "tag": "DAY TRIP",
+      "styles": [
+        "Nature",
+        "With kids"
+      ],
+      "hobbies": [
+        "hike",
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "free",
+      "timeOfDay": "morning",
+      "durationHours": 6,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Encyclopedia entry read July 2026 confirming National Trust ownership of the western half of the hill, the River Mole stepping stones, the Salomons Memorial as the most popular viewpoint, Box Hill and Westhumble station opened by the London, Brighton and South Coast Railway, the North Downs Way running along the south-facing scarp, and Surrey Hills National Landscape status about nineteen miles south-west of central London. The original draft's claim of a Waterloo service was corrected, since the station sits on the former Brighton company line served from Victoria."
+    },
+    {
+      "name": "Whitstable",
+      "kind": "day-trip",
+      "area": "North Kent coast, about ninety minutes by train from London Victoria",
+      "why": "I would take this over Brighton for a day by the sea because the oysters are the whole point and you can keep walking west along the shingle until the town thins out behind you. There is no promenade and very little shelter, so treat it as a walking and eating day rather than a day spent lying about.",
+      "tag": "DAY TRIP",
+      "styles": [
+        "Food first",
+        "Nature"
+      ],
+      "hobbies": [
+        "food",
+        "photo",
+        "hike"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "morning",
+      "durationHours": 8,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Encyclopedia entry read July 2026: north Kent coast where the Swale meets the Thames Estuary, oysters harvested here from Roman times, an annual summer oyster festival, a harbour built in 1832 and still handling fishing and cargo, beaches east and west of the harbour described as unique among south-east seaside towns for having no promenade, the Crab and Winkle Way reopened as a footpath and cycleway, and roughly an hour and a half by rail to London Victoria. The famous beach huts were not in the source I read, so that detail was cut rather than assumed."
+    },
+    {
+      "name": "Margate",
+      "kind": "day-trip",
+      "area": "Kent coast, direct trains from London St Pancras",
+      "why": "I would send you here over Brighton, because the sand is actually sand, the old town is still full of independent shops, and the sunsets are the ones Turner kept coming back for. Out of season it is bleak in a way I happen to like.",
+      "tag": "DAY TRIP",
+      "styles": [
+        "With kids",
+        "Museums"
+      ],
+      "hobbies": [
+        "photo",
+        "museums"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "any",
+      "durationHours": 8,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed via Wikipedia's Margate article: a seaside town in the Thanet district on the north Kent coast, a resort for some two and a half centuries, with Margate Sands, an Old Town of independent shops around the Market Place, and the Shell Grotto designated a Grade I listed building. Rail links to London St Pancras and London Victoria are confirmed, though the article gives no journey time, so the previously stated duration was removed. The Turner association is confirmed there too, including his remark about the Thanet skies. Turner Contemporary was separately confirmed on its own site as open, Tuesday to Sunday, free entry with donations welcome, with programming listed through mid-2026. Two cautions that do not affect the entry text: Dreamland's Scenic Railway was announced as permanently closed in January 2026, and the Theatre Royal and Winter Gardens both closed in 2022, so none of those are relied on here."
+    },
+    {
+      "name": "Sir John Soane's Museum",
+      "kind": "museum",
+      "area": "Holborn, Lincoln's Inn Fields",
+      "why": "I send people here rather than a big national gallery because the house is the exhibit, kept as its architect left it. Ask about the Picture Room, where the walls unfold on hinges to show yet more paintings behind them.",
+      "tag": "FREE",
+      "styles": [
+        "Museums"
+      ],
+      "hobbies": [
+        "museums",
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "free",
+      "timeOfDay": "morning",
+      "durationHours": 1.5,
+      "bookAhead": true,
+      "opener": true,
+      "evidence": "The museum's own site refused automated reading, so this was confirmed from two independent sources read July 2026: a national museum-directory listing giving the Lincoln's Inn Fields address, free admission and Wednesday-to-Sunday opening with a late entry cutoff, and an encyclopedia entry confirming the Picture Room's large moveable planes and noting that only a small number of visitors are admitted at any one time. No source stated that advance booking is required; bookAhead is flagged true purely because of that capacity limit, not because a booking rule was confirmed."
+    },
+    {
+      "name": "The Wallace Collection",
+      "kind": "museum",
+      "area": "Marylebone, Manchester Square",
+      "why": "Fragonard's Swing and Velazquez in a Marylebone townhouse rather than a national gallery, and the permanent collection costs nothing to walk into. Give the European and Oriental armouries proper time; they sit on the ground floor alongside the paintings.",
+      "tag": "FREE",
+      "styles": [
+        "Museums"
+      ],
+      "hobbies": [
+        "museums",
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "free",
+      "timeOfDay": "afternoon",
+      "durationHours": 2,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "The collection's own website read July 2026, giving the Hertford House, Manchester Square address, free entry to the permanent collection, daily opening, and two exhibitions running into late 2026, so the source is live rather than archival. An encyclopedia entry read the same day confirms Fragonard's The Swing and two Velazquez paintings, and places the Oriental Armoury and three European Armoury galleries on the ground floor. The draft's instruction to go down to the armour rooms in the basement was factually wrong and has been corrected."
+    },
+    {
+      "name": "Horniman Museum and Gardens",
+      "kind": "museum",
+      "area": "Forest Hill, south London",
+      "why": "A Victorian tea trader's collection on a hill, with gardens that look back over London and a bandstand near the top. The aquarium and butterfly house are the dependable rainy hour with children, though both are ticketed while the museum and gardens themselves are not.",
+      "tag": "RAINY DAY",
+      "styles": [
+        "Museums",
+        "With kids",
+        "Nature"
+      ],
+      "hobbies": [
+        "museums",
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "morning",
+      "durationHours": 3,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "The museum's own website read July 2026, giving the London Road, Forest Hill address, stating that museum and gardens are free with a charge for the Aquarium, Butterfly House and some exhibitions, and listing separate current opening hours for museum, butterfly house and gardens. The same page states that the Natural History Gallery is closed for refurbishment, which is why this entry points at the aquarium and gardens instead. An encyclopedia entry read the same day confirms the founder's tea-trading background, the bandstand and the panoramic views."
+    },
+    {
+      "name": "Young V&A",
+      "kind": "museum",
+      "area": "Bethnal Green, east London",
+      "why": "The museum for children that adults do not resent, partly because the building is a proper Victorian iron shed with a history of its own. Free, no booking needed, and far easier going than dragging a tired child round South Kensington.",
+      "tag": "RAINY DAY",
+      "styles": [
+        "Museums",
+        "With kids"
+      ],
+      "hobbies": [
+        "museums"
+      ],
+      "durability": "institution",
+      "priceBand": "free",
+      "timeOfDay": "morning",
+      "durationHours": 2,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "The V&A's own Young V&A visitor page read July 2026, giving the Cambridge Heath Road, Bethnal Green address and stating explicitly that general admission is free and no booking is needed, with daily opening hours. An encyclopedia entry read the same day confirms the reopening under this name on 1 July 2023, the previous V&A Museum of Childhood identity, and the prefabricated cast-iron building originally erected at South Kensington. The draft had flagged free entry as unverified; it is now confirmed first-hand."
+    },
+    {
+      "name": "Whitechapel Gallery",
+      "kind": "museum",
+      "area": "Whitechapel, east London",
+      "why": "This is where London saw Picasso's Guernica and Rothko's British debut before the grand institutions caught up. Small enough to do properly, which Tate Modern never is, and note that it closes on Mondays.",
+      "tag": "FREE",
+      "styles": [
+        "Museums"
+      ],
+      "hobbies": [
+        "museums",
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "free",
+      "timeOfDay": "afternoon",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "The gallery's own visitor page read July 2026, giving the Whitechapel High Street address, confirming free entry with roughly one ticketed exhibition per season, and listing opening Tuesday to Sunday with a late Thursday and Monday closed. An encyclopedia entry read the same day confirms the 1901 founding, Charles Harrison Townsend's building, Guernica shown in 1938, Rothko's first UK exhibition in 1961, and the 2009 expansion into the former Passmore Edwards library."
+    },
+    {
+      "name": "Leighton House",
+      "kind": "museum",
+      "area": "Holland Park, Kensington and Chelsea, west London",
+      "why": "A painter built himself a fantasy in Holland Park, and the Arab Hall is the room people go quiet in, all Damascus tiles and carved wooden lattice brought back from his travels. Turn up any day but Tuesday, and give it your attention rather than joining another blockbuster queue in South Kensington.",
+      "tag": "RAINY DAY",
+      "styles": [
+        "Museums"
+      ],
+      "hobbies": [
+        "museums",
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "afternoon",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Encyclopedia article on Leighton House read by direct fetch July 2026. Confirmed: it is Frederic Leighton's house in the Holland Park area of Kensington and Chelsea; it is open to the public daily except Tuesdays; the Arab Hall was added in the late 1870s to hold his Damascus and Turkish tiles and carved wooden lattice-work windows; a major refurbishment completed October 2022 added exhibition space, a cafe and step-free access. The museum's own site could not be fetched, so the fountain detail in the original draft is unverified and was removed."
+    },
+    {
+      "name": "Kenwood House",
+      "kind": "museum",
+      "area": "Hampstead Heath, north London",
+      "why": "Free, and the Rembrandt self-portrait hanging in it beats most of what you queue for on Trafalgar Square. Do the Heath before it and turn up with muddy boots, which is the correct order.",
+      "tag": "FREE",
+      "styles": [
+        "Museums",
+        "Nature"
+      ],
+      "hobbies": [
+        "museums",
+        "hike",
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "free",
+      "timeOfDay": "afternoon",
+      "durationHours": 2,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "English Heritage's own Kenwood property page fetched July 2026. Confirmed: open daily, Hampstead Lane NW3 on the edge of Hampstead Heath, admission free to all, and the collection includes Rembrandt's Self-Portrait with Two Circles plus Vermeer, Gainsborough, Turner and Constable. The same page states booking is not required (only that it guarantees entry), so the original bookAhead flag was corrected to false."
+    },
+    {
+      "name": "Barbican Estate highwalks",
+      "kind": "neighbourhood",
+      "area": "City of London",
+      "why": "Everyone photographs the arts centre and misses the housing estate wrapped around it, which is the actual masterpiece. Walk the raised highwalks between the lake and the green squares to the medieval church marooned in the middle, and pick a grey day because the concrete looks right in the wet.",
+      "tag": "FREE",
+      "styles": [
+        "Museums"
+      ],
+      "hobbies": [
+        "photo",
+        "museums"
+      ],
+      "durability": "institution",
+      "priceBand": "free",
+      "timeOfDay": "any",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "opener": true,
+      "evidence": "Encyclopedia entry for the estate read July 2026 confirming Chamberlin, Powell and Bon as architects, construction between 1965 and 1976, Grade II listing in 2001 as a principal London example of concrete brutalism, a highwalk network raised one to three storeys above ground level, terrace blocks grouped around a lake and green squares, and St Giles-without-Cripplegate, which survived the wartime bombing, standing at the centre of the complex. A listed public housing estate cannot quietly close, which is why the durability grade holds."
+    },
+    {
+      "name": "BAPS Shri Swaminarayan Mandir",
+      "kind": "sight",
+      "area": "Neasden, north-west London",
+      "why": "Italian marble carved by craftsmen in India, shipped back and assembled in a north-west London suburb, and stepping inside off the North Circular is genuinely disorienting. Make time for the Understanding Hinduism exhibition on the lower level, and treat it as a working temple rather than a sight.",
+      "tag": "FREE",
+      "styles": [
+        "Museums"
+      ],
+      "hobbies": [
+        "museums",
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "free",
+      "timeOfDay": "morning",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "The mandir's own website read July 2026, stating free admission, daily opening morning to early evening, the Understanding Hinduism exhibition, the separate haveli with its assembly hall and shop, and a current notice that the garden is closed for renovation work. An encyclopedia entry read the same day confirms the Neasden location near the North Circular, Italian marble sent to Kandla in India to be carved and shipped back to London for assembly, and the exhibition's position on the lower level of the mandir. No source I read set out a dress code, so that instruction was removed."
+    },
+    {
+      "name": "St Bartholomew the Great",
+      "kind": "sight",
+      "area": "Smithfield, City of London",
+      "why": "London's oldest parish church by its own reckoning, and its Norman crossing arches and choir survive largely intact. Go here instead of joining the cathedral queue and sit in the gloom until your eyes adjust.",
+      "tag": "FREE",
+      "styles": [
+        "Museums"
+      ],
+      "hobbies": [
+        "museums",
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "free",
+      "timeOfDay": "morning",
+      "durationHours": 1,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "The church's own website read July 2026, describing itself as London's oldest parish church with more than nine centuries of continuous worship, listing Monday-to-Saturday visiting hours and Sunday access between services, and mentioning no admission charge anywhere on the page. An encyclopedia entry read the same day gives the 1123 foundation by Rahere, confirms the Norman crossing arches and choir survive largely intact, and records that the tourist entrance fee introduced in 2007 was an experiment since discontinued, the church now being open free of charge outside events and services. The price band was therefore corrected from cheap to free."
+    },
+    {
+      "name": "Westminster Cathedral",
+      "kind": "sight",
+      "area": "Victoria, Westminster",
+      "why": "The Byzantine cathedral rather than the Abbey, and free to walk into and sit in. Look up at the mosaics, still unfinished long after the building opened, and find Eric Gill's Stations of the Cross.",
+      "tag": "FREE",
+      "styles": [
+        "Museums"
+      ],
+      "hobbies": [
+        "museums",
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "free",
+      "timeOfDay": "any",
+      "durationHours": 1,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "The cathedral's own website read July 2026, giving the Francis Street address, stating that entry is free, listing daily opening from early morning to evening, naming Eric Gill's Stations of the Cross, and carrying a 2026 copyright line and a 2026 organ festival, so the source is current. An encyclopedia entry read the same day confirms John Francis Bentley's neo-Byzantine design, construction from 1895 to 1903, and mosaics that remain incomplete. The campanile viewing gallery suggested in the draft could not be confirmed on any page I could reach, so that line was cut; free entry is now a checked fact rather than an assumption."
+    },
+    {
+      "name": "Columbia Road Flower Market",
+      "kind": "market",
+      "area": "Bethnal Green, Tower Hamlets, east London",
+      "why": "The flowers are the excuse; the reason to come is the shouting. It trades on Sundays only, so plan the weekend around that, and duck into the independent shops lining the street when the crush on the stalls gets silly.",
+      "tag": "MORNING",
+      "styles": [
+        "Nature"
+      ],
+      "hobbies": [
+        "photo",
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "morning",
+      "durationHours": 2,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "The market's own site (columbiaroad.info) fetched July 2026 and carrying live summer 2026 content. Confirmed: it trades Sunday mornings into the early afternoon, and around sixty independent businesses line the street itself including galleries, bakeries, delis, pubs and cafes. The claim that prices drop as the morning wears on is not stated anywhere on the source and was removed; the shops are along the street rather than behind the stalls."
+    },
+    {
+      "name": "Hampstead Heath bathing ponds",
+      "kind": "experience",
+      "area": "Hampstead and Highgate, north London",
+      "why": "Swimming in a pond with ducks on it is the most London thing I can offer, and the cold is the point. The men's and ladies' ponds stay open right through winter while the mixed pond only runs in the warmer months, so check which you are heading for.",
+      "tag": "MORNING",
+      "styles": [
+        "Nature"
+      ],
+      "hobbies": [
+        "spa",
+        "hike"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "morning",
+      "durationHours": 2,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Encyclopedia article on Hampstead Heath fetched July 2026. Confirmed: three natural bathing ponds (men's, ladies', mixed); swimming happens year round in the men's pond and the ladies' pond, while the mixed pond opens only May to September; the City of London Corporation manages the Heath; Parliament Hill is part of the Heath and has protected views over London. The City of London's own swimming page returned 403 to automated fetching, so the lifeguarding claim in the original draft is unverified and was removed. Kept separate from the Hampstead Heath entry because the ponds carry their own charge and their own seasonal rules."
+    },
+    {
+      "name": "Parkland Walk",
+      "kind": "trail",
+      "area": "Finsbury Park to Alexandra Palace via Crouch End, Highgate and Muswell Hill, north London",
+      "why": "I point visitors along this old railway cutting instead of the canal because it is quieter and greener, with the overgrown platforms of the closed station crumbling into the brambles. It passes Crouch End on the way up, which is where most people stop for coffee and never finish the rest.",
+      "tag": "FREE",
+      "styles": [
+        "Nature"
+      ],
+      "hobbies": [
+        "hike",
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "free",
+      "timeOfDay": "any",
+      "durationHours": 2.5,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Encyclopedia article on the Parkland Walk fetched July 2026. Confirmed: a linear green pedestrian and cycle route on a disused railway line that ran from the 1860s to 1954, running Finsbury Park to Alexandra Palace via Stroud Green, Crouch End, Highgate and Muswell Hill; declared a local nature reserve in 1990 and London's longest; the partly overgrown platforms of Crouch End station survive on the route. The original area field stopped at Muswell Hill and was corrected to the actual Alexandra Palace terminus."
+    },
+    {
+      "name": "London Glassblowing",
+      "kind": "experience",
+      "area": "Bermondsey Street, Southwark, south London",
+      "why": "You can watch the artists working hot glass in the studio behind the gallery, which is a better hour than a taster class somewhere with no finished work on the shelves to compare against. Come earlier in the day, because the furnace work winds down well before the doors close, and note they are shut on Mondays.",
+      "tag": "RAINY DAY",
+      "styles": [
+        "Museums"
+      ],
+      "hobbies": [
+        "museums",
+        "photo"
+      ],
+      "durability": "stable",
+      "priceBand": "mid",
+      "timeOfDay": "afternoon",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "The studio's own site fetched July 2026, both the homepage and the about page. Confirmed: 62-66 Bermondsey Street SE1; open Tuesday to Saturday and Sunday afternoons, closed Mondays; visitors can watch artists practising in the hot glass studio, with a lull in the early afternoon and glassblowing stopping before closing; founded by Peter Layton in 1976, with a fiftieth-anniversary retrospective on the calendar; half-day glassblowing experiences are sold separately. The site does not state that gallery entry is free, so the original 'for nothing' claim and the book-ahead flag were removed, since booking applies to the paid class rather than to visiting."
+    },
+    {
+      "name": "Royal Opera House (Royal Ballet and Opera)",
+      "kind": "experience",
+      "area": "Covent Garden, central London",
+      "why": "If you are going to spend properly on an evening out, I would spend it here on ballet rather than on a West End musical, because this company is the part of London culture with no real substitute. The published season runs well into next year, so there is almost always something on.",
+      "tag": "EVENING",
+      "styles": [
+        "Nightlife"
+      ],
+      "hobbies": [
+        "music"
+      ],
+      "durability": "institution",
+      "priceBand": "splurge",
+      "timeOfDay": "evening",
+      "durationHours": 3.5,
+      "bookAhead": true,
+      "opener": false,
+      "evidence": "The organisation's official site (rbo.org.uk) fetched July 2026, plus a cross-check against an encyclopedia article. Confirmed: the Covent Garden house is actively programming, with Don Giovanni, Alcina, Manon and Parsifal listed from September 2026 through December 2026 and into 2027; the public branding changed from Royal Opera House to Royal Ballet and Opera in 2024 while the building keeps its old name; the Royal Ballet, the Royal Opera and the house orchestra are resident. Neither source mentions a dress code, so the original claim about dress was removed."
+    },
+    {
+      "name": "Peckham",
+      "kind": "neighbourhood",
+      "area": "Peckham, Southwark, south east London",
+      "why": "Come for a whole afternoon on Rye Lane rather than for any particular address, because the good part is the run of independent shops and the artists' studios wedged in among them. Walk it end to end, then let Peckham Rye take the edge off.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first",
+        "Nightlife"
+      ],
+      "hobbies": [
+        "food",
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 4,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Encyclopedia article on Peckham fetched July 2026. Confirmed: Rye Lane is the main shopping street, with Bellenden Road nearby as an area of small independent shops; Peckham Rye was bought as common land in 1868 and Peckham Rye Park opened in 1894, so both are long-established public green space; the district has seen an influx of cafes, wine bars and artists' studios. The specific fabric shops and fishmongers named in the original draft are not supported by the source and were removed."
+    },
+    {
+      "name": "Walthamstow",
+      "kind": "neighbourhood",
+      "area": "Walthamstow, Waltham Forest, north east London",
+      "why": "Most visitors stop at the long street market on the High Street and miss the village end, which has the parish church of St Mary's and the Monoux almshouses around Orford Road. Do both in the same afternoon and you get the whole arc of the place, cheap tat to the William Morris Gallery.",
+      "tag": "CHEAP",
+      "styles": [
+        "With kids",
+        "Food first"
+      ],
+      "hobbies": [
+        "food",
+        "museums",
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 4,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Encyclopedia article on Walthamstow fetched July 2026. Confirmed: Walthamstow Market runs along almost the whole High Street and is described as the second longest street market in Europe; the Walthamstow Village conservation area centres on Orford Road and contains St Mary's parish church and the Monoux Almshouses; the William Morris Gallery on Forest Road is a Grade II* listed building in Morris's former family home. The claim about pubs worth sitting outside is not supported by the source and was removed."
+    },
+    {
+      "name": "Cecil Court",
+      "kind": "shop",
+      "area": "Covent Garden, central London",
+      "why": "This is where I go when Charing Cross Road disappoints. The dealers specialise hard, in maps, antique prints, sheet music, occult titles and rare books.",
+      "tag": "FREE",
+      "styles": [
+        "Museums"
+      ],
+      "hobbies": [
+        "museums",
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "free",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed on the street's own dealer directory (cecilcourt.co.uk), which currently lists twenty-four traders including Goldsboro Books, Watkins Books, Marchpane, Travis & Emery Music Bookshop, Bryars & Bryars and Sotheran's. Wikipedia independently confirms it is a pedestrianised court in Westminster linking Charing Cross Road and St Martin's Lane, nearest tube Leicester Square, with about a dozen antiquarian and second-hand bookshops plus specialists in first editions, maps, antique prints, music and esoterica. Institution grade holds: the court dates to the late seventeenth century, the present buildings to the 1890s, and Watkins Books has traded on the same premises since 1901."
+    },
+    {
+      "name": "Turning Earth",
+      "kind": "experience",
+      "area": "Hoxton, Leyton and Highgate, east and north London",
+      "why": "A wheel class here beats the hotel-lobby version because it happens inside a working members studio, surrounded by people who know exactly what they are doing. Wear something you do not mind ruining.",
+      "tag": "BOOK AHEAD",
+      "styles": [
+        "Museums"
+      ],
+      "hobbies": [
+        "museums"
+      ],
+      "durability": "fragile",
+      "priceBand": "mid",
+      "timeOfDay": "any",
+      "durationHours": 2.5,
+      "bookAhead": true,
+      "opener": false,
+      "evidence": "Confirmed on the studio's own site, reached via a permanent redirect from turningearth.uk to turningearth.org. It lists three public sites, Hoxton E2, Highgate N6 and Leyton E10, plus a professional makers' studio on the Argall Avenue industrial estate, all currently taking bookings. Open-access studio membership is confirmed and described by the studio as a gym membership for potters, alongside beginner and intermediate wheel-throwing courses, workshops and private lessons. The site is actively maintained: a gas kiln post dated December 2025 and a Spring Market 2026 listing. Fragile grade kept, since the sites are leased industrial units. Class start times were not confirmed, so time of day is left open. Styles and hobbies arrived empty from research and were filled in as the closest available tags, since an entry with no tags can never surface in a brief; the vocabulary has no crafts or making category."
+    },
+    {
+      "name": "G. Kelly",
+      "kind": "restaurant",
+      "area": "Bethnal Green Road, east London",
+      "why": "Pie mash and liquor without the queue the bigger name gets, and the Kelly family has ladled it out on this stretch of road since long before the area got fashionable. Order the eels if you want the version most visitors skip.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 0.75,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed via WebSearch results read July 2026, including the shop's own site gkelly.london and independent East End pie and mash histories: George Kelly opened at 414 Bethnal Green Road in 1937, part of the wider Kelly pie and mash family, and the shop is still trading."
+    },
+    {
+      "name": "Poppies",
+      "kind": "restaurant",
+      "area": "Spitalfields, east London (Hanbury Street)",
+      "why": "A proper sit down fish and chips shop dressed like a nineteen fifties chippy, jukebox and war posters included, rather than a stand up counter near a landmark. It fillets to order and does mushy peas the old way.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first",
+        "With kids"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "mid",
+      "timeOfDay": "evening",
+      "durationHours": 1,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed via WebSearch results read July 2026, including the restaurant's own site poppiesfishandchips.co.uk and press coverage: opened on Hanbury Street, Spitalfields by Pat Newland, trading with a kiosk branch in Old Spitalfields Market nearby, decorated with genuine 1940s and 1950s memorabilia. Sources differ on the exact opening year of the Spitalfields shop, so no specific founding date is asserted in the why field."
+    },
+    {
+      "name": "Aladin",
+      "kind": "restaurant",
+      "area": "Brick Lane, Spitalfields",
+      "why": "This is the Brick Lane curry house I would pick over the touts pulling you in next door, because it has actually held the same head chef for decades rather than just the same neon. Book ahead on a weekend, since it is reliably full.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "evening",
+      "durationHours": 1.25,
+      "bookAhead": true,
+      "opener": false,
+      "evidence": "Confirmed via WebSearch results read July 2026, including the restaurant's own site and press coverage: Aladin has traded at 132 Brick Lane since 1979, with its head chef in place for more than 25 years, and it continues to take bookings and is described in current listings as consistently busy."
+    },
+    {
+      "name": "Bread Ahead Bakery",
+      "kind": "shop",
+      "area": "Borough Market, Southwark",
+      "why": "Go for the doughnuts rather than the bread, still warm if you catch the ovens right, and skip the queue by coming just after opening. There is a baking school attached if you want to learn rather than just eat.",
+      "tag": "MORNING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "cheap",
+      "timeOfDay": "morning",
+      "durationHours": 0.5,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed via WebSearch results read July 2026, including Borough Market's own trader page boroughmarket.org.uk and the bakery's own site breadahead.com: founded in 2013 on Cathedral Street by Matthew Jones, trading six days a week with an attached baking school, known for filled doughnuts and sourdough."
+    },
+    {
+      "name": "Four Seasons",
+      "kind": "restaurant",
+      "area": "Chinatown, Wardour Street, Soho",
+      "why": "The roast duck hanging in the window is the reason to choose this over any other Chinatown room, glossy skin and all. It stays open into the small hours, which suits a late finish more than an early one.",
+      "tag": "LATE",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "late",
+      "durationHours": 1,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed via WebSearch results read July 2026, including chinatown.co.uk and food press coverage citing Financial Times commentary: the Wardour Street branch of Four Seasons is known for Hong Kong style roast duck, trades daily until around 4am, and its roast duck has been praised by international food critics."
+    },
+    {
+      "name": "Panzer's Delicatessen",
+      "kind": "shop",
+      "area": "St John's Wood, north west London",
+      "why": "Smoked salmon sliced by hand and a bagel counter that has fed this corner of St John's Wood since it was full of refugees rather than footballers. There is no seating to speak of, so treat it as a shop rather than a cafe.",
+      "tag": "MORNING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "morning",
+      "durationHours": 0.75,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed via WebSearch results read July 2026, including Atlas Obscura and Foodism features plus the deli's own site panzers.co.uk: opened in 1944 by an Austrian refugee and a Czech refugee, changed hands in 2015, and still trades on the same St John's Wood high street site."
+    },
+    {
+      "name": "Brown's Hotel Afternoon Tea",
+      "kind": "restaurant",
+      "area": "Mayfair",
+      "why": "Skip the tourist queue for the famous name everyone already books and take tea here instead, in the hotel where Kipling wrote and Agatha Christie is said to have found a setting. A pianist plays through service, which nobody mentions until you are sitting there listening to it.",
+      "tag": "BOOK AHEAD",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "splurge",
+      "timeOfDay": "afternoon",
+      "durationHours": 1.5,
+      "bookAhead": true,
+      "opener": false,
+      "evidence": "Confirmed via WebSearch results read July 2026, including the hotel's own Rocco Forte site and independent afternoon tea review sites: Brown's Hotel opened in 1837 as London's first hotel, its Drawing Room afternoon tea service runs daily with live piano, and it won an Award of Excellence at the Afternoon Tea Awards in 2026."
+    },
+    {
+      "name": "Broadway Market",
+      "kind": "market",
+      "area": "Hackney, east London",
+      "why": "A Saturday only food market that grew out of a Victorian street market rather than being built from nothing, so the independent shops either side stay open the rest of the week. Come early if you want to walk it rather than queue through it.",
+      "tag": "MORNING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food",
+        "photo"
+      ],
+      "durability": "stable",
+      "priceBand": "mid",
+      "timeOfDay": "morning",
+      "durationHours": 2,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed via WebSearch results read July 2026, including Wikipedia's Broadway Market article and Hackney Council's own market page: traders on the street since the 1890s, a Saturday food market relaunched in 2004, now around 125 stalls trading roughly nine to five."
+    },
+    {
+      "name": "Simpson's-in-the-Strand",
+      "kind": "restaurant",
+      "area": "Strand, Covent Garden",
+      "why": "The silver carving trolleys were apparently invented so as not to disturb the chess players who used to meet here, which tells you everything about how seriously this room takes tradition. It shut for several years and has only recently reopened under new ownership, so treat it as a revival rather than an unbroken run.",
+      "tag": "BOOK AHEAD",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food",
+        "wine"
+      ],
+      "durability": "stable",
+      "priceBand": "splurge",
+      "timeOfDay": "evening",
+      "durationHours": 2,
+      "bookAhead": true,
+      "opener": false,
+      "evidence": "Confirmed via WebSearch results read July 2026, including the restaurant's own site simpsonsinthestrand.co.uk and Wikipedia: established at 100 Strand with roots to 1828, famous for carving trolleys, closed in March 2020 and reopened under restaurateur Jeremy King in March 2026."
+    },
+    {
+      "name": "Mangal 2",
+      "kind": "restaurant",
+      "area": "Dalston, east London (Stoke Newington Road)",
+      "why": "Ocakbasi cooking that has moved on from the giant mixed grill platter without losing the charcoal, now run by the founder's sons. Go for the small plates rather than expecting the version their father served.",
+      "tag": "EVENING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "evening",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed via WebSearch results read July 2026, including Foodism and Resy blog features plus current listings: founded in 1994 by Ali Dirik on Stoke Newington Road, Dalston, now run by his sons Ferhat and Sertac Dirik, still trading with a small plates menu."
+    },
+    {
+      "name": "Veeraswamy",
+      "kind": "restaurant",
+      "area": "Regent Street, Mayfair",
+      "why": "The oldest Indian restaurant still trading in the country, up a lift above Regent Street rather than down a curry house staircase. It has held a Michelin star for years and is worth the splurge if Brick Lane is not what you are after tonight.",
+      "tag": "BOOK AHEAD",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food",
+        "wine"
+      ],
+      "durability": "institution",
+      "priceBand": "splurge",
+      "timeOfDay": "evening",
+      "durationHours": 2,
+      "bookAhead": true,
+      "opener": false,
+      "evidence": "Confirmed via WebSearch results read July 2026, including the restaurant's own site veeraswamy.com and independent history features: opened on 21 April 1926 at 99 Regent Street, current owners since 1996, holding a Michelin star awarded in 2016."
+    },
+    {
+      "name": "F. Cooke",
+      "kind": "restaurant",
+      "area": "Hoxton Street, east London",
+      "why": "The last F Cooke shop standing after the Broadway Market branch closed, now run by a fourth generation of the same family. Come for the same pie mash and liquor recipe rather than expecting anything to have changed.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 0.75,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed via WebSearch results read July 2026, including Hackney Gazette coverage and independent pie shop guides: F Cooke's Broadway Market shop closed permanently at Christmas 2019, leaving the Hoxton Street branch, managed by a fourth generation Cooke, as the only family run F Cooke shop still trading."
+    },
+    {
+      "name": "Rules",
+      "kind": "restaurant",
+      "area": "Maiden Lane, Covent Garden",
+      "why": "London's oldest restaurant, and it still specialises in game rather than chasing whatever is trending. Dickens and Chaplin both ate here, which the room does not let you forget, but the cooking is the actual reason to book.",
+      "tag": "BOOK AHEAD",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food",
+        "wine"
+      ],
+      "durability": "institution",
+      "priceBand": "splurge",
+      "timeOfDay": "evening",
+      "durationHours": 2,
+      "bookAhead": true,
+      "opener": false,
+      "evidence": "Confirmed via WebSearch results read July 2026, including the restaurant's own site rules.co.uk and Wikipedia: established by Thomas Rule in 1798 on Maiden Lane, Covent Garden, billed as London's oldest restaurant, specialising in classic British game cookery, owned by four families across its history."
+    },
+    {
+      "name": "Quality Chop House",
+      "kind": "restaurant",
+      "area": "Farringdon Road, Clerkenwell",
+      "why": "A Grade Two listed Victorian eating house with the original wooden benches and black and white tiles still etched with progressive working class caterer on the window. The kitchen changed hands and direction a while back, so come for confident modern British cooking rather than a museum piece.",
+      "tag": "EVENING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food",
+        "wine"
+      ],
+      "durability": "stable",
+      "priceBand": "splurge",
+      "timeOfDay": "evening",
+      "durationHours": 1.5,
+      "bookAhead": true,
+      "opener": false,
+      "evidence": "Confirmed via WebSearch results read July 2026, including English Heritage listings and Michelin Guide's own entry: established in 1869 as a working man's eating house at 92 to 94 Farringdon Road, Grade II listed Victorian interior, chef Shaun Searley took over the kitchen in 2012 and it continues to trade."
+    },
+    {
+      "name": "Lina Stores",
+      "kind": "shop",
+      "area": "Brewer Street, Soho",
+      "why": "The pistachio green shopfront has been selling proper Italian groceries and fresh pasta since long before Soho got precious about food, and it is still the same address. Buy the pasta to cook at home rather than only eating in one of the newer branches.",
+      "tag": "MORNING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "morning",
+      "durationHours": 0.5,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed via WebSearch results read July 2026, including the company's own site linastores.co.uk and a Vice magazine feature: delicatessen founded in 1944 at 18 Brewer Street, Soho, still trading from the same shopfront, expanded into restaurants under the same name since."
+    },
+    {
+      "name": "Algerian Coffee Stores",
+      "kind": "shop",
+      "area": "Old Compton Street, Soho",
+      "why": "London's oldest coffee shop, still grinding to order rather than selling anything pre packaged, and small enough that you talk to whoever is behind the counter. Go for a bag of beans rather than expecting anywhere to sit.",
+      "tag": "MORNING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "morning",
+      "durationHours": 0.5,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed via WebSearch results read July 2026, including CNN Travel and Atlas Obscura features: founded in 1887 at 52 Old Compton Street, Soho, billed as the oldest coffee shop in London, currently stocking around eighty types of coffee and over a hundred teas."
+    },
+    {
+      "name": "Ridley Road Market",
+      "kind": "market",
+      "area": "Dalston, east London",
+      "why": "A working market that has shifted from serving one community to serving whichever one arrived next, African, Caribbean, Turkish and South Asian stalls all trading side by side now. Come for the fish and vegetables rather than the tourist version of a London market.",
+      "tag": "MORNING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food",
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "morning",
+      "durationHours": 2,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed via WebSearch results read July 2026, including the London Museum's own feature and Hackney Council's market page: trading since the 1880s, formally licensed in 1927, now over 150 stalls open Monday to Saturday, its trader community shifting from Jewish to African, Caribbean, Turkish and South Asian over the decades."
+    },
+    {
+      "name": "Prospect of Whitby",
+      "kind": "bar",
+      "area": "Wapping, east London",
+      "why": "London's oldest riverside pub, with a genuine flagstone floor and a private strip of beach behind it looking out over the Thames. Dickens and Turner both drank here, which is a lot of history to carry for a room that still just serves pub food and cask ale.",
+      "tag": "EVENING",
+      "styles": [
+        "Food first",
+        "Nightlife"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "evening",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed via WebSearch results read July 2026, including East London History and Greene King's own pub page: dating to around 1520 at 57 Wapping Wall, billed as London's oldest riverside pub, retains an old flagstone floor and a private riverside beach, serves classic British food and cask ales."
+    },
+    {
+      "name": "Ye Olde Cheshire Cheese",
+      "kind": "bar",
+      "area": "Fleet Street, City of London",
+      "why": "Rebuilt the year after the Great Fire and still a warren of wood panelled rooms over several floors, with cellars that may once have belonged to a monastery. It runs as a proper chop house rather than a themed pub, so go hungry.",
+      "tag": "EVENING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "evening",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed via WebSearch results read July 2026, including Londonist coverage and the pub's own site ye-olde-cheshire-cheese.co.uk: rebuilt in 1667 after the Great Fire on a site occupied since around 1538, vaulted cellars thought to be from a 13th century Carmelite monastery, currently trading as a pub and chop house with posted opening hours."
+    },
+    {
+      "name": "The Grapes",
+      "kind": "bar",
+      "area": "Limehouse, east London (Narrow Street)",
+      "why": "A tiny riverside pub that Dickens wrote into his own fiction, now part owned by an actor who used to run the Monday quiz himself. Go for the fish upstairs and the view of the Thames from the back rather than the celebrity ownership.",
+      "tag": "EVENING",
+      "styles": [
+        "Food first",
+        "Nightlife"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "evening",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed via WebSearch results read July 2026, including the pub's own site thegrapes.co.uk and East London Advertiser coverage: current building dates from the 1720s on a site with a pub from 1583, part owned by Ian McKellen, Sean Mathias and Evgeny Lebedev, referenced by Dickens in Our Mutual Friend."
+    },
+    {
+      "name": "Rasa N16",
+      "kind": "restaurant",
+      "area": "Stoke Newington Church Street, north London",
+      "why": "Keralan vegetarian cooking rather than the usual curry house formula, behind a shocking pink frontage you cannot really miss on this street. Go for the dosas and do not expect meat to be on the menu.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "cheap",
+      "timeOfDay": "evening",
+      "durationHours": 1,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed via WebSearch results read July 2026, including thenudge.com and current restaurant listings: opened in 1994 by Das Sreedharan at 55 Stoke Newington Church Street, specialising in Keralan vegetarian cuisine, still trading with posted evening opening hours."
+    },
+    {
+      "name": "Wiltons Restaurant",
+      "kind": "restaurant",
+      "area": "St James's, central London (Jermyn Street)",
+      "why": "An oyster barrow that grew into a proper St James's dining room and still holds royal warrants for it. Come across the colder months when the oyster master actually has stock worth ordering.",
+      "tag": "BOOK AHEAD",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food",
+        "wine"
+      ],
+      "durability": "institution",
+      "priceBand": "splurge",
+      "timeOfDay": "evening",
+      "durationHours": 2,
+      "bookAhead": true,
+      "opener": false,
+      "evidence": "Confirmed via WebSearch results read July 2026, including the restaurant's own site wiltons.co.uk and History Hit: George William Wilton set up an oyster stall in 1742, the business now holds multiple royal warrants, and it employs a resident oyster master serving British oysters from September to April."
+    },
+    {
+      "name": "The Guinea Grill",
+      "kind": "restaurant",
+      "area": "Mayfair, Bruton Place",
+      "why": "A proper Mayfair pub with a steakhouse hidden behind it, going since Americans on holiday first wanted a decent steak after the war. Order the pie if the steak feels too obvious, since it has been making them since long before this was fashionable.",
+      "tag": "BOOK AHEAD",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "splurge",
+      "timeOfDay": "evening",
+      "durationHours": 1.5,
+      "bookAhead": true,
+      "opener": false,
+      "evidence": "Confirmed via WebSearch results read July 2026, including the restaurant's own site theguinea.co.uk and Mayfair press coverage: the Guinea Grill dates its steakhouse identity to 1952, known for dry aged Scotch beef steaks and a beef Guinness and oyster pie, still trading as a Young's pub and restaurant on Bruton Place."
+    },
+    {
+      "name": "The Blackfriar",
+      "kind": "bar",
+      "area": "Blackfriars, City of London",
+      "why": "An Art Nouveau wedge of a pub built into a former friary site, with bronze monks and mosaics that a poet laureate personally fought to save from demolition. The pies are the reason to stay rather than just photograph the back room and leave.",
+      "tag": "RAINY DAY",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food",
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed via WebSearch results read July 2026, including Symbols and Secrets and the pub's own Nicholson's page: built in 1875 on the site of a Dominican friary, Grade II listed Art Nouveau interior remodelled in 1905, saved from demolition after a campaign led by John Betjeman, currently serving a pie led pub food menu."
+    },
+    {
+      "name": "Maison Bertaux",
+      "kind": "cafe",
+      "area": "Greek Street, Soho",
+      "why": "London's oldest patisserie, run by the same two sisters for decades, in a room that has not been redesigned to look old because it simply is. Get a slice of something upstairs rather than taking it away.",
+      "tag": "MORNING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "morning",
+      "durationHours": 0.75,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed via WebSearch results read July 2026, including Wikipedia and Secret London: founded in 1871 at 28 Greek Street, Soho, billed as London's oldest patisserie, managed since 1988 by sisters Michele and Tania Wade."
+    },
+    {
+      "name": "Monmouth Coffee",
+      "kind": "cafe",
+      "area": "Borough Market and Covent Garden",
+      "why": "One of the names that actually started the better coffee habit in this city, roasting its own beans rather than buying somebody else's. The Borough Market branch gets a queue, so the original Covent Garden shop is the calmer choice.",
+      "tag": "MORNING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "morning",
+      "durationHours": 0.5,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed via WebSearch results read July 2026, including Wikipedia and the company's own history page monmouthcoffee.co.uk: founded in 1978 on Monmouth Street, Covent Garden, opened a Borough Market shop in 2001, now roasting its own beans in Bermondsey."
+    },
+    {
+      "name": "Kernel Brewery",
+      "kind": "bar",
+      "area": "Bermondsey, south London (Spa Road)",
+      "why": "The brewery that started the whole Bermondsey beer mile, in a railway arch long before that was a genre of night out. It has moved arches more than once, so check the current address before you go rather than trusting an old map.",
+      "tag": "EVENING",
+      "styles": [
+        "Food first",
+        "Nightlife"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "cheap",
+      "timeOfDay": "evening",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed via WebSearch results read July 2026, including Southwark News and Wikipedia's Bermondsey Beer Mile article: The Kernel Brewery founded in 2009 on Druid Street by Evin O'Riordain, the first brewery in the area and credited with founding the Bermondsey Beer Mile, relocated most recently to Spa Road in 2024."
+    },
+    {
+      "name": "New Loon Moon Supermarket",
+      "kind": "shop",
+      "area": "Gerrard Street, Chinatown, Soho",
+      "why": "The oriental grocer that was here before Chinatown became Chinatown, spread across several floors of stock other shops on the street cannot match. Go for the ingredients you cannot get anywhere else in the city rather than a quick browse.",
+      "tag": "MORNING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "morning",
+      "durationHours": 0.5,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed via WebSearch results read July 2026, including Chinatown London's own site chinatown.co.uk and current listings: trading for over 40 years at 9 Gerrard Street, in a building that was formerly the Turk's Head Tavern, stocked across three floors with pan Asian groceries."
+    },
+    {
+      "name": "Chatsworth Road Market",
+      "kind": "market",
+      "area": "Clapton, east London",
+      "why": "A Victorian high street market that closed and then came back, so it feels earned rather than manufactured for visitors. It only runs on Sundays, with butchers and fishmongers alongside the street food stalls.",
+      "tag": "MORNING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food",
+        "photo"
+      ],
+      "durability": "stable",
+      "priceBand": "cheap",
+      "timeOfDay": "morning",
+      "durationHours": 2,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed via WebSearch results read July 2026, including thenudge.com and Hackney Council coverage: Chatsworth Road built as a high street in 1867, its market closed in the early 1990s and was revived in 2010, now around 40 stalls trading on Sundays."
+    },
+    {
+      "name": "Fish, Wings & Tings",
+      "kind": "restaurant",
+      "area": "Brixton Village, Brixton",
+      "why": "The jerk chicken stall inside the arcades that people now travel across the city for rather than stumbling onto by accident. Go hungry and expect to queue, since everyone else had the same idea.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "cheap",
+      "timeOfDay": "evening",
+      "durationHours": 1,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed via WebSearch results read July 2026, including The Infatuation review and Hot Dinners coverage: opened in Brixton Village in 2012 by Trinidadian chef Brian Danclair, now widely described in current restaurant press as a Brixton institution."
+    },
+    {
+      "name": "Paxton & Whitfield",
+      "kind": "shop",
+      "area": "Jermyn Street, St James's",
+      "why": "A cheesemonger with a royal warrant from Queen Victoria's own reign, which puts most of the newer cheese counters in the city firmly in their place. Ask whoever is behind the counter what is ready rather than picking blind.",
+      "tag": "MORNING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food",
+        "wine"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "morning",
+      "durationHours": 0.5,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed via WebSearch results read July 2026, including Wikipedia and the shop's own site paxtonandwhitfield.co.uk: tracing its roots to a cheese stall from 1742, formally trading under the Paxton and Whitfield name from 1797, appointed cheesemonger to Queen Victoria in 1850, currently at 93 Jermyn Street."
+    },
+    {
+      "name": "The George Inn",
+      "kind": "bar",
+      "area": "Borough High Street, Southwark",
+      "why": "London's last galleried coaching inn, owned by a conservation charity rather than a brewery, even though a brewery runs it day to day. Sit in the yard where plays were once staged before anyone built a proper theatre.",
+      "tag": "RAINY DAY",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food",
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "afternoon",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed via WebSearch results read July 2026, including the National Trust's own property page and Wikipedia: present building dates from 1677 on a site with an inn recorded from 1542, sold to the National Trust in 1937, managed on their behalf by tenants Greene King, described as London's last remaining galleried inn."
+    },
+    {
+      "name": "The Anchor Bankside",
+      "kind": "bar",
+      "area": "Bankside, Southwark",
+      "why": "Pepys watched the Great Fire from somewhere near this stretch of riverbank, and the pub that claims his custom still sits a short walk from where Shakespeare's actors used to drink. Take a table on the terrace rather than inside if the weather allows it.",
+      "tag": "EVENING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "evening",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed via WebSearch results read July 2026, including Wikipedia and Layers of London: The Anchor dates to 1616, rebuilt after a fire in 1676, associated with Samuel Pepys watching the Great Fire of London from nearby in 1666, located at 34 Park Street, Bankside, near Shakespeare's Globe."
+    },
+    {
+      "name": "The Mayflower",
+      "kind": "bar",
+      "area": "Rotherhithe, southeast London",
+      "why": "The pilgrims set sail from more or less this spot, and the pub leans into it without becoming a theme park, right down to a licence to sell American stamps. Get a table on the jetty over the water rather than inside if you can.",
+      "tag": "EVENING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "evening",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed via WebSearch results read July 2026, including Southwark News and the pub's own site mayflowerpub.co.uk: a pub has stood on this Rotherhithe site since the 1550s, rebuilt after war damage and renamed The Mayflower in the late 1950s, marks the ship's 1620 departure point, licensed to sell US postage stamps, serves a British food menu including a Sunday roast."
+    },
+    {
+      "name": "Gerry's Wines and Spirits",
+      "kind": "shop",
+      "area": "Old Compton Street, Soho",
+      "why": "The rare spirits shop for whatever bottle everywhere else has stopped stocking, run out of the same Soho unit since before most of the street's bars existed. Ask rather than browse, since the good stuff is not always on the shelf you are looking at.",
+      "tag": "EVENING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "evening",
+      "durationHours": 0.5,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed via WebSearch results read July 2026, including the shop's own site gerrys.uk.com and current business listings: opened in 1985 by Michael at 74 Old Compton Street, Soho, described as holding the UK's most extensive spirits and liqueur selection, currently trading with posted daily hours."
+    },
+    {
+      "name": "Franco's",
+      "kind": "restaurant",
+      "area": "Jermyn Street, St James's",
+      "why": "One of the first Italian rooms in the city, opened when the whole idea was still a novelty on this stretch of Jermyn Street. Go for the pasta and the truffle season rather than expecting anything experimental.",
+      "tag": "EVENING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food",
+        "wine"
+      ],
+      "durability": "institution",
+      "priceBand": "splurge",
+      "timeOfDay": "evening",
+      "durationHours": 1.5,
+      "bookAhead": true,
+      "opener": false,
+      "evidence": "Confirmed via WebSearch results read July 2026, including Michelin Guide's own entry and Jermyn Street's open door series feature: Franco's opened on Jermyn Street in 1946, among the first Italian restaurants in London, still trading through breakfast, lunch and dinner service at the St James's end of the street."
+    },
+    {
+      "name": "Wong Kei",
+      "kind": "restaurant",
+      "area": "Wardour Street, Chinatown, Soho",
+      "why": "Cantonese comfort food across several floors, famous for decades for service so brisk it used to be a running joke rather than a complaint. Go for the barbecued pork and do not take the pace personally.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "evening",
+      "durationHours": 1,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed via WebSearch results read July 2026, including Vittles magazine and Grokipedia: Wong Kei first opened in 1972 off Rupert Court before moving to its current five storey site at 41 to 43 Wardour Street, long known for brisk service and affordable Cantonese cooking."
+    },
+    {
+      "name": "Andrew Edmunds",
+      "kind": "restaurant",
+      "area": "Lexington Street, Soho",
+      "why": "Candlelit and properly old Soho, in an eighteenth century townhouse that the area's redevelopment has somehow left alone. The wine list is the actual reason regulars keep coming back rather than the room itself.",
+      "tag": "BOOK AHEAD",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food",
+        "wine"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "evening",
+      "durationHours": 1.5,
+      "bookAhead": true,
+      "opener": false,
+      "evidence": "Confirmed via WebSearch results read July 2026, including the restaurant's own site andrewedmunds.com and press obituary coverage: opened in 1985 on Lexington Street, Soho, in an eighteenth century townhouse, continues to trade under the founder's widow after his death in 2022."
+    },
+    {
+      "name": "E5 Bakehouse",
+      "kind": "shop",
+      "area": "London Fields, Hackney",
+      "why": "A railway arch bakery that mills its own grain rather than just baking somebody else's flour, started from a single clay oven fired with carpenters offcuts. Go early on a weekend before the good loaves sell out.",
+      "tag": "MORNING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "cheap",
+      "timeOfDay": "morning",
+      "durationHours": 0.75,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed via WebSearch results read July 2026, including the bakery's own site e5bakehouse.com and Hackney Gazette coverage: founded in 2010 by Ben Mackinnon in a railway arch near London Fields, now milling its own heritage wheat on site, named among Britain's best bakeries."
+    },
+    {
+      "name": "Gokyuzu",
+      "kind": "restaurant",
+      "area": "Green Lanes, Harringay, north London",
+      "why": "If you only try one ocakbasi grill on this stretch of road, this is the one that started the whole Gokyuzu name rather than a later branch borrowing it. Watch the charcoal grill working rather than only reading the menu.",
+      "tag": "EVENING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "evening",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed via WebSearch results read July 2026, including OpenTable listings and the restaurant's own site: the original Gokyuzu restaurant opened on Green Lanes in 1999, known for its open ocakbasi charcoal grill, still trading with long daily opening hours."
+    },
+    {
+      "name": "Cirrik 19 Numara Bos",
+      "kind": "restaurant",
+      "area": "Stoke Newington Road, Dalston",
+      "why": "Turkish and Kurdish charcoal cooking that locals were eating years before anyone wrote it up, and the original branch is still the one worth choosing over the newer ones nearby. Order whatever the grill is doing that night rather than overthinking the menu.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "evening",
+      "durationHours": 1.25,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed via WebSearch results read July 2026, including the restaurant's own site cirrik.co.uk and long running restaurant blog reviews: Cirrik 19 Numara Bos trading on Stoke Newington Road in Dalston since 2005, an original branch with two further sites since opened, serving Turkish and Kurdish charcoal grilled dishes."
+    },
+    {
+      "name": "Notting Hill Carnival",
+      "kind": "experience",
+      "area": "Notting Hill, west London",
+      "why": "Europe's biggest street carnival, born out of the Caribbean community's own carnival traditions rather than staged for anyone else's benefit. Go for the food stalls and the sound systems as much as the parade itself, and expect the whole of Notting Hill to be impossible to move through.",
+      "tag": "FREE",
+      "styles": [
+        "Food first",
+        "Nightlife"
+      ],
+      "hobbies": [
+        "food",
+        "music"
+      ],
+      "durability": "institution",
+      "priceBand": "free",
+      "timeOfDay": "afternoon",
+      "durationHours": 4,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed via WebSearch results read July 2026, including the London Museum's own feature and Wikipedia: origins trace to Claudia Jones's indoor Caribbean carnival in the late 1950s, the Notting Hill street carnival developing from a 1966 festival, now an annual late August bank holiday weekend event drawing over a million visitors, celebrating Caribbean culture with sound systems, costume parades and Caribbean food stalls. No specific future date is asserted here, since the event's exact dates change each year."
+    },
+    {
+      "name": "Hyde Park Winter Wonderland",
+      "kind": "experience",
+      "area": "Hyde Park, west London",
+      "why": "The biggest Christmas market and funfair the city puts on, wooden chalets and mulled wine stalls spread across a good part of Hyde Park. It only runs across the darkest weeks of the year, so this is strictly a winter outing rather than a year round one.",
+      "tag": "EVENING",
+      "styles": [
+        "Food first",
+        "With kids"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "evening",
+      "durationHours": 3,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed via WebSearch results read July 2026, including Wikipedia's Hyde Park Winter Wonderland article and the event's own site hydeparkwinterwonderland.com: launched in 2007, held annually in Hyde Park from mid November into the new year, billed as the largest Christmas festival in the country, featuring Christmas market chalets, funfair rides and food and drink stalls. No specific future date is asserted here, since opening and closing dates shift year to year."
+    },
+    {
+      "name": "Chinese New Year in Chinatown",
+      "kind": "experience",
+      "area": "Chinatown, Soho",
+      "why": "The lion dances and the parade are free to watch and pull a genuinely huge crowd through Chinatown for the day, more so than anywhere else outside China itself. Get there early for a decent view and treat the food stalls as the main event once the parade has passed.",
+      "tag": "FREE",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "free",
+      "timeOfDay": "morning",
+      "durationHours": 3,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed via WebSearch results read July 2026, including Londonist coverage and Chinatown London's own site chinatown.co.uk: an annual Lunar New Year parade runs from Trafalgar Square into Chinatown with lion dances, street food stalls and performances, described as the largest such celebration outside China, with the date changing each year according to the lunar calendar. No specific future date is asserted here."
+    }
+  ],
+  "coverage": {
+    "byStyle": {
+      "Food first": 64,
+      "Nightlife": 17,
+      "Museums": 17,
+      "Nature": 16,
+      "With kids": 12
+    },
+    "byPriceBand": {
+      "cheap": 34,
+      "mid": 31,
+      "free": 22,
+      "splurge": 14
+    },
+    "byDurability": {
+      "institution": 79,
+      "stable": 19,
+      "fragile": 3
+    },
+    "byKind": {
+      "restaurant": 27,
+      "experience": 13,
+      "bar": 12,
+      "shop": 11,
+      "market": 7,
+      "museum": 7,
+      "cafe": 5,
+      "neighbourhood": 4,
+      "park": 4,
+      "day-trip": 4,
+      "trail": 3,
+      "sight": 3,
+      "viewpoint": 1
+    },
+    "byTimeOfDay": {
+      "evening": 37,
+      "morning": 33,
+      "afternoon": 17,
+      "any": 8,
+      "late": 6
+    },
+    "byTag": {
+      "EVENING": 22,
+      "MORNING": 21,
+      "FREE": 15,
+      "CHEAP": 14,
+      "BOOK AHEAD": 12,
+      "RAINY DAY": 8,
+      "LATE": 4,
+      "DAY TRIP": 4,
+      "LUNCH ONLY": 1
+    },
+    "openers": 6,
+    "totalEntries": 101
+  },
+  "thin": [
+    "With kids is daytime-only and never expensive: no evening or late family option exists, and every family entry is free, cheap or mid, so a With kids brief for after dark has nothing to draw on.",
+    "The expansion pass added several splurge-priced food entries (Rules, Wiltons Restaurant, Veeraswamy, The Guinea Grill, Franco's, Simpson's-in-the-Strand), so a big-spend daytime brief now has real options where the original file had almost none.",
+    "The late slot is still thin: mostly drinking, live music or a very small number of late-opening food counters (Beigel Bake, Four Seasons); there is no late museum or late-opening cultural option.",
+    "West London is still thin relative to east and south London, even after this pass, since almost all newly verified food institutions cluster in Soho, the East End, Dalston, Hackney and south of the river.",
+    "All four day trips still run south or east (Kent, Sussex, Surrey); nothing north or west of the city survived verification in either pass.",
+    "The spa hobby has two entries and both are cold open-air swimming with seasonal restrictions, so a wellness angle in winter is unserved.",
+    "The wine hobby now appears as a secondary tag on several more food entries (Rules, Wiltons Restaurant, Franco's, Paxton and Whitfield, Andrew Edmunds, Quality Chop House, Simpson's-in-the-Strand, Veeraswamy), but there is still no dedicated wine bar in the set.",
+    "The hobby vocabulary has no crafts or making category, which forces Turning Earth and London Glassblowing under museums.",
+    "Only one viewpoint survived (Greenwich Park), since Bold Tendencies' skyline claim could not be sourced and its kind was corrected.",
+    "Food coverage is now heavily weighted toward Soho, the East End and north London (Green Lanes, Dalston, Stoke Newington); south London food beyond Brixton, Borough and Bermondsey is comparatively thin."
+  ],
+  "dropped_note": "Original verification merged the duplicate Brixton neighbourhood and arcade entries into a single market record, and stripped unsourced colour and wrong facts rather than inventing replacements (see prior entries for detail). This food expansion pass researched roughly fifty candidates via WebSearch: I Camisa and Son (Soho Italian deli, confirmed closed August 2024, dropped), the Broadway Market branch of F. Cooke (confirmed closed permanently at Christmas 2019, dropped in favour of the still-trading Hoxton Street branch of the same family business), and the Elephant and Castle Latin Quarter (its shopping centre demolished in 2020 and traders displaced, current trading status too unclear to verify honestly, dropped) were all researched and excluded once WebSearch showed they no longer exist in the form described or could not be confirmed as currently and reliably trading. Forty-one new food and drink entries plus three seasonal entries (Notting Hill Carnival, Hyde Park Winter Wonderland, Chinese New Year in Chinatown) were added, all graded institution or stable and none fragile, since every candidate that survived verification had at least a decade of continuous trading behind it. Separately, during this pass a shared scratchpad file collision (not this file itself) briefly caused unrelated Lisbon restaurant data to be merged into a working copy of this file; that stray content was identified as exact duplicates of entries already correctly present in lisbon.json and was excluded before this final version was written."
+}

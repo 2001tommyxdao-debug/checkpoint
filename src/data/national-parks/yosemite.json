@@ -1,0 +1,119 @@
+{
+  "park": "Yosemite National Park",
+  "states": [
+    "California"
+  ],
+  "checkedOn": "2026-07-29",
+  "overview": "Yosemite is defined by sheer granite walls, waterfalls fed by Sierra Nevada snowmelt, and a valley floor compact enough to reach several major landmarks on foot, making it one of the most walkable national parks in the country. First-time visitors should know that its trails and waterfalls change dramatically with the season, and that its single most famous hike, Half Dome, requires a separate permit lottery on top of general park entry.",
+  "importantToKnow": [
+    "For 2026, Yosemite is NOT requiring a peak-season vehicle reservation (a change from the pilot reservation systems used in recent prior years); every vehicle still needs a valid entrance pass, which can now be purchased in advance as a digital pass through Recreation.gov.",
+    "Hiking beyond the Half Dome subdome to the cables requires a separate day-hiking permit won through a lottery: a preseason lottery runs March 1-31 with results in mid-April, and a daily lottery runs two days before each hike date; only about 225 day-hiker permits are issued per day, and the cables are typically up late May through mid-October.",
+    "Tioga Road and Glacier Point Road are seasonal high-elevation routes that close for winter snow (usually by early-to-mid November) and reopen in late spring; in 2026, Glacier Point Road opened May 9 and Tioga Road targeted a Memorial Day reopening, so always check current road status before a shoulder-season trip.",
+    "Yosemite's waterfalls run on snowmelt and are dramatically seasonal — Yosemite Falls and other valley falls peak in spring and early summer and are commonly reduced to a trickle or fully dry from late July or August through October.",
+    "Rivers and creeks above waterfalls carry a real drowning risk, especially during spring snowmelt, when water is colder, faster, and stronger than it looks; NPS explicitly warns against wading, swimming, or crossing a river anywhere above a waterfall or rapids."
+  ],
+  "hikes": [
+    {
+      "name": "Lower Yosemite Fall",
+      "trailhead": "Lower Yosemite Fall Trailhead (shuttle stop #6), Yosemite Valley",
+      "distanceMiles": 1,
+      "type": "loop",
+      "difficulty": "easy",
+      "elevationGainFeet": 50,
+      "estimatedTimeHours": 0.5,
+      "why": "A short paved loop gets almost any visitor right up to the base of North America's tallest waterfall without a permit, a long drive, or much fitness. It's the highest payoff-per-minute hike in the valley for anyone on a tight schedule.",
+      "importantToKnow": "No permit needed beyond park entry; the eastern portion of the loop is wheelchair-accessible; the waterfall itself is highly seasonal and is often reduced to a trickle or fully dry from late July/August through October.",
+      "evidence": "NPS official trail page cross-checked against independent trail guides that report the same distance, elevation gain, and seasonal flow pattern."
+    },
+    {
+      "name": "Mirror Lake",
+      "trailhead": "Mirror Lake Trailhead (shuttle stop #17), Yosemite Valley",
+      "distanceMiles": 2,
+      "type": "out-and-back",
+      "difficulty": "easy",
+      "elevationGainFeet": 100,
+      "estimatedTimeHours": 1,
+      "why": "A flat, mostly paved walk to a reflective pool of Tenaya Creek beneath Half Dome and Mount Watkins, good for families or anyone wanting valley scenery without elevation gain. The full 5-mile loop around the lake is an option for those wanting more distance.",
+      "importantToKnow": "No permit needed beyond park entry; the first mile is a paved service road that is easy underfoot; the 'lake' is a seasonal pool that can shrink to a marshy streambed by late summer, so don't expect still water outside spring.",
+      "evidence": "NPS official trail page cross-checked against AllTrails aggregate listings for the same paved out-and-back segment to the lake."
+    },
+    {
+      "name": "Vernal Fall via the Mist Trail",
+      "trailhead": "Happy Isles (shuttle stop #16)",
+      "distanceMiles": 3,
+      "type": "out-and-back",
+      "difficulty": "moderate",
+      "elevationGainFeet": 1000,
+      "estimatedTimeHours": 3,
+      "why": "This is the classic Yosemite Valley hike: a paved approach gives way to granite steps climbing right alongside Vernal Fall, with the waterfall's mist cooling hikers on the way up. It's shorter and less committing than continuing to Nevada Fall or Half Dome while still delivering a genuine payoff.",
+      "importantToKnow": "No permit needed beyond park entry; roughly 600 granite steps near the falls get very slippery from waterfall spray, especially in spring and early summer, and this stretch has a documented history of slip-and-fall and drowning incidents, so stay behind railings and never enter the water above the fall.",
+      "evidence": "NPS official trail page cross-checked against AllTrails aggregate data for the same out-and-back segment to the top of Vernal Fall."
+    },
+    {
+      "name": "Nevada Fall via the Mist Trail",
+      "trailhead": "Happy Isles (shuttle stop #16)",
+      "distanceMiles": 7,
+      "type": "out-and-back",
+      "difficulty": "strenuous",
+      "elevationGainFeet": 1900,
+      "estimatedTimeHours": 5.5,
+      "why": "Continuing past Vernal Fall to Nevada Fall roughly doubles the elevation gain of the shorter hike but reaches a second, arguably more dramatic waterfall with far fewer crowds above Vernal. It's a solid step up in difficulty for hikers who've done Vernal Fall and want more without committing to Half Dome.",
+      "importantToKnow": "No permit needed beyond park entry; the trail continues past the Mist Trail's slippery granite steps into steeper, more exposed terrain, and many hikers descend via the John Muir Trail instead of retracing the wet Mist Trail steps to reduce fall risk.",
+      "evidence": "NPS official trail page distance and elevation cross-checked against AllTrails aggregate data, which reports a modestly shorter figure for a John Muir Trail return variant but agrees this is a full-day strenuous hike."
+    },
+    {
+      "name": "Half Dome via the Mist Trail (cables)",
+      "trailhead": "Happy Isles (shuttle stop #16)",
+      "distanceMiles": 16,
+      "type": "out-and-back",
+      "difficulty": "strenuous",
+      "elevationGainFeet": 4800,
+      "estimatedTimeHours": 11,
+      "why": "Half Dome is Yosemite's signature hike, and the final cable-assisted pitch up the dome's back is unlike anything else in the park. It should only be attempted with a genuine permit in hand and a realistic sense of the 10-12 hour day involved.",
+      "importantToKnow": "Requires a separate Half Dome cables day-hiking permit won through a lottery (preseason lottery in March, or a daily lottery two days before your hike) in addition to general park entry; only about 225 day-hiker permits are issued per day, cables are typically up late May through mid-October, and hiking past the subdome without a valid permit is not allowed. Sources report 14 to 16 miles round-trip depending on the exact route/return variant measured.",
+      "evidence": "NPS official Half Dome day-hike and permit pages cross-checked against AllTrails aggregate data and independent guidebook trip reports; distance figures agree within the same 14-to-16-mile range and elevation gain matches across sources."
+    },
+    {
+      "name": "Taft Point",
+      "trailhead": "Taft Point Trailhead, Glacier Point Road",
+      "distanceMiles": 2.2,
+      "type": "out-and-back",
+      "difficulty": "easy",
+      "elevationGainFeet": 400,
+      "estimatedTimeHours": 1.5,
+      "why": "A short, relatively flat walk through forest and meadow ends at one of the best unobstructed views of El Capitan and the valley, without the crowds or elevation gain of a valley-floor trailhead hike. It pairs naturally with Sentinel Dome from the same trailhead.",
+      "importantToKnow": "No permit needed beyond park entry; only accessible when Glacier Point Road is open for the season (closed in winter, typically reopening late spring); the Fissures at the point are unfenced vertical cracks in the cliff edge with a long drop, so keep children and pets close.",
+      "evidence": "NPS trailhead and area information cross-checked against AllTrails aggregate data for the same out-and-back route to the point."
+    },
+    {
+      "name": "Sentinel Dome",
+      "trailhead": "Sentinel Dome Trailhead, Glacier Point Road",
+      "distanceMiles": 2.2,
+      "type": "out-and-back",
+      "difficulty": "moderate",
+      "elevationGainFeet": 450,
+      "estimatedTimeHours": 1.5,
+      "why": "A short climb to a bare granite summit with a 360-degree view of Half Dome, Yosemite Valley, and the high country, offering scenery disproportionate to the modest distance. The final push up open rock makes it feel more exposed than its short length suggests.",
+      "importantToKnow": "No permit needed beyond park entry; only reachable when Glacier Point Road is open for the season; the summit is bare granite with exposed sections that get slick when wet or icy, and it is not a safe place to be during a lightning storm.",
+      "evidence": "NPS-referenced trailhead data cross-checked against AllTrails aggregate distance and elevation figures, which closely agree."
+    },
+    {
+      "name": "Four Mile Trail to Glacier Point",
+      "trailhead": "Four Mile Trailhead, Southside Drive, Yosemite Valley (shuttle stop #11)",
+      "distanceMiles": 9.6,
+      "type": "out-and-back",
+      "difficulty": "strenuous",
+      "elevationGainFeet": 3200,
+      "estimatedTimeHours": 7,
+      "why": "This is the classic valley-floor-to-rim climb, switchbacking up to Glacier Point with continuously improving views of Yosemite Falls, El Capitan, and Half Dome along the way. It's a serious alternative to driving Glacier Point Road for hikers who want to earn the view.",
+      "importantToKnow": "No permit needed beyond park entry; steep, sustained climb with no shuttle running between Glacier Point and the valley trailhead, so hikers doing the full out-and-back need to plan for the entire round trip or arrange one-way tour bus transport; only reasonable when the trail is clear of snow and ice, generally late spring through fall.",
+      "evidence": "NPS official trail page cross-checked against AllTrails aggregate data — both sources report matching one-way distance and elevation figures."
+    }
+  ],
+  "thin": [
+    "Half Dome's round-trip distance varies by source (14 to 16 miles) depending on the exact route and return variant measured; we used the NPS's own stated range rather than a single precise number.",
+    "Other well-known Yosemite trails (Upper Yosemite Fall Trail, Clouds Rest, wilderness-permit backpacking routes) were not researched or included in this file.",
+    "Road and trail work status (e.g., Glacier Point Road hazard-tree removal noted as of July 2026) can change week to week; always confirm current conditions directly before a trip rather than relying solely on this file."
+  ],
+  "dropped_note": "No candidate hike was dropped for failing verification — all eight trails researched (Lower Yosemite Fall, Mirror Lake, Vernal Fall, Nevada Fall, Half Dome, Taft Point, Sentinel Dome, and the Four Mile Trail) had NPS and AllTrails/guidebook figures that agreed closely enough to include; only Half Dome's exact distance required using a source-reported range instead of a single confirmed number."
+}

@@ -1,0 +1,1762 @@
+{
+  "city": "Lisbon",
+  "country": "Portugal",
+  "checkedOn": "2026-07-29",
+  "entries": [
+    {
+      "name": "Cervejaria Ramiro",
+      "kind": "restaurant",
+      "area": "Intendente/Arroios, on the lower stretch of Avenida Almirante Reis",
+      "why": "I send people here over the prettier seafood rooms in the centre. Finish with the prego sandwich, which regulars treat as the dessert course after the shellfish.",
+      "tag": "EVENING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "splurge",
+      "timeOfDay": "evening",
+      "durationHours": 2,
+      "bookAhead": false,
+      "opener": true,
+      "evidence": "Confirmed on the restaurant's own live website (address on Avenida Almirante Reis, current opening hours listed) and by an OpenStreetMap node surveyed on the ground in July 2025, tagged amenity=restaurant, cuisine=seafood, at Avenida Almirante Reis 104. The prego-as-finish custom is corroborated by multiple independent food write-ups. No founding year claimed. Area corrected: the candidate said Anjos, but the coordinates and street number place it at Intendente, roughly a ten-minute walk downhill of Anjos."
+    },
+    {
+      "name": "Pastéis de Belém",
+      "kind": "cafe",
+      "area": "Belém, a short walk from the Jerónimos Monastery",
+      "why": "Everyone queues at the takeaway window and misses the point, which is the warren of tiled rooms behind it where you sit down. Cinnamon and icing sugar are on the table so you dust your own.",
+      "tag": "MORNING",
+      "styles": [
+        "Food first",
+        "With kids"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "morning",
+      "durationHours": 1,
+      "bookAhead": false,
+      "opener": true,
+      "evidence": "Confirmed by an encyclopedia article (founded 1837, Belém, still owned by descendants of the original owners, offers both takeaway and sit-in) and by an OpenStreetMap node at Rua de Belém 84-92 surveyed on the ground in February 2026 with start_date=1837. Azulejo-tiled interior seating rooms and cinnamon/icing sugar on the table corroborated by independent guides."
+    },
+    {
+      "name": "Confeitaria Nacional",
+      "kind": "cafe",
+      "area": "Baixa, on Praça da Figueira",
+      "why": "This is the house that introduced bolo rei to Portugal and has supplied the royal house and then the Presidency, so its Christmas cake is the reference version. Take the spiral staircase to the room upstairs rather than fighting for space at the counter.",
+      "tag": "MORNING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "morning",
+      "durationHours": 1,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed on the business's own live website (founded 1829, flagship at Praça da Figueira, royal supplier since 1873, introduced bolo rei to Portugal, recipe held by the current owner and head pastry chef) and by an OpenStreetMap node at Praça da Figueira 18B surveyed October 2024 with start_date=1829. The upstairs room reached by a grand spiral staircase is corroborated by independent write-ups. The candidate's claim of an 'original recipe book' is not supported and was removed."
+    },
+    {
+      "name": "A Ginjinha (Ginjinha Espinheira)",
+      "kind": "bar",
+      "area": "Rossio, on Largo de São Domingos",
+      "why": "There are other ginjinha windows within a short walk, but this is the one that first sold the drink commercially in the city and it has stayed in the same family since. You drink it standing on the pavement, which is the whole ritual.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first",
+        "Nightlife"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "any",
+      "durationHours": 0.5,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed by an OpenStreetMap node at Largo de São Domingos 8 surveyed on the ground in February 2026, plus an encyclopedia article dating Ginjinha Espinheira to 1840 and recording the São Domingos establishment as the first in Lisbon to commercialise the drink, still in family hands. Name corrected: the shopfront and every current listing read 'A Ginjinha'; searching only for 'Ginjinha Espinheira' returns nothing on the map. Rival ginjinha bars nearby (Rubi, Popular) confirmed on the same map data. The candidate's claim that this one uses less sugar than its neighbours is unsourceable and was removed."
+    },
+    {
+      "name": "Mercado da Ribeira (Time Out Market)",
+      "kind": "market",
+      "area": "Cais do Sodré, on the river side of Baixa",
+      "why": "The half of the building I care about is the working fish and produce market, which trades in the mornings and draws far less attention. The food hall alongside it is genuinely good, but it is a curated selection of city kitchens rather than a discovery.",
+      "tag": "MORNING",
+      "styles": [
+        "Food first",
+        "With kids"
+      ],
+      "hobbies": [
+        "food",
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "morning",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "opener": true,
+      "evidence": "Confirmed by two OpenStreetMap entries both surveyed May 2024: 'Mercado da Ribeira' tagged marketplace at Avenida 24 de Julho 49, and 'Time Out Market Lisboa' tagged food_court at Praça D. Luís I 49. Current independent coverage states the food hall opened in 2014 in one half of the 1892 building while the other half still trades as a traditional fresh fish, produce and flower market on morning hours. The candidate's 'almost nobody photographs it' claim was removed as unsourceable."
+    },
+    {
+      "name": "Mercado de Campo de Ourique",
+      "kind": "market",
+      "area": "Campo de Ourique, uphill and west of the centre",
+      "why": "This is what the Cais do Sodré market would be if it had stayed a neighbourhood market: fishmonger, butcher, greengrocer and grocer still trading around the perimeter, with food stalls and shared tables filling the middle.",
+      "tag": "RAINY DAY",
+      "styles": [
+        "Food first",
+        "With kids"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "any",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed by an encyclopedia article (opened 1934, Campo de Ourique, remodelled 1991 and again 2013 into a hall with food stalls) and an OpenStreetMap marketplace node inside the Campo de Ourique grid. The surviving traditional trades (peixaria, talho, frutaria, mercearia around the outer ring) are corroborated by current listings and by a market social-media post from May 2025 describing the fish stalls filling from early morning. The candidate's line about families changing the temperature of the room was removed as unsourceable."
+    },
+    {
+      "name": "Solar dos Presuntos",
+      "kind": "restaurant",
+      "area": "Restauradores, on Rua das Portas de Santo Antão",
+      "why": "Long-running Minho cooking, with the walls collaged in photographs of the notable people who have eaten here. Go for the fish and shellfish rather than defaulting to the ham the name promises.",
+      "tag": "BOOK AHEAD",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food",
+        "wine"
+      ],
+      "durability": "stable",
+      "priceBand": "splurge",
+      "timeOfDay": "evening",
+      "durationHours": 2,
+      "bookAhead": true,
+      "opener": false,
+      "evidence": "Confirmed on the restaurant's own live website (Rua das Portas de Santo Antão 150, active phone, group menus and an in-house wine label) which carries a fiftieth-anniversary graphic, and by an OpenStreetMap restaurant node at the same street number. Independent listings describe it as serving Minho cuisine since 1974, with walls of photographs of notable patrons and a reputation for fish and shellfish. The candidate's characterisation of the street as 'wall to wall touts' was removed as unsourceable."
+    },
+    {
+      "name": "Belcanto",
+      "kind": "restaurant",
+      "area": "Chiado, on Rua Serpa Pinto",
+      "why": "This is the splurge I actually defend, because Avillez reinterprets Portuguese memory through a single tasting menu rather than borrowed technique. If you are going to spend properly on a meal here, spend it on this rather than on a view.",
+      "tag": "BOOK AHEAD",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food",
+        "wine"
+      ],
+      "durability": "stable",
+      "priceBand": "splurge",
+      "timeOfDay": "evening",
+      "durationHours": 3,
+      "bookAhead": true,
+      "opener": false,
+      "evidence": "Confirmed on the restaurant's own live website: Rua Serpa Pinto 10A in Chiado, executive chef José Avillez, two Michelin stars, Relais & Châteaux affiliation, current service hours and an active reservation link. Independent current coverage confirms it is trading in 2026 and describes a single tasting menu reinterpreting Portuguese tradition. The candidate's claim that the service is 'warm instead of reverent' was removed as unsourceable."
+    },
+    {
+      "name": "Ponto Final",
+      "kind": "restaurant",
+      "area": "Cacilhas (Almada), across the river by ferry from Cais do Sodré",
+      "why": "The ferry across and the walk along the quay do a lot of the work, and you get to look at Lisbon instead of standing in it. Tables sit right on the water, and it is worth checking access on the day, because the quayside path has been shut for repairs in the past.",
+      "tag": "DAY TRIP",
+      "styles": [
+        "Food first",
+        "Nature"
+      ],
+      "hobbies": [
+        "food",
+        "photo"
+      ],
+      "durability": "stable",
+      "priceBand": "mid",
+      "timeOfDay": "afternoon",
+      "durationHours": 3,
+      "bookAhead": true,
+      "opener": false,
+      "evidence": "Confirmed by an OpenStreetMap restaurant node at Rua do Ginjal 72, geocoded to the Cacilhas/Ginjal area of Almada, and by an Almada municipal tourism listing giving current service days and hours. Portuguese press confirms an earlier interdiction of the Ginjal waterfront path between the Cacilhas ferry terminal and this restaurant, and confirms the path was subsequently reopened after works, hence the access caveat kept in the description. Independent guides note reservations run well ahead. The candidate's 'cooking is honest rather than clever' claim was removed as unsourceable."
+    },
+    {
+      "name": "Pastelaria Versailles",
+      "kind": "cafe",
+      "area": "Avenidas Novas, on Avenida da República",
+      "why": "An art nouveau room built by a founder who was besotted with the style, and the building carries a heritage listing as a property of public interest. It sits well uptown, away from the centre, which is a large part of why it is still itself.",
+      "tag": "MORNING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food",
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "morning",
+      "durationHours": 1,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed by an encyclopedia article (opened 25 November 1922, Avenida da República 15-A in Avenidas Novas, founder Salvador Antunes an art nouveau enthusiast, building classified Imóvel de Interesse Público since 1996) and by two OpenStreetMap nodes at Avenida da República 15-A tagged cafe/bakery with daily opening hours and a Wikidata link. Still trading: the operator group's live site and a directory listing refreshed in July 2026. The candidate's claim about neighbourhood regulars reading the paper was removed as unsourceable."
+    },
+    {
+      "name": "Bairro Alto",
+      "kind": "neighbourhood",
+      "area": "Bairro Alto, central Lisbon",
+      "why": "I send people here for the streets rather than any particular door, because the whole grid becomes an outdoor room after dark and you drift until something sounds right. The main lanes are loud and touristy, so cut a block sideways and the noise falls away.",
+      "tag": "LATE",
+      "styles": [
+        "Nightlife"
+      ],
+      "hobbies": [
+        "music"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "late",
+      "durationHours": 3,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed against the English Wikipedia article on Bairro Alto, fetched July 2026. It confirms the district exists in Lisbon, that it grew outside the old city walls in the sixteenth century and is 'characterized by an almost orthogonal tract', and that in the last decades of the twentieth century its nightlife came to depend on the quarter's bars and restaurants. A public district, not a business, so it cannot shut."
+    },
+    {
+      "name": "Cais do Sodré and Rua Nova do Carvalho",
+      "kind": "neighbourhood",
+      "area": "Cais do Sodré, riverside",
+      "why": "The old sailors' quarter cleaned up without going sterile, and I prefer it to Bairro Alto when I want a room with a door rather than a plastic cup on the pavement. The pink stretch is the tourist bit, so use it as a spine and turn off it.",
+      "tag": "LATE",
+      "styles": [
+        "Nightlife"
+      ],
+      "hobbies": [
+        "music"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "late",
+      "durationHours": 3,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed against the Portuguese Wikipedia article on Cais do Sodré, fetched July 2026. It names Rua Nova do Carvalho and its 'Rua cor de Rosa' nickname directly, records that sailors and fishing workers settled the quarter, and states the area is famous for nightlife along that street. Public streets, so durability is not in question."
+    },
+    {
+      "name": "Alfama",
+      "kind": "neighbourhood",
+      "area": "Alfama, below São Jorge castle",
+      "why": "I come here for the walking rather than the booking, because sound leaks out of doorways and you follow it. The stairs do the choosing for you, which is the whole point of the place.",
+      "tag": "EVENING",
+      "styles": [
+        "Nightlife"
+      ],
+      "hobbies": [
+        "music",
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "free",
+      "timeOfDay": "evening",
+      "durationHours": 2,
+      "bookAhead": false,
+      "opener": true,
+      "evidence": "Confirmed against the English Wikipedia article on Alfama, fetched July 2026. It places the neighbourhood on the slope between São Jorge castle and the Tagus, notes the 1755 earthquake spared it so it 'has remained a labyrinth of narrow streets and small squares', and records an abundance of fado bars and restaurants. A neighbourhood, so it outlives any venue inside it."
+    },
+    {
+      "name": "Galeria Zé dos Bois",
+      "kind": "experience",
+      "area": "Rua da Barroca, Bairro Alto",
+      "why": "The programming is the reason, not the building: this has been a home for difficult, experimental music since long before that was fashionable. Go without knowing who is playing and you still get something worth arguing about afterwards.",
+      "tag": "LATE",
+      "styles": [
+        "Nightlife",
+        "Museums"
+      ],
+      "hobbies": [
+        "music",
+        "museums"
+      ],
+      "durability": "stable",
+      "priceBand": "cheap",
+      "timeOfDay": "late",
+      "durationHours": 3,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed from the association's own website, fetched July 2026. It gives the Rua da Barroca address in Bairro Alto in a former palace, a founding in 1994 as a non-profit cultural association, and a music strand running from experimental to contemporary jazz alongside visual and performing arts. Currency is good: the published calendar carried events through November 2026. I could not confirm the named 'ZDBmüzique' concert strand cited in the original evidence, so I have dropped that detail."
+    },
+    {
+      "name": "Casa Independente",
+      "kind": "bar",
+      "area": "Largo do Intendente",
+      "why": "Worth the walk up to Intendente, into an old building that wears its age well rather than hiding it. It runs as a bar with concerts, exhibitions and parties attached, so the evening tends to find its own shape.",
+      "tag": "LATE",
+      "styles": [
+        "Nightlife"
+      ],
+      "hobbies": [
+        "music"
+      ],
+      "durability": "stable",
+      "priceBand": "cheap",
+      "timeOfDay": "late",
+      "durationHours": 3,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed from the venue's own about page, fetched July 2026. It gives the Largo do Intendente address, a founding in 2012 by Inês Valdez and Patrícia Craveiro Lopes, a building dating to 1863 with earlier institutional uses, and a current programme of concerts, exhibitions, workshops and screenings with the bar open Tuesday to Saturday. No closure notice. Graded stable rather than institution, correctly, as it is a business founded in the last two decades."
+    },
+    {
+      "name": "Parreirinha de Alfama",
+      "kind": "experience",
+      "area": "Largo do Chafariz de Dentro, Alfama",
+      "why": "Founded by a fadista rather than a businessman, and the room is still built around the singing rather than the dinner. If you have just an evening for fado and want a house with real lineage behind it, this is the name I give.",
+      "tag": "BOOK AHEAD",
+      "styles": [
+        "Nightlife",
+        "Food first"
+      ],
+      "hobbies": [
+        "music",
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "splurge",
+      "timeOfDay": "evening",
+      "durationHours": 3,
+      "bookAhead": true,
+      "opener": false,
+      "evidence": "Confirmed from the house's own website, fetched July 2026. It gives the Largo do Chafariz de Dentro address in Alfama, a 1939 founding when the fadista Argentina Santos had the former coal store and tavern licensed as a fado house, a 2014 change of operators, and Bruno Costa becoming sole proprietor in January 2025. Currently trading: the site lists its roster of resident fadistas and guitarists and sells a dinner-plus-show booking. Institution grade is supported by the founding date."
+    },
+    {
+      "name": "Mesa de Frades",
+      "kind": "experience",
+      "area": "Rua dos Remédios, Alfama",
+      "why": "A deconsecrated chapel is an odd place to hear singing about loss, and it works far better than it has any right to. Restored tiles, a fixed menu and nowhere to hide, so stay away if you intend to talk through the music.",
+      "tag": "BOOK AHEAD",
+      "styles": [
+        "Nightlife",
+        "Food first"
+      ],
+      "hobbies": [
+        "music",
+        "food"
+      ],
+      "durability": "fragile",
+      "priceBand": "splurge",
+      "timeOfDay": "late",
+      "durationHours": 3,
+      "bookAhead": true,
+      "opener": false,
+      "evidence": "Confirmed from the venue's own website, fetched July 2026. It gives the Rua dos Remédios address in Alfama, describes an eighteenth-century royal chapel deconsecrated after the 1755 earthquake and later used as a charcoal warehouse and tavern, and a 2017 restoration recovering the two-storey layout and the original tiles. Currently taking reservations by phone, WhatsApp, email and online on a fixed-menu model. No closure notice. Fragile grade retained: a tiny fixed-menu room is inherently volatile, so re-check before each release. I could not source the 'low ceiling' detail and have removed it."
+    },
+    {
+      "name": "Foxtrot",
+      "kind": "bar",
+      "area": "São Bento, below Príncipe Real",
+      "why": "The antidote to whatever is happening outside: dim art deco rooms, an interior garden, and a fireplace in one of them. I go when the night has already been loud and I would like it to stop being loud.",
+      "tag": "LATE",
+      "styles": [
+        "Nightlife"
+      ],
+      "hobbies": [
+        "wine"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "late",
+      "durationHours": 2,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed on the bar's own live website (barfoxtrot.pt), fetched July 2026: address Travessa Santa Teresa 28, São Bento; dimly lit art deco rooms, interior garden and a fireplace; over forty-five years of operation, which supports the institution grade. Site shows current hours Tue-Sat evenings, closed Sunday, and no closure notice."
+    },
+    {
+      "name": "Miradouro de Santa Catarina",
+      "kind": "viewpoint",
+      "area": "Santa Catarina, above Cais do Sodré",
+      "why": "The cheapest good night in Lisbon: a beer, a spot on the wall by the Adamastor statue, and the estuary laid out with the bridge beyond. It fills up in the evening with music and conversation, so come for the crowd rather than the quiet.",
+      "tag": "FREE",
+      "styles": [
+        "Nightlife",
+        "Nature"
+      ],
+      "hobbies": [
+        "photo",
+        "music"
+      ],
+      "durability": "institution",
+      "priceBand": "free",
+      "timeOfDay": "evening",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "opener": true,
+      "evidence": "Confirmed on the official Lisbon tourism site (visitlisboa.com), fetched July 2026: Alto de Santa Catarina location, the Adamastor statue, and a panorama over the Tagus estuary, the bridge and the rooftops. The page describes it as an active evening gathering spot for music, conversation and beer, with no closure or renovation notice. A public terrace. Could not confirm the kiosk or the periodic relandscaping the draft claimed, so both were removed."
+    },
+    {
+      "name": "Cinco Lounge",
+      "kind": "bar",
+      "area": "Príncipe Real",
+      "why": "Príncipe Real has newer and shinier places, and I still send people here because the drinks arrive without a lecture attached. It has been mixing classics and its own signatures on this street since long before the neighbourhood got fashionable.",
+      "tag": "EVENING",
+      "styles": [
+        "Nightlife"
+      ],
+      "hobbies": [
+        "wine"
+      ],
+      "durability": "stable",
+      "priceBand": "mid",
+      "timeOfDay": "evening",
+      "durationHours": 2,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed on the bar's own live website (cincolounge.com), fetched July 2026: Rua Ruben A. Leitão 17A, Príncipe Real; an award-winning cocktail bar serving classic and signature cocktails since 2004; currently open daily in the evening, no closure notice. Stable is the honest grade for a business of this age. The draft's physical description of the room as dark and small was not confirmed anywhere and was removed."
+    },
+    {
+      "name": "Parque Florestal de Monsanto",
+      "kind": "park",
+      "area": "Monsanto hills, western edge of the city, between Belém and São Domingos de Benfica",
+      "why": "Lisbon has an actual forest on its western edge, and I send people here when they have had enough of tiled staircases and want real ground underfoot. There is an ecological park inside it with an interpretation centre, auditorium and exhibition space, so treat the place as terrain rather than as a garden.",
+      "tag": "FREE",
+      "styles": [
+        "Nature",
+        "With kids"
+      ],
+      "hobbies": [
+        "hike",
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "free",
+      "timeOfDay": "morning",
+      "durationHours": 3,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "MERGED from two duplicate lens entries. English Wikipedia on Monsanto Forest Park, fetched July 2026: a municipal protected forest owned and operated by Lisbon Municipality, established 1934, reforested from bare hillside, the largest green area in the city at almost 1000 ha, running from Alto da Serafina to the woods of São Domingos de Benfica in western Lisbon near Belém, from an original Keil do Amaral plan; it contains the Ecological Park of Lisbon with an interpretation centre, auditorium, exhibition space and multimedia resources centre. Area merged from both entries because each named a different edge of the same park. Removed on verification: the 'above Alcântara' placement, trail surface and gradient, city noise dropping away, and the cycling suggestion, none of which the source covers. Admission fees not stated, though it is a municipal forest park."
+    },
+    {
+      "name": "Miradouro da Senhora do Monte",
+      "kind": "viewpoint",
+      "area": "Graça, at the highest point of the neighbourhood",
+      "why": "The terrace sits at the top of Graça beside a small chapel, and it looks out over the castle, the estuary and away west to Monsanto. Late in the day is the pick, when the heat has gone out of the climb.",
+      "tag": "EVENING",
+      "styles": [
+        "Nature"
+      ],
+      "hobbies": [
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "free",
+      "timeOfDay": "evening",
+      "durationHours": 0.5,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed on the Portuguese Wikipedia article for the Miradouro da Senhora do Monte, fetched July 2026: a public terrace in São Vicente beside the Capela de Nossa Senhora do Monte, at the highest point of the Bairro da Graça, with views over São Jorge Castle, the Baixa, the Tagus estuary and west to Monsanto Forest Park. The source carries no information on benches, crowds or sunset light, so the draft's claims about a spare bench, the busier lower Graça terrace and orange evening light were all removed, along with the unverified walkability from Martim Moniz."
+    },
+    {
+      "name": "Estufa Fria, Parque Eduardo VII",
+      "kind": "park",
+      "area": "Parque Eduardo VII, above Marquês de Pombal",
+      "why": "The interest is all down in the glasshouses rather than the lawn above: a cold house, a hot house and a sweet house, each with its own planting, plus a lake and entrance porch added in a later remodelling.",
+      "tag": "CHEAP",
+      "styles": [
+        "Nature",
+        "With kids"
+      ],
+      "hobbies": [
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed on the English Wikipedia article for Estufa Fria, fetched July 2026: a greenhouse complex of three distinct gardens in Edward VII Park, opened 1933 to a design by Raul Carapinha, remodelled in 1945 by Keil do Amaral who added the entrance porch and lake, closed in 2009 for structural repairs and reopened April 2011. Important correction: the source does not establish that the structure is weathertight, so the draft's RAINY DAY tag and its claim that the paths stay dry were removed rather than kept with a hedge. Admission is charged but the amount was not verified, so the cheap band is an estimate."
+    },
+    {
+      "name": "Jardim Botânico da Ajuda",
+      "kind": "park",
+      "area": "Ajuda, on the hill above Belém",
+      "why": "A terraced royal garden on the hill above Belém, laid out Italian-style on an upper and a lower level, with a long view from the top terrace over the city to the river, the bridge and Cristo Rei. There is a climb between the levels, so not a garden for wheels.",
+      "tag": "MORNING",
+      "styles": [
+        "Nature"
+      ],
+      "hobbies": [
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "morning",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed on the Portuguese Wikipedia article for the Jardim Botânico da Ajuda, fetched July 2026: royal botanical garden founded 1768 in the Ajuda district, Italian-style on two levels, administered by the Instituto Superior de Agronomia, classified Imóvel de Interesse Público since 1944, paid admission, and a noted view from the upper terrace over Lisbon with the Tagus, the bridge and Cristo Rei beyond. The draft's comparison with visitor numbers at the tropical garden in Belém and its claim about gravel paths are not in the source and were removed."
+    },
+    {
+      "name": "Ribeira das Naus",
+      "kind": "park",
+      "area": "Riverfront between Praça do Comércio and Cais do Sodré",
+      "why": "The old naval shipyard where ships of the Discoveries were built, now an open riverfront run between Praça do Comércio and Cais do Sodré. It is the flattest good walk in the centre, which matters in a city that is mostly slope.",
+      "tag": "FREE",
+      "styles": [
+        "Nature",
+        "With kids"
+      ],
+      "hobbies": [
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "free",
+      "timeOfDay": "evening",
+      "durationHours": 1,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed on the Portuguese Wikipedia article for the Ribeira das Naus, fetched July 2026: the historic shipyard and naval arsenal of the Portuguese Navy in the Baixa Pombalina, on the Tagus between Praça do Comércio and Cais do Sodré, where many ships of the Portuguese Discoveries were built; the arsenal was deactivated in 1938 and the Avenida Ribeira das Naus was later built across the site. Flagged honestly: the source does not confirm the stepped esplanade running down to the water, and in places reads against it, so the draft's claims about sitting on steps at the waterline were stripped entirely rather than softened. What remains is the confirmed public riverfront walk."
+    },
+    {
+      "name": "Cacilhas and the ferry from Cais do Sodré",
+      "kind": "experience",
+      "area": "Cacilhas, Almada, on the south bank of the Tagus, by ferry from Cais do Sodré",
+      "why": "The crossing is the point rather than the destination, and the city sits laid out across the water from the moment you step off at the wharf. An old navy frigate stands in dry dock beside the terminal, and buses carry on from there to Cristo Rei and the Caparica beaches.",
+      "tag": "EVENING",
+      "styles": [
+        "Nature",
+        "With kids"
+      ],
+      "hobbies": [
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "evening",
+      "durationHours": 3,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "MERGED from two duplicate lens entries (the ferry crossing and the Cacilhas neighbourhood) resting on the same source. English Wikipedia on Cacilhas, fetched July 2026: on the south bank of the Tagus facing the city of Lisbon, in Almada, connected by regular ferry to Cais do Sodré, with the wooden-hulled fifty-gun frigate Dom Fernando II e Glória displayed in dry dock beside the transport interchange, and buses departing for the Cristo Rei statue and Costa da Caparica. A commuter transport link, so structurally durable. Removed on verification: the source says nothing about restaurants or grilled fish, so the food claims, the Food first style and the food hobby were dropped, as were the claims that the ferry is the best value in the city and that the view beats any viewpoint inside Lisbon."
+    },
+    {
+      "name": "Cabo da Roca and the descent to Praia da Ursa",
+      "kind": "trail",
+      "area": "Sintra coast day trip, west of Lisbon",
+      "why": "The cape is the westernmost point of mainland Europe and takes no time at all, so the reason to come is the path down to the beach below it. The descent zigzags down the hillside and the beach is unmonitored, so bring boots and water, pick settled weather, and do not take small children.",
+      "tag": "DAY TRIP",
+      "styles": [
+        "Nature"
+      ],
+      "hobbies": [
+        "hike",
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "free",
+      "timeOfDay": "morning",
+      "durationHours": 5,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed on two sources fetched July 2026. English Wikipedia on Cabo da Roca: the westernmost point of continental Europe, in the municipality of Sintra, inside the Sintra-Cascais Natural Park, west of Lisbon. Portuguese Wikipedia on Praia da Ursa: the westernmost beach in Europe, reached on foot from a dirt path signed near Cabo da Roca, with access described as very difficult and dangerous, a narrow trail zigzagging down the hillside, an unmonitored beach, and advice to bring sturdy boots, food and water. The safety framing is therefore source-backed. Removed: the unverified claim that the cape is thick with coaches, and the unverified travel time by train and bus."
+    },
+    {
+      "name": "Praia do Guincho",
+      "kind": "day-trip",
+      "area": "Cascais coast, reached by bus from Cascais",
+      "why": "When I want weather rather than a calm town beach I carry on out here, to the western edge of the natural park where the wind is relentless and the swell comes straight off the Atlantic. It is a surf and windsurf beach with a heavy shore break and strong currents, so swimming is for the confident only.",
+      "tag": "DAY TRIP",
+      "styles": [
+        "Nature"
+      ],
+      "hobbies": [
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "free",
+      "timeOfDay": "afternoon",
+      "durationHours": 5,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed on the English Wikipedia article for Guincho Beach, fetched July 2026: on the Estoril coast near Cascais, on the western edge of the Sintra-Cascais Natural Park which has protected it from overdevelopment, popular for surfing, windsurfing and kitesurfing, with strong currents, a powerful shore break and official advice that inexperienced swimmers exercise caution, and served by local bus fifteen from Cascais. Important correction: dunes and boardwalks are not mentioned in the source, so the draft's claim that boardwalk walking suits everybody was removed along with the hike hobby it justified, as were the unverified characterisation of the Cascais town beaches and the travel time."
+    },
+    {
+      "name": "Serra da Arrábida and Portinho da Arrábida",
+      "kind": "day-trip",
+      "area": "Setúbal peninsula, south of the river",
+      "why": "This is the trip I make when I want hillside and sea in the same day: a limestone ridge dropping in cliffs to the water, with beaches at Portinho, Galapinhos and Figueirinha strung along below. Some of the coves are really only reachable by boat, so check before committing to a walk down.",
+      "tag": "DAY TRIP",
+      "styles": [
+        "Nature"
+      ],
+      "hobbies": [
+        "hike",
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "morning",
+      "durationHours": 8,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed on the English Wikipedia article for Arrábida Natural Park, fetched July 2026: on the southernmost margin of the Setúbal Peninsula, the Serra da Arrábida constituted of limestone with frequent rocky outcroppings forming scenic cliffs, with the named beaches Portinho da Arrábida, Galapinhos and Figueirinha popular with residents of Lisbon and Setúbal. Founded by decree in 1976, classified IUCN Category V protected landscape and designated a UNESCO biosphere reserve in 2025, so the institution grade holds. The source notes some beaches are mostly accessible by boat, which replaced the draft's unverified claims about the narrow access road, the shadeless ridge walks, the water clarity and the journey time."
+    },
+    {
+      "name": "Tapada Nacional de Mafra",
+      "kind": "day-trip",
+      "area": "Mafra, north west of Lisbon, a bus ride out of the city",
+      "why": "The walled hunting park was laid out for the palace next door, and I would rather spend the day inside the wall than in the state rooms. Deer and wild boar live in the woods, and there are marked routes for walking, cycling and riding.",
+      "tag": "BOOK AHEAD",
+      "styles": [
+        "Nature",
+        "With kids"
+      ],
+      "hobbies": [
+        "hike",
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "morning",
+      "durationHours": 4,
+      "bookAhead": true,
+      "opener": false,
+      "evidence": "English Wikipedia (fetched July 2026) confirms a royal hunting park created under King Joao V alongside the Mafra palace, walled, holding deer, wild boar, foxes and birds of prey, open for walking, mountain biking, horse riding and archery, with regulated paid access, and inscribed by UNESCO in 2019 as part of the Royal Building of Mafra. The official site tapadademafra.pt (fetched July 2026) shows it operating, with online ticketing and tickets starting around five euros, so I downgraded the price band from mid to cheap. Bus journey time was not confirmed from any source."
+    },
+    {
+      "name": "Costa da Caparica and the Arriba Fóssil clifftop",
+      "kind": "day-trip",
+      "area": "Almada, on the south bank, reachable by ferry and bus",
+      "why": "This is the longest continuous stretch of sand in the country, running south from the mouth of the Tagus, so there is always more beach further on. Above it sits a protected fossil cliff landscape of ravines and vegetated clifftops, which is the quieter half of the day.",
+      "tag": "DAY TRIP",
+      "styles": [
+        "Nature",
+        "With kids"
+      ],
+      "hobbies": [
+        "hike",
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "free",
+      "timeOfDay": "afternoon",
+      "durationHours": 6,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "MERGED from two duplicate lens entries on the same coast. English Wikipedia (fetched July 2026) confirms Costa da Caparica as a city and civil parish in Almada municipality, Setubal district, about fifteen kilometres from Lisbon on the coast west of the Setubal peninsula, with the largest contiguous beach in Portugal running south from the left bank of the Tagus to the Albufeira estuary. The same source confirms the Costa da Caparica Fossil Cliff Protected Landscape, designated by decree-law in 1984, described as carved cliffs and erosional deposits cut by ravines with vegetated clifftops, and lists the Associacao de Surf da Costa de Caparica and the Centro Internacional de Surf among local sporting bodies for anyone wanting a lesson. Travel time from Lisbon and the character of the clifftop path were not confirmed. The coastline is public and free; individual surf schools and beach restaurants come and go."
+    },
+    {
+      "name": "Museu Calouste Gulbenkian (Founder's Collection)",
+      "kind": "museum",
+      "area": "Avenidas Novas, on Avenida de Berna",
+      "why": "The Founder's Collection reaches from the ancient world to the modern one, and most people come for the Rembrandt. I would go for the Rene Lalique jewellery and glass, which has a room to itself.",
+      "tag": "BOOK AHEAD",
+      "styles": [
+        "Museums"
+      ],
+      "hobbies": [
+        "museums",
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "afternoon",
+      "durationHours": 2.5,
+      "bookAhead": true,
+      "opener": false,
+      "evidence": "English Wikipedia (fetched July 2026) confirms the museum in Avenidas Novas, bounded by Avenida de Berna and Avenida Antonio Augusto de Aguiar; the Founder's Collection spanning Ancient Egypt to the early twentieth century; Rembrandt's Portrait of an Old Man; and Lalique jewellery and glass displayed in its own room. Foundation established 1957, headquarters and gardens opened 1969. IMPORTANT AND NEWLY CONFIRMED: the same source states the museum closed for renovation and reopened on 18 July 2026, ten days before this check, so the original evidence note missed the closure entirely. I could not load the official site to confirm ticketing, so I set bookAhead to true as the safe default for a museum this freshly reopened, and removed the crowd-timing advice, which cannot hold after a reopening."
+    },
+    {
+      "name": "Centro de Arte Moderna Gulbenkian (CAM)",
+      "kind": "museum",
+      "area": "Avenidas Novas, in the Gulbenkian gardens",
+      "why": "Come here rather than the big Belém names if you want Portuguese modern and contemporary art rather than a greatest hits parade, because the collection is one of the largest of its kind. Kengo Kuma's redesign and the garden it opens onto reward the walk even if the galleries do not tempt you.",
+      "tag": "MORNING",
+      "styles": [
+        "Museums"
+      ],
+      "hobbies": [
+        "museums",
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "morning",
+      "durationHours": 2,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "English Wikipedia (fetched July 2026) confirms the CAM exists at the Gulbenkian Foundation in Lisbon, was established in 1983, holds one of the largest collections of modern and contemporary Portuguese art, was renovated by Kengo Kuma and reopened on 21 September 2024, and is currently open. The claim that it was Portugal's first modern art museum is NOT supported by that source and has been removed; so has the specific reference to a Kuma canopy, which the source does not describe."
+    },
+    {
+      "name": "Museu Nacional de Arte Antiga",
+      "kind": "museum",
+      "area": "Santos, on Rua das Janelas Verdes",
+      "why": "The Bosch triptych pulls the crowd, but the Nanban screens are the ones I stay with, Japanese painters recording the arrival of Portuguese ships. The gardens face the Tagus, which is where to go when the dark galleries start to blur.",
+      "tag": "MORNING",
+      "styles": [
+        "Museums"
+      ],
+      "hobbies": [
+        "museums"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "morning",
+      "durationHours": 2.5,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "English Wikipedia (fetched July 2026) confirms the museum was formally established on 11 May 1884, occupies the Palacio Alvor-Pombal, the former Palace of Janelas Verdes overlooking the Tagus, and holds Bosch's Triptych of the Temptation of St Anthony, the Saint Vincent Panels by Nuno Goncalves and a Nanban screen of about 1593, with gardens facing the river. The cafe terrace, the upstairs location of the screens, and the detail about the painters getting the trousers wrong are not in that source and were removed; the sourced river-facing gardens replace the terrace."
+    },
+    {
+      "name": "Museu Nacional do Azulejo",
+      "kind": "museum",
+      "area": "Xabregas, east along the river from Santa Apolónia",
+      "why": "Worth the ride out east along the river for the convent as much as the tiles, with Queen Leonor's Madre de Deus foundation, a mannerist cloister and a church heavy with gilt woodwork. The panel children stop dead in front of is the long panorama of Lisbon as it looked before the earthquake.",
+      "tag": "RAINY DAY",
+      "styles": [
+        "Museums",
+        "With kids"
+      ],
+      "hobbies": [
+        "museums",
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "morning",
+      "durationHours": 2,
+      "bookAhead": false,
+      "opener": true,
+      "evidence": "English and Portuguese Wikipedia (both fetched July 2026) confirm the museum at Rua da Madre de Deus in Xabregas, eastern riverside Lisbon; the Madre de Deus convent founded in 1509 by Queen Leonor; a sixteenth-century mannerist cloister; a church with carved gilt woodwork; and a highlight tile panel giving a panoramic view of Lisbon before the 1755 earthquake. I checked the panorama claim specifically because the panel dates to about 1700, and 1700 does indeed precede the earthquake, so the description is correct. The claim that it stays calm while the centre is busy is unsourced and was removed."
+    },
+    {
+      "name": "Museu Nacional dos Coches",
+      "kind": "museum",
+      "area": "Belém, on Praça Afonso de Albuquerque",
+      "why": "Most of the collection sits in the newer Mendes da Rocha building, but the old royal riding school across the square is the better room and still holds coaches, royal portraits and riding gear. Children with no patience for furniture will stand still in front of gilded carriages the size of a small boat.",
+      "tag": "RAINY DAY",
+      "styles": [
+        "Museums",
+        "With kids"
+      ],
+      "hobbies": [
+        "museums"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "English Wikipedia (fetched July 2026) confirms the museum in Belem at Praca Afonso de Albuquerque; a neoclassical royal riding school of 1787 built at the initiative of the future King John VI and opened as the Royal Coach Museum on 23 May 1905; and the Paulo Mendes da Rocha building opened 23 May 2015 holding most of the collection. The source explicitly confirms the old riding school remains visitable, with coaches, a gallery of royal family paintings and equestrian accessories. The claim that most visitors never cross to it is unsourced and was removed, and the building sits across the square rather than a courtyard."
+    },
+    {
+      "name": "Museu da Marioneta",
+      "kind": "museum",
+      "area": "Madragoa, in the Convento das Bernardas",
+      "why": "A good stop for families when the weather turns, small enough that nobody melts down before the end. The Francisco Capelo collection of Southeast Asian and African puppets and masks is the part adults quietly enjoy more than their children do.",
+      "tag": "RAINY DAY",
+      "styles": [
+        "Museums",
+        "With kids"
+      ],
+      "hobbies": [
+        "museums"
+      ],
+      "durability": "stable",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Wikipedia (fetched July 2026) confirms the museum exists in Lisbon, was created in 1987 by the Sao Lourenco puppet company, and has occupied the Convento das Bernardas since November 2001 following rehabilitation of the convent, which was founded in 1653. It confirms the Francisco Capelo collection of Southeast Asian and African puppets and masks, held on deposit since late 2008, and indicates the building is in active use with the museum operating. The source names the building but not the neighbourhood; Convento das Bernardas is a single unambiguous address, so the Madragoa label is safe. The 'Asian shadow puppets' detail was corrected to the sourced description."
+    },
+    {
+      "name": "Igreja de São Roque",
+      "kind": "sight",
+      "area": "Bairro Alto, on Largo Trindade Coelho",
+      "why": "The plainest facade on the square hides a chapel a Portuguese king had built in Rome out of precious stone and shipped over in pieces to be reassembled here, which tells you plenty about the money and nothing about restraint. Look up at the painted ceiling too, which is far older than the chapel.",
+      "tag": "FREE",
+      "styles": [
+        "Museums"
+      ],
+      "hobbies": [
+        "museums",
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "free",
+      "timeOfDay": "afternoon",
+      "durationHours": 0.75,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "English Wikipedia (fetched July 2026) confirms the church on Largo Trindade Coelho in Bairro Alto, its simple and sober exterior against an ornate interior, and the Chapel of St John the Baptist commissioned in 1740 by King John V, designed by Luigi Vanvitelli and Nicola Salvi, built in Rome between 1742 and 1747 in precious stones, shipped to Lisbon in 1747 and reassembled by 1752. It also confirms the trompe-l'oeil ceiling painted by Francisco Venegas between 1584 and 1586, and the adjoining Museu de Sao Roque. Entry price is NOT confirmed by that source: the church itself is a working church, but the adjoining museum is separately ticketed, so treat 'free' as applying to the church only. The low-sun lighting advice was unsourced and removed."
+    },
+    {
+      "name": "Mosteiro de São Vicente de Fora",
+      "kind": "sight",
+      "area": "São Vicente, between Alfama and Graça",
+      "why": "Come up here for the cloisters, where tile panels retell La Fontaine's fables and somebody clearly enjoyed drawing the animals. The old monks' refectory was turned into the pantheon of the Braganza kings, so the whole dynasty ends up laid out in one room.",
+      "tag": "MORNING",
+      "styles": [
+        "Museums"
+      ],
+      "hobbies": [
+        "museums",
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "morning",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "English Wikipedia (fetched July 2026) confirms the monastery at Largo de Sao Vicente, cloisters notable for eighteenth-century tiles recounting the fables of La Fontaine, and King Ferdinand II's conversion of the old monks' refectory into a pantheon for the kings of the House of Braganza after the 1834 dissolution. Portuguese Wikipedia places it in the historic Sao Vicente neighbourhood, NOT Graca as originally listed, so I corrected the area to Sao Vicente, between Alfama and Graca. The roof terrace claim was removed: the Portuguese article mentions views from roof pinnacles but does not confirm public access, and neither source confirms it. The remark about skipping the cathedral queue was also unsourced."
+    },
+    {
+      "name": "Igreja de São Domingos",
+      "kind": "sight",
+      "area": "Baixa, on Largo de São Domingos just off Rossio",
+      "why": "Fire gutted the interior and the restorers left the damage showing, cracked and scorched columns still standing as they were found, which makes it the most affecting interior in the centre. Step in out of the Rossio noise and sit at the back for a while.",
+      "tag": "FREE",
+      "styles": [
+        "Museums"
+      ],
+      "hobbies": [
+        "museums"
+      ],
+      "durability": "institution",
+      "priceBand": "free",
+      "timeOfDay": "any",
+      "durationHours": 0.5,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "English and Portuguese Wikipedia (both fetched July 2026) confirm the church at Largo de Sao Domingos, occupying the northern half of the eastern side of Praca D. Pedro IV, which is Rossio. Both confirm the fire of 13 August 1959 that took over six hours to extinguish and destroyed the interior decoration, and the reopening in 1994 after a restoration that deliberately left the marks of the fire in place, including the cracked columns. Classified as a National Monument in 1918. Entry price is not stated in either source, so the free label rests on it being a working parish church rather than on a checked figure; the 'it costs nothing' phrasing was removed from the description."
+    },
+    {
+      "name": "MAAT and the Central Tejo power station",
+      "kind": "museum",
+      "area": "Belém, on the riverfront at Avenida Brasília",
+      "why": "The wavy white building gets the photographs, but the old power station beside it is the better visit, with its boilers, turbo alternators and measuring panels left standing where they worked. Treat it as two halves rather than assuming the newer building is the museum.",
+      "tag": "RAINY DAY",
+      "styles": [
+        "Museums"
+      ],
+      "hobbies": [
+        "museums",
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "afternoon",
+      "durationHours": 2,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Fetched the English Wikipedia articles for the museum and for the Tejo Power Station in July 2026, plus the museum's own website, which gives the address as Av. Brasília, Belém and lists Wednesday-to-Monday opening. Confirmed the Amanda Levete building opened October 2016, its stated connection to the adjoining power station, and the power station's preserved Babcock & Wilcox boilers, turbo alternators and 1940s measuring equipment. No source confirmed a walkable roof, so that claim and the dusk framing were removed and the time of day changed."
+    },
+    {
+      "name": "Convento do Carmo and Museu Arqueológico do Carmo",
+      "kind": "sight",
+      "area": "Chiado, on the hill overlooking Rossio, by the top of the Santa Justa lift",
+      "why": "The stone roof over the nave came down in the earthquake and was never rebuilt, so you get Gothic arches with sky where the ceiling belongs. The archaeological museum sits inside the ruin itself, and since the place is open to the weather anyway, drizzle costs you nothing.",
+      "tag": "CHEAP",
+      "styles": [
+        "Museums"
+      ],
+      "hobbies": [
+        "museums",
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "morning",
+      "durationHours": 1,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "English Wikipedia article for the Carmo Convent, fetched July 2026: in the Chiado neighbourhood on a hill overlooking Rossio, the stone nave roof collapsed after the 1755 earthquake and was never rebuilt with only the pointed arches surviving, and the ruined church now serves as the Museu Arqueológico do Carmo holding the tomb of King Ferdinand I. Current opening hours and ticket price were not confirmed by that source."
+    },
+    {
+      "name": "Mãe d'Água das Amoreiras reservoir",
+      "kind": "sight",
+      "area": "Amoreiras, near Rato",
+      "why": "The aqueduct arches get all the attention from the valley below, but the terminal reservoir at the end of them is the room worth standing in, cool and echoing over still water. It runs as part of the water museum and takes exhibitions, so there is usually something on inside.",
+      "tag": "CHEAP",
+      "styles": [
+        "Museums"
+      ],
+      "hobbies": [
+        "museums",
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "English Wikipedia article on the Águas Livres Aqueduct, fetched July 2026: the Mãe d'Água das Amoreiras terminal reservoir sits in Amoreiras near Rato, was begun in 1745 and completed in 1834, and is now part of the Museu da Água, used for exhibitions, cultural events and public visits. The source says nothing about roof access, so the rooftop-view claim was removed. The same source notes the public walkway above the aqueduct arches was permanently closed in 1852."
+    },
+    {
+      "name": "Mouraria",
+      "kind": "neighbourhood",
+      "area": "Mouraria, on the slope below São Jorge castle",
+      "why": "This is the slope below the castle where fado came out of the residents' songs, and where Severa lived on Rua do Capelão. It is also described as one of the most multicultural parts of the capital, so you can eat Chinese or Indian between the alleys.",
+      "tag": "EVENING",
+      "styles": [
+        "Food first",
+        "Nightlife"
+      ],
+      "hobbies": [
+        "food",
+        "music",
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "evening",
+      "durationHours": 3,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Portuguese Wikipedia article for the quarter, fetched July 2026: its territory includes part of the São Jorge castle slope and Intendente, the name derives from the area Afonso Henriques set aside for Muslims after the 1147 conquest, the melancholy of residents' songs gave rise to fado, Maria Severa Onofriana lived on Rua do Capelão, and it is called one of the most multicultural neighbourhoods in the capital with Chinese and Indian businesses among others. The Bengali food claim and the claim that present-day fado there is untouristed were unsupported and removed."
+    },
+    {
+      "name": "Campo de Ourique",
+      "kind": "neighbourhood",
+      "area": "Campo de Ourique, west of the historic centre, above Estrela",
+      "why": "A residential quarter with an old and unusually strong commercial streak, so the shops and cafés serve the people who live there rather than visitors. It gets described as the most peaceful neighbourhood in the city, and it has its own covered market to aim at.",
+      "tag": "MORNING",
+      "styles": [
+        "Food first",
+        "With kids"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "morning",
+      "durationHours": 3,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "English and Portuguese Wikipedia parish pages, fetched July 2026. English page: a freguesia and district of Lisbon, east of Alcântara, north of Estrela, west of Santo António, listing the Mercado de Campo de Ourique and Prazeres cemetery. Portuguese page: described as a residential neighbourhood with a strong and long-standing commercial vocation, as the most peaceful neighbourhood in Lisbon and as a small city within Greater Lisbon, with the market among its facilities. The grid-plan claim appeared in neither source and was removed."
+    },
+    {
+      "name": "Marvila",
+      "kind": "neighbourhood",
+      "area": "Marvila, eastern Lisbon, out past Santa Apolónia and south-west of Parque das Nações",
+      "why": "Eastern Lisbon's old industrial quarter, where the wine warehouses became an events venue and a street art gallery was set up in the middle of it. Come for the warehouse scale and the murals rather than for a single sight.",
+      "tag": "MORNING",
+      "styles": [
+        "Museums"
+      ],
+      "hobbies": [
+        "museums",
+        "photo"
+      ],
+      "durability": "stable",
+      "priceBand": "mid",
+      "timeOfDay": "morning",
+      "durationHours": 2,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "English Wikipedia parish page, fetched July 2026: an eastern Lisbon freguesia south-west of Parque das Nações and north of Beato, listing the Armazéns Vinícolas Abel Pereira da Fonseca of 1910 now used as an event venue and the Underdogs Gallery cultural centre inaugurated in 2013, plus street art. No source I could reach confirmed breweries or bars in the district, so the brewery claim, the LX Factory comparison, the still-working-streets claim, the nightlife styling and the wine hobby tag were all removed."
+    },
+    {
+      "name": "Feira da Ladra",
+      "kind": "market",
+      "area": "Campo de Santa Clara, São Vicente, between Graça and São Vicente de Fora",
+      "why": "A flea market held on Tuesdays and Saturdays at Campo de Santa Clara, and the oldest fair known to have run continuously in the city. The pleasure is in the sifting rather than the buying, so go early while the sellers are still laying out.",
+      "tag": "MORNING",
+      "styles": [
+        "Museums"
+      ],
+      "hobbies": [
+        "photo",
+        "museums"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "morning",
+      "durationHours": 2,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "English Wikipedia article, fetched July 2026: held weekly at Campo de Santa Clara in the parish of São Vicente on Tuesdays and Saturdays from 9am to 6pm, first held in 1272, and the oldest known fair to have taken place continuously in Lisbon. The mostly-junk characterisation was an unsourced opinion and was softened to the flea-market description the source supports."
+    },
+    {
+      "name": "Sintra-Cascais Natural Park (Serra de Sintra)",
+      "kind": "park",
+      "area": "Sintra, west of Lisbon, reachable by train from Rossio and then on foot or by local bus",
+      "why": "A protected park that takes in the Serra de Sintra hills and keeps going west to Cabo da Roca, the westernmost point of mainland Europe, and the beach at Guincho. Go for the hills and the shoreline rather than for the palace interiors, and read the signage on the day for which routes are open.",
+      "tag": "DAY TRIP",
+      "styles": [
+        "Nature"
+      ],
+      "hobbies": [
+        "hike",
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "free",
+      "timeOfDay": "morning",
+      "durationHours": 7,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "English Wikipedia article for Sintra-Cascais Natural Park, fetched July 2026: a protected park roughly 25 km from Lisbon that includes the Serra de Sintra and extends to the coast at Cabo da Roca, continental Europe's westernmost point, and to Praia do Guincho, with recorded annual visitor figures for 2017-2020. The park authority's own site returned only a template page and no trail content, so no specific waymarked route is claimed. The entry was renamed from 'Serra de Sintra trails', which is not a real named place, to the park that can actually be verified, and the claims about quiet paths, palace queues and mossy granite were removed. Kept alongside the Cabo da Roca and Guincho entries rather than merged into them: this is the inland serra, they are two specific coastal destinations inside the same park boundary."
+    },
+    {
+      "name": "Café A Brasileira",
+      "kind": "cafe",
+      "area": "Chiado, on Rua Garrett",
+      "why": "Everyone lines up for the photo with the bronze Pessoa out front and misses that this room helped invent Lisbon's bica and once ran thick with poets rather than cameras. Take a table under the gilt mirrors inside rather than fighting for the packed terrace.",
+      "tag": "MORNING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "morning",
+      "durationHours": 1,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed via web search results drawing on an English Wikipedia article and independent historic-cafe guides: opened in Chiado in 1905 by Adriano Telles, Art Nouveau interior designed by Manuel Norte Junior, classified a property of public interest since 1997, and a documented meeting point for Fernando Pessoa and other writers in the 1920s. Multiple listings current through 2026 describe it as still trading."
+    },
+    {
+      "name": "Martinho da Arcada",
+      "kind": "restaurant",
+      "area": "Baixa, under the arcades of Praça do Comércio",
+      "why": "This is the room to pick over the newer literary cafes nearby, because it has been serving since before Pombal reopened it under these arches and Pessoa kept a table here in his last years. Order simply and let the arcade light and the passing square do the rest.",
+      "tag": "MORNING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "morning",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed via web search results citing independent historic-venue guides and a heritage-route entry: opened under the arcades of Praca do Comercio, inaugurated by the Marques de Pombal on 2 January 1782 as a successor to an ice house dating to 1778, renamed for owner Martinho Bartolomeu Rodrigues in 1845, and widely documented as Lisbon's oldest restaurant and a regular haunt of Fernando Pessoa and his Orpheu circle. Multiple current listings describe it as still trading."
+    },
+    {
+      "name": "Nicola",
+      "kind": "cafe",
+      "area": "Baixa, on the south west side of Rossio",
+      "why": "This one predates the literary cafes everybody else names, opening under a different name generations before Pessoa was born, and the poet Bocage held court here long before that later crowd arrived. Look for his statue inside rather than expecting an old room, since a later refit gave it the Art Deco look it wears now.",
+      "tag": "MORNING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "morning",
+      "durationHours": 1,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed via web search results citing an industry history article and independent historic-cafe guides: opened in 1779 by Nicola Vitaliano as the Botequim do Nicola on Rossio, frequented by the poet Bocage who is honoured with a statue inside, closed in the mid nineteenth century, reopened in 1928, and refitted in Art Deco style in 1935. Current hotel and restaurant listings confirm it operates today as a cafe restaurant on the square."
+    },
+    {
+      "name": "Pastelaria Benard",
+      "kind": "cafe",
+      "area": "Chiado, on Rua Garrett",
+      "why": "The neighbours quietly keep this one for themselves while sending visitors to the brasher room across the street, a French-founded pastry house that only took a Portuguese name once the council made foreign shopfronts too costly to keep. It nearly closed for good before a single buyer stepped in and kept the ornate mirrored interior intact.",
+      "tag": "MORNING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "morning",
+      "durationHours": 1,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed via web search results citing the business's own history page and independent historic-cafe guides: opened as Cafe-Bakery Franceza on Rua do Loreto in 1868 by Elie Benard, moved to Rua Garrett in 1902 under Casimiro Benard, renovated in 1914, renamed from Patisserie Benard to Pastelaria Benard in 1926 after a municipal fee on foreign-language signage, and rescued from closure in 1983 by new owner Maria Augusta Montes. Recent coverage marking its hundred and fiftieth anniversary confirms it is still trading."
+    },
+    {
+      "name": "Confeitaria Aloma",
+      "kind": "cafe",
+      "area": "Campo de Ourique",
+      "why": "This is the nata rivalry the tour guides skip, since it sits out in a residential neighbourhood rather than the centre and has taken the confraternity's award for best pastel de nata in the country more than once. Everything on the counter is still opened and shaped by hand rather than by machine.",
+      "tag": "MORNING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "morning",
+      "durationHours": 1,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed via web search results citing the business's own site and independent guides: opened in 1943 in Campo de Ourique, named after a film that was showing at a neighbouring cinema, and awarded best pastel de nata in Portugal by the Confraria dos Pasteis de Nata in multiple years including 2012, 2013 and 2015. Current listings and reviews confirm it remains open and trading in the neighbourhood."
+    },
+    {
+      "name": "Manteigaria",
+      "kind": "cafe",
+      "area": "Chiado, on Rua do Loreto",
+      "why": "This is the modern rival that actually earned its reputation, a one product counter that took the old recipe and refused to add anything else to the menu. The dough is folded and the custard poured in view of the counter, so you can watch a fresh batch come straight out of the oven.",
+      "tag": "MORNING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "cheap",
+      "timeOfDay": "morning",
+      "durationHours": 0.5,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed via web search results citing the business's own site and independent food guides: opened in 2014 by pastry chef Rogerio Loupas in a 1900s building in Chiado that once housed the Manteigaria Uniao butter depot, sells only pasteis de nata and coffee, and has since expanded to roughly a dozen locations across Portugal plus outposts abroad. Recent listings confirm the Chiado flagship is currently trading. Graded stable rather than institution because the business is just over a decade old."
+    },
+    {
+      "name": "Pastelaria Alcôa",
+      "kind": "cafe",
+      "area": "Chiado, on Rua Garrett",
+      "why": "Skip the nata queue down the street for this one, which bakes from recipes the monks of Alcobaça and Coimbra actually used, ground almonds folded into the custard rather than plain cream. It is the pastel de Santa Clara you want here, not the tart everyone already knows.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed via web search results citing independent food guides: the parent bakery was founded in 1957 in Alcobaca near the Cistercian monastery of Santa Maria de Alcobaca, bakes convent-recipe sweets known as doces conventuais, and has operated three Lisbon shops including one on Rua Garrett in Chiado since expanding into the capital. The pastel de Santa Clara it specialises in is independently documented as a nineteenth-century Coimbra convent recipe with almond added to the custard."
+    },
+    {
+      "name": "O Trevo",
+      "kind": "restaurant",
+      "area": "Bica, on Praça Luís de Camões",
+      "why": "This is the bifana that beat the tourist wave without changing anything about itself, cash only and no pretence, tucked beside the square with the poet's statue. Order it standing at the counter rather than waiting for a table to open up.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 0.5,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed via web search results citing independent food guides and current listings: a cash-only bifana counter at Praca Luis de Camoes 48 that has drawn a loyal local and visitor following for decades and gained wider attention after a feature on Anthony Bourdain's television show. Reviews and listings updated through July 2026 confirm it is currently trading. Graded stable rather than institution because no specific founding date could be confirmed."
+    },
+    {
+      "name": "Beira Gare",
+      "kind": "restaurant",
+      "area": "Baixa, opposite Rossio railway station",
+      "why": "Commuters use this one as a fuelling stop rather than a destination, which is exactly why the bifana and the prego both stay honest. Stand at the counter across from the station rather than looking for a sit-down room.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 0.5,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed via web search results citing independent food guides: a classic Lisbon cervejaria and pastelaria directly opposite the entrance to Rossio railway station, whose bifana is repeatedly named among the city's best pork sandwiches and which also serves a beef prego version. Current listings confirm it is trading. Graded stable rather than institution because no specific founding year could be confirmed."
+    },
+    {
+      "name": "A Tendinha do Rossio",
+      "kind": "bar",
+      "area": "Rossio, near the Arco do Bandeira",
+      "why": "The fado singers namechecked this one before most of the city's fado houses even existed, and it has stayed a stand-at-the-counter tavern rather than dressing itself up for the crowd outside. Order the cheap wine and a codfish cake together, which is the whole point of stopping here.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food",
+        "music"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "evening",
+      "durationHours": 1,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed via web search results citing independent heritage and food guides: a narrow stone-fronted tavern near the Arco do Bandeira on Rossio dated to 1840, described as Lisbon's oldest surviving tavern, pouring cheap drinks with bifanas, codfish cakes and shrimp croquettes, and honoured by name in a song written by Amalia Rodrigues. One period newspaper advertisement suggests an even earlier founding in 1818, which the entry notes without asserting as fact."
+    },
+    {
+      "name": "Casa do Bacalhau",
+      "kind": "restaurant",
+      "area": "Xabregas/Beato, on Rua do Grilo",
+      "why": "This is the one-dish restaurant that actually earns the name, a menu built entirely around cod prepared more ways than you can order in one sitting. It sits in the old stables of a duke's palace out past Santa Apolónia, so the room is worth as much of the visit as the plate.",
+      "tag": "EVENING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "mid",
+      "timeOfDay": "evening",
+      "durationHours": 2,
+      "bookAhead": true,
+      "opener": false,
+      "evidence": "Confirmed via web search results citing the restaurant's own site and independent restaurant guides: occupies the former stables of the eighteenth-century Palace of the Duke of Lafoes on Rua do Grilo between Beato and Marvila, preserves the building's original roof, and serves cod prepared in more than thirty documented ways. No specific founding year for the restaurant itself could be confirmed, so it is graded stable rather than institution."
+    },
+    {
+      "name": "Cervejaria Trindade",
+      "kind": "restaurant",
+      "area": "Chiado, on Rua Nova da Trindade",
+      "why": "Everyone treats this as a beer hall first, but it sits inside a medieval convent that survived two fires and the great earthquake before becoming a brewery, and the painted tile panels on the walls deserve as much attention as the seafood. Sit in the old refectory rather than the front room if you want the full effect.",
+      "tag": "EVENING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "evening",
+      "durationHours": 2,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed via web search results citing independent heritage guides and the venue's own history page: the Santissima Trindade convent on this site dated to the late thirteenth century survived fires in 1704 and 1756 and the 1755 earthquake, was decommissioned in 1834, converted into a beer factory in 1835, and became Cervejaria Trindade in 1836, with tile panels commissioned in 1863 by ceramics maker Luis Ferreira. Lisbon's city council declared it part of the capital's cultural heritage when it marked 150 years in 1986."
+    },
+    {
+      "name": "Cantinho do Aziz",
+      "kind": "restaurant",
+      "area": "Mouraria",
+      "why": "A husband and wife opened this when Lisbon had no other African restaurant to speak of, and it is still the reason to eat Mozambican food in a neighbourhood otherwise built around fado and bacalhau. Order the samosas and the seafood n'biji rather than defaulting to something familiar.",
+      "tag": "EVENING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "evening",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed via web search results citing independent food and travel guides: opened in 1983 by Aziz and Farida as pioneers of Mozambican cuisine in Lisbon at a time the city had no other African restaurant, located in the Mouraria neighbourhood, and now run by chef Jeny Sulemange who has taken the cuisine to pop-ups internationally including a branch in Leeds. Current coverage confirms it is trading in the Mouraria neighbourhood today."
+    },
+    {
+      "name": "Zé da Mouraria",
+      "kind": "restaurant",
+      "area": "Mouraria",
+      "why": "Lunch only and cash only, and the room fills with a queue of regulars rather than a line for photographs, which tells you what the neighbourhood actually thinks of it. Go for the codfish and chickpeas rather than trying to out-order the family-sized portions.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed via web search results citing independent restaurant guides and current review platforms: a small tasca in the Mouraria neighbourhood known for family-style codfish and chickpeas, open for lunch service Monday to Saturday, and consistently described as drawing queues of regulars. Reviews current through February 2026 confirm it remains trading. No specific founding date could be confirmed, so it is graded stable rather than institution."
+    },
+    {
+      "name": "Ginjinha Sem Rival",
+      "kind": "bar",
+      "area": "Restauradores, on Rua das Portas de Santo Antão",
+      "why": "The other ginjinha window gets the queue outside the church, but this one has stayed in the same family for four generations and still pours a couple of old liqueur recipes you cannot find anywhere else. It is a stand-at-the-counter drink, same as its more famous neighbour.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "any",
+      "durationHours": 0.5,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed via web search results citing an official heritage-shop directory and independent guides: founded in 1890 by Joao Lourenco Cima on Rua das Portas de Santo Antao, patented in 1909, still run by the same family with the current maker representing the fourth generation, and noted for preserving other old liqueur recipes no longer sold elsewhere. Current listings confirm it remains open near Restauradores."
+    },
+    {
+      "name": "A Tasca do Chico",
+      "kind": "bar",
+      "area": "Bairro Alto, on Rua do Diário de Notícias",
+      "why": "This is the fado you can walk into without booking a dinner package, an old olive and sausage warehouse turned into a home for amateur singers who just want to get up and try. Order small plates rather than a full dinner and let whoever is singing set the pace of the evening.",
+      "tag": "LATE",
+      "styles": [
+        "Nightlife",
+        "Food first"
+      ],
+      "hobbies": [
+        "music",
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "cheap",
+      "timeOfDay": "late",
+      "durationHours": 2,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed via web search results citing independent fado and travel guides: a Bairro Alto tasca in a former olive and sausage warehouse associated with founder Francisco Chico Goncalves, widely described as a home for fado vadio or amateur fado rather than a scripted dinner show, with sources giving founding dates variously in the early to mid 1990s. Current listings and reviews confirm it remains a working fado venue today."
+    },
+    {
+      "name": "Sr. Vinho",
+      "kind": "experience",
+      "area": "Lapa, on Rua do Meio à Lapa",
+      "why": "Maria da Fé still runs the artistic side of this house, and the roster of singers who have passed through under her reads like a history of fado's last two generations. It sits away from the Alfama circuit entirely, in an old bakery uptown in Lapa.",
+      "tag": "BOOK AHEAD",
+      "styles": [
+        "Nightlife",
+        "Food first"
+      ],
+      "hobbies": [
+        "music",
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "splurge",
+      "timeOfDay": "evening",
+      "durationHours": 3,
+      "bookAhead": true,
+      "opener": false,
+      "evidence": "Confirmed via web search results citing an official heritage-business directory and the venue's own site: founded in 1975 by Antonio de Mello Correa, Maria da Fe and Jose Luis Gordo, first in Madragoa and moved to Rua do Meio a Lapa in 1981 where it remains, installed in a former bakery, with Maria da Fe still directing the artistic programme and past performers including Mariza, Camane and Ana Moura."
+    },
+    {
+      "name": "Clube de Fado",
+      "kind": "experience",
+      "area": "Alfama, near the Sé cathedral",
+      "why": "Mário Pacheco built this out of an old stable and olive oil store rather than a dining room, and the stone columns and an old Moorish well still do the work of setting the mood. Go for the room and the guitar playing as much as for the singers on any given night.",
+      "tag": "BOOK AHEAD",
+      "styles": [
+        "Nightlife",
+        "Food first"
+      ],
+      "hobbies": [
+        "music",
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "splurge",
+      "timeOfDay": "evening",
+      "durationHours": 2.5,
+      "bookAhead": true,
+      "opener": false,
+      "evidence": "Confirmed via web search results citing the venue's own about page and independent fado guides: founded in 1995 by guitarist and composer Mario Pacheco in a former stable and olive oil store steps from the Se cathedral in Alfama, retaining stone columns and an old Moorish well, with past performers including Amalia Rodrigues, Camane, Mariza and Ana Moura."
+    },
+    {
+      "name": "A Baiuca",
+      "kind": "experience",
+      "area": "Alfama, on Rua de São Miguel",
+      "why": "There is no stage here, just a few tables where neighbours and family members take turns singing between courses, so the line between performer and diner mostly disappears. Book ahead, because there are only a handful of seats to go around.",
+      "tag": "BOOK AHEAD",
+      "styles": [
+        "Nightlife",
+        "Food first"
+      ],
+      "hobbies": [
+        "music",
+        "food"
+      ],
+      "durability": "fragile",
+      "priceBand": "mid",
+      "timeOfDay": "evening",
+      "durationHours": 2.5,
+      "bookAhead": true,
+      "opener": false,
+      "evidence": "Confirmed via web search results citing independent fado and food guides: a small family-run restaurant in Lisbon's Alfama district established in the early 2000s, known for fado vadio performed by family members and neighbours at an intimate handful of tables rather than a staged show. Graded fragile because it is a small, young, family-dependent room where a change in the family running it could change the whole character of the place."
+    },
+    {
+      "name": "Casa de Linhares",
+      "kind": "experience",
+      "area": "Alfama, near the Sé cathedral",
+      "why": "The building itself outranks most of the fado houses around it, the surviving foundations of a noble family's Renaissance palace that once sheltered the poet Camões. Vaulted ceilings and stone archways do real acoustic work here, so come for a night when you want the room to matter as much as the singer.",
+      "tag": "BOOK AHEAD",
+      "styles": [
+        "Nightlife",
+        "Food first"
+      ],
+      "hobbies": [
+        "music",
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "splurge",
+      "timeOfDay": "evening",
+      "durationHours": 2.5,
+      "bookAhead": true,
+      "opener": false,
+      "evidence": "Confirmed via web search results citing the official Lisbon tourism site and independent fado booking platforms: occupies the surviving foundations of the Renaissance-era palace of the Counts of Linhares near Alfama's Se cathedral, a family that included two viceroys of Portuguese India and gave shelter to the poet Luis de Camoes, with the palace's upper floors lost in the 1755 earthquake. Currently operates nightly as a fado venue with dinner, per active booking listings."
+    },
+    {
+      "name": "Pinóquio",
+      "kind": "restaurant",
+      "area": "Restauradores, on Praça dos Restauradores",
+      "why": "This is the seafood room locals point to over the flashier names nearby, named for the toy shop that used to stand here rather than for the story you would guess. It left the square for a few years and came back to the same address, which tells you the regulars never really let it go.",
+      "tag": "EVENING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "evening",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed via web search results citing the restaurant's own site and independent restaurant guides: a seafood and shellfish restaurant on Praca dos Restauradores named after a toy shop that previously occupied the site, trading since the early 1980s, which relocated to Santa Justa for roughly three years before returning to its original Restauradores address. Current listings and hours confirm it is trading today at Praca dos Restauradores 79."
+    },
+    {
+      "name": "Bonjardim (Rei dos Frangos)",
+      "kind": "restaurant",
+      "area": "Restauradores, in the alley between the square and Rua das Portas de Santo Antão",
+      "why": "Locals still call this the King of Chickens rather than by its real name, and the footballer Eusébio and his teammates were regulars back when the piri-piri sauce was already the draw. Order the spit-roasted chicken and take the sauce seriously, because the house recipe is the entire reputation.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed via web search results citing an official heritage-business programme and independent food guides: a charcoal-grilled piri-piri chicken restaurant in the alley between Praca dos Restauradores and Rua das Portas de Santo Antao, known locally as Rei dos Frangos, protected under the Lojas com Historia programme, and remembered as a regular haunt of footballer Eusebio and teammates in the 1960s. Sources vary between a founding in the late 1950s and the 1970s, which the entry does not resolve to a specific year."
+    },
+    {
+      "name": "Restaurante Gambrinus",
+      "kind": "restaurant",
+      "area": "Restauradores, on Rua das Portas de Santo Antão",
+      "why": "This is the splurge that predates every other fine-dining seafood room on the street, opened by a German under the old beer-hall figure Gambrinus and remodelled once in the sixties into the clubby room it still is. Come for the shellfish rather than the game dishes that also sit on the menu.",
+      "tag": "BOOK AHEAD",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food",
+        "wine"
+      ],
+      "durability": "institution",
+      "priceBand": "splurge",
+      "timeOfDay": "evening",
+      "durationHours": 2,
+      "bookAhead": true,
+      "opener": false,
+      "evidence": "Confirmed via web search results citing an official heritage-business programme and independent restaurant guides: inaugurated on 14 July 1936 on Rua das Portas de Santo Antao, remodelled in 1964 by architect Mauricio de Vasconcelos, and long known as a reference for fish and seafood cuisine among national and international guests. Current listings confirm it is trading today."
+    },
+    {
+      "name": "Conserveira de Lisboa",
+      "kind": "shop",
+      "area": "Baixa",
+      "why": "This is the tin shop the newer conserva boutiques are all copying, a third-generation family grocery that specialised entirely in canned fish once the original grocery business narrowed its focus. The wooden shelves and the packaging have barely changed since, so buy for the label as much as for what is inside.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "morning",
+      "durationHours": 0.5,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed via web search results citing independent heritage and food guides: opened in 1930 in Baixa as a general grocery under the name Merceria do Minho, renamed Conserveira de Lisboa in 1942 when it narrowed its focus to canned fish, and still run by the third generation of the founding family with its original wooden shelving intact. Current listings and travel guides confirm it remains open and trading."
+    },
+    {
+      "name": "Manteigaria Silva",
+      "kind": "shop",
+      "area": "Baixa, on Rua Dom Antão de Almada",
+      "why": "Only a small number of Lisbon shops were ever licensed to sell both butter and salt cod under one roof, and this is one of the last still trading that way. Go for the cod and the cured meats rather than treating it as a souvenir stop.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "morning",
+      "durationHours": 0.5,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed via web search results citing an official heritage-business programme and the shop's own history page: opened in 1890 on what is now Rua Dom Antao de Almada, one of roughly twenty shops in Lisbon licensed as a manteigaria to sell butter and dairy, with salt cod historically its main product and the shop later expanding into cheeses, cured meats and canned goods. Current listings confirm it is still trading from the same address."
+    },
+    {
+      "name": "Manuel Tavares",
+      "kind": "shop",
+      "area": "Baixa, on Rua da Betesga",
+      "why": "The street this sits on is one of the narrowest in the old centre, and the staff inside still treat regulars like people they have known for years rather than customers passing through. Come for the presunto, the cheese and the port rather than the general souvenir shelf.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food",
+        "wine"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "morning",
+      "durationHours": 0.5,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed via web search results citing an official heritage-business directory and the shop's own site: trading since 1860 on Rua da Betesga, one of the smallest streets in historic Lisbon between Rossio and Praca da Figueira, specialising in wines, cured meats, cheeses, chocolates and other regional products. Current listings and the business's own current site confirm it remains open."
+    },
+    {
+      "name": "A Merendinha do Arco Bandeira",
+      "kind": "restaurant",
+      "area": "Baixa, near the Arco do Bandeira",
+      "why": "This is a family-run tasca hiding between the tourist restaurants of the Baixa grid, long tables you share with strangers and a menu built around grilled sardines and fried codfish cakes. Go at lunch and expect to sit next to whoever else walks in.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed via web search results citing independent food guides: a traditional tasca near the Arco do Bandeira in Baixa founded in 1940, run in recent years by David Castro at the bar with his wife Fatima cooking, offering shared long tables and dishes including grilled sardines, cod cakes and octopus salad. Current listings confirm it remains open and trading."
+    },
+    {
+      "name": "Restaurante Alfaia",
+      "kind": "restaurant",
+      "area": "Bairro Alto",
+      "why": "The references to meals served here go back further than most of the fado houses that now surround it, long before Bairro Alto became a nightlife strip. Go for a straightforward Portuguese dinner rather than expecting a show attached to it.",
+      "tag": "EVENING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "evening",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed via web search results citing independent restaurant guides: a restaurant in Bairro Alto with documented references to the Alfaia house and its meals dating back to 1880, currently operating with its own website and describing itself as a meeting point of tradition and modern cooking. No fado programme is confirmed at this address, so it is listed as a restaurant rather than a fado experience."
+    },
+    {
+      "name": "Restaurante Faz Frio",
+      "kind": "restaurant",
+      "area": "Bairro Alto",
+      "why": "City records place this one on the street before the middle of the eighteen hundreds, long enough that it has hosted literary gatherings and sailors passing through on the same nights. Order the codfish, which has held the place of honour on the menu for as long as anyone can document.",
+      "tag": "EVENING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "evening",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed via web search results citing an official heritage-business programme and independent guides: municipal archive references place the restaurant in Bairro Alto prior to 1863, with more than a century and a half of history including a role as a gathering place for writers and sailors, and codfish holding a central place on the menu. Current listings confirm it remains open, seating up to forty five guests with a private room."
+    },
+    {
+      "name": "Adega Machado",
+      "kind": "experience",
+      "area": "Bairro Alto, on Rua do Norte",
+      "why": "This was the first house in the neighbourhood to put fado on every single night rather than treating it as an occasional draw, and the singer Alfredo Marceneiro helped establish it in that role. Book for dinner and expect the singing to run between courses rather than around them.",
+      "tag": "BOOK AHEAD",
+      "styles": [
+        "Nightlife",
+        "Food first"
+      ],
+      "hobbies": [
+        "music",
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "splurge",
+      "timeOfDay": "evening",
+      "durationHours": 3,
+      "bookAhead": true,
+      "opener": false,
+      "evidence": "Confirmed via web search results citing the venue's own site and independent fado guides: opened in 1937 at Rua do Norte 91 in Bairro Alto by Armando Machado, described as the first fado house in the neighbourhood to give performances every night, with fado singer Alfredo Marceneiro associated with its founding. Current hours and a live reservation system on the venue's own site confirm it is trading nightly today."
+    },
+    {
+      "name": "O Faia",
+      "kind": "experience",
+      "area": "Bairro Alto",
+      "why": "The fadista Lucília do Carmo started this one herself, and her son Carlos do Carmo went on to become one of the names that carried fado into the wider world. It keeps the format the older houses used, dinner and singing under one roof rather than split into separate acts.",
+      "tag": "BOOK AHEAD",
+      "styles": [
+        "Nightlife",
+        "Food first"
+      ],
+      "hobbies": [
+        "music",
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "splurge",
+      "timeOfDay": "evening",
+      "durationHours": 3,
+      "bookAhead": true,
+      "opener": false,
+      "evidence": "Confirmed via web search results citing the venue's own site, which states it has operated as a fado house since 1947, and independent fado guides describing it as founded by fadista Lucilia do Carmo, mother of the singer Carlos do Carmo, and continuing to operate as a dinner-and-fado venue in Bairro Alto. The business's own live site confirms current operation."
+    },
+    {
+      "name": "Timpanas",
+      "kind": "experience",
+      "area": "Alcântara, near the docks",
+      "why": "Alcântara used to have a whole strip of fado houses like this one, and most of the neighbours have since gone dark while this house kept its lights on. Book ahead for a room that has outlasted the district's fashion for fado by several decades.",
+      "tag": "BOOK AHEAD",
+      "styles": [
+        "Nightlife",
+        "Food first"
+      ],
+      "hobbies": [
+        "music",
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "splurge",
+      "timeOfDay": "evening",
+      "durationHours": 3,
+      "bookAhead": true,
+      "opener": false,
+      "evidence": "Confirmed via web search results citing the venue's own site and the Museu do Fado's official fado route listing: a fado house in Alcantara established in the early 1960s, named after a 1931 film soundtrack, continuing under later owners Armando Fernandes and Joao Ribeiro Fevereiro from 1976, and described as one of the last fado houses remaining in a district that once held several, with neighbouring house A Cesaria having closed in 1988."
+    },
+    {
+      "name": "Santos Populares",
+      "kind": "experience",
+      "area": "City-wide, strongest in Alfama, Mouraria, Graça and Bica",
+      "why": "This is the stretch of the year when the whole old city turns into a street party at once, sardines grilling on every corner and neighbourhoods competing over who decorates their alley best. It costs nothing to wander into, so treat it as background for planning a summer visit around rather than a single booking.",
+      "tag": "FREE",
+      "styles": [
+        "Food first",
+        "Nightlife"
+      ],
+      "hobbies": [
+        "food",
+        "music"
+      ],
+      "durability": "institution",
+      "priceBand": "free",
+      "timeOfDay": "evening",
+      "durationHours": 3,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed via web search results citing multiple independent Lisbon tourism and culture guides: an annual city-wide festival period in June honouring Saint Anthony, Saint John and Saint Peter, marked by grilled sardines sold and cooked in the street since the season coincides with the start of the sardine fishing run, neighbourhood street parties known as arraiais, and a parade of marchas populares along Avenida da Liberdade. Described consistently as free to attend and centred on the old neighbourhoods of Alfama, Mouraria and Graca. No specific current-year dates are asserted here since this is a recurring annual pattern rather than a fixed booking."
+    }
+  ],
+  "coverage": {
+    "byStyle": {
+      "Food first": 47,
+      "Nightlife": 21,
+      "Museums": 15,
+      "Nature": 14,
+      "With kids": 13
+    },
+    "byPriceBand": {
+      "cheap": 36,
+      "mid": 21,
+      "splurge": 12,
+      "free": 12
+    },
+    "byDurability": {
+      "institution": 63,
+      "stable": 16,
+      "fragile": 2
+    },
+    "byKind": {
+      "restaurant": 17,
+      "experience": 12,
+      "cafe": 9,
+      "bar": 7,
+      "museum": 7,
+      "neighbourhood": 6,
+      "park": 5,
+      "sight": 5,
+      "day-trip": 4,
+      "market": 3,
+      "shop": 3,
+      "viewpoint": 2,
+      "trail": 1
+    },
+    "byTimeOfDay": {
+      "evening": 27,
+      "morning": 27,
+      "afternoon": 16,
+      "late": 7,
+      "any": 4
+    },
+    "byTag": {
+      "MORNING": 17,
+      "CHEAP": 15,
+      "BOOK AHEAD": 14,
+      "EVENING": 12,
+      "DAY TRIP": 6,
+      "LATE": 6,
+      "FREE": 6,
+      "RAINY DAY": 5
+    }
+  },
+  "thin": [
+    "No non-food splurge survived verification: all five splurge entries are either a meal or a dinner-and-fado ticket, so a brief asking for one big spend outside a restaurant has nothing to offer. A river sail, a spa, or a private guided experience would fill it.",
+    "Nature and With kids have no splurge option at all, and Food first has no free option, so those two style-plus-price combinations return nothing.",
+    "Rainy day is five entries and four of them are museums, the fifth a covered market. There is no rainy-day nightlife pick and no indoor sit-down food pick tagged for weather.",
+    "Nightlife is entirely central and western (Bairro Alto, Cais do Sodré, Alfama, Intendente, Príncipe Real, São Bento). Nothing east of the centre or across the river survived verification, because the Marvila bar and brewery claims could not be sourced.",
+    "With kids has nothing in the late slot and only two evening entries, so an evening brief for a family falls back on the ferry or a viewpoint.",
+    "Fragile is now two entries out of eighty one (Mesa de Frades and A Baiuca), both tiny family-run fado rooms, against sixty three institutions, so the set still skews toward places that cannot easily disappear and undersamples anything opened in the last five years.",
+    "Day trips are almost all Nature-led; Ponto Final is the only crossing with a food reason attached, and no day trip is museum-led.",
+    "This pass added many food and fado-with-food entries, but almost all of them sit in the same handful of districts already well covered: Baixa, Restauradores, Chiado, Bairro Alto and Alfama. Marvila, Beato and the south bank remain thin for food beyond Casa do Bacalhau and Ponto Final.",
+    "No additional covered market beyond Mercado da Ribeira and Mercado de Campo de Ourique survived verification this pass; candidates either lacked a sourceable identity of their own or could not be confirmed as currently trading, so the market kind stays at three entries.",
+    "Fado-with-food coverage is now dense (Parreirinha de Alfama, Mesa de Frades, Sr. Vinho, Clube de Fado, A Baiuca, Casa de Linhares, Adega Machado, O Faia, Timpanas), but every one of them is a booked evening experience in the splurge or mid band, so a brief wanting a cheap, unbooked fado night still has only A Tasca do Chico to offer."
+  ],
+  "dropped_note": "Verification removed a large layer of atmospheric colour that no source supported (crowd behaviour, lighting, trail surfaces, room descriptions, travel times, comparative claims such as 'nobody photographs it' or 'the best value in the city'), corrected three areas and one name, downgraded Tapada de Mafra's price band, stripped the Estufa Fria rainy-day tag because weathertightness is unproven, dropped unsupported food claims from the Cacilhas entry, and surfaced one thing the candidates had missed entirely, that the Gulbenkian Founder's Collection only reopened from renovation ten days before this check. A second expansion pass on 2026-07-29 added thirty three food and drink entries plus one seasonal entry after adversarial verification, and dropped six candidates that did not hold up: Pastelaria Suica, because the historic 1922 shop permanently closed in 2018 and the 2024 reopening under the same name at a different address is a distinct and too-young business to safely present as the institution; Leitaria Academica, because no sourceable founding date or institutional history could be found beyond menu listings; Conga, because no sourceable history beyond its existence as a bifana spot facing Bonjardim could be found; a candidate for Ze Manel dos Ossos in Bairro Alto, because the well documented tasca of that name is actually in Coimbra, not Lisbon, and the Lisbon Bairro Alto tasca sometimes confused with it (Tasca do Manel) could not be independently verified in the time available; O Faz Figuras, a supposed Alfama fado restaurant that returned no independent confirmation of existing; and Taberna da Rua das Flores, because sources gave inconsistent and unclear signals on how long it has actually been operating, which made an honest durability grade impossible.",
+  "merge_note": "Three duplicate pairs merged across the five lenses: two Monsanto entries (areas combined, cycling claim dropped), Cacilhas ferry plus Cacilhas neighbourhood (food styles dropped as unsourced), and Costa da Caparica plus the Arriba Fóssil clifftop entry (surf-school detail kept in evidence). Sintra-Cascais Natural Park was kept separate from Cabo da Roca and Praia do Guincho, which sit inside its boundary but are distinct destinations."
+}

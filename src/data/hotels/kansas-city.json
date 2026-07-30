@@ -1,0 +1,48 @@
+{
+  "city": "Kansas City",
+  "checkedOn": "2026-07-29",
+  "hotels": [
+    {
+      "name": "The Raphael Hotel, Autograph Collection",
+      "area": "Country Club Plaza",
+      "priceBand": "luxury",
+      "why": "Historic boutique near the Plaza with old-world charm and rates from around $186.",
+      "bookAhead": false
+    },
+    {
+      "name": "Ambassador Hotel Kansas City",
+      "area": "Downtown / Power & Light",
+      "priceBand": "luxury",
+      "why": "Restored 1920s building with penthouse rooftop decks and butler service.",
+      "bookAhead": false
+    },
+    {
+      "name": "InterContinental Kansas City At The Plaza",
+      "area": "Country Club Plaza",
+      "priceBand": "mid",
+      "why": "Established upscale chain option right at the Plaza's shopping and dining strip.",
+      "bookAhead": false
+    },
+    {
+      "name": "Hilton Kansas City Country Club Plaza",
+      "area": "Country Club Plaza",
+      "priceBand": "mid",
+      "why": "Family-friendly 4.5-star near the Plaza shops with a strong guest rating.",
+      "bookAhead": false
+    },
+    {
+      "name": "Home2 Suites by Hilton Kansas City KU Medical Center",
+      "area": "Westside / KU Medical",
+      "priceBand": "budget",
+      "why": "All-suite budget stay with a solid breakfast and a 9.0 guest rating.",
+      "bookAhead": false
+    },
+    {
+      "name": "Extended Stay America Select Suites - Kansas City - Stadium",
+      "area": "Stadium District",
+      "priceBand": "budget",
+      "why": "Kitchenette rooms near the stadiums for a budget-conscious stay.",
+      "bookAhead": false
+    }
+  ]
+}

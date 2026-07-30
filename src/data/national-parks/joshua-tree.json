@@ -1,0 +1,94 @@
+{
+  "park": "Joshua Tree National Park",
+  "states": [
+    "California"
+  ],
+  "checkedOn": "2026-07-29",
+  "overview": "Joshua Tree sits at the meeting point of two deserts: the higher, cooler Mojave in the western and northern part of the park, where the park's namesake Joshua trees actually grow, and the lower, hotter Colorado desert to the east and south, dotted with ocotillo, cholla, and fan-palm oases instead. First-time visitors should know this is a genuinely dangerous desert in summer, not just a hot one for a photo op, and that the rock-climbing and boulder culture here is real and shapes how crowded some trailheads get on weekends.",
+  "importantToKnow": [
+    "The park spans two distinct desert ecosystems: Joshua trees only grow in the higher-elevation Mojave section (roughly the western and northern part of the park), while the lower Colorado desert section to the south and east looks completely different, with ocotillo, cholla cactus, and fan-palm oases instead of Joshua trees.",
+    "Summer heat is extreme and has a real, documented hiker death history in this park, including heat-related fatalities and a well-publicized 2017 disappearance case; rangers strongly discourage strenuous hikes in summer and recommend starting before 9am and avoiding hiking between 10am and 5pm when temperatures are high.",
+    "Most trails have little to no shade and no reliable water sources; the park's own guidance is to carry at least one gallon of water per person per day, two gallons in summer or on strenuous hikes, since dehydration and getting lost together are a common and serious combination here.",
+    "Fall through spring (roughly October through May) is the real hiking season: spring (March-May) brings mild daytime temperatures and, in good rain years, wildflower blooms, while fall (October-November) offers similarly mild weather; winter is dry and cool with occasional near-freezing nights, and is also prime rock-climbing season.",
+    "Trail conditions and closures change with maintenance work and storm damage more often than in some other parks; the park posts current closures on an online closure dashboard and it is worth checking immediately before a visit rather than relying on older trip reports."
+  ],
+  "hikes": [
+    {
+      "name": "Hidden Valley",
+      "trailhead": "Hidden Valley picnic area",
+      "distanceMiles": 1,
+      "type": "loop",
+      "difficulty": "easy",
+      "elevationGainFeet": 100,
+      "estimatedTimeHours": 0.75,
+      "why": "This is the park's classic easy introduction: a short loop through a boulder-ringed valley that was reportedly once used to hide stolen cattle, with interpretive signage and dramatic rock formations the whole way. It's a better first stop than a random pullout because it's flat, well-marked, and gives a real feel for the park's iconic Mojave-desert rock scenery in under an hour.",
+      "importantToKnow": "There is little shade along the loop and no water at the trailhead, so bring water even for this short walk; it gets crowded on weekends because it doubles as a popular rock-climbing and bouldering area.",
+      "evidence": "NPS official hiking page trail table cross-checked against AllTrails aggregate data and NPS's dedicated Hidden Valley trail page, which agree closely on distance, elevation gain, and time."
+    },
+    {
+      "name": "Barker Dam",
+      "trailhead": "Barker Dam parking area",
+      "distanceMiles": 1.1,
+      "type": "loop",
+      "difficulty": "easy",
+      "elevationGainFeet": 50,
+      "estimatedTimeHours": 1,
+      "why": "This loop is chosen over other easy walks because it combines a historic water-storage dam, seasonal pools that draw wildlife, and a side trip to Native American petroglyphs, giving more variety per mile than most other short trails in the park. It's an easy, mostly flat family option that still feels like a real hike.",
+      "importantToKnow": "The trail is mostly flat but crosses some rocky and sandy sections; there is little shade, and the seasonal pond can be dry depending on time of year, so it should not be relied on as a water source.",
+      "evidence": "NPS official hiking page trail table cross-checked against AllTrails aggregate data; sources show minor variation (1.1 to 1.3 miles, 50 to 65 feet of gain) consistent with normal measurement differences, with NPS figures used here."
+    },
+    {
+      "name": "Ryan Mountain",
+      "trailhead": "Ryan Mountain trailhead (Sheep Pass area)",
+      "distanceMiles": 3,
+      "type": "out-and-back",
+      "difficulty": "strenuous",
+      "elevationGainFeet": 1050,
+      "estimatedTimeHours": 2,
+      "why": "Ryan Mountain is short in mileage but genuinely steep, packing over a thousand feet of gain into just three round-trip miles, so it's included as the park's best short strenuous option rather than a long backcountry route. The summit gives one of the best 360-degree panoramic views in the park of both the Mojave section below and distant mountain ranges.",
+      "importantToKnow": "The climb is steep and exposed to full sun with essentially no shade, so it is genuinely hazardous in summer heat despite its short length; the NPS lists it as strenuous even though it's a short round trip, not because of distance but because of the sustained steep grade.",
+      "evidence": "NPS official hiking page trail table cross-checked against AllTrails aggregate data, which agree closely on distance and elevation gain (around 3 miles, roughly 1,050-1,070 feet of gain)."
+    },
+    {
+      "name": "Lost Horse Mine",
+      "trailhead": "Lost Horse Mine trailhead (Keys View Road)",
+      "distanceMiles": 4,
+      "type": "out-and-back",
+      "difficulty": "moderate",
+      "elevationGainFeet": 550,
+      "estimatedTimeHours": 2.5,
+      "why": "This out-and-back to a well-preserved historic gold-mine stamp mill is chosen over the full Lost Horse Loop because it delivers the main historical payoff and desert views in a shorter, more moderate distance, making it a better fit for hikers who want mining history without committing to the longer loop.",
+      "importantToKnow": "The old mine structures are fenced off and should not be entered (open shafts nearby are a real fall hazard); there is no shade or water on this trail, and parking at the trailhead is limited.",
+      "evidence": "NPS official hiking page trail table cross-checked against AllTrails aggregate data for the out-and-back version of the route, which report closely matching distance (about 4 miles) and elevation gain (roughly 534-550 feet)."
+    },
+    {
+      "name": "Mastodon Peak",
+      "trailhead": "Cottonwood Spring Oasis parking area",
+      "distanceMiles": 3,
+      "type": "loop",
+      "difficulty": "moderate",
+      "elevationGainFeet": 375,
+      "estimatedTimeHours": 2,
+      "why": "This loop is a good representative hike in the park's lower, hotter Colorado desert section, distinct from the Joshua-tree-covered Mojave trails further north, combining a short rock scramble to a peak with sweeping views (including the distant Salton Sea on clear days) and the ruins of an old gold mine along the way.",
+      "importantToKnow": "The short scramble to the actual summit is optional but involves some hands-on rock scrambling; this area is in the lower, hotter Colorado desert section of the park, so it is best hiked in cooler months and has minimal shade.",
+      "evidence": "NPS official hiking page trail table cross-checked against AllTrails aggregate data and additional trail-guide sites, which converge on roughly 3 miles and 375-440 feet of elevation gain for the loop."
+    },
+    {
+      "name": "Lost Palms Oasis",
+      "trailhead": "Cottonwood Spring trailhead",
+      "distanceMiles": 7.5,
+      "type": "out-and-back",
+      "difficulty": "strenuous",
+      "elevationGainFeet": 500,
+      "estimatedTimeHours": 5.5,
+      "why": "This is the longer, day-hikeable route to one of the park's five fan-palm oases and is a better choice than the shorter Fortynine Palms Oasis for hikers who specifically want to see the Colorado desert's oasis ecosystem and are prepared for a full-day strenuous hike rather than a short one.",
+      "importantToKnow": "The route crosses open, sandy washes with essentially no shade for its full length, and the climb back out of the oasis basin is a genuinely strenuous finish; the park does not recommend this hike in summer heat, and hikers should carry substantial water (a gallon or more per person).",
+      "evidence": "NPS official hiking page trail table cross-checked against AllTrails aggregate data, which report matching figures of 7.5 miles round trip and 500 feet of elevation gain for the standard out-and-back route."
+    }
+  ],
+  "thin": [
+    "Backcountry, multi-day routes like the California Riding and Hiking Trail were not verified for this file since the focus here is day-hikeable trails.",
+    "Exact current trailhead parking capacity and weekend crowding levels were not independently verified beyond general guidance that popular trailheads (Hidden Valley, Barker Dam) fill up on weekends."
+  ],
+  "dropped_note": "Cholla Cactus Garden was researched and considered (a very short, easy interpretive loop) but was dropped because it was reported closed for maintenance from January 2026 with an expected late-spring 2026 reopening, and no source could be found confirming the trail has actually reopened as of the July 29, 2026 check date, so current access could not be verified."
+}

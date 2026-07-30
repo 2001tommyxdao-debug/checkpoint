@@ -1,0 +1,1928 @@
+{
+  "city": "Dallas",
+  "country": "United States",
+  "checkedOn": "2026-07-29",
+  "entries": [
+    {
+      "name": "El Fenix",
+      "kind": "restaurant",
+      "area": "Downtown Dallas, with branches across the metroplex",
+      "why": "This is where Tex-Mex cuisine itself was invented, born when an immigrant cook adjusted his menu for Texan tastes in the city's old Little Mexico district. Order the enchiladas plate that made the place famous rather than anything more modern on the menu.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed through the restaurant's own company history and a state historical association's account of its founding.",
+      "opener": true
+    },
+    {
+      "name": "Pecan Lodge",
+      "kind": "restaurant",
+      "area": "Deep Ellum, Dallas",
+      "why": "A husband and wife team started smoking brisket out of the back of a pickup truck and grew it into the pitmaster stop most locals send visitors to first. Go early or be ready to wait, since the smoked meats tend to sell out well before closing.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "mid",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed through the restaurant's own founding story and national food press coverage of its rise from a market stall.",
+      "opener": false
+    },
+    {
+      "name": "Norma's Cafe",
+      "kind": "restaurant",
+      "area": "Oak Cliff, Dallas (original location)",
+      "why": "A ballplayer whose arm gave out opened a plain diner with his wife, and her chicken fried steak eventually became so beloved that the city now marks a day in its honor. Sit at the original Oak Cliff counter rather than one of the newer suburban branches if the history matters to you.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed through local news retrospectives on the founder and the restaurant's own published history.",
+      "opener": false
+    },
+    {
+      "name": "Cattlemen's Steak House",
+      "kind": "restaurant",
+      "area": "Fort Worth Stockyards",
+      "why": "This steakhouse has fed cattle traders and tourists alike from the same Stockyards corner for generations, and new owners recently poured real money into keeping the open flame charbroiling method intact rather than modernizing it away. Go for a classic cut cooked the old way rather than anything from the newer members only wing.",
+      "tag": "BOOK AHEAD",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "splurge",
+      "timeOfDay": "evening",
+      "durationHours": 1.5,
+      "bookAhead": true,
+      "evidence": "Confirmed through regional press coverage of its founding and the recent ownership change and renovation.",
+      "opener": false
+    },
+    {
+      "name": "Joe T. Garcia's",
+      "kind": "restaurant",
+      "area": "Northside, Fort Worth",
+      "why": "A family that started out of a small grocery store still runs the sprawling Tex-Mex restaurant that grew from it, and the garden courtyard now seats crowds their founders never could have imagined. Come thirsty, since the margarita is the reason most people first hear about this place.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "evening",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "evidence": "Confirmed through the family's own oral history interviews and continuous operation under the founders' grandchildren.",
+      "opener": true
+    },
+    {
+      "name": "Angry Dog",
+      "kind": "restaurant",
+      "area": "Deep Ellum, Dallas",
+      "why": "This bar and grill has anchored a stretch of Commerce Street through Deep Ellum's ups and downs, serving the kind of straightforward burger and hot dog menu that never chases a trend. Order the namesake hot dog rather than the more elaborate specials.",
+      "tag": "LATE",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "cheap",
+      "timeOfDay": "late",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed through restaurant industry press coverage of its founding and a recent anniversary feature on its longevity.",
+      "opener": false
+    },
+    {
+      "name": "Sonny Bryan's Smokehouse",
+      "kind": "restaurant",
+      "area": "Inwood Road, Dallas (original location)",
+      "why": "The pitmaster who built this smokehouse used to close up once the meat ran out and spend the rest of his day riding his bicycle around town, and the original location still smokes brisket the same untrimmed way his family perfected. Order at the counter and eat at the old school desks if you want the full effect.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed through a regional food magazine's history of the founding family and the restaurant's own published history.",
+      "opener": false
+    },
+    {
+      "name": "Mia's Tex-Mex",
+      "kind": "restaurant",
+      "area": "Oak Lawn, Dallas",
+      "why": "A Cowboys head coach became a regular here decades ago, and the family that founded the place still runs it after a recent move into a new home nearby. Order the brisket tacos the founder invented rather than anything trendier on the menu.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "mid",
+      "timeOfDay": "evening",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed through sports broadcast retrospectives on the founder's friendship with the coach and current restaurant listings.",
+      "opener": false
+    },
+    {
+      "name": "Sweet Georgia Brown",
+      "kind": "restaurant",
+      "area": "Oak Cliff, South Dallas",
+      "why": "A former football player turned real estate investor opened this soul food kitchen in a converted fast food building, and he still cooks in the kitchen most mornings decades later. Come hungry for the collard greens and other slow cooked sides rather than anything off a shortcut menu.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed through community business features on the founder and current restaurant review coverage.",
+      "opener": false
+    },
+    {
+      "name": "Garland Pho Trail",
+      "kind": "neighbourhood",
+      "area": "Garland, northeast of Dallas",
+      "why": "The city itself mapped roughly twenty family run Vietnamese restaurants along this corridor, the product of decades of refugee resettlement that turned Garland into one of the country's largest Vietnamese communities. Treat it as a grazing route rather than a single stop, since the corridor rewards trying several small places in one visit.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 2,
+      "bookAhead": false,
+      "evidence": "Confirmed through the city's own tourism office trail listing and regional press coverage of the corridor's Vietnamese community.",
+      "opener": false
+    },
+    {
+      "name": "Lockhart Smokehouse",
+      "kind": "restaurant",
+      "area": "Bishop Arts District, Oak Cliff",
+      "why": "Descendants of the family behind a legendary Central Texas meat market brought that exact style of barbecue to Dallas, smoking brisket the same way their grandfather did in his original market. Order by the pound at the butcher counter rather than off a printed menu, since that is how the format actually works.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed through the owners' own family history and current restaurant listings for the Bishop Arts location.",
+      "opener": false
+    },
+    {
+      "name": "Twisted Root Burger Co.",
+      "kind": "restaurant",
+      "area": "Deep Ellum, Dallas",
+      "why": "Two culinary school friends opened their first gourmet burger stand in Deep Ellum, and a national food television appearance turned it into a destination that has since grown into a regional chain. Stick with the original Commerce Street location for the neighborhood feel rather than a newer branch.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed through the founders' own company history and coverage of the original location's television appearance.",
+      "opener": false
+    },
+    {
+      "name": "Kuby's Sausage House",
+      "kind": "restaurant",
+      "area": "Snider Plaza, University Park",
+      "why": "A German immigrant butcher brought his family's generations old sausage making craft to this small shopping plaza, and his son still runs the market and attached dining room today. Buy sausage from the meat counter to take home in addition to eating in the small dining room.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed through the family's own published company history and its continuing operation under the founder's son.",
+      "opener": false
+    },
+    {
+      "name": "Campisi's Egyptian Restaurant",
+      "kind": "restaurant",
+      "area": "Mockingbird Lane, Dallas",
+      "why": "Sicilian immigrants took over a shuttered lounge decades ago and never bothered changing its old sign, which is how a straightforward Italian and pizza kitchen ended up with a name that confuses first time visitors. Order the thin crust pizza the family is credited with bringing to Texas in the first place.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "evening",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed through the restaurant's own published history and an encyclopedia entry on the founding family.",
+      "opener": false
+    },
+    {
+      "name": "Dallas Farmers Market",
+      "kind": "market",
+      "area": "Cedars district, downtown Dallas",
+      "why": "Farmers have sold produce on this same patch of downtown since horse and wagon days, and the city eventually built permanent sheds around what had been an open air street market. Wander the stalls for produce and prepared food both, since the market now functions as much as a food hall as a grocery stop.",
+      "tag": "MORNING",
+      "styles": [
+        "Food first",
+        "With kids"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "morning",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "evidence": "Confirmed through the market's own historical archive and a nonprofit's account of the transition to public management.",
+      "opener": false
+    },
+    {
+      "name": "White Rock Lake",
+      "kind": "park",
+      "area": "East Dallas",
+      "why": "The city built this lake as a drinking water reservoir and only later handed the shoreline over to the parks department once a newer reservoir took over that job. Walk or bike the full loop around the water rather than sticking to one side, since the trail circles the entire lake.",
+      "tag": "FREE",
+      "styles": [
+        "Nature",
+        "With kids"
+      ],
+      "hobbies": [
+        "hike",
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "free",
+      "timeOfDay": "morning",
+      "durationHours": 2,
+      "bookAhead": false,
+      "evidence": "Confirmed through a state historical association's account of the reservoir's construction and its later transfer to parks.",
+      "opener": true
+    },
+    {
+      "name": "Trinity River Audubon Center",
+      "kind": "park",
+      "area": "Great Trinity Forest, southern Dallas",
+      "why": "This nature center sits on land that used to be an illegal dumping ground before the city and a national bird conservation group turned it into a genuine wildlife habitat. Walk the trails through the surrounding forest rather than only visiting the exhibit hall, since that reclaimed land is the actual point.",
+      "tag": "RAINY DAY",
+      "styles": [
+        "Nature",
+        "With kids"
+      ],
+      "hobbies": [
+        "hike",
+        "photo"
+      ],
+      "durability": "stable",
+      "priceBand": "cheap",
+      "timeOfDay": "morning",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "evidence": "Confirmed through the National Audubon Society's own site information and the city parks department's listing.",
+      "opener": false
+    },
+    {
+      "name": "Katy Trail",
+      "kind": "trail",
+      "area": "Uptown to Highland Park, Dallas",
+      "why": "An old freight rail line through the city got donated to Dallas once the railroad stopped using it, and a neighborhood nonprofit turned the abandoned corridor into the paved path that exists today. Use it as a through route between neighborhoods rather than a there and back walk, since it connects several parts of the city worth visiting anyway.",
+      "tag": "FREE",
+      "styles": [
+        "Nature"
+      ],
+      "hobbies": [
+        "hike"
+      ],
+      "durability": "stable",
+      "priceBand": "free",
+      "timeOfDay": "morning",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed through the trail nonprofit's own published history and the railroad company's donation records.",
+      "opener": false
+    },
+    {
+      "name": "Dallas Arboretum and Botanical Garden",
+      "kind": "park",
+      "area": "East Dallas, on White Rock Lake",
+      "why": "A wealthy Dallas couple's old estate garden became the seed for what the city eventually built into a full botanical garden spanning two combined properties. Time a visit around whichever seasonal bulb or flower display is currently running, since the grounds change dramatically through the year.",
+      "tag": "MORNING",
+      "styles": [
+        "Nature",
+        "With kids"
+      ],
+      "hobbies": [
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "morning",
+      "durationHours": 2,
+      "bookAhead": false,
+      "evidence": "Confirmed through a landscape preservation nonprofit's history of the estate and the garden's own founding timeline.",
+      "opener": true
+    },
+    {
+      "name": "Cedar Ridge Preserve",
+      "kind": "trail",
+      "area": "Southwest Dallas, near Cedar Hill",
+      "why": "A conservation group manages this hill country style escarpment on the city's behalf, which is why it feels so different from the flat parkland found elsewhere in Dallas. Aim for the escarpment trail if you want the panoramic payoff rather than the flatter loops near the entrance.",
+      "tag": "FREE",
+      "styles": [
+        "Nature"
+      ],
+      "hobbies": [
+        "hike"
+      ],
+      "durability": "stable",
+      "priceBand": "free",
+      "timeOfDay": "morning",
+      "durationHours": 2,
+      "bookAhead": false,
+      "evidence": "Confirmed through the city parks department's own facility listing and the local Audubon chapter's management records.",
+      "opener": false
+    },
+    {
+      "name": "Trinity Trails",
+      "kind": "trail",
+      "area": "Fort Worth",
+      "why": "This trail network follows the river through the city for so many combined miles that regulars treat it as basic infrastructure rather than a destination in itself. Pick up the trail anywhere near downtown and let it carry you toward whichever park or neighborhood you actually want to reach.",
+      "tag": "FREE",
+      "styles": [
+        "Nature"
+      ],
+      "hobbies": [
+        "hike"
+      ],
+      "durability": "institution",
+      "priceBand": "free",
+      "timeOfDay": "morning",
+      "durationHours": 2,
+      "bookAhead": false,
+      "evidence": "Confirmed through the water district's own trail records and independent trail mapping databases.",
+      "opener": false
+    },
+    {
+      "name": "Trinity Park",
+      "kind": "park",
+      "area": "Fort Worth, near the Cultural District",
+      "why": "This is one of the oldest dedicated parks in the city, expanded over generations of public and private investment into the green anchor of the Trinity Trails system. Bring the family for the duck pond and miniature train rather than treating it only as a hiking trailhead.",
+      "tag": "FREE",
+      "styles": [
+        "Nature",
+        "With kids"
+      ],
+      "hobbies": [
+        "hike"
+      ],
+      "durability": "institution",
+      "priceBand": "free",
+      "timeOfDay": "afternoon",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "evidence": "Confirmed through the city parks department's own history page and a public works program archive on its early improvements.",
+      "opener": false
+    },
+    {
+      "name": "Klyde Warren Park",
+      "kind": "park",
+      "area": "Downtown Dallas, over the Woodall Rodgers Freeway",
+      "why": "This park sits on a deck built directly over a sunken freeway, an idea a former mayor pushed for decades before the money and politics finally lined up to build it. Come for a food truck lunch and the free public programming rather than expecting a quiet nature escape.",
+      "tag": "FREE",
+      "styles": [
+        "Nature",
+        "With kids"
+      ],
+      "hobbies": [
+        "photo"
+      ],
+      "durability": "stable",
+      "priceBand": "free",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed through a city magazine's account of the park's funding and construction and the park's own public information.",
+      "opener": false
+    },
+    {
+      "name": "Fort Worth Botanic Garden",
+      "kind": "park",
+      "area": "Fort Worth Cultural District",
+      "why": "This is the oldest botanic garden in the state, built as a Depression era public works project and later formally recognized on the national historic register. Walk the Japanese garden section slowly rather than rushing through, since that is the part most visitors remember afterward.",
+      "tag": "MORNING",
+      "styles": [
+        "Nature"
+      ],
+      "hobbies": [
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "morning",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "evidence": "Confirmed through the garden's own anniversary materials and its listing on the National Register of Historic Places.",
+      "opener": false
+    },
+    {
+      "name": "Fort Worth Nature Center and Refuge",
+      "kind": "park",
+      "area": "Fort Worth, near Lake Worth",
+      "why": "The city set this land aside originally to protect its drinking water supply, and only decades later did it become the sprawling wildlife refuge that stands today. Head for the bison herd and prairie dog town first, since those are the residents most visitors come specifically to see.",
+      "tag": "FREE",
+      "styles": [
+        "Nature",
+        "With kids"
+      ],
+      "hobbies": [
+        "hike"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "morning",
+      "durationHours": 2,
+      "bookAhead": false,
+      "evidence": "Confirmed through the refuge's own history page and its designation as a National Natural Landmark.",
+      "opener": false
+    },
+    {
+      "name": "Dallas Museum of Art",
+      "kind": "museum",
+      "area": "Dallas Arts District, downtown",
+      "why": "A handful of local citizens founded this collection long before the city had much of an arts scene at all, and it grew slowly through mergers and bond elections into one of the country's largest encyclopedic museums. General admission covers the permanent collection, so budget separate time and money only if a ticketed special exhibition interests you.",
+      "tag": "FREE",
+      "styles": [
+        "Museums"
+      ],
+      "hobbies": [
+        "museums"
+      ],
+      "durability": "institution",
+      "priceBand": "free",
+      "timeOfDay": "afternoon",
+      "durationHours": 2,
+      "bookAhead": false,
+      "evidence": "Confirmed through the museum's own institutional history and a state historical handbook entry on its founding.",
+      "opener": true
+    },
+    {
+      "name": "Sixth Floor Museum at Dealey Plaza",
+      "kind": "museum",
+      "area": "Downtown Dallas, at Dealey Plaza",
+      "why": "This museum occupies the actual building from which a president was shot, and it treats the assassination as a serious piece of national history rather than a spectacle. Go with enough time to also walk the plaza outside afterward, since the outdoor site is part of how the story is usually told.",
+      "tag": "BOOK AHEAD",
+      "styles": [
+        "Museums"
+      ],
+      "hobbies": [
+        "museums"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "afternoon",
+      "durationHours": 1.5,
+      "bookAhead": true,
+      "evidence": "Confirmed through the museum's own visitor information and a state historical handbook entry describing its founding.",
+      "opener": false
+    },
+    {
+      "name": "Kimbell Art Museum",
+      "kind": "museum",
+      "area": "Fort Worth Cultural District",
+      "why": "Architecture critics generally treat this building itself as one of the defining achievements of modern museum design, built around vaulted concrete galleries that use daylight as a real material. A newer companion building next door now handles the traveling shows, which keeps the original galleries focused on the permanent collection.",
+      "tag": "RAINY DAY",
+      "styles": [
+        "Museums"
+      ],
+      "hobbies": [
+        "museums"
+      ],
+      "durability": "institution",
+      "priceBand": "free",
+      "timeOfDay": "afternoon",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "evidence": "Confirmed through a state historical handbook entry and independent architectural criticism of the building's design.",
+      "opener": false
+    },
+    {
+      "name": "Modern Art Museum of Fort Worth",
+      "kind": "museum",
+      "area": "Fort Worth Cultural District",
+      "why": "This is the oldest art museum in the state, though it took on several different names and missions over its long life before settling into its current focus on postwar and contemporary work. The building itself, a series of concrete pavilions set around reflecting pools, is worth the visit even on a day when nothing on view grabs you.",
+      "tag": "RAINY DAY",
+      "styles": [
+        "Museums"
+      ],
+      "hobbies": [
+        "museums"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "afternoon",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "evidence": "Confirmed through the museum's own history page tracing its founding as a public library art gallery.",
+      "opener": false
+    },
+    {
+      "name": "Fort Worth Stockyards Historic District",
+      "kind": "neighbourhood",
+      "area": "North Fort Worth",
+      "why": "This working livestock market shut down for good a generation ago, and what remains today is a preserved commercial district that leans hard into its cowboy past for visitors rather than any actual cattle trading. Treat it honestly as heritage tourism, and it delivers exactly what it promises.",
+      "tag": "DAY TRIP",
+      "styles": [
+        "Museums",
+        "With kids"
+      ],
+      "hobbies": [
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "free",
+      "timeOfDay": "afternoon",
+      "durationHours": 3,
+      "bookAhead": false,
+      "evidence": "Confirmed through the district's National Register of Historic Places listing and local news coverage of the historic livestock market's closure.",
+      "opener": false
+    },
+    {
+      "name": "Nasher Sculpture Center",
+      "kind": "museum",
+      "area": "Dallas Arts District, downtown",
+      "why": "A local philanthropist couple spent decades quietly assembling one of the finest private sculpture collections anywhere before finally giving it a permanent home across from the city's main art museum. The indoor and outdoor galleries were designed together, so plan to walk the garden as carefully as the rooms inside.",
+      "tag": "RAINY DAY",
+      "styles": [
+        "Museums"
+      ],
+      "hobbies": [
+        "museums"
+      ],
+      "durability": "stable",
+      "priceBand": "mid",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed through the center's own founding history and architectural press coverage of its purpose built galleries.",
+      "opener": false
+    },
+    {
+      "name": "Perot Museum of Nature and Science",
+      "kind": "museum",
+      "area": "Victory Park, Dallas",
+      "why": "Several older Dallas science and natural history institutions eventually merged and moved into a striking modern building named for the family that helped fund it. Go early on a weekend, since the hands on exhibits draw serious crowds of families by midday.",
+      "tag": "RAINY DAY",
+      "styles": [
+        "Museums",
+        "With kids"
+      ],
+      "hobbies": [
+        "museums"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "morning",
+      "durationHours": 2,
+      "bookAhead": false,
+      "evidence": "Confirmed through the museum's own institutional history describing the merger of its predecessor organizations.",
+      "opener": false
+    },
+    {
+      "name": "Fort Worth Water Gardens",
+      "kind": "park",
+      "area": "Downtown Fort Worth",
+      "why": "A prominent local family gave this modernist plaza of pools and terraced steps to the city as an outright gift, built on a stretch of downtown that had once been the rowdiest part of town. Wear shoes you do not mind getting wet if you plan to walk down into the main pool area.",
+      "tag": "FREE",
+      "styles": [
+        "Museums",
+        "With kids"
+      ],
+      "hobbies": [
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "free",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed through architectural history sources describing the project's funders and its opening to the public.",
+      "opener": false
+    },
+    {
+      "name": "Amon Carter Museum of American Art",
+      "kind": "museum",
+      "area": "Fort Worth Cultural District",
+      "why": "A Fort Worth newspaper publisher wanted his large collection of Western art shown for free to the public, and his foundation built this museum to honor exactly that wish after his death. The collection has since grown well past its original Western art focus into a broader survey of American painting and photography.",
+      "tag": "FREE",
+      "styles": [
+        "Museums"
+      ],
+      "hobbies": [
+        "museums"
+      ],
+      "durability": "institution",
+      "priceBand": "free",
+      "timeOfDay": "afternoon",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "evidence": "Confirmed through the museum's own founding history and a state historical handbook entry on its founder.",
+      "opener": false
+    },
+    {
+      "name": "National Cowgirl Museum and Hall of Fame",
+      "kind": "museum",
+      "area": "Fort Worth Cultural District",
+      "why": "A small county chamber of commerce started this as a modest honor roll before it eventually outgrew its original home and relocated to Fort Worth's museum row. Budget real time for the archive rooms as well as the main galleries, since the collection runs deeper than the building's compact footprint suggests.",
+      "tag": "RAINY DAY",
+      "styles": [
+        "Museums"
+      ],
+      "hobbies": [
+        "museums"
+      ],
+      "durability": "stable",
+      "priceBand": "mid",
+      "timeOfDay": "afternoon",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "evidence": "Confirmed through a state historical handbook entry and the museum's own account of its move from its original county.",
+      "opener": false
+    },
+    {
+      "name": "Log Cabin Village",
+      "kind": "museum",
+      "area": "Fort Worth, near the Trinity River",
+      "why": "A local historical society worried that genuine pioneer log cabins were vanishing from the region, so they physically moved several original structures onto one site rather than building replicas. Costumed staff demonstrate actual eighteen hundreds household skills throughout the day, which is worth timing a visit around.",
+      "tag": "RAINY DAY",
+      "styles": [
+        "Museums",
+        "With kids"
+      ],
+      "hobbies": [
+        "museums"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "evidence": "Confirmed through the city owned museum's own history page and a regional news anniversary feature on the site.",
+      "opener": false
+    },
+    {
+      "name": "Deep Ellum",
+      "kind": "neighbourhood",
+      "area": "East of downtown Dallas",
+      "why": "Blues and jazz musicians flocked to this stretch of Elm Street a century ago, and after decades of decline the district rebuilt itself into one of the densest concentrations of live music venues in the state. Pick a night with a specific show booked rather than wandering in blind, since the lineup varies wildly room to room.",
+      "tag": "LATE",
+      "styles": [
+        "Nightlife"
+      ],
+      "hobbies": [
+        "music"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "late",
+      "durationHours": 3,
+      "bookAhead": false,
+      "evidence": "Confirmed through a state historical handbook entry on the neighborhood and its recent National Register historic district listing.",
+      "opener": true
+    },
+    {
+      "name": "Billy Bob's Texas",
+      "kind": "bar",
+      "area": "Fort Worth Stockyards",
+      "why": "A former athlete and a nightclub owner converted an old cattle barn turned airplane factory into the honky tonk that country music award voters have repeatedly named the genre's top club. Check the calendar before committing to a night out, since the size of the room means both major headliners and slower nights happen here.",
+      "tag": "BOOK AHEAD",
+      "styles": [
+        "Nightlife"
+      ],
+      "hobbies": [
+        "music"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "evening",
+      "durationHours": 2.5,
+      "bookAhead": true,
+      "evidence": "Confirmed through a state historical handbook entry and industry award records naming it a top country music club.",
+      "opener": false
+    },
+    {
+      "name": "Adair's Saloon",
+      "kind": "bar",
+      "area": "Deep Ellum, Dallas",
+      "why": "This dive bar has held onto its Commerce Street corner through every wave of Deep Ellum's reinvention, and the walls covered in decades of patrons' handwriting are treated as an actual archive rather than a mess to clean up. Order off the late night kitchen menu along with a beer, since the food has its own following.",
+      "tag": "LATE",
+      "styles": [
+        "Nightlife"
+      ],
+      "hobbies": [
+        "music"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "late",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "evidence": "Confirmed through local news coverage marking the saloon's decades on Commerce Street and current operating information.",
+      "opener": false
+    },
+    {
+      "name": "Bishop Arts District Nightlife",
+      "kind": "neighbourhood",
+      "area": "North Oak Cliff",
+      "why": "A cluster of independent bars and lounges grew up alongside the restaurants and boutiques in this walkable Oak Cliff pocket, cut off from downtown just enough by the river to develop its own separate identity. Start at one end of the district and wander rather than driving between stops, since everything sits close together.",
+      "tag": "EVENING",
+      "styles": [
+        "Nightlife"
+      ],
+      "hobbies": [
+        "music"
+      ],
+      "durability": "stable",
+      "priceBand": "mid",
+      "timeOfDay": "evening",
+      "durationHours": 2.5,
+      "bookAhead": false,
+      "evidence": "Confirmed through neighborhood guides describing the district's bar density and its origins as a streetcar suburb.",
+      "opener": false
+    },
+    {
+      "name": "Trees",
+      "kind": "bar",
+      "area": "Deep Ellum, Dallas",
+      "why": "Major touring acts played this room on their way up long before they filled arenas, and a former drummer bought and reopened the venue after a stretch of closure rather than let the address go dark for good. Check who is booked before you go, since the room swings between national touring acts and smaller local bills.",
+      "tag": "EVENING",
+      "styles": [
+        "Nightlife"
+      ],
+      "hobbies": [
+        "music"
+      ],
+      "durability": "stable",
+      "priceBand": "mid",
+      "timeOfDay": "evening",
+      "durationHours": 2,
+      "bookAhead": true,
+      "evidence": "Confirmed through music press retrospectives on the venue's opening acts and coverage of its reopening under new ownership.",
+      "opener": false
+    },
+    {
+      "name": "White Elephant Saloon",
+      "kind": "bar",
+      "area": "Fort Worth Stockyards",
+      "why": "The original version of this saloon was a Wild West era gambling hall on a notoriously rough stretch of downtown before new owners revived the name decades later on its current Stockyards corner. A staged gunfight reenactment happens right out front on the saloon's own anniversary each year, if the timing lines up with your visit.",
+      "tag": "EVENING",
+      "styles": [
+        "Nightlife"
+      ],
+      "hobbies": [
+        "music"
+      ],
+      "durability": "stable",
+      "priceBand": "cheap",
+      "timeOfDay": "evening",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "evidence": "Confirmed through historical magazine coverage of the original saloon and the current saloon's own published history.",
+      "opener": false
+    },
+    {
+      "name": "Sons of Hermann Hall",
+      "kind": "bar",
+      "area": "Deep Ellum, Dallas",
+      "why": "A German fraternal society built this wooden hall as what they assumed would be a temporary meeting space, and it has instead outlasted almost every other original building in the neighborhood. Check the calendar for whichever genre is playing that night, since the room has hosted everything from country to swing since it opened to the public.",
+      "tag": "EVENING",
+      "styles": [
+        "Nightlife"
+      ],
+      "hobbies": [
+        "music"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "evening",
+      "durationHours": 2,
+      "bookAhead": true,
+      "evidence": "Confirmed through a city historic preservation office listing and the venue's own account of its founding organization.",
+      "opener": false
+    },
+    {
+      "name": "Balcony Club",
+      "kind": "bar",
+      "area": "Lakewood, East Dallas",
+      "why": "This intimate jazz room sits tucked into the attic space of a historic neighborhood theater, and a rotating cast of local jazz musicians has held down residencies here for generations. Come on a weeknight if you want a seat near the piano, since word of mouth keeps weekends packed.",
+      "tag": "EVENING",
+      "styles": [
+        "Nightlife"
+      ],
+      "hobbies": [
+        "music"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "evening",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "evidence": "Confirmed through arts journalism coverage of the club's anniversary and its origins inside the historic theater building.",
+      "opener": false
+    },
+    {
+      "name": "Fort Worth Herd Cattle Drive",
+      "kind": "experience",
+      "area": "Fort Worth Stockyards",
+      "why": "City handlers drive a small herd of longhorns down the same brick street twice a day, a preserved piece of theater rather than a real cattle operation these days. Watch from the sidewalk near the old livestock exchange building, since that stretch offers the clearest view of the animals passing.",
+      "tag": "FREE",
+      "styles": [
+        "With kids"
+      ],
+      "hobbies": [
+        "photo"
+      ],
+      "durability": "stable",
+      "priceBand": "free",
+      "timeOfDay": "morning",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed through the Stockyards' own visitor information describing the drive's schedule and staging.",
+      "opener": false
+    },
+    {
+      "name": "Deep Ellum Murals",
+      "kind": "sight",
+      "area": "Deep Ellum, Dallas",
+      "why": "A curated mural project brought in dozens of North Texas artists to paint building walls and alleys throughout the neighborhood, and the collection has kept growing well past its original scope. Walk rather than drive the corridor, since most of the best pieces sit down side streets a car would just pass by.",
+      "tag": "FREE",
+      "styles": [
+        "With kids"
+      ],
+      "hobbies": [
+        "photo"
+      ],
+      "durability": "fragile",
+      "priceBand": "free",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed through the neighborhood association's own art walk program and independent guides mapping the murals.",
+      "opener": false
+    },
+    {
+      "name": "Fair Park",
+      "kind": "sight",
+      "area": "South Dallas",
+      "why": "An architect got near total control over an entire fairground for a nineteen thirties world's fair, and what he built remains the largest collection of that era's exposition architecture left standing anywhere. Walk the central esplanade toward the Hall of State building, which is generally considered the centerpiece of the whole complex.",
+      "tag": "FREE",
+      "styles": [
+        "With kids"
+      ],
+      "hobbies": [
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "free",
+      "timeOfDay": "afternoon",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "evidence": "Confirmed through a state historical handbook entry and architectural preservation records on the fairground's design.",
+      "opener": false
+    },
+    {
+      "name": "Sundance Square",
+      "kind": "neighbourhood",
+      "area": "Downtown Fort Worth",
+      "why": "A pair of local business families bought up neglected downtown blocks and rebuilt them one at a time, eventually creating the pedestrian plaza and entertainment district that now functions as the city's living room. Come for an evening stroll and let whichever restaurant or shop catches your eye pull you in, since the whole point is wandering.",
+      "tag": "EVENING",
+      "styles": [
+        "With kids"
+      ],
+      "hobbies": [
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "evening",
+      "durationHours": 2,
+      "bookAhead": false,
+      "evidence": "Confirmed through downtown development records describing the family led renewal project and the plaza's opening.",
+      "opener": false
+    },
+    {
+      "name": "Dallas World Aquarium",
+      "kind": "sight",
+      "area": "West End, downtown Dallas",
+      "why": "A conservationist converted a pair of old rubber and steel warehouses near downtown into a dense indoor rainforest and aquarium, and accreditation from national zoo and aquarium associations has followed since. Go slow through the rainforest walkway rather than rushing to the fish tanks, since the free roaming birds and sloths are as much the point as anything underwater.",
+      "tag": "RAINY DAY",
+      "styles": [
+        "With kids"
+      ],
+      "hobbies": [
+        "photo"
+      ],
+      "durability": "stable",
+      "priceBand": "splurge",
+      "timeOfDay": "afternoon",
+      "durationHours": 2,
+      "bookAhead": false,
+      "evidence": "Confirmed through the aquarium's own founding history and its accreditation records with national zoo associations.",
+      "opener": false
+    },
+    {
+      "name": "Reunion Tower",
+      "kind": "viewpoint",
+      "area": "Downtown Dallas",
+      "why": "This tower was the largest structure of its kind in the city's development plans when it opened, and the ball shaped observation deck near the top has anchored the skyline's silhouette ever since. Go right around sunset for the deck's rotating views, since the interactive history displays inside are a nice bonus rather than the main event.",
+      "tag": "EVENING",
+      "styles": [
+        "With kids"
+      ],
+      "hobbies": [
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "evening",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed through the tower's own visitor information and architectural press coverage of its original construction.",
+      "opener": false
+    },
+    {
+      "name": "Dallas Zoo",
+      "kind": "sight",
+      "area": "Marsalis Park, Oak Cliff",
+      "why": "This is the oldest zoo in the state, started when the city bought a handful of animals from an out of state seller and put them on display in a downtown park generations before the current site existed. Head for the savanna habitats first thing in the morning, before the animals retreat from the heat.",
+      "tag": "MORNING",
+      "styles": [
+        "With kids"
+      ],
+      "hobbies": [
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "morning",
+      "durationHours": 2.5,
+      "bookAhead": false,
+      "evidence": "Confirmed through the zoo's own institutional history and its recognition as the oldest and largest zoological park in the state.",
+      "opener": false
+    },
+    {
+      "name": "El Ranchito",
+      "kind": "restaurant",
+      "area": "Oak Cliff, Dallas",
+      "why": "A Monterrey born couple opened this northern Mexican and Tex-Mex kitchen inside a former smokehouse building designed by a noted local architect, and the city recently made the whole structure an official historic landmark. Order the cabrito or another northern specialty rather than treating it as just another taco stop.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "afternoon",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "evidence": "Confirmed through local news coverage of the recent historic landmark designation and the restaurant's own founding account.",
+      "opener": false
+    },
+    {
+      "name": "Avila's Mexican Restaurant",
+      "kind": "restaurant",
+      "area": "Oak Lawn, Dallas (Maple Avenue)",
+      "why": "A family converted a small beauty parlor into this Tex-Mex kitchen known for its chile relleno and enchiladas, and after a rocky family dispute over ownership the original founders came back to run it themselves. Stick with the classic combination plates rather than anything newer on the menu.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "mid",
+      "timeOfDay": "evening",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed through restaurant trade press coverage of the founding family and a later ownership dispute and its resolution.",
+      "opener": false
+    },
+    {
+      "name": "La Calle Doce",
+      "kind": "restaurant",
+      "area": "Oak Cliff, Dallas (original location)",
+      "why": "A restaurateur who felt Dallas was missing good Mexican seafood opened this spot in a converted house, and it earned a glowing review within months and has since expanded to a few more locations. Order the ceviche or the whole fried fish rather than the more familiar Tex-Mex plates.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "evening",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed through the restaurant's own founding history and a contemporary magazine review shortly after it opened.",
+      "opener": false
+    },
+    {
+      "name": "Matt's Rancho Martinez",
+      "kind": "restaurant",
+      "area": "Lakewood, Dallas (original location)",
+      "why": "A multi generation Tex-Mex family that traces its cooking back to pushcart tamales in Austin opened its own Dallas branch in Lakewood, and three family members have since been inducted into the state restaurant hall of honor. Come for the queso and enchiladas that built the family name rather than anything more experimental.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "evening",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed through the restaurant's own multi generation family history and its recognition in the state restaurant hall of honor.",
+      "opener": false
+    },
+    {
+      "name": "Mi Cocina",
+      "kind": "restaurant",
+      "area": "Preston Forest, Dallas (original location)",
+      "why": "A chef opened this upscale Tex-Mex spot with backing from local investors in a modest twelve table space, and it grew into the see and be seen favorite that helped define a whole style of dressed up Tex-Mex dining. Order the queso flameado that became its signature rather than anything off a seasonal special.",
+      "tag": "EVENING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "mid",
+      "timeOfDay": "evening",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "evidence": "Confirmed through restaurant trade press coverage of its founding investors and its growth into a larger restaurant group.",
+      "opener": false
+    },
+    {
+      "name": "Cattleack Barbeque",
+      "kind": "restaurant",
+      "area": "Farmers Branch, north Dallas",
+      "why": "A couple started this barbecue spot as a retirement hobby doing catering only before demand pushed them into limited walk up service a few days a week, and new owners who worked their way up from the counter took over more recently. Check the limited open hours before driving out, since the operation stays intentionally small.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "fragile",
+      "priceBand": "mid",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed through the restaurant's own published history and recent local press coverage of its change in ownership.",
+      "opener": false
+    },
+    {
+      "name": "Meshack's Bar-B-Que Shack",
+      "kind": "restaurant",
+      "area": "Garland, northeast of Dallas",
+      "why": "A pit built decades ago on the old highway lacing together small towns northeast of Dallas passed from its founder to his daughter, who reopened the shuttered family barbecue business under its original name. Treat the cinder block building itself as part of the history, since it predates the restaurant that runs inside it now.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed through a regional food magazine's history of the founding family and the building's original construction.",
+      "opener": false
+    },
+    {
+      "name": "Keller's Drive-In",
+      "kind": "restaurant",
+      "area": "Harry Hines Boulevard, Dallas",
+      "why": "A carhop who learned the trade at the city's original drive in restaurant opened his own version to perfect the format, and the thin flat patty on a poppy seed bun he built the menu around has barely changed since. Order at the drive in window rather than expecting table service, since that setup is the whole point.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed through local news retrospectives on the founder and the restaurant's continuing operation under his family.",
+      "opener": false
+    },
+    {
+      "name": "Snuffer's",
+      "kind": "restaurant",
+      "area": "Lower Greenville, Dallas (original location)",
+      "why": "A restaurateur opened this burger and beer spot near a university campus and topped an order of fries with grated cheddar almost as an afterthought, and that plate became famous enough to get its own annual fan celebration. Order the cheddar fries that started it all rather than skipping straight to the burger.",
+      "tag": "LATE",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "evening",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed through the restaurant's own founding history and press coverage of its signature dish and anniversary celebrations.",
+      "opener": false
+    },
+    {
+      "name": "Chip's Old Fashioned Hamburgers",
+      "kind": "restaurant",
+      "area": "Knox and Henderson origin, Dallas",
+      "why": "A husband and wife team opened this straightforward burger counter decades ago, and a newer owner who took it over later expanded the format across several more Dallas neighborhoods without changing the basic formula. Order a plain cheeseburger and a shake rather than anything trying too hard to be different.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed through local news coverage of the founding couple and the restaurant's later sale and expansion under new ownership.",
+      "opener": false
+    },
+    {
+      "name": "Bubba's Cooks Country",
+      "kind": "restaurant",
+      "area": "Park Cities, Dallas (Hillcrest Avenue)",
+      "why": "A couple who missed the fried chicken of their childhood converted an old service station into an art deco diner to make it themselves, and four generations of the same family have now eaten there since it opened. Order the fried chicken alongside a chicken fried steak, since the kitchen built its reputation on both.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed through the restaurant's own family history and its account of converting the original service station building.",
+      "opener": false
+    },
+    {
+      "name": "Mama's Daughters' Diner",
+      "kind": "restaurant",
+      "area": "Dallas, with locations across the metroplex",
+      "why": "A cook who ran her own cafes for decades eventually opened this homestyle diner concept, and her daughters and granddaughter have carried the recipes forward across several Dallas area locations since her passing. Stick with the daily blue plate specials rather than anything off a shortcut menu.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed through community news coverage of the founder's history and the diner's continued operation under her family.",
+      "opener": false
+    },
+    {
+      "name": "Cane Rosso",
+      "kind": "restaurant",
+      "area": "Deep Ellum, Dallas",
+      "why": "An owner fell for real Neapolitan pizza on his honeymoon and trained formally before opening a wood fired mobile oven that eventually became this brick and mortar Deep Ellum shop. Order a simple margherita first, since the thin blistered crust is the entire point of the place.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "mid",
+      "timeOfDay": "evening",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed through the restaurant's own founding story and independent national food press recognition of its pizza.",
+      "opener": false
+    },
+    {
+      "name": "Serious Pizza",
+      "kind": "restaurant",
+      "area": "Deep Ellum, Dallas",
+      "why": "A hole in the wall pizza counter known for absurdly oversized New York style slices grew such a following that a Dallas hospitality group bought it and rebuilt the space with more room to sit. Order a slice bigger than the plate rather than a whole pie if you only want a taste.",
+      "tag": "LATE",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "cheap",
+      "timeOfDay": "late",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed through restaurant trade press coverage of its founding, ownership change, and later reopening after renovation.",
+      "opener": false
+    },
+    {
+      "name": "Eno's Pizza Tavern",
+      "kind": "restaurant",
+      "area": "Bishop Arts, Oak Cliff",
+      "why": "A mother and son team who studied pizza making in Italy opened this thin crust tavern back when Bishop Arts was still a quiet, mostly dry stretch of Oak Cliff, and their beer selection did as much to build the following as the pizza did. Order a Chicago style thin crust pie and pick from the rotating taps rather than sticking to bottles.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "mid",
+      "timeOfDay": "evening",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "evidence": "Confirmed through the restaurant's own founding story and its role in early Bishop Arts neighborhood revitalization events.",
+      "opener": false
+    },
+    {
+      "name": "Emporium Pies",
+      "kind": "restaurant",
+      "area": "Bishop Arts, Oak Cliff",
+      "why": "Two friends started baking pies out of a shared kitchen and selling them at metroplex farmers markets before opening this Victorian bungalow shop, and the business has since changed hands more than once as it grew into a small chain. Pick a seasonal fruit pie over the classics if you want to taste what the current owners are doing with the format.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "fragile",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed through local business press coverage of the founding partners and the shop's more recent ownership changes.",
+      "opener": false
+    },
+    {
+      "name": "Oddfellows",
+      "kind": "cafe",
+      "area": "Bishop Arts, Oak Cliff",
+      "why": "A group of neighbors opened this brunch spot to give the early Bishop Arts district a genuine community gathering place, and it has stayed a weekend brunch fixture through the neighborhood's long since completed transformation. Come for the biscuits and a weekday morning if you want to skip the weekend brunch line.",
+      "tag": "MORNING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "mid",
+      "timeOfDay": "morning",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed through the restaurant's own founding account and its long running role in the Bishop Arts brunch scene.",
+      "opener": false
+    },
+    {
+      "name": "India Palace",
+      "kind": "restaurant",
+      "area": "North Dallas (Preston Road)",
+      "why": "A family owned kitchen opened as one of the first Indian restaurants in North Dallas and has since been named the city's best Indian restaurant by local critics year after year. Order off the lunch buffet if you want to sample widely rather than committing to a single curry.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed through the restaurant's own founding history and repeated recognition in local critics' best of dining polls.",
+      "opener": false
+    },
+    {
+      "name": "Empire Baking Company",
+      "kind": "shop",
+      "area": "Dallas (Oak Lawn origin, now several locations)",
+      "why": "A husband and wife team started this bakery decades ago on a commitment to old world bread making with no shortcuts, and it has grown into what locals now call the city's longest running craft bakery. Buy a loaf of the plain sourdough rather than anything more elaborate, since that is the item the whole reputation rests on.",
+      "tag": "MORNING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "morning",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed through a regional magazine profile of the founders and the bakery's standing as the city's oldest craft bakery.",
+      "opener": false
+    },
+    {
+      "name": "Village Baking Co",
+      "kind": "shop",
+      "area": "Dallas (several locations, flagship on Greenville Avenue)",
+      "why": "A husband and wife who started baking bread in their home kitchen eventually opened a proper French style boulangerie built around a many year old sourdough starter, and the shop has since spread to several more Dallas neighborhoods. Pick up a loaf of the crusty sourdough alongside a pastry rather than treating it only as a bread counter.",
+      "tag": "MORNING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "cheap",
+      "timeOfDay": "morning",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed through local business press coverage of the founders and the bakery's expansion across several Dallas neighborhoods.",
+      "opener": false
+    },
+    {
+      "name": "Del Norte Bakery",
+      "kind": "shop",
+      "area": "Dallas",
+      "why": "A family bought a small Mexican bakery on a whim after a layoff and turned it into what the community now treats as its own institution for pan dulce and made from scratch cakes. Fill a tray with conchas and other sweet bread straight from the counter rather than ordering off a menu, since that is how a panaderia actually works.",
+      "tag": "MORNING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "morning",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed through a personal finance publication's feature on the founding family and the bakery's community reputation.",
+      "opener": false
+    },
+    {
+      "name": "S&D Oyster Company",
+      "kind": "restaurant",
+      "area": "Uptown, Dallas",
+      "why": "A former Navy fighter pilot missed the Gulf Coast seafood he had grown used to on the coast, so he and his wife opened this no frills oyster house and named it after their two children. Order a platter of fried seafood and a bowl of the dark roux gumbo rather than anything more composed.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "evening",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed through restaurant press coverage of the founders' history and a recent anniversary feature on the restaurant.",
+      "opener": false
+    },
+    {
+      "name": "Dream Cafe",
+      "kind": "cafe",
+      "area": "Uptown, Dallas (McKinney Avenue)",
+      "why": "A Knox Street cafe from a founder and her brother grew into a small local franchise of brunch spots run by different family and friends across the metroplex, moving buildings within Uptown more than once along the way. Order the black bean hummus that regulars have ordered for decades rather than anything newer on the menu.",
+      "tag": "MORNING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "mid",
+      "timeOfDay": "morning",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed through restaurant trade press coverage of the founder's history and the cafe's later moves and franchised locations.",
+      "opener": false
+    },
+    {
+      "name": "Celebration Restaurant",
+      "kind": "restaurant",
+      "area": "Lovers Lane, Dallas",
+      "why": "A leather maker who moonlighted as a cook opened this family style restaurant to recreate the meals his mother made, pioneering a farm to table approach long before the phrase became fashionable. Order whatever the shared vegetable bowls are that day rather than treating it as an ordinary sit down dinner.",
+      "tag": "EVENING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "evening",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "evidence": "Confirmed through the restaurant's own founding history and local coverage of its anniversary as an early farm to table pioneer.",
+      "opener": false
+    },
+    {
+      "name": "Truck Yard",
+      "kind": "bar",
+      "area": "Lower Greenville, Dallas",
+      "why": "A burger chain founder wanted one backyard style bar where he could bring his dad for a beer and his wife for brunch, so he built a fenced in beer garden ringed with painted trailers and rotating food trucks. Come for the free live music and whichever truck is parked that day rather than expecting a fixed kitchen menu.",
+      "tag": "LATE",
+      "styles": [
+        "Food first",
+        "Nightlife"
+      ],
+      "hobbies": [
+        "food",
+        "music"
+      ],
+      "durability": "stable",
+      "priceBand": "cheap",
+      "timeOfDay": "evening",
+      "durationHours": 2,
+      "bookAhead": false,
+      "evidence": "Confirmed through restaurant trade press coverage of the founder's concept and the venue's later expansion to other cities.",
+      "opener": false
+    },
+    {
+      "name": "Vietnam Restaurant",
+      "kind": "restaurant",
+      "area": "East Dallas (Bryan Street)",
+      "why": "This family run Vietnamese kitchen has held its cozy Bryan Street storefront since the nineteen nineties, well before the neighborhood around it changed as much as it has. Order the pho or a banh mi rather than the more Americanized dishes near the back of the menu.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed through current restaurant listings citing its nineteen nineties opening and its continuous operation since.",
+      "opener": false
+    },
+    {
+      "name": "Cosmo's",
+      "kind": "bar",
+      "area": "Lakewood, East Dallas",
+      "why": "A retro minded couple opened this dive bar decades ago wanting somewhere eccentric and timeless rather than trendy, and a chef partner later added his own family's Vietnamese recipes to what had been a simple pizza kitchen. Order the pho alongside a cocktail, since the kitchen's Vietnamese food has become as much the draw as the bar itself.",
+      "tag": "LATE",
+      "styles": [
+        "Food first",
+        "Nightlife"
+      ],
+      "hobbies": [
+        "food",
+        "music"
+      ],
+      "durability": "stable",
+      "priceBand": "cheap",
+      "timeOfDay": "late",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "evidence": "Confirmed through the bar's own founding account and coverage of its chef partner's addition of Vietnamese dishes.",
+      "opener": false
+    },
+    {
+      "name": "Hutchins BBQ",
+      "kind": "restaurant",
+      "area": "McKinney and Frisco, north of Dallas",
+      "why": "A pitmaster founded this smokehouse under a different name in a small town east of McKinney, and his sons later trimmed the fat and upgraded to prime grade beef once they took over the family business. Order the brisket that earned a spot on a statewide top barbecue list rather than the sides.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "mid",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed through the restaurant's own family history and its repeated recognition on statewide barbecue rankings.",
+      "opener": false
+    },
+    {
+      "name": "State Fair of Texas at Fair Park",
+      "kind": "experience",
+      "area": "South Dallas (Fair Park)",
+      "why": "This is the largest and longest running fair of its kind in the country, and its vendors are generally credited with inventing the corn battered hot dog on a stick along with a long parade of other deep fried novelties since. Plan to spend a full day wandering the grounds and sampling fried food rather than trying to see everything on one short visit.",
+      "tag": "DAY TRIP",
+      "styles": [
+        "Food first",
+        "With kids"
+      ],
+      "hobbies": [
+        "food",
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 4,
+      "bookAhead": false,
+      "evidence": "Confirmed through a state historical publication's account of the fair's founding and coverage of its fried food traditions.",
+      "opener": false
+    },
+    {
+      "name": "Highland Park Big Pecan Tree Lighting",
+      "kind": "sight",
+      "area": "Highland Park, Dallas",
+      "why": "A real estate company first strung lights on this old pecan tree to promote a new development, and the annual lighting has continued as the oldest tree lighting tradition in the county ever since, aside from wartime and energy crisis pauses. Come for the first evening lighting rather than later in the season if you want to see the crowd that turns out for the tradition itself.",
+      "tag": "EVENING",
+      "styles": [
+        "With kids"
+      ],
+      "hobbies": [
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "free",
+      "timeOfDay": "evening",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed through a city magazine's history of the tree lighting tradition and the town's own commemorative materials.",
+      "opener": false
+    },
+    {
+      "name": "Angelo's Bar-B-Que",
+      "kind": "restaurant",
+      "area": "West Fort Worth (White Settlement Road)",
+      "why": "A founder passed this smokehouse down through two generations of the same family, and the wood paneled dining room still wears the same mounted game trophies regulars have been eating under for decades. Order the brisket and a cold beer rather than anything off a modernized side menu.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed through barbecue trade press coverage of the founding family and continued operation under the third generation.",
+      "opener": false
+    },
+    {
+      "name": "Riscky's Barbeque",
+      "kind": "restaurant",
+      "area": "Fort Worth Stockyards",
+      "why": "Polish immigrants who ran a grocery and meat market inside the old Stockyards eventually had their grandson turn the family store into the barbecue restaurant that carries the name today. Order the brisket plate at the original Stockyards location rather than one of the newer branches around town.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed through an interview with a family member describing the market's founding and its later conversion into a restaurant.",
+      "opener": false
+    },
+    {
+      "name": "Cousins Bar-B-Q",
+      "kind": "restaurant",
+      "area": "Fort Worth (multiple locations)",
+      "why": "A couple opened their first Fort Worth barbecue restaurant using recipes handed down through the family for generations, and a statewide magazine later named it among the best barbecue joints in the whole state. Order the sliced brisket plate rather than anything off the sandwich menu.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed through the restaurant's own founding history and a statewide magazine's recognition of it among top barbecue joints.",
+      "opener": false
+    },
+    {
+      "name": "Hard Eight BBQ",
+      "kind": "restaurant",
+      "area": "Roanoke, north of Fort Worth",
+      "why": "A family converted an old filling station into this wood fired barbecue pit, and the operation has since grown into several locations around the metroplex while staying under the same family's control. Order at the outdoor pit line where you can watch the meat come straight off the fire rather than off a printed menu.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "mid",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed through the restaurant's own founding history and regional food press coverage of its expansion across the metroplex.",
+      "opener": false
+    },
+    {
+      "name": "Kincaid's Hamburgers",
+      "kind": "restaurant",
+      "area": "Camp Bowie Boulevard, Fort Worth",
+      "why": "This started as a neighborhood grocery store with its own butcher counter, and it was the butcher who started grilling burgers in the back for regulars until the meat counter quietly became the whole business. Order a burger wrapped the old fashioned way in butcher paper rather than expecting table service.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed through the restaurant's own history page describing its transition from grocery store to hamburger stand.",
+      "opener": false
+    },
+    {
+      "name": "Fred's Texas Cafe",
+      "kind": "restaurant",
+      "area": "Camp Bowie West, Fort Worth (relocated from the original Currie Street site)",
+      "why": "A couple bought this dive bar and burger joint in the nineteen seventies when the surrounding blocks were still mostly warehouses, and after four decades at the helm they eventually sold the original building and moved the restaurant to a bigger space nearby. Order a burger on the patio rather than expecting the same kitschy gold vinyl booths from the old location.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed through local news coverage of the founding owners' retirement and the restaurant's relocation to a new building.",
+      "opener": false
+    },
+    {
+      "name": "Paris Coffee Shop",
+      "kind": "restaurant",
+      "area": "Near Southside, Fort Worth",
+      "why": "A veteran cafe owner started this diner in the nineteen twenties, and a family that bought it a few years later ran it for decades before a recent restaurateur took over and reopened the historic space. Order off the daily blue plate specials rather than anything more ambitious.",
+      "tag": "MORNING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "cheap",
+      "timeOfDay": "morning",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed through architectural history sources tracing the founder and later owning family and news of its recent reopening.",
+      "opener": false
+    },
+    {
+      "name": "Ol' South Pancake House",
+      "kind": "restaurant",
+      "area": "Near TCU, Fort Worth",
+      "why": "A brother and sister opened this pancake house so families could get a plate of Southern style breakfast at any hour, and it still runs around the clock behind its original University Drive storefront. Order the German pancake that built its reputation rather than anything off the lunch menu.",
+      "tag": "LATE",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "morning",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed through the restaurant's own founding history and its long standing reputation for round the clock breakfast service.",
+      "opener": false
+    },
+    {
+      "name": "Swiss Pastry Shop",
+      "kind": "shop",
+      "area": "West Vickery Boulevard, Fort Worth",
+      "why": "A Swiss born pastry chef who trained under another well known local baker opened this shop, and his son now runs the same counter more than five decades later. Buy a slice of the black forest cake that still accounts for a large share of sales rather than anything more seasonal.",
+      "tag": "MORNING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "morning",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed through a regional travel magazine's profile of the founder and the bakery's continued operation under his son.",
+      "opener": false
+    },
+    {
+      "name": "Esperanza's Restaurant and Bakery",
+      "kind": "cafe",
+      "area": "Northside, Fort Worth, near the Stockyards",
+      "why": "A daughter from the family behind a legendary Fort Worth Tex-Mex restaurant opened this bakery and cafe across the street to sell Mexican pastries and to go food the original restaurant never offered. Pick up tamales and pan dulce for the road rather than treating it only as a coffee stop.",
+      "tag": "MORNING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "morning",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed through a state historical association's biography of the founder and the bakery's own published family history.",
+      "opener": false
+    },
+    {
+      "name": "Stockyards Championship Rodeo",
+      "kind": "experience",
+      "area": "Fort Worth Stockyards (Cowtown Coliseum)",
+      "why": "This is billed as the only year round rodeo in the world, staged inside the same historic coliseum that hosted the first ever indoor rodeo generations ago. Catch a weekend night show for the full lineup of roping and rough stock events rather than expecting a scaled down weekday version.",
+      "tag": "BOOK AHEAD",
+      "styles": [
+        "With kids"
+      ],
+      "hobbies": [
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "evening",
+      "durationHours": 2,
+      "bookAhead": true,
+      "evidence": "Confirmed through the venue's own visitor information and its account of the coliseum hosting the first indoor rodeo.",
+      "opener": false
+    }
+  ],
+  "coverage": {
+    "byStyle": {
+      "Food first": 54,
+      "Nature": 10,
+      "Museums": 11,
+      "Nightlife": 10,
+      "With kids": 21,
+      "no style chip": 0
+    },
+    "byPriceBand": {
+      "free": 15,
+      "cheap": 41,
+      "mid": 34,
+      "splurge": 2
+    },
+    "byDurability": {
+      "institution": 51,
+      "stable": 38,
+      "fragile": 3
+    },
+    "byKind": {
+      "restaurant": 42,
+      "neighbourhood": 5,
+      "market": 1,
+      "park": 8,
+      "trail": 3,
+      "museum": 9,
+      "bar": 8,
+      "experience": 3,
+      "sight": 5,
+      "viewpoint": 1,
+      "cafe": 3,
+      "shop": 4
+    },
+    "byTimeOfDay": {
+      "afternoon": 42,
+      "evening": 24,
+      "late": 5,
+      "morning": 21
+    },
+    "byTag": {
+      "CHEAP": 35,
+      "BOOK AHEAD": 4,
+      "LATE": 8,
+      "MORNING": 12,
+      "FREE": 13,
+      "RAINY DAY": 8,
+      "DAY TRIP": 2,
+      "EVENING": 10
+    },
+    "openers": 6,
+    "bookAhead": 6,
+    "total": 92
+  },
+  "thin": [
+    "No verified Czech-Texan kolache bakery inside the metroplex itself turned up on this pass either; the only Denton-area candidate found (Kolache Haven) is genuine but opened in the two thousands and still felt too thin to stretch into an institution claim, so the gap remains open for a future pass.",
+    "Vietnamese coverage improved with a single named restaurant (Vietnam Restaurant on Bryan Street, plus the Vietnamese menu at Cosmo's in Lakewood) alongside the existing Garland Pho Trail corridor, but a specific long running institution inside the Garland corridor itself, rather than East Dallas, still was not confidently pinned down within this search budget.",
+    "Fort Worth Tex-Mex depth is thinner than Dallas Tex-Mex depth in this pass: The Original Mexican Eats Cafe looked like the obvious pick but current listings show its main Camp Bowie location marked closed alongside a recent building permit filing, so it was left out rather than risk a stale claim.",
+    "Nightlife outside Deep Ellum, the Stockyards, Bishop Arts, and the couple of additions made here (Truck Yard, Cosmo's) went otherwise unresearched; Fort Worth's West Seventh corridor still has real bar history a fuller pass would probably add.",
+    "Day trip range beyond the two core cities was not explored at all given the research budget; places like Grapevine's historic downtown or the smaller Trinity Trails towns could round out a future pass."
+  ],
+  "dropped_note": "From the original pass: Highland Park Cafeteria (permanently closed since twenty twenty), the Curtain Club (closed and demolished for retail in twenty nineteen), the Old Red Museum (reverted to a working courthouse in twenty twenty four), and the Stockyards Hotel (closed for renovation with a planned twenty twenty seven reopening). From this food expansion pass: Herrera's Cafe (the original Sylvan Avenue location closed in twenty twenty two, and the surviving family-run offshoots share the name under different ownership, too tangled to list safely as one entry), Massey's Restaurant (chicken fried steak institution that closed for good in twenty eleven), Hattie's (Bishop Arts soul food pioneer that closed in twenty twenty), Bolsa (Bishop Arts farm-to-table pioneer that closed in twenty twenty), Vern's Kitchen (Deep Ellum soul food institution now closed), Highland Park Soda Fountain and Pharmacy (closed in twenty eighteen for redevelopment), Wild About Harry's (Knox Street custard shop that closed in twenty twenty one), Prince of Hamburgers (Dallas original long closed), Ranchman's Ponder Steakhouse (chicken fried steak roadhouse north of Fort Worth that closed in twenty twenty three after seventy five years), Ferris Wheelers Backyard and BBQ (recently closed after transitioning to a new concept), Kim Phung Restaurant (a real Vietnamese institution, but it is in Austin, not Dallas or Garland, so it was a wrong-city false lead), and The Original Mexican Eats Cafe (current listings and a recent building permit filing suggest it is mid-relocation or closed, so it was left out despite a strong historical claim to being Fort Worth's oldest restaurant)."
+}

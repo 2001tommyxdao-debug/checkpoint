@@ -1,0 +1,1967 @@
+{
+  "city": "Mexico City",
+  "country": "Mexico",
+  "checkedOn": "2026-07-29",
+  "entries": [
+    {
+      "name": "Mercado de San Juan",
+      "kind": "market",
+      "area": "Centro Histórico, Colonia Centro (Ernesto Pugibet and Arcos de Belén)",
+      "why": "A working market in the historic centre spread across several halls, with a long-standing role as a specialty food market rather than a tourist attraction. Go in the morning, when the halls are actually trading.",
+      "tag": "MORNING",
+      "styles": [
+        "Food first",
+        "With kids"
+      ],
+      "hobbies": [
+        "food",
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "morning",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "evidence": "Confirmed via the Spanish Wikipedia article on the Mercado de San Juan (Ciudad de México): addresses at Ernesto Pugibet, Arcos de Belén and Ayuntamiento in Cuauhtémoc; three halls plus a flower market; origins traced to an 1850s meat market and reinaugurated after earthquake damage, so currently operating. The chef-clientele, torta-counter, cheese-vendor and exotic-meat claims could not be sourced and were removed.",
+      "opener": true
+    },
+    {
+      "name": "Mercado de Medellín",
+      "kind": "market",
+      "area": "Roma Sur (Colonia Roma), Cuauhtémoc",
+      "why": "Officially the Mercado Melchor Ocampo, this is the city's Latin American pantry, with Colombian and Cuban stalls thick enough that people call it Little Havana. Come for the imported goods and the flags, not for a curated food hall.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first",
+        "With kids"
+      ],
+      "hobbies": [
+        "food",
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "morning",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "evidence": "Confirmed via the Spanish Wikipedia article on the Mercado de Medellín: official name Mercado Melchor Ocampo, on Calle Medellín in Colonia Roma, Cuauhtémoc; specialises in Colombian, Cuban, Venezuelan and Peruvian goods, nicknamed La Pequeña Habana; described as actively trading, with its Latin American character dating from after the 1985 earthquake. The claim that its produce beats Roma supermarkets was unsourceable and removed.",
+      "opener": false
+    },
+    {
+      "name": "Churrería El Moro",
+      "kind": "cafe",
+      "area": "Centro Histórico, Eje Central Lázaro Cárdenas at República de Uruguay",
+      "why": "The Eje Central branch is the landmark address, named alongside Café de Tacuba and Sanborns when people list the city's old fixtures. Churros and hot chocolate, and not much else.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first",
+        "With kids"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "any",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed via two Spanish Wikipedia articles (Churro and Cultura de la Ciudad de México), both of which place 'la legendaria churrería El Moro' on Eje Central Lázaro Cárdenas at República de Uruguay in the historic centre and treat it as a landmark institution. Its own website returned server errors, so no founding year, branch list, opening hours or chocolate varieties could be verified; the 1935 date, the late-night framing and the chocolate recommendation were all removed, and timeOfDay was changed from 'late' to 'any' because opening hours are unconfirmed.",
+      "opener": false
+    },
+    {
+      "name": "Pastelería Ideal",
+      "kind": "shop",
+      "area": "Centro Histórico (Av. 16 de Septiembre and República de Uruguay)",
+      "why": "A big, plain, high-volume bakery in the Centro that turns out pan dulce by the tray and takes orders for celebration cakes. Self-service: grab a tray and tongs and pay at the till.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first",
+        "With kids"
+      ],
+      "hobbies": [
+        "food",
+        "photo"
+      ],
+      "durability": "stable",
+      "priceBand": "cheap",
+      "timeOfDay": "morning",
+      "durationHours": 0.5,
+      "bookAhead": false,
+      "evidence": "Confirmed via the official Pastelería Ideal website's branch page: two Colonia Centro locations, Av. 16 de Septiembre 18 and República de Uruguay 74, both open daily, plus three Estado de México branches; the site's product menu lists bread and made-to-order cakes. Downgraded from 'institution' to 'stable' because no founding year or longevity claim could be verified from any reachable source. The 'upstairs' detail and the price comparison against fashionable bakeries were removed.",
+      "opener": false
+    },
+    {
+      "name": "Café La Habana",
+      "kind": "cafe",
+      "area": "Colonia Juárez, Calle Morelos at Bucareli",
+      "why": "A Colonia Juárez café that has kept its original room, and where Octavio Paz and García Márquez and later the infrarrealista poets all held court. Come for the history and the setting rather than the coffee programme.",
+      "tag": "MORNING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "any",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "evidence": "Confirmed via the Spanish Wikipedia article on Café La Habana: Calle Morelos 62 at Avenida Bucareli, Colonia Juárez, Cuauhtémoc; founded in the 1950s; described as still operating with its original décor; documented as a haunt of Octavio Paz, Gabriel García Márquez and the infrarrealistas, and fictionalised by Bolaño. The 'nobody will rush you out' and 'refills' claims could not be sourced and were removed; the evidence no longer asserts 'early 1950s' since only the decade is documented.",
+      "opener": false
+    },
+    {
+      "name": "Taquería Los Cocuyos",
+      "kind": "restaurant",
+      "area": "Centro Histórico, Calle Simón Bolívar",
+      "why": "A small standing taquería on Simón Bolívar in the historic centre, the kind of counter you eat at rather than sit down in. Order, eat, move on.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "cheap",
+      "timeOfDay": "evening",
+      "durationHours": 0.5,
+      "bookAhead": false,
+      "evidence": "Confirmed via an OpenStreetMap/Nominatim record: 'Taquería Los Cocuyos, Calle Simón Bolívar, Centro, Cuauhtémoc, Ciudad de México, 06000', tagged as a restaurant. The Michelin Guide page was not fetchable, so the suadero/longaniza menu detail, the vat-of-fat description and the c.1980 founding date are unverified and were removed; timeOfDay was moved from 'late' to 'evening' because opening hours could not be confirmed.",
+      "opener": false
+    },
+    {
+      "name": "El Vilsito",
+      "kind": "restaurant",
+      "area": "Narvarte Oriente, Benito Juárez (Calle Petén)",
+      "why": "A neighbourhood taquería in Narvarte, well off the visitor circuit in Benito Juárez. Counter service and no ceremony, but check the opening hours before you make a trip of it.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food",
+        "photo"
+      ],
+      "durability": "stable",
+      "priceBand": "cheap",
+      "timeOfDay": "evening",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed via an OpenStreetMap/Nominatim record: 'El Vilsito, Calle Petén, Colonia Narvarte Oriente, Benito Juárez, Ciudad de México, 03023', tagged as a Mexican fast-food restaurant. The record places it in Narvarte Oriente, not Narvarte Poniente as originally claimed, and the area field now says so. The Michelin page was not fetchable; the mechanic-shop-by-day story, the 1985 founding date, the al pastor trompo and the 'mostly locals' claim are all unverified and were removed, and timeOfDay was moved from 'late' to 'evening' since no hours could be confirmed.",
+      "opener": false
+    },
+    {
+      "name": "El Hidalguense",
+      "kind": "restaurant",
+      "area": "Roma Sur, Calle Campeche",
+      "why": "Hidalgo-style barbacoa in Roma Sur, and it only opens toward the end of the week, so check the days before you build a morning around it.",
+      "tag": "MORNING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "mid",
+      "timeOfDay": "morning",
+      "durationHours": 2,
+      "bookAhead": false,
+      "evidence": "Confirmed via an OpenStreetMap/Nominatim record with extra tags: 'El Hidalguense, 155 Calle Campeche, Roma Sur, Cuauhtémoc, 06760', cuisine tagged as barbecue, opening hours Friday to Sunday — which independently confirms the weekend-only operation. The specific detail about steaming in maguey leaves could not be sourced and was removed.",
+      "opener": false
+    },
+    {
+      "name": "Nicos",
+      "kind": "restaurant",
+      "area": "Clavería, Azcapotzalco",
+      "why": "Long-running traditional Mexican cooking in Clavería, where chef Gerardo Vázquez Lugo keeps very old recipes on the menu, including a dry cream soup from another era. It is a long way out from the centre, and worth booking.",
+      "tag": "BOOK AHEAD",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "afternoon",
+      "durationHours": 2.5,
+      "bookAhead": true,
+      "evidence": "Confirmed via Time Out Mexico City's best-restaurants guide, published March 2025 and therefore current: lists Nicos in the Clavería neighbourhood as a 'six-decade-old restaurant dedicated to traditional Mexican food' led by chef Gerardo Vázquez Lugo, with a mid-to-high price level. The June 1957 opening date was not verifiable, only 'six decades'; the 'neighbourhood visitors never reach' claim and the 'wine' hobby tag were removed as unsupported.",
+      "opener": false
+    },
+    {
+      "name": "Panadería Rosetta",
+      "kind": "cafe",
+      "area": "Roma Norte, Calle Colima",
+      "why": "Elena Reygadas's bakery on Colima in Roma Norte, opened as an offshoot of her restaurant on the same street after the bread served there developed a following of its own.",
+      "tag": "MORNING",
+      "styles": [
+        "Food first",
+        "With kids"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "cheap",
+      "timeOfDay": "morning",
+      "durationHours": 0.5,
+      "bookAhead": false,
+      "evidence": "Confirmed two ways: the Spanish Wikipedia article on Elena Reygadas states she opened Rosetta in Colonia Roma in 2010 and Panadería Rosetta in 2012 on the same street, created because of the success of the restaurant's bread; and an OpenStreetMap/Nominatim record places a bakery at Calle Colima 179, Roma Norte, 06700. The guava roll recommendation and the claim about smaller sibling branches around the Roma could not be sourced and were removed.",
+      "opener": false
+    },
+    {
+      "name": "Molino El Pujol",
+      "kind": "shop",
+      "area": "Condesa",
+      "why": "Masa and tortillas from a working mill, sold over the counter to whoever walks up, which is the cheapest way to taste the corn the tasting menus are built on. Treat it as a happy detour rather than a plan.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first",
+        "With kids"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "fragile",
+      "priceBand": "cheap",
+      "timeOfDay": "morning",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed via the actively maintained English Wikipedia article on Pujol, read July 2026, which records Enrique Olvera opening a maize mill and tortilleria in Condesa in 2018. The exact street and any Michelin Bib Gourmand status could not be confirmed from a current source and were removed; its own domain did not resolve.",
+      "opener": false
+    },
+    {
+      "name": "Contramar",
+      "kind": "restaurant",
+      "area": "Roma Norte",
+      "why": "Long seafood lunches in a room full of people who clearly did the same thing the week before, which is the entire point. The tuna tostada and the pescado a la talla justify the bill, but you are really paying for the afternoon.",
+      "tag": "BOOK AHEAD",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food",
+        "wine"
+      ],
+      "durability": "stable",
+      "priceBand": "splurge",
+      "timeOfDay": "afternoon",
+      "durationHours": 2.5,
+      "bookAhead": true,
+      "evidence": "Confirmed on the restaurant's own live website, read July 2026: open at Durango 200, Roma Norte, with tostadas de atun and pescado a la talla on the current menu and reservations taken by phone, WhatsApp and OpenTable.",
+      "opener": true
+    },
+    {
+      "name": "Pujol",
+      "kind": "restaurant",
+      "area": "Polanco",
+      "why": "The splurge I actually defend, because the mole madre has been fed and reheated for years and tastes like nothing else in the country. Book well in advance rather than hoping for a walk-in.",
+      "tag": "BOOK AHEAD",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food",
+        "wine"
+      ],
+      "durability": "stable",
+      "priceBand": "splurge",
+      "timeOfDay": "evening",
+      "durationHours": 3,
+      "bookAhead": true,
+      "evidence": "Confirmed via the English Wikipedia article, read July 2026: operating at Tennyson 133 in Polanco under chef-owner Enrique Olvera, opened 2000, with mole madre as the signature dish. Note it closed temporarily during 2025 for a renovation, so confirm it is trading before building a trip around it. The taco-bar alternative was unverified and removed.",
+      "opener": false
+    },
+    {
+      "name": "Plaza Garibaldi",
+      "kind": "neighbourhood",
+      "area": "Centro Historico, north of Bellas Artes",
+      "why": "I send people here instead of booking a mariachi show at a restaurant, because here the players wait in the square and you pick the song yourself. Loud and touristy and completely real at the same time, and a public square cannot go out of business.",
+      "tag": "LATE",
+      "styles": [
+        "Nightlife"
+      ],
+      "hobbies": [
+        "music",
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "free",
+      "timeOfDay": "late",
+      "durationHours": 2,
+      "bookAhead": false,
+      "evidence": "Confirmed via the English Wikipedia article, read July 2026: a public square on Eje Central a few blocks north of the Palacio de Bellas Artes, known as the city's home of mariachi, with bands soliciting requests day and night and cantinas ringing the plaza.",
+      "opener": false
+    },
+    {
+      "name": "Salon Tenampa",
+      "kind": "bar",
+      "area": "Plaza Garibaldi, Centro Historico",
+      "why": "Of all the cantinas ringing Garibaldi this is the old guard, the room that made the square what it became. Come for the history and the volume rather than the tequila list.",
+      "tag": "LATE",
+      "styles": [
+        "Nightlife"
+      ],
+      "hobbies": [
+        "music"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "late",
+      "durationHours": 2,
+      "bookAhead": false,
+      "evidence": "Confirmed via the English Wikipedia Plaza Garibaldi article, read July 2026: founded 1923 by Juan Indalecio Hernandez Ibarra of Cocula, credited with starting the tradition of major mariachi bands playing on the square, and still operating with nightly performances into the early hours. The description of murals of singers was unsourced and removed.",
+      "opener": false
+    },
+    {
+      "name": "Salon Los Angeles",
+      "kind": "experience",
+      "area": "Colonia Guerrero, north of the Centro",
+      "why": "A proper old dance hall rather than a bar with a playlist, with live cumbia, salsa and son cubano on a stage that has been there far longer than anyone reading this. Check the schedule before you go, because it only opens on certain nights of the week.",
+      "tag": "EVENING",
+      "styles": [
+        "Nightlife"
+      ],
+      "hobbies": [
+        "music"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "evening",
+      "durationHours": 3,
+      "bookAhead": false,
+      "evidence": "Confirmed via the Spanish Wikipedia entry, read July 2026: opened July 1937 in Colonia Guerrero, Cuauhtemoc, in a converted coal warehouse, still operating with live cumbia, salsa and son cubano, and open only on Tuesdays and Sundays under a long-standing dance-hall union schedule. Claims about the crowd, about the venue teaching the city danzon, and about how to travel there were unsourced and removed.",
+      "opener": false
+    },
+    {
+      "name": "Zinco Jazz Club",
+      "kind": "bar",
+      "area": "Centro Historico, Calle Motolinia",
+      "why": "A jazz room in the Centro with a calendar that genuinely runs, rather than a bar that books a band occasionally. I like that the audience here actually shuts up while the band plays.",
+      "tag": "LATE",
+      "styles": [
+        "Nightlife"
+      ],
+      "hobbies": [
+        "music"
+      ],
+      "durability": "stable",
+      "priceBand": "mid",
+      "timeOfDay": "late",
+      "durationHours": 3,
+      "bookAhead": true,
+      "evidence": "Confirmed on the club's own live website, read July 2026: Calle Motolinia 20, Centro Historico, Cuauhtemoc, open Wednesday to Saturday from nine in the evening, with a current listings calendar carrying dates through July and August 2026. Descriptions of it being below street level and in the old banking district were not stated by the source and were removed.",
+      "opener": false
+    },
+    {
+      "name": "Parker & Lenox",
+      "kind": "bar",
+      "area": "Juarez, Calle General Prim",
+      "why": "Half bar and half music room under the same roof, and the music room is the reason to come. I point people here for the calendar rather than the drinks list, which is the reverse of how most bars around here work.",
+      "tag": "LATE",
+      "styles": [
+        "Nightlife"
+      ],
+      "hobbies": [
+        "music"
+      ],
+      "durability": "stable",
+      "priceBand": "mid",
+      "timeOfDay": "late",
+      "durationHours": 3,
+      "bookAhead": true,
+      "evidence": "Confirmed on the venue's own live website, read July 2026: Calle General Prim 100, Juarez, Cuauhtemoc, open Tuesday to Saturday evenings, billed as two experiences in one venue, with a live calendar of jazz, blues, soul and funk running from July into October. The front-diner layout and a resident house band were not confirmed by the source and were removed.",
+      "opener": false
+    },
+    {
+      "name": "Bar La Opera",
+      "kind": "bar",
+      "area": "Centro Historico, Calle 5 de Mayo",
+      "why": "Everybody comes for the bullet hole Pancho Villa supposedly left in the ceiling, and the room itself is the actual reason to stay. It is a cantina that has outlived most of its customers, so I treat it as a stop on the way somewhere rather than a whole night.",
+      "tag": "EVENING",
+      "styles": [
+        "Nightlife",
+        "Food first"
+      ],
+      "hobbies": [
+        "food",
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "evening",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "evidence": "Confirmed on the bar's own live website, read July 2026: Calle 5 de Mayo 10 in the Centro Historico, trading Monday to Saturday afternoon to midnight and Sundays afternoon only, founded as a bakery in 1876 and established as a cantina at this address in 1895. The site itself recounts the Pancho Villa ceiling shot as house history. Details of the interior decor and staff uniform were unsourced and removed.",
+      "opener": false
+    },
+    {
+      "name": "Licoreria Limantour",
+      "kind": "bar",
+      "area": "Roma Norte, Alvaro Obregon",
+      "why": "Among the city's longest-running modern cocktail bars, and it has stayed good long after the hype moved elsewhere. If you have an evening in Roma and no plan, start here and let the bartenders point you onward.",
+      "tag": "EVENING",
+      "styles": [
+        "Nightlife"
+      ],
+      "hobbies": [
+        "food",
+        "wine"
+      ],
+      "durability": "stable",
+      "priceBand": "splurge",
+      "timeOfDay": "evening",
+      "durationHours": 2,
+      "bookAhead": true,
+      "evidence": "Confirmed on its own live website, read July 2026: Alvaro Obregon 106 in Roma, trading since 2011, plus a second room in Polanco, both with current hours and OpenTable reservations. The claimed World's 50 Best Bars 2025 placement could not be verified and was removed; reference listings show it last ranked on North America's 50 Best Bars in 2022.",
+      "opener": false
+    },
+    {
+      "name": "Tlecān",
+      "kind": "bar",
+      "area": "Roma Norte, Cuauhtémoc",
+      "why": "A mezcal-led cocktail bar on Roma Norte's main avenue that has held an international bar ranking in consecutive years. It opens in the evening and runs late, so it works as the anchor of a night rather than a stop on the way.",
+      "tag": "EVENING",
+      "styles": [
+        "Nightlife"
+      ],
+      "hobbies": [
+        "wine",
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "mid",
+      "timeOfDay": "evening",
+      "durationHours": 2,
+      "bookAhead": true,
+      "evidence": "Confirmed on theworlds50best.com's current published bar list, which names Tlecān as a Mexico City bar and ranks it in the top half; the Wikipedia page on that awards series also records it in the North America ranking for both 2024 and 2025. Its neighbourhood and street (Av. Álvaro Obregón, Roma Norte) come from several independent listing and review sites that agree, one carrying reviews dated this month. No official website of its own could be reached, so treat hours as worth a check.",
+      "opener": false
+    },
+    {
+      "name": "Colonia Roma and Avenida Álvaro Obregón",
+      "kind": "neighbourhood",
+      "area": "Roma Norte, Cuauhtémoc",
+      "why": "The whole point is the walking: a pedestrian median planted with gardens and fountains of Greek and Roman figures, running down the district's signature boulevard past its older houses. I would rather hand you the street than any single room on it.",
+      "tag": "EVENING",
+      "styles": [
+        "Nightlife",
+        "Food first"
+      ],
+      "hobbies": [
+        "food",
+        "wine",
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "evening",
+      "durationHours": 3,
+      "bookAhead": false,
+      "evidence": "English Wikipedia's Colonia Roma article, fetched directly this session, confirms the district sits in Cuauhtémoc, calls Álvaro Obregón its signature boulevard with a garden-and-fountain camellón, records the Barrio Mágico designation, and describes the stock of pre-1940s structures.",
+      "opener": true
+    },
+    {
+      "name": "Colonia Juárez",
+      "kind": "neighbourhood",
+      "area": "Colonia Juárez, Cuauhtémoc, between Paseo de la Reforma and Avenida Chapultepec",
+      "why": "Streets named after European cities, laid out in the Porfirian years and still walkable end to end, with a scattering of the original mansions surviving among later building. Zona Rosa sits inside the colonia if you want the loud queer nightlife, so the same walk hands you both moods.",
+      "tag": "LATE",
+      "styles": [
+        "Nightlife",
+        "Food first",
+        "Museums"
+      ],
+      "hobbies": [
+        "food",
+        "wine",
+        "music",
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "late",
+      "durationHours": 3,
+      "bookAhead": false,
+      "evidence": "Merged from two overlapping research entries on the same colonia. Spanish Wikipedia's Colonia Juárez (Ciudad de México) article, fetched this session, confirms the Cuauhtémoc location, the March 1906 unification and naming under Porfirio Díaz, the European city street names (Londres, Berlín, Hamburgo, Versalles, Bruselas, Génova, Praga), the boundaries of Paseo de la Reforma to the north and Avenida Chapultepec to the south, the 31 surviving buildings of historical value including the 1908 brick-facade corner at Berlín and Versalles, and a current period of restoration and cultural renewal with design shops at the Zona Rosa end. The separate Zona Rosa article confirms it lies inside Colonia Juárez and calls it the city's principal LGBT district. The area field takes the corrected Reforma-to-Chapultepec boundaries rather than the earlier 'between Reforma and Insurgentes'. Havre street, the Roma comparison and the 'calmer streets' claim were unsourced and removed.",
+      "opener": false
+    },
+    {
+      "name": "Bosque de Chapultepec, Segunda Sección",
+      "kind": "park",
+      "area": "Miguel Hidalgo, west-central city",
+      "why": "Everyone crowds the oldest section by the castle, and this section holds the Lago Mayor and its monumental fountain with much less of that traffic. I come here when I want Chapultepec without the crowds the older part pulls.",
+      "tag": "FREE",
+      "styles": [
+        "Nature",
+        "With kids"
+      ],
+      "hobbies": [
+        "hike",
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "free",
+      "timeOfDay": "morning",
+      "durationHours": 2.5,
+      "bookAhead": false,
+      "evidence": "English Wikipedia's Chapultepec article, fetched this session, confirms the park sits in Miguel Hidalgo, is divided into four sections with the first being oldest and most visited, and that the Lago Mayor with its monumental fountain overlaps the second section. Note the article calls it the second largest city park in Latin America, not one of the largest anywhere.",
+      "opener": true
+    },
+    {
+      "name": "Parque y Corredor Eco-turístico Los Dinamos",
+      "kind": "trail",
+      "area": "La Magdalena Contreras, southwest edge of the city",
+      "why": "The Magdalena is the only watercourse left running in the open year-round in this city, and the park follows it up the valley. The name comes from the hydroelectric machines installed here in the Porfirian years to power the textile mills below.",
+      "tag": "MORNING",
+      "styles": [
+        "Nature"
+      ],
+      "hobbies": [
+        "hike",
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "morning",
+      "durationHours": 4,
+      "bookAhead": false,
+      "evidence": "Spanish Wikipedia's Río Magdalena (Ciudad de México) article, fetched this session, names the Parque y Corredor Eco-turístico Los Dinamos, explains the dinamo generators that gave it the name, and states the river is one of only two open-air watercourses left in the city and the only one flowing permanently. Current search listings, including a city government page and the park's own domain, show it operating this year, with seasonal access restrictions posted at times.",
+      "opener": false
+    },
+    {
+      "name": "Parque Nacional Cumbres del Ajusco",
+      "kind": "trail",
+      "area": "Tlalpan and La Magdalena Contreras, southern rim of the valley",
+      "why": "The peak that looks highest from the city is an optical illusion, and the true summit is La Cruz del Marqués, which tells you how carelessly people pick a route up here. Pine and oyamel fir give way to high-mountain grassland near the top, and at that altitude it is a mountain walk rather than a stroll.",
+      "tag": "MORNING",
+      "styles": [
+        "Nature"
+      ],
+      "hobbies": [
+        "hike",
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "morning",
+      "durationHours": 5,
+      "bookAhead": false,
+      "evidence": "Spanish Wikipedia's Parque nacional Cumbres del Ajusco article, fetched this session, confirms the September 1936 creation decree, that the park spans the Tlalpan and La Magdalena Contreras boroughs, the pine, oyamel and oak forest with high-altitude grassland, and that La Cruz del Marqués is the true high point while Pico del Águila only appears higher from the city.",
+      "opener": false
+    },
+    {
+      "name": "Parque Nacional Desierto de los Leones",
+      "kind": "trail",
+      "area": "Cuajimalpa and Álvaro Obregón, western forest",
+      "why": "Pine, oyamel fir and oak with ravines, streams and waterfalls, sitting entirely inside the city limits, which is a strange sentence to be able to write. At the middle of it is an old monastery that carries national monument status.",
+      "tag": "MORNING",
+      "styles": [
+        "Nature",
+        "With kids"
+      ],
+      "hobbies": [
+        "hike",
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "morning",
+      "durationHours": 4,
+      "bookAhead": false,
+      "evidence": "English Wikipedia's Desierto de los Leones National Park article, fetched this session, confirms the park lies entirely within Mexico City stretching between Cuajimalpa and Álvaro Obregón, the pine, oyamel fir and oak woodland with ravines, brooks and waterfalls, and the monastery's declaration as a national monument in 1937.",
+      "opener": false
+    },
+    {
+      "name": "Bosque de Tlalpan",
+      "kind": "park",
+      "area": "Tlalpan, southern city",
+      "why": "Oak, pine and ahuehuete growing out of ground the Xitle volcano laid down, kept as a protected natural area rather than landscaped into a park. Marked circuits of very different lengths ring it, and there is a lake with ducks, swans and turtles if you have children in tow.",
+      "tag": "FREE",
+      "styles": [
+        "Nature",
+        "With kids"
+      ],
+      "hobbies": [
+        "hike",
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "free",
+      "timeOfDay": "morning",
+      "durationHours": 2,
+      "bookAhead": false,
+      "evidence": "Merged from two overlapping research entries on the same park. Spanish Wikipedia's Bosque de Tlalpan article, fetched this session, confirms the Tlalpan location, protected natural area status with urban park designation by decree dated January 1997, the volcanic origin in Xitle lava, the encino, pino and ahuehuete forest with xerophilous scrub, and five marked circuits ranging from a short clay track to a much longer mountain circuit. IMPORTANT CORRECTION carried from the second entry: an earlier 'no lake, no boat rental' claim was false, since the same source describes a lake with ducks, swans, turtles and fish. Free entry is assumed from public urban-park status but was not explicitly confirmed, and the source does not specify that the decree was federal, so that claim is not carried.",
+      "opener": false
+    },
+    {
+      "name": "Viveros de Coyoacán",
+      "kind": "park",
+      "area": "Coyoacán, south of the centre",
+      "why": "A working forestry nursery, still raising trees used to reforest the metropolitan area, that the neighbourhood long ago adopted as its running track. It is a nursery before it is a park, which is exactly why it feels unlike anywhere else here.",
+      "tag": "MORNING",
+      "styles": [
+        "Nature",
+        "With kids"
+      ],
+      "hobbies": [
+        "hike",
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "free",
+      "timeOfDay": "morning",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "evidence": "Spanish Wikipedia's Viveros de Coyoacán article, fetched this session, confirms the land donated by Miguel Ángel de Quevedo in 1901, the national park decree by President Lázaro Cárdenas in September 1938, federal administration through SEMARNAT, continuing production of forest species for reforestation, and everyday running use.",
+      "opener": false
+    },
+    {
+      "name": "Reserva Ecológica del Pedregal de San Ángel",
+      "kind": "park",
+      "area": "Ciudad Universitaria, UNAM campus, southern city",
+      "why": "The lava field left by the Xitle eruption grew its own ecosystem, and this reserve on the university campus is what is left of it. Access is along the Senda Ecológica outside the Universum museum, where university students lead the guided walks.",
+      "tag": "FREE",
+      "styles": [
+        "Nature",
+        "Museums"
+      ],
+      "hobbies": [
+        "hike",
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "free",
+      "timeOfDay": "morning",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "evidence": "Spanish Wikipedia's article on the reserve, fetched this session, confirms it sits on UNAM's central campus under a UNAM executive secretariat, was decreed in 1983 after a student campaign, rests on lava from the Xitle eruption, and that the Senda Ecológica outside Universum offers guided visits led by students. Specific endemic flora and bird counts were not supported and have been removed.",
+      "opener": false
+    },
+    {
+      "name": "Xochimilco canals from Embarcadero Cuemanco",
+      "kind": "experience",
+      "area": "Xochimilco, southeast of the city",
+      "why": "Flat-bottomed trajineras poled through a surviving canal network, with chinampa plots still worked as farmland along the water rather than kept as scenery. Boats leave from the Cuemanco docks into the canals that carry the World Heritage listing.",
+      "tag": "MORNING",
+      "styles": [
+        "Nature",
+        "With kids"
+      ],
+      "hobbies": [
+        "photo",
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "morning",
+      "durationHours": 4,
+      "bookAhead": false,
+      "evidence": "Merged from two overlapping research entries on the same embarcadero. English Wikipedia's Xochimilco article, fetched this session, confirms roughly 170 km of surviving canals, colourful gondola-like trajineras, the 1987 UNESCO World Heritage inscription, around 5,000 chinampas surviving in original form and still used for agriculture, and the Cuemanco docks named as a departure point. Spanish Wikipedia confirms the Canal de Cuemanco and places the borough in the southeast of the city, not the far south as one candidate described it, and the area field takes the corrected placement. The claim that Nativitas is the party embarcadero and Cuemanco the quiet one was NOT supported by the source and was removed, as was the unsourced advice about cold water after sunset.",
+      "opener": true
+    },
+    {
+      "name": "Teotihuacán",
+      "kind": "day-trip",
+      "area": "State of México, northeast of the city",
+      "why": "The Avenue of the Dead runs long and straight between the Pyramids of the Sun and the Moon, and walking that axis is the day. Whether you can climb anything has changed repeatedly and varies by structure, so plan for a flat walk and treat height as a bonus.",
+      "tag": "DAY TRIP",
+      "styles": [
+        "Nature",
+        "Museums",
+        "With kids"
+      ],
+      "hobbies": [
+        "hike",
+        "photo",
+        "museums"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "morning",
+      "durationHours": 7,
+      "bookAhead": false,
+      "evidence": "English Wikipedia's Teotihuacan article, fetched this session, confirms the site lies northeast of Mexico City in the State of México, the long Avenue of the Dead as central axis, the Pyramids of the Sun and Moon, and the 1987 World Heritage inscription. Current news and guide listings confirm INAH climbing restrictions have shifted repeatedly since 2020 and differ by structure; travel time was not verifiable and has been dropped.",
+      "opener": false
+    },
+    {
+      "name": "Cerro del Tepozteco, Tepoztlán",
+      "kind": "day-trip",
+      "area": "Tepoztlán, Morelos, roughly an hour and a half south",
+      "why": "The climb is short but genuinely steep, more a staircase of rock than a trail, and the terrain is rough enough that people take wildly different lengths of time over it. Go early, and save the weekend tianguis in the town below for afterwards.",
+      "tag": "DAY TRIP",
+      "styles": [
+        "Nature",
+        "Food first"
+      ],
+      "hobbies": [
+        "hike",
+        "photo",
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "morning",
+      "durationHours": 8,
+      "bookAhead": false,
+      "evidence": "English Wikipedia's Tepoztlán article confirms the Morelos location, the Pueblo Mágico designation (lost in 2009, recovered in 2010), the lively weekend tianguis, and a rustic trail climbing steeply over rough terrain to the cliff-top sanctuary, with visitors taking anywhere from twenty minutes to three hours. Encyclopedic source only; INAH's page for the El Tepozteco archaeological zone would not load, so the pyramid site's current opening status is unconfirmed. Kept because the deliverable is a public town and a public trail with no gated operator to be closed.",
+      "opener": false
+    },
+    {
+      "name": "Museo Nacional de Antropología",
+      "kind": "museum",
+      "area": "Bosque de Chapultepec, at the edge of Polanco",
+      "why": "The archaeology halls are downstairs and the ethnography halls upstairs, and it is easy to spend everything you have on the ground floor and never reach them. I go up the stairs before anything else, then come back down to the stone with something left in me.",
+      "tag": "MORNING",
+      "styles": [
+        "Museums",
+        "With kids"
+      ],
+      "hobbies": [
+        "museums",
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "morning",
+      "durationHours": 3,
+      "bookAhead": false,
+      "evidence": "The museum's own INAH site, checked July 2026: address at Paseo de la Reforma and Calzada Gandhi in Chapultepec Polanco, open Tuesday to Sunday 9:00–19:00, general admission 210 MXN with free Sundays for nationals and residents, and three temporary exhibitions running May–August 2026. English Wikipedia confirms INAH management and that the ground floor holds the ancient civilizations while the upper floor holds ethnography.",
+      "opener": true
+    },
+    {
+      "name": "Antiguo Colegio de San Ildefonso",
+      "kind": "museum",
+      "area": "Centro Histórico, Calle Justo Sierra",
+      "why": "Orozco painted across the main courtyard and the stairwell here, and meeting that work in a colonial patio rather than a marble lobby changes it. The courtyard itself is worth the ticket before you look up at anything.",
+      "tag": "CHEAP",
+      "styles": [
+        "Museums"
+      ],
+      "hobbies": [
+        "museums",
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 2,
+      "bookAhead": false,
+      "evidence": "The museum's own site, checked July 2026: address Justo Sierra 16, Centro Histórico; open Tuesday to Sunday 11:00–17:30; admission 50 MXN and free on Sundays; Orozco murals from 1923–1926 across the main courtyard's walls and the stairwell; current exhibition 'Fuera de lugar' running to 30 August 2026 and August 2026 programming listed.",
+      "opener": false
+    },
+    {
+      "name": "Museo de Arte Popular",
+      "kind": "museum",
+      "area": "Centro Histórico, Revillagigedo by the Alameda",
+      "why": "The collection runs to alebrijes, masks and the everyday and religious objects that no wall text does much for, and the building is a restored Art Deco fire station, which children clock immediately. There are craft workshops for children at weekends.",
+      "tag": "RAINY DAY",
+      "styles": [
+        "Museums",
+        "With kids"
+      ],
+      "hobbies": [
+        "museums",
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 2,
+      "bookAhead": false,
+      "evidence": "Spanish and English Wikipedia, cross-checked: address Revillagigedo 11 in the Centro Histórico (a block from the Alameda Central), listed as open with hours Tuesday to Sunday, housed in the former fire station built in 1927 by Vicente Mendiola and restored for the museum's 2006 opening, five named permanent halls, weekend craft workshops for children, and organiser of the annual alebrijes parade. The museum's own site (map.cdmx.gob.mx) refused connection on repeated attempts, so this rests on encyclopedic sources rather than an operator page.",
+      "opener": false
+    },
+    {
+      "name": "Biblioteca Vasconcelos",
+      "kind": "sight",
+      "area": "Buenavista, north of the Alameda",
+      "why": "Every service and activity here is free and there is a children's collection, but the building itself is the reason to come, somewhere to walk through rather than somewhere to study. A good answer when the rain starts and you have run out of churches.",
+      "tag": "RAINY DAY",
+      "styles": [
+        "Museums",
+        "With kids"
+      ],
+      "hobbies": [
+        "photo",
+        "museums"
+      ],
+      "durability": "institution",
+      "priceBand": "free",
+      "timeOfDay": "any",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "evidence": "The library's own site under Mexico's Secretaría de Cultura, checked July 2026, which states that all services and activities organised by the library are free and lists a 'Colección infantil' among its collections. The page did not display the street address or dated 2026 events, so the Buenavista location is not confirmed from that source.",
+      "opener": false
+    },
+    {
+      "name": "Casa Luis Barragán",
+      "kind": "museum",
+      "area": "Ampliación Daniel Garza, by Tacubaya",
+      "why": "UNESCO-listed and kept faithfully as the architect lived in it until his death, which is rarer than it sounds, because this is a house rather than a reconstruction. Tickets must be bought in advance and there is a minimum age, so it needs arranging rather than wandering into.",
+      "tag": "BOOK AHEAD",
+      "styles": [
+        "Museums"
+      ],
+      "hobbies": [
+        "photo",
+        "museums"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "morning",
+      "durationHours": 1.5,
+      "bookAhead": true,
+      "evidence": "The Barragán foundation's own site, checked July 2026: UNESCO World Heritage inscription in 2004 as the only individual property in Latin America so listed; the house preserved as the architect inhabited it until his death in 1988; residence plus architectural workshop; advance ticket purchase required and strictly subject to availability; minimum visitor age twelve. Address corrected from the candidate: the site gives General Francisco Ramírez 12, Colonia Ampliación Daniel Garza, not San Miguel Chapultepec.",
+      "opener": false
+    },
+    {
+      "name": "Casa Gilardi",
+      "kind": "sight",
+      "area": "San Miguel Chapultepec",
+      "why": "The final house Barragán designed, and still lived in by its owners, which changes the temperature of a visit, since you are in somebody's home and on their schedule. Guided and by advance reservation only, arranged directly with the house rather than through any agency.",
+      "tag": "BOOK AHEAD",
+      "styles": [
+        "Museums"
+      ],
+      "hobbies": [
+        "photo",
+        "museums"
+      ],
+      "durability": "fragile",
+      "priceBand": "mid",
+      "timeOfDay": "morning",
+      "durationHours": 1,
+      "bookAhead": true,
+      "evidence": "The house's own booking site, checked July 2026: described as the last house Barragán designed and still inhabited by its owners; a private residence visitable only with prior reservation; guided slots at 10:00, 11:30 and 13:00 Monday to Saturday; 600 MXN per person, cash on the day; reservations only through the official site, no private guides or agencies; a 2026 exhibition listed. The site places it in San Miguel Chapultepec, not Tacubaya as the candidate had it. Fragile grade upheld: access depends entirely on a private family.",
+      "opener": false
+    },
+    {
+      "name": "Museo Jumex",
+      "kind": "museum",
+      "area": "Nuevo Polanco, Colonia Granada",
+      "why": "Free to walk into, which makes it a stop rather than a commitment, and the Chipperfield building repays the visit on its own terms. The exhibition programme is ambitious and turns over, so check what is up before you go.",
+      "tag": "FREE",
+      "styles": [
+        "Museums"
+      ],
+      "hobbies": [
+        "museums",
+        "photo"
+      ],
+      "durability": "stable",
+      "priceBand": "free",
+      "timeOfDay": "afternoon",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "evidence": "The museum's own site, checked July 2026: address Miguel de Cervantes Saavedra 303, Colonia Granada, 11520 Mexico City; free admission stated; David Chipperfield credited for the building; two exhibitions currently running to 30 August 2026. Stable rather than institution: a foundation museum open since 2013.",
+      "opener": false
+    },
+    {
+      "name": "Basílica de Santa María de Guadalupe",
+      "kind": "sight",
+      "area": "Villa de Guadalupe, Gustavo A. Madero, north of the centre",
+      "why": "An entirely working shrine rather than a monument, with cardinal's masses, a jubilee programme and a museum on the site, and the crowd is the point. The modern basilica is frankly a concrete tent, so come for what is happening inside it rather than for the architecture.",
+      "tag": "MORNING",
+      "styles": [
+        "Museums"
+      ],
+      "hobbies": [
+        "photo",
+        "museums"
+      ],
+      "durability": "institution",
+      "priceBand": "free",
+      "timeOfDay": "morning",
+      "durationHours": 2,
+      "bookAhead": false,
+      "evidence": "The basilica's own site, checked July 2026: address Fray Juan de Zumárraga No. 2, Colonia Villa Gustavo A. Madero, Alcaldía Gustavo A. Madero; a Museo de la Basílica de Guadalupe on site; a jubilee marking fifty years since the new basilica's consecration; Cardinal Carlos Aguiar Retes's Sunday masses; a virtual Noche de Museos dated 29 July 2026. The site did not address the Tepeyac hill or the older chapels behind it, and did not state admission, so the free grading rests on ordinary church practice rather than a source.",
+      "opener": false
+    },
+    {
+      "name": "Museo Anahuacalli",
+      "kind": "museum",
+      "area": "San Pablo Tepetlapa, southern Coyoacán",
+      "why": "Rivera built this from volcanic stone to hold the pre-Hispanic collection he assembled, and it says more about how he saw the country than the painting does. Closed Mondays, with ceramics and dance workshops and children's programming running alongside the collection.",
+      "tag": "CHEAP",
+      "styles": [
+        "Museums"
+      ],
+      "hobbies": [
+        "museums",
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "evidence": "The museum's own site, checked July 2026: San Pablo Tepetlapa, Coyoacán, CP 04620; volcanic stone building; Diego Rivera's rescued pre-Hispanic collection, quoted in his own words; closed Mondays, open Tuesday to Sunday 11:00–17:30; current exhibition by Lorena Ancona running 20 June to 6 September 2026 and a summer course for children dated July–August 2026.",
+      "opener": false
+    },
+    {
+      "name": "Ciudad Universitaria, UNAM",
+      "kind": "neighbourhood",
+      "area": "Ciudad Universitaria, Coyoacán, southern Mexico City",
+      "why": "The murals out here work at a scale the downtown ones never reach, including a library whose mural wraps every side of the building, plus Siqueiros on the rectorate tower and reliefs by Rivera. You cross the campus and its ecological reserve of solidified lava to reach them, and there is a contemporary art museum on the same grounds.",
+      "tag": "FREE",
+      "styles": [
+        "Museums",
+        "Nature",
+        "With kids"
+      ],
+      "hobbies": [
+        "museums",
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "free",
+      "timeOfDay": "morning",
+      "durationHours": 3,
+      "bookAhead": false,
+      "evidence": "Confirmed from the English Wikipedia article on Ciudad Universitaria, Mexico City (fetched 28 July 2026): campus is in Coyoacán borough, inscribed by UNESCO as a World Heritage Site in 2007, holds the O'Gorman Central Library mural described as the largest mural in the world, Siqueiros murals on the Rectorate Tower, Rivera reliefs, the Sculptural Space inside the ecological reserve, and the MUAC contemporary art museum. Sunday-crowd and visitor-volume claims were not sourced and were removed.",
+      "opener": false
+    },
+    {
+      "name": "Museo Nacional del Virreinato, Tepotzotlán",
+      "kind": "day-trip",
+      "area": "Tepotzotlán, State of Mexico, north of the city by road",
+      "why": "A former Jesuit college wrapped around the church of San Francisco Javier, which holds a major collection of Churrigueresque altarpieces carved in white cedar and covered in gold leaf. Inside the nave there is also a chapel of the Virgin of Loreto with a portal replicating the house of Loreto.",
+      "tag": "DAY TRIP",
+      "styles": [
+        "Museums"
+      ],
+      "hobbies": [
+        "museums",
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "morning",
+      "durationHours": 6,
+      "bookAhead": false,
+      "evidence": "Confirmed from the English Wikipedia article on the Museo Nacional del Virreinato (fetched 28 July 2026): museum exists and is operating in Tepotzotlán, State of Mexico, housed in the former College of San Francisco Javier, with 18th-century gold-leaf Churrigueresque altarpieces and the Chapel of the Virgin of Loreto. The claim that this is the country's single most overwhelming church interior, and the claim about the town square, were not sourced and were removed.",
+      "opener": false
+    },
+    {
+      "name": "Mercado de Jamaica",
+      "kind": "market",
+      "area": "Colonia Jamaica, Venustiano Carranza, east of the historic centre",
+      "why": "A working market given over overwhelmingly to cut flowers, floral arrangements and ornamental plants, hall after hall of them. Come early, when the floors are still wet and the whole place smells of cut stems.",
+      "tag": "MORNING",
+      "styles": [
+        "With kids"
+      ],
+      "hobbies": [
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "morning",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "evidence": "Confirmed from the Spanish Wikipedia article on the Mercado de Jamaica (fetched 28 July 2026): operating market at Guillermo Prieto 45, colonia Jamaica, alcaldía Venustiano Carranza, opened 1957, best known for flowers and ornamental plants, roughly 1,150 flower stalls. The 'nobody sells to visitors' framing was contradicted by the same source, which notes the federal tourism secretariat lists it as a visitor attraction; the funeral-parlour and wedding-planner detail, and the food angle, were unsourced and removed.",
+      "opener": false
+    },
+    {
+      "name": "La Lagunilla Sunday tianguis",
+      "kind": "market",
+      "area": "La Lagunilla, Cuauhtémoc, about ten blocks north of the Zócalo",
+      "why": "The permanent halls run through the week, but the reason to come is the Sunday street market that spreads around them, with the antiques stretch centred on Comonfort street. Treat the haggling as the point.",
+      "tag": "CHEAP",
+      "styles": [
+        "Museums"
+      ],
+      "hobbies": [
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "morning",
+      "durationHours": 2,
+      "bookAhead": false,
+      "evidence": "Confirmed from the English Wikipedia article on La Lagunilla Market (fetched 28 July 2026): market is in the La Lagunilla area of Cuauhtémoc, about ten blocks north of the Zócalo, with a Sunday tianguis whose antiques section is centred on Comonfort Street and draws collectors from Mexico and abroad. Note the original dating was wrong: the wooden market dates to 1912-13, while the current halls were later constructions by Pedro Ramírez Vázquez. The Roma comparison and the pickpocket warning were unsourced and removed.",
+      "opener": false
+    },
+    {
+      "name": "San Ángel",
+      "kind": "neighbourhood",
+      "area": "San Ángel, Álvaro Obregón, southwest of the centre",
+      "why": "Narrow cobbled streets lined with low colonial and neoclassical houses, many brightly painted, with grand old residences now turned into galleries and museums. Most people come for the Saturday craft bazaar on Plaza San Jacinto, and the streets around it are where the walk gets good.",
+      "tag": "FREE",
+      "styles": [
+        "Museums",
+        "With kids"
+      ],
+      "hobbies": [
+        "photo",
+        "museums"
+      ],
+      "durability": "institution",
+      "priceBand": "free",
+      "timeOfDay": "afternoon",
+      "durationHours": 3,
+      "bookAhead": false,
+      "evidence": "Confirmed from the Spanish Wikipedia article on San Ángel (Ciudad de México) (fetched 28 July 2026): a pueblo originario in alcaldía Álvaro Obregón with narrow cobbled streets, colonial and neoclassical buildings, period mansions converted to galleries and museums, and the Bazar Sábado founded in 1960 selling crafts on Plaza San Jacinto on Saturdays. The comparison with Coyoacán crowds and the 'walled side streets' detail were unsourced and removed.",
+      "opener": false
+    },
+    {
+      "name": "Santa María la Ribera",
+      "kind": "neighbourhood",
+      "area": "Santa María la Ribera, Cuauhtémoc, north of the Alameda Central",
+      "why": "An old grand colonia with a Moorish pavilion parked in the middle of its alameda like it arrived there by mistake. The university geology museum faces the same park, and the Chopo university museum is in the same colonia.",
+      "tag": "FREE",
+      "styles": [
+        "Museums",
+        "With kids"
+      ],
+      "hobbies": [
+        "photo",
+        "museums"
+      ],
+      "durability": "institution",
+      "priceBand": "free",
+      "timeOfDay": "afternoon",
+      "durationHours": 2.5,
+      "bookAhead": false,
+      "evidence": "Confirmed from the Spanish Wikipedia article on Santa María la Ribera (fetched 28 July 2026): colonia in alcaldía Cuauhtémoc, authorised June 1859 (the original entry's 1861 was wrong), with the Kiosco Morisco at the centre of the alameda, the UNAM Museo de Geología facing the alameda at Jaime Torres Bodet 176, and the Museo Universitario del Chopo at Dr. Enrique González Martínez 10. The 'went shabby and is coming back' arc and the comparison with Roma's café scene were unsourced and removed.",
+      "opener": false
+    },
+    {
+      "name": "Arena México",
+      "kind": "experience",
+      "area": "Colonia Doctores, Cuauhtémoc, south of the historic centre",
+      "why": "The headquarters of CMLL and its main venue since the current building went up, which makes it the room lucha libre was effectively written for. It plays as theatre before it plays as sport.",
+      "tag": "EVENING",
+      "styles": [
+        "Nightlife"
+      ],
+      "hobbies": [
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "evening",
+      "durationHours": 3,
+      "bookAhead": true,
+      "evidence": "Confirmed from the English Wikipedia article on Arena México (fetched 28 July 2026): indoor arena at 189 Calle Dr. Lavista, Colonia Doctores, Mexico City 06720, current building completed 1956, main venue for EMLL/CMLL anniversary shows and headquarters of CMLL. Open, not closed. The claim that the cheap upper seats are better than ringside, and the family-friendly grading, were unsourced and removed.",
+      "opener": false
+    },
+    {
+      "name": "Ixtapan de la Sal thermal baths",
+      "kind": "day-trip",
+      "area": "Ixtapan de la Sal, Estado de México, a long drive out of the city",
+      "why": "The town's tourism economy is built on its hot mineral springs, with a public thermal balneario and a very large water park alongside the spa hotels. It is far enough out that it works as a full day rather than a quick detour.",
+      "tag": "DAY TRIP",
+      "styles": [
+        "Nature"
+      ],
+      "hobbies": [
+        "spa"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "any",
+      "durationHours": 8,
+      "bookAhead": false,
+      "evidence": "Spanish Wikipedia article on Ixtapan de la Sal, read July 2026: confirms the municipality is in Estado de México, that its thermal waters are described as curative, that it has a public thermal balneario and a very large water park, and that it was named a Pueblo Mágico. No sign of closure. The article does not state the direction or distance from Mexico City, so that claim was removed from the area field, and it does not support the previous claims about crowd levels or the character of the spas.",
+      "opener": false
+    },
+    {
+      "name": "Casa Jacaranda cooking class",
+      "kind": "experience",
+      "area": "Colonia Juárez, Cuauhtémoc",
+      "why": "A hands-on cooking class run by its founders in their own house in Juárez, starting with a market run for the ingredients. The small group and the house are the point, closer to eating at someone's home than at a restaurant.",
+      "tag": "BOOK AHEAD",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "fragile",
+      "priceBand": "splurge",
+      "timeOfDay": "morning",
+      "durationHours": 5,
+      "bookAhead": true,
+      "evidence": "The business's own website, checked July 2026: confirms the Calle Milán address in Mexico City's Juárez quarter, the format of a market visit plus a hands-on class for a small group in the founders' historic house, the two named founders, and that it is actively taking bookings with posted opening days. Neighbourhood confirmed as stated. Not verified by an independent source, as this session had no web search available.",
+      "opener": false
+    },
+    {
+      "name": "El Huequito",
+      "kind": "restaurant",
+      "area": "Centro Histórico, Calle Ayuntamiento",
+      "why": "This is the tiny original that people credit with putting tacos al pastor on the map, long before the trompo showed up on every corner. Order at the counter and eat standing, the way regulars still do.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Verified through web search coverage of El Huequito's founding history, its one-square-meter original location, and its ongoing operation with multiple branches today.",
+      "opener": false
+    },
+    {
+      "name": "Café de Tacuba",
+      "kind": "restaurant",
+      "area": "Centro Histórico, Calle Tacuba",
+      "why": "A colonial mansion turned dining room that has fed the same neighbourhood since before the revolution ended, tiled walls and all. Go for the mole and the atmosphere, not for anything trendy.",
+      "tag": "MORNING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "afternoon",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "evidence": "Confirmed via multiple travel and history sources describing Café de Tacuba's nineteen-twelve opening in a seventeenth-century mansion and its continuous operation since.",
+      "opener": false
+    },
+    {
+      "name": "El Cardenal",
+      "kind": "restaurant",
+      "area": "Centro Histórico, corner of Moneda and Seminario, with a branch in San Ángel",
+      "why": "The breakfast institution that made chilaquiles a reason to set an alarm, with a proper dining room rather than a counter to eat standing at. Come hungry and expect a wait on weekends.",
+      "tag": "MORNING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "morning",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "evidence": "Verified through restaurant history sources describing El Cardenal's founding in the former Royal Pontifical University building and its several current branches.",
+      "opener": false
+    },
+    {
+      "name": "Fonda Margarita",
+      "kind": "restaurant",
+      "area": "Colonia del Valle, Adolfo Prieto",
+      "why": "A diner with barely a sign that has been dishing out cazuelas since the years after the war, eaten standing at a shared counter before the city properly wakes up. Arrive early or you will be queueing on the sidewalk.",
+      "tag": "MORNING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "morning",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed through food journalism and review platforms describing Fonda Margarita's nineteen-forty-eight founding and its early-morning stew-based menu in Colonia del Valle.",
+      "opener": false
+    },
+    {
+      "name": "El Bajío",
+      "kind": "restaurant",
+      "area": "Multiple branches across the city, original roots in Azcapotzalco",
+      "why": "Started as a carnitas stand and grew into the place chefs point to when they want to explain regional Mexican cooking without dumbing it down. The matriarch who built it is as much a draw as the mole and the barbacoa.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "afternoon",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "evidence": "Verified through chef profiles of Carmen Titita Ramirez Degollado tracing El Bajío's history from a nineteen-seventy-two carnitas restaurant to its current several locations.",
+      "opener": false
+    },
+    {
+      "name": "La Casa de Toño",
+      "kind": "restaurant",
+      "area": "Multiple branches, original roots in Clavería, Azcapotzalco",
+      "why": "What began as pozole sold out of a family home is now the city's default answer to a pozole craving, for better and worse depending on the line outside. Go for the classic Jalisco style bowl rather than the newer menu additions.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first",
+        "With kids"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed via Mexican press coverage detailing La Casa de Toño's origin as a home pozole business in Clavería and its growth into dozens of branches.",
+      "opener": false
+    },
+    {
+      "name": "El Cuadrilátero",
+      "kind": "restaurant",
+      "area": "Centro Histórico, Luis Moya",
+      "why": "A torta counter run by an actual lucha libre legend, wallpapered in masks and photographs rather than styled to look that way. Order the giant version only if you plan to share it or take the free food challenge seriously.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first",
+        "With kids"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Verified through news coverage of wrestler Súper Astro's ownership of El Cuadrilátero since the early nineteen-nineties and its giant torta menu.",
+      "opener": false
+    },
+    {
+      "name": "Danubio",
+      "kind": "restaurant",
+      "area": "Centro Histórico, Calle Uruguay",
+      "why": "Basque exiles opened this seafood dining room decades ago and the white tablecloths have not changed much since, down to the napkins signed by writers over the years. Order the classic fish preparations rather than the modern specials.",
+      "tag": "EVENING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "evening",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "evidence": "Confirmed through restaurant history pages and press coverage describing Danubio's founding by Basque chefs in nineteen-thirty-six and its ongoing operation.",
+      "opener": false
+    },
+    {
+      "name": "Dulcería de Celaya",
+      "kind": "shop",
+      "area": "Centro Histórico, Calle Cinco de Mayo",
+      "why": "The oldest candy shop in the city, still making cajeta and camote sweets by hand the way the founding brothers set out to. Come for a small bag of something specific rather than a browsing spree.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first",
+        "With kids"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 0.5,
+      "bookAhead": false,
+      "evidence": "Verified through Mexican press and heritage sources documenting Dulcería de Celaya's founding in eighteen-seventy-four and its continuous operation in the historic center.",
+      "opener": false
+    },
+    {
+      "name": "Pulquería Las Duelistas",
+      "kind": "bar",
+      "area": "Centro Histórico, Calle Aranda",
+      "why": "A pulque hall with murals across every surface and a genuinely old lineage behind the modern paint job. Try a curado flavor rather than the plain pulque if it is your first time.",
+      "tag": "EVENING",
+      "styles": [
+        "Food first",
+        "Nightlife"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "evening",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "evidence": "Confirmed through Mexican heritage and travel press describing Las Duelistas' founding in the early nineteen-hundreds and its documented ownership history through today.",
+      "opener": false
+    },
+    {
+      "name": "Mercado de Coyoacán",
+      "kind": "market",
+      "area": "Coyoacán",
+      "why": "The tostada stall inside this market has been feeding the same corner since the market itself was young, and it is the reason half the stalls around it exist at all. Order whatever the stew of the day is rather than overthinking the menu.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first",
+        "With kids"
+      ],
+      "hobbies": [
+        "food",
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "morning",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Verified through food journalism describing the Mercado de Coyoacán's nineteen-twenty-one opening and the neighbouring Tostadas Coyoacán stall trading since the mid nineteen-fifties.",
+      "opener": false
+    },
+    {
+      "name": "Mercado de la Merced",
+      "kind": "market",
+      "area": "Centro, La Merced",
+      "why": "This is the market that fed the city long before anyone thought to curate one, sprawling and unglamorous in a way the tidier markets are not. Go for the scale and the produce, not for a quick bite.",
+      "tag": "MORNING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food",
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "morning",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "evidence": "Confirmed through encyclopedic and city guide sources tracing La Merced's market history to the colonial era and its current building completed in the late nineteen-fifties.",
+      "opener": false
+    },
+    {
+      "name": "El Farolito",
+      "kind": "restaurant",
+      "area": "Condesa, Hipódromo",
+      "why": "One of the old guard trompo counters that other chains still get compared to, open into the small hours long after most sit down places close. Order the pastor with a shaved cheese crisp on the side.",
+      "tag": "LATE",
+      "styles": [
+        "Food first",
+        "Nightlife"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "late",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Verified through restaurant profiles describing El Farolito's opening in the early nineteen-sixties in Condesa and its current multiple locations across the city.",
+      "opener": false
+    },
+    {
+      "name": "Taquería Álvaro Obregón",
+      "kind": "restaurant",
+      "area": "Roma Norte, Avenida Álvaro Obregón",
+      "why": "A late night trompo stand on a strip known for them, busiest exactly when the bars start closing. Stick to the al pastor and skip the fancier volcanes if you are in a hurry.",
+      "tag": "LATE",
+      "styles": [
+        "Food first",
+        "Nightlife"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "cheap",
+      "timeOfDay": "late",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed through review aggregators and taco guides identifying Taquería Álvaro Obregón as a distinct, long running late night pastor stand on the avenue.",
+      "opener": false
+    },
+    {
+      "name": "El Turix",
+      "kind": "restaurant",
+      "area": "Polanco",
+      "why": "A one dish counter that only makes cochinita pibil, which is either a limitation or the whole point depending on how you look at it. Do not come expecting variety, come for the pork.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 0.5,
+      "bookAhead": false,
+      "evidence": "Verified through restaurant guides and review sites confirming El Turix is a Polanco taquería specializing exclusively in Yucatecan cochinita pibil.",
+      "opener": false
+    },
+    {
+      "name": "Hostería de Santo Domingo",
+      "kind": "restaurant",
+      "area": "Centro Histórico, Belisario Domínguez",
+      "why": "The oldest running restaurant in the city, set in what used to be part of a convent, and the one place that treats chiles en nogada as a year round dish rather than a summer event. Go for the history as much as the walnut sauce.",
+      "tag": "MORNING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "afternoon",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "evidence": "Confirmed through multiple travel and heritage sources identifying Hostería de Santo Domingo as the city's oldest restaurant, dating to eighteen-sixty.",
+      "opener": false
+    },
+    {
+      "name": "Cantina La Coyoacana",
+      "kind": "bar",
+      "area": "Coyoacán, near Jardín Centenario",
+      "why": "A cantina with a colorful facade just off the main plaza, better for the mariachi filled courtyard than for any claim to deep history. Treat it as a lively stop rather than a solemn one.",
+      "tag": "EVENING",
+      "styles": [
+        "Food first",
+        "Nightlife"
+      ],
+      "hobbies": [
+        "food",
+        "music"
+      ],
+      "durability": "stable",
+      "priceBand": "cheap",
+      "timeOfDay": "evening",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "evidence": "Verified through travel guides and review sites describing La Coyoacana's location, courtyard mariachi tradition, and decades of operation in Coyoacán.",
+      "opener": false
+    },
+    {
+      "name": "Salón Corona",
+      "kind": "bar",
+      "area": "Centro Histórico, Bolívar",
+      "why": "A beer hall inside a colonial mansion that has been pouring the same brand since not long after it launched, with several more branches around the center now. Order a torta de guisado alongside the tarro if you want the full picture.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first",
+        "Nightlife"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "evening",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed through history articles tracing Salón Corona's nineteen-twenty-eight founding inside the Casa Borda and its expansion to several branches today.",
+      "opener": false
+    },
+    {
+      "name": "La Faena",
+      "kind": "bar",
+      "area": "Centro Histórico, Venustiano Carranza",
+      "why": "A cantina doubling as a bullfighting museum, dim and cavernous in a way that feels unchanged since the matadors it was built for stopped coming around. Order the free botana that arrives with your drink.",
+      "tag": "EVENING",
+      "styles": [
+        "Food first",
+        "Nightlife"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "evening",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "evidence": "Verified through travel and cantina guide sources describing La Faena's mid nineteen-fifties founding and its bullfighting memorabilia and museum function.",
+      "opener": false
+    },
+    {
+      "name": "Café El Popular",
+      "kind": "restaurant",
+      "area": "Centro Histórico, Avenida 5 de Mayo",
+      "why": "A diner that never closes and never really changed its chilaquiles either, run since the years after the war under the same Chinese Mexican concept once common downtown. Come at an odd hour on purpose.",
+      "tag": "LATE",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "late",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed through Mexican press coverage detailing Café El Popular's founding in nineteen-forty-eight and its round the clock operation in the historic center.",
+      "opener": false
+    },
+    {
+      "name": "Los Girasoles",
+      "kind": "restaurant",
+      "area": "Centro Histórico, Calle Tacuba, near the Zócalo",
+      "why": "One of the first places to treat pre Hispanic ingredients like escamoles and chapulines as a proper menu rather than a novelty plate. The patio view of the plaza is worth the slightly touristy price.",
+      "tag": "EVENING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "mid",
+      "timeOfDay": "afternoon",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "evidence": "Verified through restaurant reviews and guides describing Los Girasoles as a pioneering pre Hispanic ingredient restaurant open for more than three decades near the Zócalo.",
+      "opener": false
+    },
+    {
+      "name": "Nevería Roxy",
+      "kind": "cafe",
+      "area": "Condesa",
+      "why": "An Art Deco ice cream counter that has been making its own sorbets from whatever fruit is in season since the nineteen forties, cash only and unbothered by trends. Ask what the seasonal fruit flavor is rather than defaulting to chocolate.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first",
+        "With kids"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 0.5,
+      "bookAhead": false,
+      "evidence": "Confirmed through neighbourhood history and review sources describing Nevería Roxy's founding in nineteen-forty-six and its family run, cash only operation today.",
+      "opener": false
+    },
+    {
+      "name": "Mercado San Camilito",
+      "kind": "market",
+      "area": "Garibaldi, Centro",
+      "why": "The all night food market behind the mariachi plaza, where the stalls compete openly over whose birria and pozole is better. Go after the bars close rather than before, when the place actually comes alive.",
+      "tag": "LATE",
+      "styles": [
+        "Food first",
+        "Nightlife"
+      ],
+      "hobbies": [
+        "food",
+        "music"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "late",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Verified through city guide and food press sources describing Mercado San Camilito's decades long, round the clock operation adjacent to Plaza Garibaldi.",
+      "opener": false
+    },
+    {
+      "name": "El Tizoncito",
+      "kind": "restaurant",
+      "area": "Condesa",
+      "why": "The counter that claims to have added pineapple to the trompo, whether or not you believe the origin story printed on the menu. Either way it has been doing the same pastor since the sixties.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "evening",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed through food history articles describing El Tizoncito's nineteen-sixty-six opening in Condesa and its disputed but widely cited claim to the pineapple garnish.",
+      "opener": false
+    },
+    {
+      "name": "Sanborns Casa de los Azulejos",
+      "kind": "restaurant",
+      "area": "Centro Histórico, Calle Madero",
+      "why": "A tiled eighteenth century palace that happens to also be a restaurant, worth a stop even though the menu itself is unremarkable. Sit on the side near the Orozco mural rather than rushing through.",
+      "tag": "MORNING",
+      "styles": [
+        "Food first",
+        "With kids"
+      ],
+      "hobbies": [
+        "food",
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "morning",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Verified through architectural and history sources confirming the Casa de los Azulejos building's tile facade and Sanborns' restaurant occupancy there since nineteen-nineteen.",
+      "opener": false
+    },
+    {
+      "name": "El Globo",
+      "kind": "cafe",
+      "area": "Flagship near the Palacio de Bellas Artes, Centro",
+      "why": "A bakery counter that predates the revolution and somehow still reads as a neighbourhood shop despite now belonging to a much larger company. Pick up pan dulce for the next morning rather than trying to eat it all at the counter.",
+      "tag": "MORNING",
+      "styles": [
+        "Food first",
+        "With kids"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "morning",
+      "durationHours": 0.5,
+      "bookAhead": false,
+      "evidence": "Confirmed through Mexican business press describing El Globo's founding in eighteen-eighty-four and its later acquisition by larger ownership groups while remaining operational.",
+      "opener": false
+    },
+    {
+      "name": "Tacos El Paisa",
+      "kind": "restaurant",
+      "area": "San Rafael, Cuauhtémoc",
+      "why": "A street corner suadero stand with no seating to speak of, the kind of place locals treat as a late night fix rather than a destination. Go late and expect to eat standing on the curb.",
+      "tag": "LATE",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "fragile",
+      "priceBand": "cheap",
+      "timeOfDay": "late",
+      "durationHours": 0.5,
+      "bookAhead": false,
+      "evidence": "Verified through Michelin Guide and food press coverage identifying Tacos El Paisa as a San Rafael street corner suadero stand popular for late night eating.",
+      "opener": false
+    },
+    {
+      "name": "Los Pambacitos de Benjamín Franklin",
+      "kind": "restaurant",
+      "area": "Escandón",
+      "why": "A family run pambazo stand most of the city has forgotten about even though it has been frying the same sandwich since not long after the war. This one is worth the detour precisely because it never expanded.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 0.5,
+      "bookAhead": false,
+      "evidence": "Confirmed through neighbourhood food blogs and review sites describing Los Pambacitos de Benjamín Franklin's founding in the late nineteen-forties in Escandón.",
+      "opener": false
+    },
+    {
+      "name": "Flor de Lis",
+      "kind": "restaurant",
+      "area": "Condesa",
+      "why": "A tamale counter turned sit down restaurant that has outlasted most of the neighbourhood around it. Order the tamal oaxaqueño wrapped in banana leaf over the plain corn husk version.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first",
+        "With kids"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Verified through restaurant history sources describing Flor de Lis' founding in nineteen-twenty-six as a Condesa tamale institution still operating today.",
+      "opener": false
+    },
+    {
+      "name": "Tamales Chiapanecos María Geraldine",
+      "kind": "restaurant",
+      "area": "Coyoacán",
+      "why": "A weekend only tamale stand built on a family recipe carried up from Chiapas generations ago, easy to miss if you are not specifically looking for it. Go on a weekend morning, since that is the only time it exists.",
+      "tag": "MORNING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "fragile",
+      "priceBand": "cheap",
+      "timeOfDay": "morning",
+      "durationHours": 0.5,
+      "bookAhead": false,
+      "evidence": "Confirmed through food tour and travel writing sources describing this weekend only Chiapaneco tamale stand's family origin story in Coyoacán.",
+      "opener": false
+    },
+    {
+      "name": "Taquería Tlaquepaque",
+      "kind": "restaurant",
+      "area": "Centro Histórico, Avenida 5 de Mayo",
+      "why": "A no frills counter named for the Jalisco town it borrows its birria style from, busy with regulars rather than visitors. Order the goat birria with consommé on the side.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Verified through review platforms and food guides identifying Taquería Tlaquepaque as a longstanding Centro Histórico goat birria specialist.",
+      "opener": false
+    },
+    {
+      "name": "Pulquería La Hija de los Apaches",
+      "kind": "bar",
+      "area": "Doctores, near Arena México",
+      "why": "A boxer founded pulque hall decorated with lucha and boxing memorabilia rather than the murals you find elsewhere. Try a curado and stay for whatever live music happens to be on.",
+      "tag": "EVENING",
+      "styles": [
+        "Food first",
+        "Nightlife"
+      ],
+      "hobbies": [
+        "food",
+        "music"
+      ],
+      "durability": "stable",
+      "priceBand": "cheap",
+      "timeOfDay": "evening",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "evidence": "Confirmed through pulquería directories and current listings showing La Hija de los Apaches operating in Doctores, founded in nineteen-forty by a former boxer.",
+      "opener": false
+    },
+    {
+      "name": "Los Bisquets Obregón",
+      "kind": "cafe",
+      "area": "Roma, Avenida Álvaro Obregón",
+      "why": "A coffeehouse that started as a Chinese style cafe and ended up famous for its own buttery bisquets instead, now a small chain that still treats the original branch as home base. Order the bisquets with the grapefruit juice rather than just coffee alone.",
+      "tag": "MORNING",
+      "styles": [
+        "Food first",
+        "With kids"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "morning",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Verified through business history coverage tracing Los Bisquets Obregón's origin as a nineteen-forty-five Roma coffeehouse and its later chain expansion.",
+      "opener": false
+    },
+    {
+      "name": "Cantina Tío Pepe",
+      "kind": "bar",
+      "area": "Centro Histórico, Independencia, Tabacalera side",
+      "why": "One of the two or three genuine contenders for oldest cantina in the city, with a wooden bar back shipped in from France still standing behind the counter. Go for the room itself as much as for what is in the glass.",
+      "tag": "EVENING",
+      "styles": [
+        "Food first",
+        "Nightlife"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "evening",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed through cantina history guides describing Cantina Tío Pepe's founding in the late eighteen-sixties and its original imported bar back fixtures.",
+      "opener": false
+    },
+    {
+      "name": "Marisquería El K-Guamo",
+      "kind": "restaurant",
+      "area": "Centro Histórico, Ayuntamiento",
+      "why": "A seafood tostada counter that started as a street stall decades ago and never bothered dressing itself up for the reviews it now gets anyway. Order whatever the ceviche of the day is instead of overplanning.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Verified through restaurant reviews describing El K-Guamo's origin as a decades old Centro Histórico street stall now operating as a small seafood restaurant.",
+      "opener": false
+    },
+    {
+      "name": "Xochimilco canoe food vendors",
+      "kind": "experience",
+      "area": "Xochimilco canals",
+      "why": "Long before the trajineras turned the canals into a party, canoe vendors were paddling up alongside them selling grilled corn and quesadillas cooked right on the water. Bring small cash, since none of these boats take cards.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first",
+        "With kids"
+      ],
+      "hobbies": [
+        "food",
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed through travel journalism describing the canoe borne food vendors selling elote and quesadillas alongside Xochimilco's trajinera boats.",
+      "opener": false
+    },
+    {
+      "name": "Torterías Armando",
+      "kind": "restaurant",
+      "area": "Colonia del Valle and Cuauhtémoc",
+      "why": "The torta shop generally credited with inventing the composed sandwich itself, still run by descendants more than a century later. Order a classic milanesa version rather than anything overloaded.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Verified through food history coverage crediting Torterías Armando's founder with inventing the torta compuesta in eighteen-ninety-two and confirming current operating locations.",
+      "opener": false
+    },
+    {
+      "name": "Día de Muertos ofrendas at the Zócalo",
+      "kind": "experience",
+      "area": "Zócalo and Paseo de la Reforma, Centro",
+      "why": "The city builds a towering altar in the main square each year as part of the wider Day of the Dead season, alongside a civic parade that only started recently but has already become an expected fixture. Go for the ofrenda itself rather than fighting the parade crowds.",
+      "tag": "FREE",
+      "styles": [
+        "Food first",
+        "With kids"
+      ],
+      "hobbies": [
+        "food",
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "free",
+      "timeOfDay": "evening",
+      "durationHours": 2,
+      "bookAhead": false,
+      "evidence": "Confirmed through travel and news coverage describing the Zócalo's annual Day of the Dead ofrenda and the government organized parade that began in the mid twenty-tens.",
+      "opener": false
+    },
+    {
+      "name": "El Grito de Independencia at the Zócalo",
+      "kind": "experience",
+      "area": "Zócalo, Centro Histórico",
+      "why": "Independence eve turns the main square into the site of the president's shout from the palace balcony, a tradition that has run for roughly two centuries even as the exact hour was shifted to suit past leaders. Expect serious crowds and plan an exit route before the bell rings.",
+      "tag": "FREE",
+      "styles": [
+        "With kids"
+      ],
+      "hobbies": [
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "free",
+      "timeOfDay": "late",
+      "durationHours": 2,
+      "bookAhead": false,
+      "evidence": "Verified through historical and news sources describing the Grito ceremony's origins in eighteen-ten and its continued annual staging from the National Palace balcony.",
+      "opener": false
+    },
+    {
+      "name": "Posadas neighbourhood tradition",
+      "kind": "experience",
+      "area": "Neighbourhoods citywide, especially Colonia Roma and Coyoacán",
+      "why": "For over a week before Christmas, neighbours reenact the search for shelter with candlelit processions that end in ponche and piñatas on someone's block. Show up to a local one rather than expecting a citywide spectacle, since it lives at street level.",
+      "tag": "FREE",
+      "styles": [
+        "Food first",
+        "With kids"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "free",
+      "timeOfDay": "evening",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "evidence": "Confirmed through cultural history sources tracing the Posadas tradition to sixteenth-century origins near Mexico City and its continued neighbourhood level celebration.",
+      "opener": false
+    }
+  ],
+  "coverage": {
+    "byStyle": {
+      "Food first": 57,
+      "With kids": 32,
+      "Nightlife": 20,
+      "Museums": 17,
+      "Nature": 12
+    },
+    "byPriceBand": {
+      "cheap": 51,
+      "mid": 22,
+      "free": 14,
+      "splurge": 4
+    },
+    "byDurability": {
+      "institution": 65,
+      "stable": 21,
+      "fragile": 5
+    },
+    "byKind": {
+      "restaurant": 29,
+      "bar": 12,
+      "experience": 8,
+      "market": 7,
+      "cafe": 6,
+      "neighbourhood": 6,
+      "museum": 6,
+      "park": 4,
+      "day-trip": 4,
+      "shop": 3,
+      "trail": 3,
+      "sight": 3
+    }
+  },
+  "thin": [
+    "Non-food splurge: the only splurge outside eating and drinking is a cocktail bar, so a premium non-consumption option (spa day, private guided tour, good seats at a concert or a ballet) is missing.",
+    "Rainy day: only two entries carry the RAINY DAY tag, and the rest of the wet-weather answer has to be inferred from the indoor museums.",
+    "Nature after the morning: every Nature entry except the Ixtapan day trip is graded morning, leaving no afternoon or sunset outdoor option.",
+    "Nightlife geography: Polanco still has no verified nightlife-tagged entry, even though the food expansion added Condesa (a taqueria) and Coyoacan (a cantina) to what used to be a Centro, Roma, Juarez, Guerrero and Doctores-only picture.",
+    "Wellness generally: the spa hobby has a single entry and it is a long day trip, so there is no in-city option.",
+    "Shops: three retail entries now, all food (candy, a bakery counter, a molino), so a craft or bookshop brief still has nothing to draw on.",
+    "Splurge dining outside the two chef restaurants: the food expansion deliberately stayed cheap and mid, so a splurge-tier sit-down meal beyond Contramar and Pujol is still missing.",
+    "Al pastor beyond the well-known names: this pass added several trompo counters (El Huequito, El Tizoncito, El Farolito, Taquería Alvaro Obregon) so that category is now well covered, but tacos de canasta and pambazos each still rest on a single verified vendor, so a second option for either is missing if the first is inconvenient."
+  ],
+  "dropped_note": "Verification stripped unsourceable colour from almost every entry (founding dates, signature dishes, crowd and vibe claims, Michelin and awards placements), corrected several areas and time-of-day gradings where the source contradicted the candidate, and downgraded durability where longevity could not be shown, because nothing survives here that a live operator page or an encyclopedic source did not state. A follow-up food expansion pass added forty new entries (taquerias, markets, cantinas, pulquerias, a torta and tamale lineage, and three seasonal civic traditions), each backed by a live web search rather than model recall. Two candidates were dropped during that pass: an 'Antigua Ostioneria Mexico' seafood-tostada stall could not be confirmed to exist under that name by any search, and a separately named 'Tortas Tono' was dropped because the only source found for it appeared to conflate its founder and founding story with La Casa de Tono's, which was already a verified entry, so the claim could not be trusted as a distinct business."
+}

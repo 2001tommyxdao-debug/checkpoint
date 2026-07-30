@@ -1,0 +1,309 @@
+@import "tailwindcss" source(none);
+@source "../src";
+@import "tw-animate-css";
+
+@custom-variant dark (&:is(.dark *));
+
+/*
+ * Design system definition.
+ *
+ * The @theme inline block maps CSS custom properties to Tailwind utility
+ * classes (e.g. --color-primary -> bg-primary, text-primary).
+ *
+ * The :root and .dark blocks define the actual color values using oklch.
+ * All colors MUST use oklch format.
+ *
+ * To add a new semantic color:
+ * 1. Add the variable to :root (light value) and .dark (dark value)
+ * 2. Register it in @theme inline as --color-<name>: var(--<name>)
+ */
+
+@theme inline {
+  --radius-sm: calc(var(--radius) - 4px);
+  --radius-md: calc(var(--radius) - 2px);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) + 4px);
+  --radius-2xl: calc(var(--radius) + 8px);
+  --radius-3xl: calc(var(--radius) + 12px);
+  --radius-4xl: calc(var(--radius) + 16px);
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-destructive-foreground: var(--destructive-foreground);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+  --color-ring-offset-background: var(--background);
+  --color-chart-1: var(--chart-1);
+  --color-chart-2: var(--chart-2);
+  --color-chart-3: var(--chart-3);
+  --color-chart-4: var(--chart-4);
+  --color-chart-5: var(--chart-5);
+  --color-sidebar: var(--sidebar);
+  --color-sidebar-foreground: var(--sidebar-foreground);
+  --color-sidebar-primary: var(--sidebar-primary);
+  --color-sidebar-primary-foreground: var(--sidebar-primary-foreground);
+  --color-sidebar-accent: var(--sidebar-accent);
+  --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
+  --color-sidebar-border: var(--sidebar-border);
+  --color-sidebar-ring: var(--sidebar-ring);
+  /* Checkpoint semantic tokens (map to CSS vars defined in :root below) */
+  --color-bg: var(--bg);
+  --color-raised: var(--raised);
+  --color-raised2: var(--raised2);
+  --color-text: var(--text);
+  --color-muted: var(--muted);
+  --color-accent-soft: var(--accent-soft);
+  --color-card-text: var(--card-text);
+  --color-card-muted: var(--card-muted);
+  --color-positive: var(--positive);
+  --color-hairline: var(--hairline);
+  --font-serif: var(--serif);
+  --font-sans: var(--sans);
+  --font-mono: var(--mono);
+}
+
+:root {
+  --radius: 0.625rem;
+  /* Checkpoint palette */
+  --bg: #0E0E10;
+  --raised: #17171A;
+  --raised2: #1D1D21;
+  --text: #F4EFE6;
+  --muted: #8A8578;
+  --accent: #F0A867;
+  --accent-soft: #F5DEC0;
+  /* Paper-only accent (6.29:1 on #FAF6EE). Do NOT use on the dark shell. */
+  --accent-on-paper: #8C4A08;
+  --card: #FAF6EE;
+  --card-text: #1A1916;
+  --card-muted: #6E6759;
+  --positive: #9BC49A;
+  --hairline: rgba(244, 239, 230, 0.12);
+  --serif: 'Fraunces', serif;
+  --sans: 'Inter', sans-serif;
+  --mono: 'JetBrains Mono', monospace;
+  /* shadcn defaults follow */
+  --background: oklch(1 0 0);
+  --foreground: oklch(0.129 0.042 264.695);
+  --card: oklch(1 0 0);
+  --card-foreground: oklch(0.129 0.042 264.695);
+  --popover: oklch(1 0 0);
+  --popover-foreground: oklch(0.129 0.042 264.695);
+  --primary: oklch(0.208 0.042 265.755);
+  --primary-foreground: oklch(0.984 0.003 247.858);
+  --secondary: oklch(0.968 0.007 247.896);
+  --secondary-foreground: oklch(0.208 0.042 265.755);
+  --muted: oklch(0.968 0.007 247.896);
+  --muted-foreground: oklch(0.554 0.046 257.417);
+  --accent: oklch(0.968 0.007 247.896);
+  --accent-foreground: oklch(0.208 0.042 265.755);
+  --destructive: oklch(0.577 0.245 27.325);
+  --destructive-foreground: oklch(0.984 0.003 247.858);
+  --border: oklch(0.929 0.013 255.508);
+  --input: oklch(0.929 0.013 255.508);
+  --ring: oklch(0.704 0.04 256.788);
+  --chart-1: oklch(0.646 0.222 41.116);
+  --chart-2: oklch(0.6 0.118 184.704);
+  --chart-3: oklch(0.398 0.07 227.392);
+  --chart-4: oklch(0.828 0.189 84.429);
+  --chart-5: oklch(0.769 0.188 70.08);
+  --sidebar: oklch(0.984 0.003 247.858);
+  --sidebar-foreground: oklch(0.129 0.042 264.695);
+  --sidebar-primary: oklch(0.208 0.042 265.755);
+  --sidebar-primary-foreground: oklch(0.984 0.003 247.858);
+  --sidebar-accent: oklch(0.968 0.007 247.896);
+  --sidebar-accent-foreground: oklch(0.208 0.042 265.755);
+  --sidebar-border: oklch(0.929 0.013 255.508);
+  --sidebar-ring: oklch(0.704 0.04 256.788);
+}
+
+/* Checkpoint palette overrides, must come after shadcn defaults so they win */
+:root {
+  --bg: #0E0E10;
+  --raised: #17171A;
+  --raised2: #1D1D21;
+  --text: #F4EFE6;
+  --muted: #8A8578;
+  --accent: #F0A867;
+  --accent-soft: #F5DEC0;
+  --accent-on-paper: #8C4A08;
+  --card: #FAF6EE;
+  --card-text: #1A1916;
+  --card-muted: #6E6759;
+  --positive: #9BC49A;
+  --hairline: rgba(244, 239, 230, 0.12);
+}
+
+.dark {
+  --background: oklch(0.129 0.042 264.695);
+  --foreground: oklch(0.984 0.003 247.858);
+  --card: oklch(0.208 0.042 265.755);
+  --card-foreground: oklch(0.984 0.003 247.858);
+  --popover: oklch(0.208 0.042 265.755);
+  --popover-foreground: oklch(0.984 0.003 247.858);
+  --primary: oklch(0.929 0.013 255.508);
+  --primary-foreground: oklch(0.208 0.042 265.755);
+  --secondary: oklch(0.279 0.041 260.031);
+  --secondary-foreground: oklch(0.984 0.003 247.858);
+  --muted: oklch(0.279 0.041 260.031);
+  --muted-foreground: oklch(0.704 0.04 256.788);
+  --accent: oklch(0.279 0.041 260.031);
+  --accent-foreground: oklch(0.984 0.003 247.858);
+  --destructive: oklch(0.704 0.191 22.216);
+  --destructive-foreground: oklch(0.984 0.003 247.858);
+  --border: oklch(1 0 0 / 10%);
+  --input: oklch(1 0 0 / 15%);
+  --ring: oklch(0.551 0.027 264.364);
+  --chart-1: oklch(0.488 0.243 264.376);
+  --chart-2: oklch(0.696 0.17 162.48);
+  --chart-3: oklch(0.769 0.188 70.08);
+  --chart-4: oklch(0.627 0.265 303.9);
+  --chart-5: oklch(0.645 0.246 16.439);
+  --sidebar: oklch(0.208 0.042 265.755);
+  --sidebar-foreground: oklch(0.984 0.003 247.858);
+  --sidebar-primary: oklch(0.488 0.243 264.376);
+  --sidebar-primary-foreground: oklch(0.984 0.003 247.858);
+  --sidebar-accent: oklch(0.279 0.041 260.031);
+  --sidebar-accent-foreground: oklch(0.984 0.003 247.858);
+  --sidebar-border: oklch(1 0 0 / 10%);
+  --sidebar-ring: oklch(0.551 0.027 264.364);
+}
+
+@layer base {
+  * {
+    border-color: var(--color-border);
+  }
+
+  body {
+    background: var(--bg);
+    color: var(--text);
+    font-family: var(--sans);
+    -webkit-font-smoothing: antialiased;
+    overflow-x: hidden;
+  }
+}
+
+.mono {
+  font-family: var(--mono);
+  text-transform: uppercase;
+  letter-spacing: 0.14em;
+  font-size: 11px;
+  color: var(--muted);
+}
+
+/* Rebind --accent inside paper surfaces so amber text on cream never happens. */
+.surface-paper {
+  --accent: var(--accent-on-paper);
+}
+
+/* Global focus ring. Two-layer box-shadow reads on both dark shell and paper. */
+:focus-visible {
+  outline: none;
+  box-shadow:
+    0 0 0 2px var(--card),
+    0 0 0 4px var(--accent);
+}
+.surface-paper :focus-visible {
+  box-shadow:
+    0 0 0 2px var(--card-text),
+    0 0 0 4px var(--accent-on-paper);
+}
+
+/* Mobile: safe-area padding utility + minimum tap targets. */
+@media (max-width: 640px) {
+  .cp-safe-bottom {
+    padding-bottom: calc(12px + env(safe-area-inset-bottom));
+  }
+  button, [role="button"], input[type="range"], .cp-tap {
+    min-height: 44px;
+  }
+  input[type="range"] {
+    padding: 10px 0;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+@keyframes checkpoint-fade-in {
+  from { opacity: 0; transform: translateY(18px); }
+  to { opacity: 1; transform: none; }
+}
+.cp-fade-in {
+  animation: checkpoint-fade-in 500ms cubic-bezier(.2,.7,.2,1) both;
+}
+
+@keyframes checkpoint-live-dot {
+  0%, 100% { opacity: 1; transform: scale(1); }
+  50% { opacity: .45; transform: scale(.82); }
+}
+
+@keyframes checkpoint-toast-in {
+  from { opacity: 0; transform: translate(-50%, 80px); }
+  to { opacity: 1; transform: translate(-50%, 0); }
+}
+
+@keyframes checkpoint-float {
+  from { transform: translateY(0); }
+  to   { transform: translateY(-4px); }
+}
+
+@keyframes checkpoint-eureka {
+  0%   { transform: scale(1);    filter: drop-shadow(0 0 0 rgba(155,196,154,0)); }
+  50%  { transform: scale(1.22); filter: drop-shadow(0 0 22px rgba(155,196,154,.7)); }
+  100% { transform: scale(1);    filter: drop-shadow(0 0 0 rgba(155,196,154,0)); }
+}
+
+@keyframes checkpoint-connector-fill {
+  from { width: 0%; }
+  to   { width: 100%; }
+}
+
+@keyframes checkpoint-card-stagger {
+  from { opacity: 0; transform: translateY(14px); }
+  to   { opacity: 1; transform: none; }
+}
+
+@keyframes checkpoint-card-enter {
+  from { opacity: 0; transform: translateY(26px) rotateX(4deg); }
+  to   { opacity: 1; transform: none; }
+}
+
+@keyframes checkpoint-card-exit {
+  from { opacity: 1; transform: none; }
+  to   { opacity: 0; transform: translateY(-16px) scale(.97); }
+}
+
+@keyframes checkpoint-card-fly {
+  from { opacity: 1; transform: none; }
+  to   { opacity: 0; transform: translateX(140px) rotate(5deg) scale(.9); }
+}
+
+@keyframes checkpoint-stamp-in {
+  from { opacity: 0; transform: translate(-50%, -50%) rotate(-8deg) scale(1.7); }
+  to   { opacity: 1; transform: translate(-50%, -50%) rotate(-8deg) scale(1); }
+}
+
+@keyframes checkpoint-mini-in {
+  from { opacity: 0; transform: translateX(30px) scale(.6); }
+  to   { opacity: 1; transform: none; }
+}

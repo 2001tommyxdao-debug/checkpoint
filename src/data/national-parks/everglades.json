@@ -1,0 +1,107 @@
+{
+  "park": "Everglades National Park",
+  "states": [
+    "Florida"
+  ],
+  "checkedOn": "2026-07-29",
+  "overview": "Everglades is a vast subtropical wetland wilderness, not a mountain park, so nearly every walk here is flat and short by comparison to the rest of this dataset - the draw is reliable, close-up wildlife viewing (especially alligators) from paved paths and boardwalks rather than elevation or distance. First-timers should plan around season: the dry winter months (roughly December-April) are the comfortable, high-wildlife-visibility window, while summer brings heat, heavy mosquitoes, and the June-November hurricane season that can affect park operations.",
+  "importantToKnow": [
+    "Alligators are routine, expected wildlife here, not a rare sighting - they are commonly visible at close range from boardwalks like Anhinga Trail and Shark Valley, especially in the dry season when lower water levels concentrate them near the remaining sloughs; the NPS-recommended viewing distance is 15-20 feet and they should never be fed or approached.",
+    "Mosquito pressure varies dramatically by season: the wet season (roughly May-November) brings heavy, sometimes extreme mosquito activity plus heat and humidity, while the dry season (roughly December-April) is far more comfortable for hiking, though repellent is still recommended year-round, especially at dawn and dusk.",
+    "Hurricane season runs June through November; the park has closed entrances, visitor centers, and campgrounds ahead of past storms (e.g., Irma, Ian, Matthew) with precautionary closures typically starting about 72 hours before landfall, and trails can remain closed afterward for storm-damage repair, so check current NPS alerts before visiting in this window.",
+    "Terrain throughout the park is essentially flat wetland and hardwood hammock - elevation gain on these trails is at or near zero, a genuinely different profile from mountain parks, and that reflects the landscape rather than a data gap.",
+    "The dry season (roughly December-April) is the widely recommended best time to visit: cooler, drier, far fewer mosquitoes, and the best wildlife viewing as animals concentrate around shrinking water sources; it is also the busiest and most crowded period.",
+    "Pets are not permitted on any trail in the park, per NPS policy."
+  ],
+  "hikes": [
+    {
+      "name": "Anhinga Trail",
+      "trailhead": "Royal Palm Visitor Center, off the main park road near the Ernest Coe entrance",
+      "distanceMiles": 0.8,
+      "type": "out-and-back",
+      "difficulty": "easy",
+      "elevationGainFeet": 0,
+      "estimatedTimeHours": 0.75,
+      "why": "The single most reliable wildlife-viewing walk in the park - a paved and boardwalk path directly over a sawgrass slough where alligators, herons, egrets, anhingas, and turtles are visible at close range, especially in the dry season.",
+      "importantToKnow": "Alligators regularly bask directly beside or under the boardwalk within a few feet of visitors; keep the recommended 15-20 foot distance and never approach or feed them. Wheelchair accessible; bicycles are not allowed.",
+      "evidence": "NPS official Anhinga Trail page cross-checked against AllTrails aggregate data, both agreeing on 0.8 miles round trip with zero elevation gain."
+    },
+    {
+      "name": "Gumbo Limbo Trail",
+      "trailhead": "Royal Palm Visitor Center (shares the trailhead area with Anhinga Trail)",
+      "distanceMiles": 0.4,
+      "type": "loop",
+      "difficulty": "easy",
+      "elevationGainFeet": 0,
+      "estimatedTimeHours": 0.25,
+      "why": "A short, shaded counterpoint to the open, sun-exposed Anhinga Trail - this paved loop winds through a jungle-like hardwood hammock with gumbo limbo trees, ferns, and air plants, and pairs naturally with Anhinga since they share a trailhead.",
+      "importantToKnow": "Shadier and buggier than the adjacent Anhinga Trail, so mosquito repellent is worth applying before starting, particularly in the wet season. Wheelchair accessible; no bicycles.",
+      "evidence": "NPS official Gumbo Limbo Trail page (0.4 miles round trip) cross-checked against AllTrails aggregate data (listed as approximately 0.4-0.5 miles), both agreeing on zero elevation gain."
+    },
+    {
+      "name": "Pa-hay-okee Overlook",
+      "trailhead": "Pa-hay-okee parking area, main park road, about 13 miles from the Ernest Coe Visitor Center",
+      "distanceMiles": 0.16,
+      "type": "out-and-back",
+      "difficulty": "easy",
+      "elevationGainFeet": 0,
+      "estimatedTimeHours": 0.17,
+      "why": "The best quick payoff for the least walking: a very short boardwalk to a raised platform with a sweeping view over the open sawgrass 'river of grass,' worth the brief stop even for visitors short on time.",
+      "importantToKnow": "The boardwalk and observation tower were closed for a full replacement project starting March 2025 and reopened in winter 2026, now wider and with a roof; wheelchair accessible, no bicycles.",
+      "evidence": "NPS official Pa-hay-okee Overlook page cross-checked against AllTrails aggregate data, both agreeing on 0.16 miles round trip with zero elevation gain; reopening after renovation confirmed via NPS park news release and social media post."
+    },
+    {
+      "name": "Mahogany Hammock Trail",
+      "trailhead": "Mahogany Hammock parking area, main park road, about 20 miles from the Ernest Coe Visitor Center",
+      "distanceMiles": 0.5,
+      "type": "loop",
+      "difficulty": "easy",
+      "elevationGainFeet": 0,
+      "estimatedTimeHours": 0.33,
+      "why": "A short boardwalk loop into a dense jungle-like hardwood hammock that feels completely different from the open sawgrass trails, including a look at the largest living mahogany tree in the United States.",
+      "importantToKnow": "Enclosed, shaded hammock habitat means more mosquitoes than the open boardwalks - repellent recommended, especially in wet season. Wheelchair accessible; no bicycles.",
+      "evidence": "NPS official Mahogany Hammock Trail page (0.5 miles round trip) cross-checked against AllTrails aggregate data (listed as approximately 0.4-0.5 miles), both agreeing on zero elevation gain."
+    },
+    {
+      "name": "West Lake Trail",
+      "trailhead": "West Lake parking area, main park road, about 7 miles north of the Flamingo Visitor Center",
+      "distanceMiles": 0.5,
+      "type": "out-and-back",
+      "difficulty": "easy",
+      "elevationGainFeet": 0,
+      "estimatedTimeHours": 0.33,
+      "why": "The best easy introduction to the park's mangrove forest, with a boardwalk highlighting four distinct mangrove types on the way to the shore of West Lake.",
+      "importantToKnow": "The boardwalk sustained hurricane damage in past storm seasons and was rebuilt with the walking surface raised 1-2 feet to reduce future storm-surge damage; confirm current conditions given the June-November hurricane season. Wheelchair accessible.",
+      "evidence": "NPS official West Lake Trail page cross-checked against AllTrails aggregate data, both agreeing on 0.5 miles round trip with zero elevation gain; hurricane-repair reopening confirmed via a dedicated NPS news release."
+    },
+    {
+      "name": "Pinelands Trail",
+      "trailhead": "Pinelands parking area, main park road, about 2 miles west of the Long Pine Key turnoff",
+      "distanceMiles": 0.4,
+      "type": "loop",
+      "difficulty": "easy",
+      "elevationGainFeet": 0,
+      "estimatedTimeHours": 0.17,
+      "why": "The best sample of the park's globally rare pine rockland habitat, a completely different ecosystem from the wetland boardwalks, on a short paved loop good for a quick stretch-the-legs stop.",
+      "importantToKnow": "Mosquitoes are commonly reported here despite the drier upland habitat, so repellent is still worth carrying. Wheelchair accessible; paved surface.",
+      "evidence": "NPS official Pinelands Trail place page cross-checked against AllTrails aggregate data, both agreeing on approximately 0.4 miles round trip with zero elevation gain."
+    },
+    {
+      "name": "Shark Valley Loop",
+      "trailhead": "Shark Valley Visitor Center, Tamiami Trail (US 41)",
+      "distanceMiles": 15,
+      "type": "loop",
+      "difficulty": "moderate",
+      "elevationGainFeet": 0,
+      "estimatedTimeHours": 5,
+      "why": "The park's longest maintained trail and the only way to reach the Shark Valley Observation Tower over the Shark River Slough; most visitors bike it (about 2-3 hours) or take the two-hour guided tram, but the full paved loop is also walkable for those with time and no bike.",
+      "importantToKnow": "Fully exposed to sun with essentially no shade for the entire loop, so heat and hydration are real considerations regardless of season; alligators are commonly seen sunning along the road edge. Bike rentals and tram tours were confirmed currently operating as of mid-2026.",
+      "evidence": "NPS official Shark Valley visitor information cross-checked against AllTrails aggregate data (14.9-15 miles), both sources agreeing on the loop distance; current bike rental and tram operation confirmed via the park concessioner's live 2026 booking calendar."
+    }
+  ],
+  "thin": [
+    "Estimated hiking time for the full Shark Valley loop on foot is inferred from AllTrails' aggregate walking-pace estimate (4.5-5 hours); most visitors instead bike (2-3 hours) or take the 2-hour tram, and NPS does not publish an official on-foot time for the complete 15-mile loop.",
+    "No canoe/kayak-only trails (e.g., Hell's Bay, Nine Mile Pond) are included here since this list is scoped to walkable land trails; several other short trails (Otter Cave Hammock, Bobcat Boardwalk, Eco Pond, Bayshore Loop) exist in the park but were not independently verified for this file."
+  ],
+  "dropped_note": "Snake Bight Trail, Rowdy Bend Trail, Christian Point Trail, Bear Lake Trail, and Coastal Prairie Trail were considered but dropped because the NPS conditions page currently lists them as 'passable, but not maintained' for endangered species habitat protection, which is not a confident 'currently open and maintained' status."
+}

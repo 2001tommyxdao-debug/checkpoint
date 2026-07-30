@@ -1,0 +1,107 @@
+{
+  "park": "Sequoia National Park",
+  "states": [
+    "California"
+  ],
+  "checkedOn": "2026-07-29",
+  "overview": "Sequoia National Park protects the largest trees on Earth by volume, headlined by the General Sherman Tree in the Giant Forest grove, alongside a High Sierra backcountry that climbs to alpine terrain above 11,000 feet. First-time visitors should know the park spans a huge elevation range: the giant sequoia groves sit at a comfortable mid-elevation (around 6,000-7,000 feet) accessible for much of the year, while the high country stays snow-covered well into summer, and recent wildfires have reshaped which groves and trails are in good health.",
+  "importantToKnow": [
+    "The General Sherman Tree is a short, paved 0.5-mile walk (about 1 mile round trip) from the main Sherman Tree parking area off the Generals Highway; in summer 2026 the park runs a free in-park shuttle (roughly May 22-September 7) to the Giant Forest area, and if the main lot fills, visitors park at Wolverton, Lodgepole, or the Giant Forest Museum and ride the shuttle in rather than being turned away.",
+    "The 2021 KNP Complex Fire burned roughly 137 square miles across Sequoia and Kings Canyon and killed a significant number of giant sequoias in some groves (notably Redwood Mountain Grove in Kings Canyon), but the Giant Forest grove -- home to the General Sherman Tree, Congress Trail, Moro Rock, and the Trail of the Sequoias -- was actively defended during the fire and its trails are open as of the most recent NPS conditions update (checked July 2026); always check the current NPS conditions/closures map before a visit since status can change with new fires or storm damage.",
+    "Elevation ranges from about 1,370 feet in the foothills near the Ash Mountain entrance to 14,494 feet at the summit of Mount Whitney, the highest point in the contiguous United States, which sits on the park's eastern boundary but is almost always climbed from the Whitney Portal trailhead near Lone Pine on the east side, not from within the park's western frontcountry.",
+    "The mid-elevation sequoia groves (Giant Forest, Lodgepole) are accessible roughly June through early fall and stay snow-free longer than the high country; high-elevation trails like Alta Peak typically aren't fully snow-free until July, and Mineral King and Cedar Grove roads close for winter, so trip timing should match the elevation of the specific hike.",
+    "The low-elevation foothills area (Potwisha, Marble Falls trailhead) is open essentially year-round and is a good option in winter/spring when the high country is snowed in, but it turns into an oven in summer heat, so spring, fall, or winter are better windows for that specific trail."
+  ],
+  "hikes": [
+    {
+      "name": "General Sherman Tree Trail",
+      "trailhead": "Main Sherman Tree parking area, off Generals Highway near Wolverton Road",
+      "distanceMiles": 1,
+      "type": "out-and-back",
+      "difficulty": "easy",
+      "elevationGainFeet": 200,
+      "estimatedTimeHours": 0.5,
+      "why": "This is the single must-do hike in the park: a short, paved walk to stand beneath the General Sherman Tree, the largest tree on Earth by volume. It's worth doing as its own short trip even if visitors also walk the longer Congress Trail loop, since it's the only way to actually reach the tree.",
+      "importantToKnow": "The walk from the main parking lot descends about 200 feet on paved trail with some stairs to reach the tree (meaning the return trip is uphill); a separate, flatter wheelchair-accessible route from the accessible parking area is also available. A free in-park shuttle serves this area in summer, and overflow parking with a shuttle connection is available at Wolverton, Lodgepole, and the Giant Forest Museum when the main lot is full.",
+      "evidence": "NPS official Giant Forest & Lodgepole day-hikes page cross-checked against AllTrails aggregate data and NPS shuttle-stop pages."
+    },
+    {
+      "name": "Congress Trail",
+      "trailhead": "Sherman Tree parking area (Congress Trail loop begins near the General Sherman Tree)",
+      "distanceMiles": 2.9,
+      "type": "loop",
+      "difficulty": "easy",
+      "elevationGainFeet": 485,
+      "estimatedTimeHours": 1.5,
+      "why": "This paved loop extends the General Sherman visit into a fuller tour of Giant Forest's 'monarch' sequoias, including the President Tree and other named giants, without leaving pavement. It's the best pick for visitors who want more grove immersion than the Sherman Tree walk alone but don't want an unpaved backcountry trail.",
+      "importantToKnow": "The loop is paved and gently graded but includes some rolling elevation change; it's easy to combine with the General Sherman Tree Trail since they share the same trailhead area, and it sits within the Giant Forest grove that was successfully protected during the 2021 KNP Complex Fire.",
+      "evidence": "NPS official day-hikes page description of the paved two-mile loop cross-checked against AllTrails aggregate mileage, which includes the access walk from the main parking lot."
+    },
+    {
+      "name": "Moro Rock",
+      "trailhead": "Moro Rock parking area, Crescent Meadow Road (Giant Forest)",
+      "distanceMiles": 0.5,
+      "type": "out-and-back",
+      "difficulty": "moderate",
+      "elevationGainFeet": 300,
+      "estimatedTimeHours": 0.5,
+      "why": "A short but dramatic climb up a granite dome via a historic 1931 CCC-built stone stairway, ending at a 360-degree view over the Great Western Divide and the Kaweah River canyon. It's included over a longer viewpoint hike because the payoff-per-effort ratio is unmatched in the park.",
+      "importantToKnow": "The stairway has around 350-400 steps up exposed granite with steep drop-offs (railings present in key spots); it closes in wet weather, thunderstorms, or icy/snow conditions for safety, and Crescent Meadow Road (which accesses it) is closed seasonally in winter.",
+      "evidence": "NPS official park page on Moro Rock and granite domes cross-checked against multiple hiking-guide and AllTrails aggregate figures for stair count, distance, and elevation gain."
+    },
+    {
+      "name": "Tokopah Falls Trail",
+      "trailhead": "Lodgepole Campground, beyond the Marble Fork Bridge",
+      "distanceMiles": 3.4,
+      "type": "out-and-back",
+      "difficulty": "moderate",
+      "elevationGainFeet": 600,
+      "estimatedTimeHours": 2.5,
+      "why": "A gradual, scenic walk along the Marble Fork of the Kaweah River to the base of a 1,200-foot granite cascade, showing off classic High Sierra granite scenery without the elevation demands of a summit hike. It's a strong pick for visitors who want a real trail (not paved) but not a full-day effort.",
+      "importantToKnow": "NPS describes the walk to the falls viewing area as 1.7 miles one-way with an easy, gradual incline; third-party trackers report a slightly longer round-trip distance (up to about 4 miles) depending on exactly where the endpoint is measured, so budget extra time. The waterfall's flow is strongest during spring snowmelt and can be a trickle by late summer/fall.",
+      "evidence": "NPS official trailhead and day-hikes descriptions cross-checked against AllTrails and Hiking Project aggregate data, which report a somewhat longer round-trip distance."
+    },
+    {
+      "name": "Sherman-Congress-Trail of the Sequoias-Tharp's Log Loop",
+      "trailhead": "Sherman Tree parking area (via Congress Trail)",
+      "distanceMiles": 7.2,
+      "type": "loop",
+      "difficulty": "moderate",
+      "elevationGainFeet": 1236,
+      "estimatedTimeHours": 4,
+      "why": "This loop uses the quieter Trail of the Sequoias to get away from the crowds at General Sherman and Congress Trail, then swings past Tharp's Log -- a pioneer-era cabin built into a fallen giant sequoia -- before returning through Circle Meadow. It's the pick for visitors who've already done the short Sherman/Congress walk and want more grove without a full backcountry commitment.",
+      "importantToKnow": "This trail network sits entirely within Giant Forest, which was actively defended during the 2021 KNP Complex Fire and remains open; the route is mostly dirt trail (not paved) with some short, easy climbs between meadows, so wear real hiking shoes even though the mileage is modest.",
+      "evidence": "AllTrails aggregate data for the combined Sherman-Congress-Trail of the Sequoias-Tharp's Log loop cross-checked against NPS trail-network descriptions of the individual named segments."
+    },
+    {
+      "name": "Marble Falls Trail",
+      "trailhead": "Potwisha Campground, foothills area near the Ash Mountain entrance",
+      "distanceMiles": 7.4,
+      "type": "out-and-back",
+      "difficulty": "strenuous",
+      "elevationGainFeet": 1600,
+      "estimatedTimeHours": 4,
+      "why": "This is the best lower-elevation, shoulder-season option in the park: a climb through chaparral foothills to a marble-walled cascade, open even in winter when the high country and sequoia groves may be snowed in. It's a solid alternative for visitors who arrive outside the main giant-sequoia hiking season.",
+      "importantToKnow": "The trail gains significant elevation with little shade, so it should be avoided during summer heat (spring, fall, and winter are better); trailhead access is from Potwisha Campground (site 14 area) with additional overflow parking across the Generals Highway, and this foothills area is unaffected by the high-elevation KNP Complex Fire damage.",
+      "evidence": "AllTrails aggregate data and multiple foothills-hiking guide sites cross-checked against each other; distance and elevation-gain figures vary by a few tenths of a mile and a few hundred feet depending on the exact measured endpoint, but sources agree within that range."
+    },
+    {
+      "name": "Alta Peak Trail",
+      "trailhead": "Wolverton parking area / Lakes Trailhead",
+      "distanceMiles": 13.8,
+      "type": "out-and-back",
+      "difficulty": "strenuous",
+      "elevationGainFeet": 3900,
+      "estimatedTimeHours": 9,
+      "why": "This is the park's premier day-hike summit, climbing from forested slopes at Wolverton through Panther Gap to an 11,200-foot alpine peak with views across the Great Western Divide and toward Mount Whitney's range. It's included as the strenuous, high-country counterpart to the grove walks lower in this list.",
+      "importantToKnow": "This is a full-day, high-elevation effort (summit around 11,204-11,208 feet) that is usually not fully snow-free until July depending on the previous winter's snowpack; start early for afternoon thunderstorm safety at exposed elevation, and check current trail conditions before attempting it early in the season.",
+      "evidence": "AllTrails aggregate data cross-checked against multiple dedicated hiking-guide sites (10Adventures, Modern Hiker-style guides) that independently report closely matching distance, elevation gain, and summit elevation figures."
+    }
+  ],
+  "thin": [
+    "Kings Canyon-side groves and trails (e.g., Redwood Mountain Grove, General Grant Tree) are not covered here since Kings Canyon is being shipped as a separate entry, even though the two parks are managed jointly and some fire history overlaps.",
+    "Real-time, granular trail-closure status (the NPS interactive closures map) could not be fully queried through available tools; the Giant Forest-area trails in this file were confirmed open as of the most recent NPS conditions-page update, but visitors should re-check the live NPS closures map immediately before a trip.",
+    "Mineral King-area and Crystal Cave hikes were not researched or included in this pass and represent a coverage gap for visitors interested in that part of the park."
+  ],
+  "dropped_note": "Considered but did not include Big Trees Trail (a very short, flat loop that would have skewed the difficulty mix further toward easy) and did not include any additional high-country or Mineral King routes because their current-season trail conditions could not be confirmed against two independent, agreeing sources within this research pass."
+}

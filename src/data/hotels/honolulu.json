@@ -1,0 +1,75 @@
+{
+  "city": "Honolulu",
+  "checkedOn": "2026-07-29",
+  "hotels": [
+    {
+      "name": "The Royal Hawaiian, A Luxury Collection Resort",
+      "area": "Waikiki",
+      "priceBand": "luxury",
+      "why": "The 'Pink Palace' on Waikiki's best beachfront lot, setting the Hawaiian luxury standard since 1917.",
+      "bookAhead": true
+    },
+    {
+      "name": "Halekulani",
+      "area": "Waikiki",
+      "priceBand": "luxury",
+      "why": "House Without a Key sunset bar and understated old-Hawaii elegance.",
+      "bookAhead": false
+    },
+    {
+      "name": "Moana Surfrider",
+      "area": "Waikiki",
+      "priceBand": "mid",
+      "why": "Historic 'First Lady of Waikiki' with a landmark banyan-tree courtyard.",
+      "bookAhead": false
+    },
+    {
+      "name": "Outrigger Waikiki Beach Resort",
+      "area": "Waikiki",
+      "priceBand": "mid",
+      "why": "Beachfront mid-range pick with a lively oceanfront bar scene.",
+      "bookAhead": false
+    },
+    {
+      "name": "DoubleTree by Hilton Alana Waikiki",
+      "area": "Waikiki",
+      "priceBand": "budget",
+      "why": "Affordable and walkable, just a few blocks back from the beach.",
+      "bookAhead": false
+    },
+    {
+      "name": "Waikiki Malia",
+      "area": "Waikiki",
+      "priceBand": "budget",
+      "why": "Clean, no-frills option close to the beach at a fair price.",
+      "bookAhead": false
+    },
+    {
+      "name": "Ritz-Carlton Residences Waikiki",
+      "area": "city centre",
+      "priceBand": "luxury",
+      "why": "All-suite with kitchens; suite-for-standard math plus no resort fee.",
+      "bookAhead": true,
+      "priceEstimate": "$700-1,000/night (award-chart estimate, not live)",
+      "source": "marriott loyalty program award chart"
+    },
+    {
+      "name": "The Royal Hawaiian",
+      "area": "Waikiki",
+      "priceBand": "luxury",
+      "why": "The Pink Palace on the best stretch of Waikiki sand.",
+      "bookAhead": true,
+      "priceEstimate": "$600-900/night (award-chart estimate, not live)",
+      "source": "marriott loyalty program award chart"
+    },
+    {
+      "name": "Moana Surfrider, Westin",
+      "area": "Waikiki",
+      "priceBand": "mid",
+      "why": "1901 First Lady of Waikiki; points dodge the ~$50 resort fee and 18% taxes.",
+      "bookAhead": false,
+      "priceEstimate": "$500-800/night (award-chart estimate, not live)",
+      "source": "marriott loyalty program award chart"
+    }
+  ]
+}

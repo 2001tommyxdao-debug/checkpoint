@@ -1,0 +1,57 @@
+{
+  "city": "Beijing",
+  "checkedOn": "2026-07-29",
+  "hotels": [
+    {
+      "name": "The Peninsula Beijing",
+      "area": "Wangfujing",
+      "priceBand": "luxury",
+      "why": "Steps from the Forbidden City, with a Rolls-Royce fleet and a subterranean spa; the iconic rooms book out early.",
+      "bookAhead": true
+    },
+    {
+      "name": "Rosewood Beijing",
+      "area": "Chaoyang",
+      "priceBand": "luxury",
+      "why": "Contemporary luxury that blends in traditional Chinese art and craft.",
+      "bookAhead": false
+    },
+    {
+      "name": "Four Seasons Beijing",
+      "area": "Chaoyang",
+      "priceBand": "luxury",
+      "why": "Award-winning dining and a trendy rooftop bar near the embassy district.",
+      "bookAhead": false
+    },
+    {
+      "name": "CHAO Sanlitun Hotel",
+      "area": "Sanlitun",
+      "priceBand": "mid",
+      "why": "Trendy nightlife-district boutique with an art-house edge.",
+      "bookAhead": false
+    },
+    {
+      "name": "Sunworld Dynasty Hotel Wangfujing",
+      "area": "Wangfujing",
+      "priceBand": "mid",
+      "why": "Family-friendly comfort a short walk from the Forbidden City.",
+      "bookAhead": false
+    },
+    {
+      "name": "Qiuguo Hotel (Qianmen Branch)",
+      "area": "Qianmen",
+      "priceBand": "budget",
+      "why": "Simple budget stay near the historic Qianmen shopping street.",
+      "bookAhead": false
+    },
+    {
+      "name": "Waldorf Astoria Beijing",
+      "area": "city centre",
+      "priceBand": "luxury",
+      "why": "Hutong courtyard suites - only redeem with a free night cert or during Golden Week surge pricing.",
+      "bookAhead": true,
+      "priceEstimate": "$420/night (award-chart estimate, not live)",
+      "source": "hilton loyalty program award chart"
+    }
+  ]
+}

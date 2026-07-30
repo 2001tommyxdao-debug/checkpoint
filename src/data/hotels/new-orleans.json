@@ -1,0 +1,48 @@
+{
+  "city": "New Orleans",
+  "checkedOn": "2026-07-29",
+  "hotels": [
+    {
+      "name": "Hotel Monteleone",
+      "area": "French Quarter",
+      "priceBand": "luxury",
+      "why": "Historic rotating Carousel Bar and rooftop pool, more attainable pricing than other Quarter luxury stays.",
+      "bookAhead": false
+    },
+    {
+      "name": "Le Pavillon Hotel",
+      "area": "Central Business District",
+      "priceBand": "luxury",
+      "why": "Grand European-style lobby and rooftop pool in a classic Beaux-Arts landmark.",
+      "bookAhead": false
+    },
+    {
+      "name": "The Pontchartrain Hotel",
+      "area": "Garden District / St. Charles Ave",
+      "priceBand": "mid",
+      "why": "Historic hotel on the streetcar line with acclaimed rooftop dining at Hot Tin.",
+      "bookAhead": false
+    },
+    {
+      "name": "Old No. 77 Hotel & Chandlery",
+      "area": "Warehouse District",
+      "priceBand": "mid",
+      "why": "Restored 19th-century warehouse with art-filled rooms and Chef Nina Compton's Compère Lapin downstairs.",
+      "bookAhead": false
+    },
+    {
+      "name": "Hampton Inn & Suites New Orleans-Convention Center",
+      "area": "Warehouse District",
+      "priceBand": "budget",
+      "why": "Reliable budget base with free breakfast, close to the Convention Center.",
+      "bookAhead": false
+    },
+    {
+      "name": "Drury Plaza Hotel New Orleans",
+      "area": "Central Business District",
+      "priceBand": "budget",
+      "why": "Clean, spacious rooms with a genuinely generous free breakfast and happy-hour policy.",
+      "bookAhead": false
+    }
+  ]
+}

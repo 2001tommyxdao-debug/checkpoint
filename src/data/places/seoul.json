@@ -1,0 +1,1819 @@
+{
+  "city": "Seoul",
+  "country": "South Korea",
+  "checkedOn": "2026-07-28",
+  "entries": [
+    {
+      "name": "Gwangjang Market",
+      "kind": "market",
+      "area": "Jongno-gu, near Jongno 5-ga",
+      "why": "A working daily market rather than a curated food hall, known for its mung bean pancake griddles downstairs and a textile and hanbok trade in the same building. Go hungry, expect to eat standing, and skip peak dinner time.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first",
+        "With kids"
+      ],
+      "hobbies": [
+        "food",
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "any",
+      "durationHours": 2,
+      "bookAhead": false,
+      "opener": true,
+      "evidence": "Merged from two research passes. Encyclopaedic reference confirms an operating market in Jongno-gu founded 1905, thousands of vendors, known for bindaetteok and mayak gimbap, with food stalls, textiles and hanbok all sold there. Claims about specific inner stalls and about family continuity across generations could not be sourced and were removed."
+    },
+    {
+      "name": "Tongin Market",
+      "kind": "market",
+      "area": "Tongin-dong, Jongno-gu, in Seochon west of Gyeongbokgung",
+      "why": "The brass token lunchbox scheme is the rare market gimmick worth doing, because it makes you deal with vendors stall by stall. Smaller and calmer than the big markets if crowds wear you out.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first",
+        "With kids"
+      ],
+      "hobbies": [
+        "food",
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed via encyclopaedic reference maintained into late 2025 and the official Seoul tourism site: market founded 1941 in Tongin-dong, brass yeopjeon token dosirak programme introduced 2011. Continuation of the token programme today is not separately confirmed."
+    },
+    {
+      "name": "Gyeongdong Market",
+      "kind": "market",
+      "area": "Between Jegi-dong and Cheongnyangni, Dongdaemun-gu",
+      "why": "This is where to go when Gwangjang feels too photographed, the country's largest herbal medicine market with a trade aimed at wholesalers rather than visitors. The smell of the dried goods halls is worth the ride out on its own.",
+      "tag": "MORNING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food",
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "morning",
+      "durationHours": 2,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Merged from two research passes. Korean- and English-language encyclopaedic references confirm the market in Dongdaemun-gu between Cheongnyangni and Jegi-dong, opened 1960, largest herbal medicine market in Korea supplying most of the national trade, still operating. The 'Seoul Yangnyeongsi' naming, a 1995 date and a photogenic cafe on site could not be confirmed and were removed."
+    },
+    {
+      "name": "Imun Seolnongtang",
+      "kind": "restaurant",
+      "area": "Ujeongguk-ro, Jongno-gu, central Seoul",
+      "why": "Milky ox bone broth from a kitchen that has been doing only this for over a century, boiled at length before it reaches you. Plain food done seriously rather than a glossy chain version.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "any",
+      "durationHours": 1,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed via encyclopaedic reference citing the Seoul Metropolitan Government's 2011 dating of its founding to around 1904, a Michelin Guide listing and Seoul Future Heritage designation; reopened after a kitchen fire in late 2023 and currently operating at Ujeongguk-ro, Jongno-gu. The claim that it is served deliberately unseasoned was unsourced and removed."
+    },
+    {
+      "name": "Hadongkwan",
+      "kind": "restaurant",
+      "area": "Myeongdong 9-gil, Jung-gu",
+      "why": "A gomtang specialist that serves lunch only and closes when it runs out of food, which tells you most of what you need to know. Go early rather than late.",
+      "tag": "LUNCH ONLY",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed via encyclopaedic reference: founded 1939, moved to its current Myeongdong 9-gil address in Jung-gu in 2007, Michelin Bib Gourmand, designated a Seoul Historical Store. Lunch-only service and closing when food runs out are both sourced. The brass-bowl detail was removed as unsourced."
+    },
+    {
+      "name": "Woo Lae Oak",
+      "kind": "restaurant",
+      "area": "Changgyeonggung-ro, Jung-gu, near Euljiro",
+      "why": "Pyongyang cold noodles taste of almost nothing until suddenly they do, and this is the oldest surviving room in the city for that particular conversion. Still run by the founding family.",
+      "tag": "LUNCH",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "afternoon",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed via encyclopaedic reference current to 2024: founded 1946, at Changgyeonggung-ro in Jung-gu, described as the oldest active Pyongyang naengmyeon restaurant in Seoul, Michelin Bib Gourmand, run by the founder's granddaughters. The bulgogi claim was removed and the BOOK AHEAD tag dropped since no reservation requirement is documented."
+    },
+    {
+      "name": "Myeongdong Kyoja",
+      "kind": "restaurant",
+      "area": "Myeongdong, Jung-gu",
+      "why": "Hand cut noodle soup and dumplings from a kitchen that has been narrowing in on the same short menu since the sixties. Famous to the point of suspicion and still the real thing, so go at an odd hour.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first",
+        "With kids"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "any",
+      "durationHours": 1,
+      "bookAhead": false,
+      "opener": true,
+      "evidence": "Confirmed via the official Seoul tourism site's restaurant listings and a Korean-language encyclopaedic reference: opened 1966 in Jung-gu, specialises in kalguksu and dumplings, currently operating. Bib Gourmand and Seoul Future Heritage claims could not be verified and were removed, as was the claim about the kimchi."
+    },
+    {
+      "name": "Taegeukdang",
+      "kind": "cafe",
+      "area": "Dongho-ro, Jangchung-dong, Jung-gu",
+      "why": "The monaka wafer ice cream sandwich is the reason to come, from a bakery run by the same family since just after liberation. A calmer afternoon than a Seongsu dessert cafe.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food",
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed via encyclopaedic reference: founded 1946 in Myeong-dong, at its Dongho-ro address in Jangchung-dong since 1973, designated an Oraegage by the Seoul Metropolitan Government, third-generation family run, monaka ice cream as signature. It now has multiple branches. The 'oldest bakery in the city' framing and the description of the regulars were removed as unsourced."
+    },
+    {
+      "name": "Hakrim Dabang",
+      "kind": "cafe",
+      "area": "Daehangno, Jongno-gu",
+      "why": "An old coffeehouse laid out over upper and lower floors and deliberately trading on nostalgia, which is the point rather than a flaw. Come here to sit and read, not for a good espresso.",
+      "tag": "RAINY DAY",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food",
+        "music",
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed via encyclopaedic reference: opened 1956 on Daehangno in Jongno-gu, designated Seoul Future Heritage in 2013 and an Oraegage, still operating and serving coffee, tea and desserts. The specific interior details in the original description were replaced with the sourced two-floor nostalgic layout."
+    },
+    {
+      "name": "Euljiro and Nogari Alley",
+      "kind": "neighbourhood",
+      "area": "Jung-gu, around Euljiro 3-ga station",
+      "why": "Plastic stools on the asphalt, dried pollack over a burner and cold draft beer, under office towers and printing shops that outlast any bar in the alley. Recommend the district rather than a particular stall, and know that redevelopment and street permit changes keep reshaping the outdoor seating.",
+      "tag": "LATE",
+      "styles": [
+        "Nightlife",
+        "Food first"
+      ],
+      "hobbies": [
+        "food",
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "late",
+      "durationHours": 3,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Merged from two research passes covering the same district. Korean encyclopaedic reference confirms the road through Jung-gu from Sogong-dong east to Sindang-dong with concentrations of printing, lighting and metalworking businesses. Current Seoul guide and travel-press coverage found in 2026 confirms an active public drinking alley of hof bars serving nogari and beer by Euljiro 3-ga exit 3, and flags recent redevelopment and outdoor-seating permit changes. A Seoul Future Heritage designation claim could not be confirmed and was removed. Not a single business, so no closure risk for one venue."
+    },
+    {
+      "name": "Balwoo Gongyang",
+      "kind": "restaurant",
+      "area": "Jongno, in the Templestay Information Center opposite Jogyesa temple",
+      "why": "Buddhist temple cooking taken seriously, in a hushed room run by the Buddhist order rather than a restaurant group. It resets your palate after a week of grilled meat, and the whole menu is plant based.",
+      "tag": "BOOK AHEAD",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "mid",
+      "timeOfDay": "evening",
+      "durationHours": 2,
+      "bookAhead": true,
+      "opener": false,
+      "evidence": "Confirmed open and Michelin-starred since the first Seoul guide edition via Michelin-citing food press and Korean tourism coverage in 2026 search results. Address confirmed as the Templestay Information Center opposite Jogyesa in Jongno; operating since the late two-thousands; vegan temple cuisine confirmed. The claim about excluding garlic and onion was not directly sourced and was removed."
+    },
+    {
+      "name": "Mingles",
+      "kind": "restaurant",
+      "area": "Dosan-daero, Cheongdam-dong, Gangnam",
+      "why": "This is the splurge I will defend, because the aged soy and soybean paste thread runs through the entire menu instead of decorating it, so you leave understanding Korean seasoning better than when you sat down. Worth planning a trip around rather than squeezing in.",
+      "tag": "BOOK AHEAD",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food",
+        "wine"
+      ],
+      "durability": "stable",
+      "priceBand": "splurge",
+      "timeOfDay": "evening",
+      "durationHours": 3,
+      "bookAhead": true,
+      "opener": false,
+      "evidence": "Confirmed via encyclopedia entry cross-referencing Michelin Guide records: chef-owner Mingoo Kang, contemporary Korean cooking built around fermented jang, Cheongdam-dong address on Dosan-daero, first starred in the debut Seoul guide and promoted to three stars in the most recent cycle. Durability raised from fragile to stable given a decade of continuous operation."
+    },
+    {
+      "name": "Gebang Sikdang",
+      "kind": "restaurant",
+      "area": "Gangnam, with a Seongsu sibling",
+      "why": "Soy marinated raw crab is the dish visitors fear most and get converted by fastest, and the version here is clean and sweet rather than fishy. Small room, so it is worth locking in a time before you go.",
+      "tag": "BOOK AHEAD",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "splurge",
+      "timeOfDay": "afternoon",
+      "durationHours": 1.5,
+      "bookAhead": true,
+      "opener": false,
+      "evidence": "Confirmed via official Korean tourism listing and multiple current food-press reviews: ganjang gejang specialist, Michelin Guide Seoul listed since the 2023 edition and Bib Gourmand in recent editions, with both a Gangnam and a Seongsu branch operating. The claim that staff will serve the crab off the shell on request was unsourced and removed."
+    },
+    {
+      "name": "Ikseon-dong hanok alleys",
+      "kind": "neighbourhood",
+      "area": "Jongno-gu, by Jongno 3-ga station",
+      "why": "Bukchon is the postcard; Ikseon is a dense pocket of small hanok packed tightly together and now full of cafes and bars fitted inside them. Come after dark, when the tiled roofs go quiet and the lit doorways do the work.",
+      "tag": "EVENING",
+      "styles": [
+        "Nightlife",
+        "Food first"
+      ],
+      "hobbies": [
+        "food",
+        "photo"
+      ],
+      "durability": "stable",
+      "priceBand": "mid",
+      "timeOfDay": "evening",
+      "durationHours": 3,
+      "bookAhead": false,
+      "opener": true,
+      "evidence": "Merged from two research passes. Encyclopedia entry and Seoul tourism coverage confirm a hanok district built out by developer Jeong Se-gwon from the late 1920s, in Jongno-gu near Jongno 3-ga station, heavily reworked into cafes, bars and boutiques since the mid 2010s. Graded stable rather than institution because the commercial scene is recent even though the houses are old. A comparative claim about Insadong tour buses and alley width was removed as unsourced."
+    },
+    {
+      "name": "Haebangchon and Gyeongnidan-gil",
+      "kind": "neighbourhood",
+      "area": "Yongsan-gu, on the slope below Namsan",
+      "why": "This is where I go when I want a drink and a conversation rather than a queue, and the walk uphill does much of the work of the evening. Cafes, pubs and small kitchens line the old alleys running toward Namsan, so treat the slope as the recommendation and pick whatever looks warm.",
+      "tag": "EVENING",
+      "styles": [
+        "Nightlife",
+        "Food first"
+      ],
+      "hobbies": [
+        "food",
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "evening",
+      "durationHours": 3,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed via encyclopedia entry and Yongsan-district coverage: Haebangchon is one of the oldest neighbourhoods in central Seoul, in Yongsan-gu at the foot of Namsan, sitting across from Gyeongnidan-gil, with cafes, restaurants and pubs along its alleys. Streets rather than a business. The claim that individual bars turn over constantly was removed as unsourced."
+    },
+    {
+      "name": "All That Jazz",
+      "kind": "bar",
+      "area": "Itaewon-ro, Yongsan-gu",
+      "why": "The oldest jazz room still running in the country, and it puts live bands on almost every night of the year rather than a playlist. It moved to a newer space nearby a few years back, so the room is smarter than the legend suggests.",
+      "tag": "EVENING",
+      "styles": [
+        "Nightlife"
+      ],
+      "hobbies": [
+        "music"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "evening",
+      "durationHours": 2.5,
+      "bookAhead": true,
+      "opener": true,
+      "evidence": "Confirmed via encyclopedia entry: opened in Itaewon, Yongsan-gu in the mid 1970s, described as the oldest active jazz club in South Korea, relocated to a nearby modern space on Itaewon-ro in the early 2020s, still operating with live performance almost every night. The claim about the stage sitting at eye level and the crowd's character was removed as unsourced."
+    },
+    {
+      "name": "Rolling Hall",
+      "kind": "experience",
+      "area": "Hongdae, Mapo-gu",
+      "why": "The room where Korean indie and rock bands actually build a following, a standing hall running since the nineties that started out over in Sinchon. Check what is billed before you commit, because the lineup swings from folk to hardcore.",
+      "tag": "BOOK AHEAD",
+      "styles": [
+        "Nightlife"
+      ],
+      "hobbies": [
+        "music"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "evening",
+      "durationHours": 2.5,
+      "bookAhead": true,
+      "opener": false,
+      "evidence": "Confirmed via Korean music press and venue coverage current to 2026: founded in Sinchon in the mid 1990s, later moved to Hongdae, standing live-music hall still operating and marking its thirty-first anniversary this year. The specific relocation year and the claim about surviving gentrification that closed its neighbours were dropped."
+    },
+    {
+      "name": "Once in a Blue Moon",
+      "kind": "bar",
+      "area": "Cheongdam-dong, Gangnam-gu",
+      "why": "Grown up jazz supper club with live sets nightly, a kitchen serving through the evening and a deep wine list. I send people who want to dress up but not shout over a DJ.",
+      "tag": "BOOK AHEAD",
+      "styles": [
+        "Nightlife",
+        "Food first"
+      ],
+      "hobbies": [
+        "music",
+        "wine",
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "splurge",
+      "timeOfDay": "evening",
+      "durationHours": 3,
+      "bookAhead": true,
+      "opener": false,
+      "evidence": "Confirmed via Korean tourism listing and Seoul guide coverage: jazz club in Cheongdam-dong, Gangnam-gu, opened in the late 1990s, nightly live jazz with rotating local acts, dinner service and a wine list running to well over a hundred labels. Still listed as operating, though the most recent confirmation is guide coverage rather than a dated first-party notice."
+    },
+    {
+      "name": "Gopchang Jeongol",
+      "kind": "bar",
+      "area": "Seogyo-dong, Hongdae, Mapo-gu",
+      "why": "A basement vinyl bar that predates the listening bar trend by a long way, so the records are somebody's actual collection rather than a mood board. The name reads like a tripe stew restaurant, which is part of the joke and worth knowing before you try to find it.",
+      "tag": "LATE",
+      "styles": [
+        "Nightlife"
+      ],
+      "hobbies": [
+        "music"
+      ],
+      "durability": "stable",
+      "priceBand": "cheap",
+      "timeOfDay": "late",
+      "durationHours": 2,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed via current Korean review and listing sources: LP bar down a flight of stairs in Seogyo-dong, Hongdae, Mapo-gu, in operation for over two decades with a very large vinyl collection, recent reviews confirming it is open and busy. The founding year, earlier Sinchon relocations and the weeknight-versus-weekend atmosphere claim were dropped as uncorroborated."
+    },
+    {
+      "name": "Le Chamber",
+      "kind": "bar",
+      "area": "Dosan-daero 55-gil, Cheongdam-dong, Gangnam-gu",
+      "why": "The hidden door routine is silly, but the bartending behind it has held its place on the regional list year after year, which is rarer than it sounds. Go for the classics and the live piano rather than the theatrics.",
+      "tag": "BOOK AHEAD",
+      "styles": [
+        "Nightlife"
+      ],
+      "hobbies": [
+        "music"
+      ],
+      "durability": "stable",
+      "priceBand": "splurge",
+      "timeOfDay": "late",
+      "durationHours": 2,
+      "bookAhead": true,
+      "opener": false,
+      "evidence": "Confirmed via bar-awards and Seoul bar-guide coverage: basement speakeasy on Dosan-daero 55-gil in Cheongdam-dong with a bookshelf-door entrance and live piano, on Asia's 50 Best Bars every year since 2016 including the most recent list, contact details listed as verified in mid 2026. A claimed extended-list placement for a future edition was dropped."
+    },
+    {
+      "name": "Charles H.",
+      "kind": "bar",
+      "area": "Saemunan-ro, Gwanghwamun, Jongno-gu",
+      "why": "A hotel bar on the lower level that drinks like an independent one, low lit and set up for talking rather than being seen. Precise enough to justify the bill at the end of a long day.",
+      "tag": "BOOK AHEAD",
+      "styles": [
+        "Nightlife"
+      ],
+      "hobbies": [
+        "wine"
+      ],
+      "durability": "stable",
+      "priceBand": "splurge",
+      "timeOfDay": "late",
+      "durationHours": 2,
+      "bookAhead": true,
+      "opener": false,
+      "evidence": "Confirmed via Four Seasons Hotel Seoul dining coverage and aggregated current listings: a lower-level cocktail bar at 97 Saemunan-ro, named for Charles H. Baker, with an adjoining small counter serving seasonal Korean-ingredient cocktail courses; appears on current Asia's and World's 50 Best Bars lists. The submitted area said Jung-gu, which is wrong and has been corrected to Jongno-gu."
+    },
+    {
+      "name": "Zest",
+      "kind": "bar",
+      "area": "Dosan-daero 55-gil, Gangnam-gu",
+      "why": "Korean produce and low waste driving the drinks, with house made sodas, stocks and spirits and upcycled ingredients rather than a menu of classics. Its reputation rides on its founding team, so check before making a special trip.",
+      "tag": "BOOK AHEAD",
+      "styles": [
+        "Nightlife",
+        "Food first"
+      ],
+      "hobbies": [
+        "food",
+        "wine"
+      ],
+      "durability": "fragile",
+      "priceBand": "splurge",
+      "timeOfDay": "evening",
+      "durationHours": 2,
+      "bookAhead": true,
+      "opener": false,
+      "evidence": "Confirmed via aggregated current bar-award and press coverage: basement bar on Dosan-daero 55-gil, opened by a four-bartender team in late 2020, sustained top-of-Asia rankings and a sustainability award in recent years. Kept graded fragile because it is a young independent riding on its founders. The 'prep lab in view' detail was removed as unsourced."
+    },
+    {
+      "name": "Naksan Park city wall walk",
+      "kind": "viewpoint",
+      "area": "Between Hyehwa and Dongdaemun, Jongno-gu",
+      "why": "The cheapest good night in Seoul is walking the old fortress wall down the ridge with the lit city beside you. Start at the top and walk down, past the mural village, and the descent does the work for you.",
+      "tag": "FREE",
+      "styles": [
+        "Nightlife",
+        "Nature"
+      ],
+      "hobbies": [
+        "hike",
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "free",
+      "timeOfDay": "evening",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed via aggregated Seoul City Wall trail and city-guide sources: a public park in Jongno-gu near Daehangno, designated in the early 2000s, on the wall section running between Hyehwamun and Heunginjimun, described as easy and downhill with illuminated night views. The claim that you end up among bars was removed as unsourced."
+    },
+    {
+      "name": "Baegundae Peak, Bukhansan National Park",
+      "kind": "trail",
+      "area": "Northern edge of Seoul, spanning Gangbuk-gu, Dobong-gu and Eunpyeong-gu",
+      "why": "This is the hike people mean when they say Seoul has mountains, up the highest peak of a granite massif inside the city boundary. The last stretch is scrambling rather than walking, and it is among the busiest national parks in the country, so go early or midweek.",
+      "tag": "MORNING",
+      "styles": [
+        "Nature"
+      ],
+      "hobbies": [
+        "hike",
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "free",
+      "timeOfDay": "morning",
+      "durationHours": 6,
+      "bookAhead": false,
+      "opener": true,
+      "evidence": "Merged from two research passes. National-park sources, current hiking guides and English and Korean encyclopedia articles confirm Baegundae as the park's highest peak, the granite geology, free entry, a scrambling section near the top, the location on Seoul's northern periphery and very high visitor numbers. Fixed cables or ropes near the summit could not be confirmed and were removed; access routing is contested between the Bukhansanseong course and Bukhansan Ui station, so no station is asserted."
+    },
+    {
+      "name": "Inwangsan City Wall Trail",
+      "kind": "trail",
+      "area": "Between Dongnimmun and Changuimun, Jongno-gu and Seodaemun-gu",
+      "why": "Everyone gets pointed at the Bugaksan side of the wall, but Inwangsan has the rock, the shaman shrine and the wall in the same walk. Short enough to do before dinner and free.",
+      "tag": "EVENING",
+      "styles": [
+        "Nature"
+      ],
+      "hobbies": [
+        "hike",
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "free",
+      "timeOfDay": "evening",
+      "durationHours": 2.5,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed via aggregated Seoul City Wall and current hiking write-ups: a free wall-side trail running between Dongnimmun Station and Changuimun Gate, with Guksadang shrine on Inwangsan's western ridge and Seonbawi rock on the mountain; full loop commonly given as a two-to-three hour walk. The crowd comparison and the 'steep stone stairs most of the way' surface description were removed as unsourced."
+    },
+    {
+      "name": "Ansan Jarak-gil",
+      "kind": "trail",
+      "area": "Seodaemun-gu, from Dongnimmun station",
+      "why": "A wooden deck loop circling a small mountain on gentle grades, which is why I send visitors with strollers, wheelchairs or a hangover here instead of up a real peak. It still gives you forest and the city through the trees.",
+      "tag": "FREE",
+      "styles": [
+        "Nature",
+        "With kids"
+      ],
+      "hobbies": [
+        "hike",
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "free",
+      "timeOfDay": "any",
+      "durationHours": 2.5,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed via aggregated Seoul city and accessible-travel sources: a raised wooden deck trail circling Ansan in Seodaemun-gu, described as Korea's earliest barrier-free mountain walking trail with gentle slopes, accessed from Dongnimmun station. Current condition of the decking could not be verified and the reassurance about it was removed."
+    },
+    {
+      "name": "Achasan to Yongmasan ridge",
+      "kind": "trail",
+      "area": "Gwangjin-gu, eastern Seoul, between Achasan and Yongmasan stations",
+      "why": "A continuous ridge walk that starts and ends at subway stations, so you never touch a bus. Open views over the city and the Han River along the way, free and unrestricted.",
+      "tag": "MORNING",
+      "styles": [
+        "Nature"
+      ],
+      "hobbies": [
+        "hike",
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "free",
+      "timeOfDay": "morning",
+      "durationHours": 4,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed via aggregated trail-route listings and current hiking guides: a connected ridge trail in eastern Seoul with subway trailheads at Achasan Station exit two and Yongmasan, panoramic city, Han River and Lotte World Tower views, free and open around the clock, roughly four hours end to end. The submitted Gwangnaru station pairing was corrected to Achasan; several colour claims were removed as unsourced."
+    },
+    {
+      "name": "Seonyudo Park",
+      "kind": "park",
+      "area": "Yeongdeungpo-gu, an island in the Han River west of Yeouido",
+      "why": "A dead water treatment plant rebuilt as gardens on a small river island, which makes it stranger and better than the standard riverside parks. Flat, slow walking, and you reach it on foot over the bridge.",
+      "tag": "FREE",
+      "styles": [
+        "Nature"
+      ],
+      "hobbies": [
+        "photo",
+        "hike"
+      ],
+      "durability": "institution",
+      "priceBand": "free",
+      "timeOfDay": "evening",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed via aggregated park listings and travel guides: an island park in the Han River west of Yeouido, converted from a former water treatment plant, reached by pedestrian footbridge. Sources disagree on the opening year, so no date is claimed. The 'exposed concrete left unhidden' detail and comparisons to other riverside parks were removed."
+    },
+    {
+      "name": "Seoul Forest",
+      "kind": "park",
+      "area": "Seongdong-gu, beside Seongsu and the Han River",
+      "why": "The park I use as a hinge: forest and a deer area at one end, the river and stream on its edges, and the Seongsu neighbourhood waiting when someone gets bored. Free, and good with children.",
+      "tag": "FREE",
+      "styles": [
+        "Nature",
+        "With kids"
+      ],
+      "hobbies": [
+        "photo",
+        "hike"
+      ],
+      "durability": "institution",
+      "priceBand": "free",
+      "timeOfDay": "afternoon",
+      "durationHours": 2,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed via aggregated city-park listings and current guides: a municipal park in Seongdong-gu opened in mid 2005 on a former racecourse site, between the Han River and Jungnangcheon in the Seongsu area, with a deer park section, free admission, open year-round. 'Entirely flat' and the weekend-crowd characterisation were removed as unsourced."
+    },
+    {
+      "name": "Changdeokgung Huwon",
+      "kind": "park",
+      "area": "Jongno-gu, behind Changdeokgung Palace",
+      "why": "The palace's rear garden, walked in a timed guided group along set paths rather than wandered, with places per session capped. The guided pace suits people who want to look rather than march.",
+      "tag": "BOOK AHEAD",
+      "styles": [
+        "Nature",
+        "Museums"
+      ],
+      "hobbies": [
+        "photo",
+        "museums"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "morning",
+      "durationHours": 1.5,
+      "bookAhead": true,
+      "opener": false,
+      "evidence": "Confirmed via aggregated heritage-reservation and tourism sources: entry to the Huwon behind Changdeokgung is by timed guided session only, booked in advance online, capped per session, with a fee separate from the palace ticket. Tour duration is not stated by the sources reached. Superlatives and the surface description were removed."
+    },
+    {
+      "name": "Namhansanseong",
+      "kind": "day-trip",
+      "area": "Gyeonggi-do, southeast of Seoul, Line Eight to Sanseong station then a bus",
+      "why": "A walled mountain fortress you can reach on the subway, where the wall does the navigating for you. Ridge views back toward the city, and you can walk as much or as little of the circuit as your knees allow.",
+      "tag": "DAY TRIP",
+      "styles": [
+        "Nature",
+        "Museums"
+      ],
+      "hobbies": [
+        "hike",
+        "photo",
+        "museums"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "morning",
+      "durationHours": 6,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed via aggregated UNESCO and Korean tourism sources: a World Heritage fortress in Gyeonggi Province southeast of Seoul, inscribed in the mid 2010s, reached via Line Eight to Sanseong Station plus a bus, with a long walkable wall circuit split into several trail courses and a Haenggung palace complex on site. Ticketing could not be confirmed, so the price band is given as cheap rather than free and the forest description was dropped."
+    },
+    {
+      "name": "Hwaseong Fortress, Suwon",
+      "kind": "day-trip",
+      "area": "Suwon, Gyeonggi Province, south of Seoul",
+      "why": "Walk the wall rather than photographing the main gate and leaving, since the circuit still encloses a living town centre rather than a preserved ruin. There is a restored temporary palace inside the walls if you want something to go into rather than just around.",
+      "tag": "DAY TRIP",
+      "styles": [
+        "Museums",
+        "Nature"
+      ],
+      "hobbies": [
+        "hike",
+        "photo",
+        "museums",
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "morning",
+      "durationHours": 6,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Merged from two research passes. Encyclopedia entry citing the UNESCO World Heritage inscription confirms the fortress in Suwon, walls enclosing the city centre, a fully walkable circuit, the four main gates including Paldalmun, and Hwaseong Haenggung open to the public with a visitor centre. Admission price and bus routing from Suwon station were NOT verified."
+    },
+    {
+      "name": "Ganghwa Island, Manisan and Chamseongdan Altar",
+      "kind": "day-trip",
+      "area": "Ganghwa-gun, Incheon, west of Seoul toward the coast",
+      "why": "A climb to a summit altar tied to the founding legend of the first Korean kingdom, which is a different sort of outing from anything inside the city. Treat it as a single walk rather than an attempt at the whole island.",
+      "tag": "DAY TRIP",
+      "styles": [
+        "Nature",
+        "Museums"
+      ],
+      "hobbies": [
+        "hike",
+        "photo",
+        "museums"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "morning",
+      "durationHours": 8,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed on the Korea Tourism Organization English attraction page for Manisan, Ganghwado, Incheon, which lists a current address, seasonal opening hours and a small adult admission fee. Jeondeungsa temple, tidal flats and the bus routing from Sinchon or Songjeong were NOT verified and have been removed."
+    },
+    {
+      "name": "National Museum of Korea",
+      "kind": "museum",
+      "area": "Seobinggo-ro, Yongsan-gu, by Ichon station",
+      "why": "The permanent galleries are free and go on for a very long time, so it works better as several short visits than a single march. There is a children's museum on site if you have young ones with you.",
+      "tag": "RAINY DAY",
+      "styles": [
+        "Museums",
+        "With kids"
+      ],
+      "hobbies": [
+        "museums",
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "free",
+      "timeOfDay": "morning",
+      "durationHours": 3,
+      "bookAhead": false,
+      "opener": true,
+      "evidence": "Confirmed on the museum's own English site (open, Seobinggo-ro address in Yongsan-gu, admission free with charges only for special exhibitions, children's museum referenced) plus an encyclopedia entry giving Ichon station as the nearest stop. The Room of Quiet Contemplation and a children's-wing reservation requirement could NOT be verified and were removed."
+    },
+    {
+      "name": "Seoul Museum of Craft Art",
+      "kind": "museum",
+      "area": "Yulgok-ro 3-gil, Anguk-dong, Jongno-gu",
+      "why": "A calm municipal craft museum a short walk from the palace crowds, with a children's museum attached. That makes it a decent wet weather alternative to another palace courtyard.",
+      "tag": "RAINY DAY",
+      "styles": [
+        "Museums",
+        "With kids"
+      ],
+      "hobbies": [
+        "museums"
+      ],
+      "durability": "stable",
+      "priceBand": "free",
+      "timeOfDay": "afternoon",
+      "durationHours": 2,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed on the museum's own English site: operating, address at Yulgok-ro 3-gil in Anguk-dong, dedicated children's museum section. NOTE: the site posts a temporary closure of two exhibition buildings in August 2026, so check before going. The converted-school claim was NOT supported (the site describes the grounds as the historic site of Andong Detached Palace) and admission price was not stated."
+    },
+    {
+      "name": "Leeum Museum of Art",
+      "kind": "museum",
+      "area": "Hannam-dong, Yongsan-gu",
+      "why": "Come for the buildings as much as the art, since the traditional and contemporary wings were handed to different architects and they argue with each other rather pleasantly. Start in whichever wing you like and cross over when your eyes need a change.",
+      "tag": "BOOK AHEAD",
+      "styles": [
+        "Museums"
+      ],
+      "hobbies": [
+        "museums",
+        "photo"
+      ],
+      "durability": "stable",
+      "priceBand": "mid",
+      "timeOfDay": "afternoon",
+      "durationHours": 2.5,
+      "bookAhead": true,
+      "opener": false,
+      "evidence": "Confirmed on the museum's own site (operating, exhibitions listed running into late 2026, Yongsan-gu address, an exhibition-reservation booking system) and an encyclopedia entry confirming Mario Botta designed the traditional wing and Jean Nouvel with Rem Koolhaas the contemporary one. Admission price was NOT verified; the spiral-staircase detail was removed."
+    },
+    {
+      "name": "Jongmyo Shrine",
+      "kind": "sight",
+      "area": "Jongno-gu, near Jongno 3-ga",
+      "why": "The main spirit hall is the longest traditional building in the country, and the effect of that length across an empty stone courtyard is the whole experience. It is the most austere thing in central Seoul.",
+      "tag": "MORNING",
+      "styles": [
+        "Museums"
+      ],
+      "hobbies": [
+        "museums",
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "morning",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed via encyclopedia entry citing the UNESCO World Heritage inscription: shrine in Jongno-gu, Jeongjeon described as the longest traditional-design building in Korea, large stone courtyard. The weekday guided-tour-only rule and free-roaming Saturdays could NOT be verified this pass and were removed, so check the current entry policy before going."
+    },
+    {
+      "name": "Bongeunsa",
+      "kind": "sight",
+      "area": "Samseong-dong, Gangnam-gu, across from COEX",
+      "why": "A working temple on a mountain slope directly across the road from a shopping and convention complex, so the halls sit with office towers stacked up behind them. It runs a templestay if you want more than a walk through.",
+      "tag": "FREE",
+      "styles": [
+        "Museums",
+        "Nature"
+      ],
+      "hobbies": [
+        "museums",
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "free",
+      "timeOfDay": "morning",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed via encyclopedia entry: temple in Samseong-dong, Gangnam-gu, on the slope of Sudo Mountain across the street from COEX Mall, founded in the Silla period, active templestay programme. Admission price was NOT separately verified; the dawn service and dusk lantern claims were removed."
+    },
+    {
+      "name": "Gilsangsa",
+      "kind": "sight",
+      "area": "Seongbuk-dong, Seongbuk-gu",
+      "why": "A quiet hillside temple on the slopes north of the old city wall, founded on donated land rather than grown out of centuries of use, which gives it an oddly domestic layout. It runs a templestay.",
+      "tag": "FREE",
+      "styles": [
+        "Nature",
+        "Museums"
+      ],
+      "hobbies": [
+        "museums",
+        "hike"
+      ],
+      "durability": "stable",
+      "priceBand": "free",
+      "timeOfDay": "afternoon",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed via encyclopedia entry: Jogye Order temple in Seongbuk-dong, established by donation in the late 1990s, on the slopes of Samgaksan, with a templestay programme. Durability downgraded from institution to stable because the temple is a recent foundation. The Daewongak restaurant and politicians story and the hillside path detail were NOT supported and were removed."
+    },
+    {
+      "name": "Myeongdong Cathedral",
+      "kind": "sight",
+      "area": "Myeongdong, Jung-gu, central Seoul",
+      "why": "Worth stepping inside precisely because it sits above the shopping streets, and the red and grey brick nave shuts the noise out the moment the door closes. Go down to the crypt, which holds relics of Korean martyrs, rather than only photographing the front.",
+      "tag": "FREE",
+      "styles": [
+        "Museums"
+      ],
+      "hobbies": [
+        "museums",
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "free",
+      "timeOfDay": "any",
+      "durationHours": 1,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed via encyclopedia entry: Gothic Revival cathedral in Myeongdong, Jung-gu, built of locally fired red and grey brick, crypt beneath the main altar holding relics of Korean church martyrs, designated a national Historic Site, still an active parish with regular masses including one in English on Sunday mornings."
+    },
+    {
+      "name": "Amorepacific Headquarters and APMA",
+      "kind": "experience",
+      "area": "Yongsan-gu, Seoul",
+      "why": "The ground level opens into a large public atrium that anyone can walk into, and the building itself is the reason to go. There is a museum inside as part of the public amenities.",
+      "tag": "FREE",
+      "styles": [
+        "Museums"
+      ],
+      "hobbies": [
+        "museums",
+        "photo"
+      ],
+      "durability": "stable",
+      "priceBand": "free",
+      "timeOfDay": "afternoon",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "David Chipperfield Architects' own project page confirms the completed Seoul headquarters, the central courtyard, the entrance level opening into a public atrium, and a museum among its public amenities. Wikipedia's Amorepacific article confirms the Yongsan headquarters and its opening. Atrium access hours and museum admission were not confirmed, so check before going."
+    },
+    {
+      "name": "Jeoldusan Martyrs' Shrine",
+      "kind": "sight",
+      "area": "Hapjeong-dong, Mapo-gu, on the Han River",
+      "why": "Grim Catholic persecution history handled quietly, on a clifftop site directly above the river. The museum on the site holds the artefacts and records.",
+      "tag": "FREE",
+      "styles": [
+        "Museums"
+      ],
+      "hobbies": [
+        "museums",
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "free",
+      "timeOfDay": "afternoon",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Korean Wikipedia's Jeoldusan article confirms the site in Hapjeong-dong, Mapo-gu, on a cliff above the Han River, with a martyrs' memorial hall founded in the 1960s and renamed the Jeoldusan Martyrs Museum. Admission price was not confirmed."
+    },
+    {
+      "name": "Seongsu-dong",
+      "kind": "neighbourhood",
+      "area": "Seongdong-gu, by Seoul Forest",
+      "why": "The fashionable one, and it still earns an afternoon: small factories and repurposed industrial buildings share the same blocks as the cafes and pop-ups. Walk the back lanes, not just the main strip.",
+      "tag": "DAY TRIP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food",
+        "photo"
+      ],
+      "durability": "stable",
+      "priceBand": "mid",
+      "timeOfDay": "afternoon",
+      "durationHours": 4,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Wikipedia's Seongsu-dong article confirms the Seongdong-gu location beside Seoul Forest, the semi-industrial fabric of small factories, cafes set up in repurposed factories and old residential buildings, and the pop-up store scene. The handmade shoe district and shoe street claims could not be confirmed in either the English or Korean article and were removed."
+    },
+    {
+      "name": "Kukkiwon, World Taekwondo Headquarters",
+      "kind": "experience",
+      "area": "Teheran-ro, Yeoksam-dong, Gangnam-gu",
+      "why": "Taekwondo's central training hall and world headquarters rather than a staged tourist show, with a taekwondo memorial hall on the site and a resident demonstration team. Confirm visiting and demonstration times before you go.",
+      "tag": "RAINY DAY",
+      "styles": [
+        "With kids",
+        "Museums"
+      ],
+      "hobbies": [
+        "museums",
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 2,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Wikipedia and Korean Wikipedia both confirm the Yeoksam-dong, Gangnam-gu address on Teheran-ro, its status as the central taekwondo institution and world headquarters, the taekwondo memorial hall opened in 1991, and the permanent demonstration team. Free admission and public access to watch training could not be confirmed, so the free tag was dropped and the price band left as cheap."
+    },
+    {
+      "name": "Spa Lei",
+      "kind": "experience",
+      "area": "Seocho-gu, near Sinsa Station, south of the river",
+      "why": "A women only bathhouse rather than a mixed family one, which is why it suits anyone who wants the Korean spa ritual without a crowd. It runs around the clock, so you can turn up when the rest of the city has stopped.",
+      "tag": "RAINY DAY",
+      "styles": [],
+      "hobbies": [
+        "spa"
+      ],
+      "durability": "stable",
+      "priceBand": "cheap",
+      "timeOfDay": "any",
+      "durationHours": 3,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed on the Seoul city tourism board's official English listing, last updated 20 July 2026: women-only sauna, open year round and around the clock apart from a short weekly maintenance window, in Seocho-gu a short walk from Sinsa Station, with a stated admission price. Its own site was unreachable from outside Korea, so the tourism listing is the current source."
+    },
+    {
+      "name": "The House of Sulwhasoo, Bukchon",
+      "kind": "shop",
+      "area": "Bukchon-ro, Jongno-gu, near Anguk station",
+      "why": "A restored house you are allowed to linger in rather than a shop that hurries you, with a salon, a small gallery and a courtyard garden alongside the retail. Entry costs nothing, so treat it as somewhere to sit down and the shopping part stops mattering.",
+      "tag": "FREE",
+      "styles": [
+        "Museums"
+      ],
+      "hobbies": [
+        "photo"
+      ],
+      "durability": "fragile",
+      "priceBand": "free",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed on the brand's own international flagship page, which gives the Bukchon-ro address in Jongno-gu near Anguk station, free entry, daily opening with Mondays closed, and the building as a 1930s hanok joined to a 1960s Western-style house around an opened courtyard. An architecture-industry write-up and independent Seoul blogs corroborate the 2021 opening. There is no spa here, contrary to the original claim."
+    },
+    {
+      "name": "Tosokchon Samgyetang",
+      "kind": "restaurant",
+      "area": "Jongno-gu, a few minutes from Gyeongbokgung Station",
+      "why": "Ginseng chicken soup done as a specialty rather than a side dish, close enough to the palace that a former president used to drop in himself. The broth carries sesame, pumpkin seed and ginkgo rather than the plain version you get elsewhere.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed via aggregated Korean tourism and food-press sources: opened in the early nineteen eighties near Gyeongbokgung, a former Korean president dined there repeatedly, and it remains Seoul's best known samgyetang specialist. The seating capacity and exact queue times were not independently verified."
+    },
+    {
+      "name": "Euljimyeonok",
+      "kind": "restaurant",
+      "area": "Jongno-gu, after relocating from its long-time Euljiro address",
+      "why": "One of the small circle of Pyongyang naengmyeon rooms that Seoul argues about, forced out of its Euljiro home by redevelopment and reopened nearby with the same worn signboard hung outside a much newer building. The buckwheat noodle recipe is said to be unchanged across four decades.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed via current travel-press coverage: founded in the mid nineteen eighties, vacated its thirty-seven-year Euljiro home for redevelopment, and reopened in a new multi-storey building in Jongno keeping its original signboard. Exact current opening hours were not separately verified."
+    },
+    {
+      "name": "Eulmildae",
+      "kind": "restaurant",
+      "area": "Yeomni-dong, Mapo-gu",
+      "why": "A Pyongyang naengmyeon room started by a refugee grandmother who named it for a pavilion back home, and the queue out the door most afternoons is the best evidence that Seoul still agrees it belongs at the top of the list. Come for the plain broth, not a fusion version of it.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed via the official Seoul tourism site and aggregated Korean food-press sources: founded in the early nineteen seventies in Mapo-gu by a North Korean refugee, named after a pavilion in Pyongyang, still drawing long lines as one of the city's most cited naengmyeon rooms. Exact current wait times were not verified."
+    },
+    {
+      "name": "Hanilkwan",
+      "kind": "restaurant",
+      "area": "Apgujeong, Gangnam-gu, relocated from its original Jongno alley",
+      "why": "Credited as the birthplace of Seoul-style bulgogi, opened under a flower name because the founders were not allowed to use anything Korean in the title at the time. Three generations of women have run it since, through one forced move out of the alley that used to hold it.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "afternoon",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed via encyclopaedic reference and Korean food-press profiles: opened in the late nineteen thirties under the name Hwaseonok, credited as the origin of Seoul-style bulgogi, run across three generations by women in the same family, relocated to Apgujeong after its original alley was redeveloped, Michelin Bib Gourmand listed."
+    },
+    {
+      "name": "Sindang-dong Tteokbokki Town",
+      "kind": "neighbourhood",
+      "area": "Sindang-dong, Jung-gu",
+      "why": "The alley that exists because one woman turned a kitchen accident into the spicy rice cake dish the whole country now eats, and dozens of restaurants have clustered here since to keep serving her version. Pick any doorway rather than hunting for a single correct one.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first",
+        "With kids"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed via aggregated Korean food-history sources: a grandmother opened the first tteokbokki stall here in the early nineteen fifties after developing the gochujang seasoning by accident at a nearby noodle shop, and the surrounding alley grew into a dedicated tteokbokki district by the nineteen seventies and eighties that still operates. Not a single business, so no closure risk for one venue."
+    },
+    {
+      "name": "Noryangjin Fisheries Wholesale Market",
+      "kind": "market",
+      "area": "Noryangjin-dong, Dongjak-gu, by Noryangjin station",
+      "why": "A working wholesale fish market that never closes, where you buy whatever is still moving and carry it upstairs to have it sliced into hoe on the spot. Louder and colder than any curated seafood restaurant, which is the appeal.",
+      "tag": "LATE",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food",
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "any",
+      "durationHours": 2,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed via the official Seoul tourism site and the market's own English information page: opened in the late nineteen twenties near Seoul Station under an earlier name, moved to its current Noryangjin building in the early nineteen seventies, operates as both wholesale and retail seafood market with attached restaurants that slice purchased fish into hoe, open continuously."
+    },
+    {
+      "name": "Uijeongbu Budae Jjigae Street",
+      "kind": "day-trip",
+      "area": "Uijeongbu, Gyeonggi-do, north of Seoul",
+      "why": "The stew invented out of necessity beside a nearby American army base, on the street where the dish's own history is easiest to taste. More than a score of restaurants serve their own version, so treat the walk itself as the recommendation.",
+      "tag": "DAY TRIP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 3,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed via the official Korea Tourism Organization listing: budae jjigae developed after the Korean War using surplus meat from nearby American army bases, the founding restaurant on this street is credited to a vendor who cooked for soldiers, and the street now holds more than twenty specialist restaurants. Not a single business, so no closure risk for one venue."
+    },
+    {
+      "name": "Dawon",
+      "kind": "cafe",
+      "area": "Insadong-gil, Jongno-gu",
+      "why": "A three storey hanok tea house tucked off the main Insadong street, the kind of quiet a shopping strip does not usually offer. Order a fruit tea and let the afternoon slow down rather than treating it as a photo stop.",
+      "tag": "RAINY DAY",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food",
+        "photo"
+      ],
+      "durability": "stable",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed via current Seoul travel-guide coverage describing a traditional tea house opened in the early nineteen seventies occupying a multi storey hanok off Insadong-gil, widely cited as the district's best known teahouse. Graded stable rather than institution because sourcing is travel-press rather than an official or encyclopaedic record."
+    },
+    {
+      "name": "Jaha Sonmandu",
+      "kind": "restaurant",
+      "area": "Buam-dong, Jongno-gu",
+      "why": "Handmade dumplings from a kitchen that began as three parasols in somebody's back yard rather than a planned restaurant. The dough and the soy sauce are both made in house, which is unusual even by Seoul's own high bar for this dish.",
+      "tag": "BOOK AHEAD",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "mid",
+      "timeOfDay": "afternoon",
+      "durationHours": 1.5,
+      "bookAhead": true,
+      "opener": false,
+      "evidence": "Confirmed via the official Seoul tourism site and Michelin Guide coverage: began in Buam-dong in the early nineteen nineties as a home cook's small yard stall, grew into a full restaurant, entered the Michelin Guide Seoul in the early twenty twenties, uses house made dumpling dough and soy sauce. Founding accounts differ on the exact year, so no specific date is asserted."
+    },
+    {
+      "name": "Namdaemun Kalguksu Alley",
+      "kind": "market",
+      "area": "Inside Namdaemun Market, Jung-gu",
+      "why": "A narrow corridor of stalls inside the bigger market, all serving the same handmade knife-cut noodle soup in anchovy broth that grew out of postwar hardship. Sit shoulder to shoulder at whichever counter has a free stool.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed via the official Seoul tourism site and Korea Tourism Organization coverage: a corridor within Namdaemun Market that formed just after the Korean War around handmade kalguksu noodles in anchovy broth, still active today. Not a single business, so no closure risk for one venue."
+    },
+    {
+      "name": "Sillim-dong Sundae Town",
+      "kind": "neighbourhood",
+      "area": "Sillim-dong, Gwanak-gu, near Sillim station",
+      "why": "Two buildings packed with sundae specialists after the district's street vendors were gathered under one roof, which makes it easier to sample several versions in one sitting than at any single stall elsewhere. A businessman's dinner spot more than a tourist one.",
+      "tag": "EVENING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "evening",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed via the official Seoul tourism site and Korea Tourism Organization coverage: sundae vendors operating around Sillim-dong from the late nineteen sixties were consolidated into a dedicated Minsok Sundae Town building in the early nineties, and two such buildings still operate near Sillim station today. Not a single business, so no closure risk for one venue."
+    },
+    {
+      "name": "Jangchung-dong Jokbal Street",
+      "kind": "neighbourhood",
+      "area": "Jangchung-dong 1-ga, Jung-gu",
+      "why": "Braised pig trotters from a strip that traces back to refugee cooks selling pancakes by the slice before the dish itself took over. Half a dozen restaurants along the alley all claim to be the original, and nobody has ever settled it.",
+      "tag": "EVENING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "evening",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed via the official Seoul tourism site and Korea Tourism Organization coverage: two jokbal restaurants opened here roughly fifty years ago near where displaced refugees settled after the Korean War, more restaurants followed through the nineteen seventies and eighties, and multiple businesses still dispute which was first. Not a single business, so no closure risk for one venue."
+    },
+    {
+      "name": "Sanchon",
+      "kind": "restaurant",
+      "area": "Insadong, Jongno-gu",
+      "why": "A former monk cooking Buddhist temple food in a hanok set back from the main Insadong street, plant based from the first course to the last. The evening seating adds traditional music and dance, so book that sitting rather than a rushed lunch.",
+      "tag": "BOOK AHEAD",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "mid",
+      "timeOfDay": "evening",
+      "durationHours": 2,
+      "bookAhead": true,
+      "opener": false,
+      "evidence": "Confirmed via multiple current travel and food-press profiles: founded by a former Buddhist monk in a hanok off Insadong-gil, serves a long set menu of entirely plant based temple cuisine, evening seatings include traditional music and dance performance. Graded stable rather than institution because no encyclopaedic or official source gave an exact founding year."
+    },
+    {
+      "name": "Mangwon Market",
+      "kind": "market",
+      "area": "Mangwon-dong, Mapo-gu",
+      "why": "Smaller and far less photographed than Gwangjang, a genuine neighbourhood market that stayed a market while the streets around it filled with cafes. Hotteok, tteokbokki and fresh kimbap are the reasons to come rather than the shopping.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed via aggregated current Seoul food-guide coverage: a traditional market in Mangwon-dong, Mapo-gu, that developed as the neighbourhood grew from the late nineteen seventies, officially designated a traditional market, known for hotteok, tteokbokki and fresh kimbap stalls. Graded stable rather than institution given the market's formal designation is comparatively recent."
+    },
+    {
+      "name": "Buminok",
+      "kind": "restaurant",
+      "area": "Dadong-gil, Jung-gu, near Myeongdong",
+      "why": "Spicy shredded beef soup from a kitchen a North Korean refugee opened after running a similar shop in Busan during the war. It survives on the same short menu it started with rather than expanding to chase trends.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed via the official Seoul tourism site: opened in the mid nineteen fifties by a refugee who had earlier run a shop in Busan's Bumin-dong, a yukgaejang specialist at its current Dadong-gil address in Jung-gu, still operating."
+    },
+    {
+      "name": "Yonggeumok",
+      "kind": "restaurant",
+      "area": "Dadong-gil, Jung-gu",
+      "why": "Loach soup from a family kitchen old enough that even visitors from the North have asked whether it still tastes the way they remember. Order the Seoul style with whole loach rather than the milder southern version if you want the fuller flavour.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed via encyclopaedic reference: founded in the early nineteen thirties, at its current Dadong-gil address in Jung-gu since the early nineteen sixties, run by three generations of the same family, Seoul Future Heritage designation, Michelin Bib Gourmand listed, serves both Seoul and Jeolla style chueotang."
+    },
+    {
+      "name": "Andongjang",
+      "kind": "restaurant",
+      "area": "Euljiro 3-ga, Jung-gu",
+      "why": "The oldest continually operating Chinese restaurant in the city, opened by immigrants who named it for their ancestral home in Shandong rather than anywhere in Korea. Order the oyster jjamppong over the jjajangmyeon everyone else came for.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed via encyclopaedic reference and Korea Times coverage: founded in the late nineteen forties by Chinese immigrants who had first settled in Incheon, moved to its current Euljiro address in the mid nineteen fifties, described as the oldest continually operating Chinese restaurant in Seoul, run by a third generation, Seoul Future Heritage designation."
+    },
+    {
+      "name": "Monyeo Gimbap",
+      "kind": "restaurant",
+      "area": "Inside Gwangjang Market, Jongno-gu",
+      "why": "The stall widely credited with turning a stripped down rice roll into the addictive mustard dipped snack the whole market is now known for. Order it alongside the bindaetteok and tteokbokki rather than as a whole meal on its own.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "cheap",
+      "timeOfDay": "any",
+      "durationHours": 0.5,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed via current Seoul food-press coverage: a longtime Gwangjang Market stall widely credited as the first to attach the addictive mustard soy dipping sauce to its small gimbap rolls, an origin story tied to a visiting blogger's post around twenty twelve. Exact founding year of the stall itself was not separately verified."
+    },
+    {
+      "name": "Parkgane Bindaetteok",
+      "kind": "restaurant",
+      "area": "Inside Gwangjang Market, Jongno-gu",
+      "why": "The mung bean pancake stall visitors now recognise from a Netflix street food episode, griddled in full view rather than plated out of sight. Come mid afternoon, since the queue and the smoke both build toward evening.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food",
+        "photo"
+      ],
+      "durability": "stable",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 0.5,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed via current Seoul food-press and streaming-coverage sources: widely described as Gwangjang Market's most famous bindaetteok stall, featured in a Netflix street food documentary episode. Exact founding year of the stall was not separately verified."
+    },
+    {
+      "name": "Cheongjinok",
+      "kind": "restaurant",
+      "area": "Cheongjin-dong, Jongno-gu",
+      "why": "Hangover soup simmered for a full day from beef bones, in a room that has been doing this since it was a woodcutters' canteen under a different name. The clear version without chili is the one to order if you want the textbook bowl.",
+      "tag": "MORNING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "morning",
+      "durationHours": 1,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed via encyclopaedic reference: opened in the late nineteen thirties under the name Pyeonghwagwan serving woodcutters, renamed Cheongjinok after liberation, described as the sixth oldest active restaurant in Seoul, Seoul Future Heritage designation, Michelin Guide listed, run by a third generation."
+    },
+    {
+      "name": "Dongdaemun Dakhanmari Golmok",
+      "kind": "neighbourhood",
+      "area": "Around Dongdaemun, Jongno-gu",
+      "why": "Whole chicken boiled at the table in a broth built for garment workers who needed a cheap filling dinner, and the noodles only get added once the meat is gone. Several rooms in the alley have been at it since the late seventies.",
+      "tag": "EVENING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "evening",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed via the official Korea Tourism Organization listing and current Seoul food-press coverage: an alley near Dongdaemun where dak hanmari whole chicken soup developed in the nineteen seventies among garment factory workers, with a long running restaurant on the alley serving the same dish since the late seventies. Not a single business, so no closure risk for one venue."
+    },
+    {
+      "name": "Mapo Galmaegisal Street",
+      "kind": "neighbourhood",
+      "area": "Mapo-dong, Mapo-gu",
+      "why": "Grilled pork skirt meat on a street that grew out of a busy river port rather than a food trend, feeding dock workers cheap grilled meat and rice wine. The city has since given the strip an official food street designation, which tells you it is not going anywhere soon.",
+      "tag": "EVENING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "evening",
+      "durationHours": 2,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed via current Seoul food-press coverage: barbecue restaurants clustered around the old Mapo river port from the nineteen fifties onward feeding dock workers, the strip since designated as an official Mapo Food Culture Street by the city, multiple long running galmaegisal restaurants still operating. Not a single business, so no closure risk for one venue."
+    },
+    {
+      "name": "Majang-dong Livestock Market",
+      "kind": "market",
+      "area": "Majang-dong, Seongdong-gu",
+      "why": "The country's biggest meat market, where you buy a cut at wholesale price downstairs and carry it up to a grill room to have it cooked. Go for the beef rather than a full itinerary, since this is a working trade market rather than a tourist hall.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "afternoon",
+      "durationHours": 2,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed via Korea Times coverage and encyclopaedic reference: became a livestock trading market in the late nineteen fifties, a city run slaughterhouse operated there from the early sixties until the late nineties, now the country's largest meat wholesale and retail market accounting for the majority of national beef distribution."
+    },
+    {
+      "name": "Jongno 3-ga Oyster Bossam Alley",
+      "kind": "neighbourhood",
+      "area": "Jongno 3-ga, Jongno-gu",
+      "why": "Boiled pork wrapped in kimchi with fresh oysters on top, in an alley behind a jewellery district that used to empty out from the cinemas nearby. Order for the table rather than alone, since the trays are built for sharing.",
+      "tag": "EVENING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "evening",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed via the Seoul Metropolitan Government's own English-language feature on the alley: decades old bossam restaurants clustered behind the Jongno 3-ga jewellery district, a former cinema going crowd created the original demand, oyster bossam is the alley's signature variation. Not a single business, so no closure risk for one venue."
+    },
+    {
+      "name": "Nakwon Agwijjim",
+      "kind": "restaurant",
+      "area": "Near Nakwon Arcade, Jongno-gu",
+      "why": "Spicy braised monkfish adapted for a city with nowhere to dry the fish the traditional way, so the founders trimmed it fresh instead and invented the Seoul version by necessity. Nearly fifty years on, it still calls itself the originator.",
+      "tag": "EVENING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "evening",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed via the official Seoul tourism site: opened in the late nineteen seventies near Nakwon Arcade by cooks who had planned to serve Masan style dried monkfish but had no way to dry it in Seoul, so developed a fresh cut Seoul style agwijjim instead, still trading on the originator claim."
+    },
+    {
+      "name": "Biwon Tteokjip",
+      "kind": "shop",
+      "area": "Bukchon-ro, Jongno-gu",
+      "why": "Rice cakes made to recipes handed down from one of the last royal court ladies who ran the palace kitchens, sold from a shop rather than eaten as a sit down meal. Buy a small box to carry rather than expecting anywhere to sit.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 0.5,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed via encyclopaedic reference and the official Seoul tourism site: founded in the late nineteen forties by a cook to whom royal court recipes were passed down from a former Joseon palace kitchen supervisor, designated an Oraegage by the Seoul Metropolitan Government, now on Bukchon-ro in Jongno-gu."
+    },
+    {
+      "name": "Yongsusan",
+      "kind": "restaurant",
+      "area": "Samcheong-dong, Jongno-gu",
+      "why": "Kaesong style royal banquet food served in European style courses rather than laid out all at once, which was a real break from tradition when it started. Book the tasting menu rather than trying to order a la carte.",
+      "tag": "BOOK AHEAD",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "splurge",
+      "timeOfDay": "evening",
+      "durationHours": 2,
+      "bookAhead": true,
+      "opener": false,
+      "evidence": "Confirmed via aggregated current restaurant-press coverage: built a reputation over roughly three decades around Kaesong style royal court cuisine served as sequential courses rather than the traditional all at once layout, main branch in Samcheong-dong, additional branches including one abroad. Graded stable rather than institution given its multi branch, group run character."
+    },
+    {
+      "name": "Buchon Yukhoe",
+      "kind": "restaurant",
+      "area": "Inside Gwangjang Market, Jongno-gu",
+      "why": "Raw beef seasoned Seoul style with sesame oil and matchstick pear, from a corner of the market's dedicated raw beef row that started life as a short rib soup counter. The style shifted decades ago and the counter never looked back.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed via current Michelin Guide and food-press coverage: operating in Gwangjang Market's raw beef alley since the mid nineteen sixties, originally a short rib soup counter that shifted to Seoul style sesame oil seasoned yukhoe by the nineteen eighties, Michelin recommended."
+    },
+    {
+      "name": "Wangsimni Gopchang Street",
+      "kind": "neighbourhood",
+      "area": "Wangsimni, Seongdong-gu",
+      "why": "Grilled beef and pork intestines on a strip that grew up feeding off the leftovers from the nearby meat market, laid out along a wide road rather than a hidden alley. Go for the smoke and the noise, not a quiet dinner.",
+      "tag": "EVENING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "cheap",
+      "timeOfDay": "evening",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed via Korea Herald food-alley reporting: a gopchang restaurant strip that grew in the nineteen nineties using leftover meat and offal from the nearby Majang meat wholesale market, relocated to its current wide road site in the early twenty tens. Graded stable rather than institution because the current site is a relatively recent relocation."
+    },
+    {
+      "name": "Guldari Sikdang",
+      "kind": "restaurant",
+      "area": "Mapo-gu",
+      "why": "Kimchi stew and spicy stir fried pork and nothing else, a short menu kept short on purpose for close to forty years. Construction workers were the original regulars and the portions still reflect that.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed via current Seoul food-blog and travel coverage: a Mapo-gu restaurant serving only kimchi jjigae and jaeyuk bokgeum for close to forty years, originally popular with local construction workers, cited among Seoul's top kimchi jjigae rooms. Exact founding year was not independently verified."
+    },
+    {
+      "name": "Halmaejip",
+      "kind": "restaurant",
+      "area": "Behind Gyeongbokgung Station, Jongno-gu",
+      "why": "Pig trotters and pork bone stew from the grandmother who built a reputation for scolding customers into eating her food the right way, in a back alley tourism has mostly missed. She relocated once but never softened the menu.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "evening",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed via Michelin Guide coverage and current food-press profiles: founded in Naeja-dong in the mid nineteen seventies by a grandmother known for correcting how diners ate her food, relocated to its current site near Gyeongbokgung Station in the mid two thousands, Michelin Guide listed across several consecutive editions."
+    },
+    {
+      "name": "Korea House",
+      "kind": "experience",
+      "area": "Jung-gu, near Chungmuro and Myeongdong",
+      "why": "Royal court style courses served in a traditional house with a stage show of Korean dance and music attached, built originally as a state guesthouse rather than a restaurant. Treat it as an evening out rather than a quick dinner between other plans.",
+      "tag": "BOOK AHEAD",
+      "styles": [
+        "Food first",
+        "Museums"
+      ],
+      "hobbies": [
+        "food",
+        "museums"
+      ],
+      "durability": "institution",
+      "priceBand": "splurge",
+      "timeOfDay": "evening",
+      "durationHours": 2.5,
+      "bookAhead": true,
+      "opener": false,
+      "evidence": "Confirmed via the venue's own listing and the official Seoul tourism site: built in the late nineteen fifties as a state guesthouse, now a cultural centre serving Joseon era royal style cuisine with a nightly traditional dance and music performance staged for well over three decades."
+    },
+    {
+      "name": "Samcheongdong Sujebi",
+      "kind": "restaurant",
+      "area": "Samcheong-dong, Jongno-gu",
+      "why": "Hand torn dough soup in an anchovy broth, the plain wartime dish done properly rather than dressed up for the neighbourhood's cafe crowd around it. A rustic bowl to break up a day of palace walking.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed via current Michelin Guide coverage: operating in Samcheong-dong since the early nineteen eighties, specialises in sujebi hand torn dough soup in anchovy broth, Michelin Bib Gourmand recognition in consecutive recent guide editions."
+    },
+    {
+      "name": "Byeokje Galbi",
+      "kind": "restaurant",
+      "area": "Bangi-dong, Songpa-gu",
+      "why": "Charcoal grilled short ribs from a kitchen built around a direct relationship with a single set of farms, buying only the top graded cattle whole at auction. Come for the ribs and the ribeye rather than anything else on the menu.",
+      "tag": "BOOK AHEAD",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "splurge",
+      "timeOfDay": "evening",
+      "durationHours": 2,
+      "bookAhead": true,
+      "opener": false,
+      "evidence": "Confirmed via the restaurant's own site and Michelin Guide coverage: opened in the mid nineteen eighties, sources only top graded Hanwoo cattle whole from partner farms at daily auction, original Bangi-dong branch still operating alongside newer locations. Graded stable rather than institution given its shorter history relative to the file's other multi generation kitchens."
+    },
+    {
+      "name": "Daedo Sikdang",
+      "kind": "restaurant",
+      "area": "Wangsimni, Seongdong-gu, near Cheonggyecheon",
+      "why": "One cut only, sirloin, from an open butchery window where you can watch the beef broken down before it reaches your table. Sixty years of narrowing the menu down to a single dish is the whole pitch.",
+      "tag": "BOOK AHEAD",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "splurge",
+      "timeOfDay": "evening",
+      "durationHours": 2,
+      "bookAhead": true,
+      "opener": false,
+      "evidence": "Confirmed via current restaurant-press coverage: founded in the mid nineteen sixties, specialises solely in sirloin Hanwoo beef prepared from an open butchery window, Seoul Future Heritage designation, has since expanded to further branches while the original remains near Wangsimni and Cheonggyecheon."
+    },
+    {
+      "name": "Yeouido Cherry Blossom Festival",
+      "kind": "experience",
+      "area": "Yeouido, Yeongdeungpo-gu, along Yunjungno",
+      "why": "Rows of cherry trees along a circular riverside road turn the island pink for a couple of weeks each spring, and it is free to walk the whole loop. Go on a weekday morning if crowds are not your idea of a good time.",
+      "tag": "FREE",
+      "styles": [
+        "Nature"
+      ],
+      "hobbies": [
+        "photo",
+        "hike"
+      ],
+      "durability": "institution",
+      "priceBand": "free",
+      "timeOfDay": "morning",
+      "durationHours": 2,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed via aggregated current Seoul festival coverage and the official spring flower festival listing: an annual cherry blossom display along Yunjungno on Yeouido using cherry trees of Jeju origin, free to attend, running for roughly two weeks each spring with food stalls and performances alongside the trees. No specific recurring date is asserted since bloom timing shifts each year."
+    },
+    {
+      "name": "Seoul Lantern Festival",
+      "kind": "experience",
+      "area": "Cheonggyecheon Stream, Jung-gu and Jongno-gu",
+      "why": "Thousands of lit paper lanterns strung along the restored stream through the coldest part of the year, an easy free evening walk rather than a ticketed attraction. Come after dark, when the water reflects the shapes properly.",
+      "tag": "FREE",
+      "styles": [
+        "Nature"
+      ],
+      "hobbies": [
+        "photo"
+      ],
+      "durability": "stable",
+      "priceBand": "free",
+      "timeOfDay": "evening",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed via the Seoul Metropolitan Government's own festival page and encyclopaedic reference: an annual lantern display along Cheonggyecheon Stream started around two thousand nine, drawing several million visitors across its run each year. Graded stable rather than institution given its comparatively recent start and occasional venue changes between editions."
+    },
+    {
+      "name": "Seoul International Fireworks Festival",
+      "kind": "experience",
+      "area": "Yeouido Hangang Park, Yeongdeungpo-gu",
+      "why": "A single autumn evening when both banks of the river fill with people watching a fireworks show sponsored by a private company rather than the city itself. Bring a mat and stake out a spot along the river hours before the show starts.",
+      "tag": "FREE",
+      "styles": [
+        "Nature"
+      ],
+      "hobbies": [
+        "photo"
+      ],
+      "durability": "stable",
+      "priceBand": "free",
+      "timeOfDay": "evening",
+      "durationHours": 2,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed via aggregated current Seoul festival coverage: an annual free fireworks display at Yeouido Hangang Park held each autumn since around two thousand, organised by a private corporate sponsor, drawing crowds regularly described in the millions along both riverbanks. No specific recurring date is asserted since scheduling varies by year."
+    }
+  ],
+  "coverage": {
+    "byStyle": {
+      "Food first": 53,
+      "With kids": 9,
+      "Nightlife": 11,
+      "Nature": 16,
+      "Museums": 16,
+      "unstyled": 1
+    },
+    "byPriceBand": {
+      "cheap": 33,
+      "mid": 23,
+      "splurge": 10,
+      "free": 18
+    },
+    "byDurability": {
+      "institution": 57,
+      "stable": 25,
+      "fragile": 2
+    },
+    "byKind": {
+      "market": 7,
+      "restaurant": 27,
+      "cafe": 3,
+      "neighbourhood": 11,
+      "bar": 6,
+      "experience": 8,
+      "viewpoint": 1,
+      "trail": 4,
+      "park": 3,
+      "day-trip": 4,
+      "museum": 3,
+      "sight": 5,
+      "shop": 2
+    },
+    "byTimeOfDay": {
+      "any": 8,
+      "afternoon": 34,
+      "morning": 12,
+      "late": 4,
+      "evening": 26
+    },
+    "byTag": {
+      "CHEAP": 23,
+      "MORNING": 5,
+      "LUNCH ONLY": 1,
+      "LUNCH": 1,
+      "RAINY DAY": 6,
+      "LATE": 3,
+      "BOOK AHEAD": 16,
+      "EVENING": 11,
+      "FREE": 13,
+      "DAY TRIP": 5
+    },
+    "specialSlots": {
+      "rainyDay": 6,
+      "leavesTheCity": 4,
+      "nonFoodSplurge": 2,
+      "openers": 6
+    }
+  },
+  "thin": [
+    "With kids is still the weakest style even after this pass, since the new depth skewed toward adult-oriented single dish institutions rather than family activities; no playground, aquarium, zoo or hands-on workshop is in the set",
+    "Wine and daytime music hobbies remain thin outside Gangnam and Hongdae nightlife, since this pass focused on food institutions rather than drink or live music venues",
+    "The shop kind grew only to two entries, so a shopping or design-led brief is still underserved",
+    "Viewpoints remain at one entry; this pass did not research additional skyline or ridge viewpoints",
+    "Fragile durability sits at roughly 2.4 percent of the merged set, well under the cap, which means the set still skews conservative toward decades-old institutions over newer, chef-driven or trend-led openings"
+  ],
+  "dropped_note": "Food-expansion pass targeting Seoul-specific dishes and institutions (naengmyeon, samgyetang, jjajangmyeon, tteokbokki, budae jjigae, gopchang, yukhoe, chueotang, haejangguk, hanjeongsik, temple food, rice cakes, Gwangjang Market stalls, and three recurring seasonal events) added thirty-eight verified entries via individual web searches. Candidates dropped before merge: a second bakery beyond the existing Taegeukdang entry (the only other lead traced to a Gunsan-founded chain with recent Seoul branches, not a Seoul institution), a Seoul yukgaejang lead at a restaurant actually specialising in beef intestines rather than yukgaejang, a jjajangmyeon lead from Yeonnam-dong that could not be distinguished from an unrelated Seongbuk-gu restaurant, a specific bindaetteok stall name that returned no corroborating source, an additional Pyongyang naengmyeon sister restaurant and a third seolleongtang institution held back to avoid duplicating dishes already well represented in the file, and a Euljiro makguksu restaurant whose own listings flagged a possible closure. Every surviving entry is backed by at least one live web search described in its own evidence field; none are model recall."
+}

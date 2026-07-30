@@ -1,0 +1,84 @@
+{
+  "city": "Paris",
+  "checkedOn": "2026-07-29",
+  "hotels": [
+    {
+      "name": "Hotel de Crillon",
+      "area": "Place de la Concorde (8th)",
+      "priceBand": "luxury",
+      "why": "Rosewood-run palace hotel on Place de la Concorde, one of Paris's grandest addresses.",
+      "bookAhead": true
+    },
+    {
+      "name": "Le Meurice",
+      "area": "Rue de Rivoli (1st)",
+      "priceBand": "luxury",
+      "why": "Overlooks the Tuileries Gardens with a storied, art-filled interior.",
+      "bookAhead": true
+    },
+    {
+      "name": "Hotel des Grands Boulevards",
+      "area": "2nd arrondissement",
+      "priceBand": "mid",
+      "why": "Exceptional value for a design-forward courtyard hotel near the Grands Boulevards.",
+      "bookAhead": false
+    },
+    {
+      "name": "The Hoxton Paris",
+      "area": "2nd arrondissement",
+      "priceBand": "mid",
+      "why": "Upmarket-but-approachable design brand with a lively ground-floor cafe and bar.",
+      "bookAhead": false
+    },
+    {
+      "name": "Hotel des Arts Montmartre",
+      "area": "Montmartre (18th)",
+      "priceBand": "budget",
+      "why": "Local favorite budget pick on the hill near Sacre-Coeur.",
+      "bookAhead": false
+    },
+    {
+      "name": "Hotel Design Sorbonne",
+      "area": "Latin Quarter (5th)",
+      "priceBand": "budget",
+      "why": "Compact modern rooms footsteps from the Sorbonne and Luxembourg Gardens.",
+      "bookAhead": false
+    },
+    {
+      "name": "Prince de Galles, Luxury Collection",
+      "area": "city centre",
+      "priceBand": "luxury",
+      "why": "Art Deco gem off the Champs-Elysees; one of few Paris redemptions clearing 1c.",
+      "bookAhead": true,
+      "priceEstimate": "$1,000-1,500/night (award-chart estimate, not live)",
+      "source": "marriott loyalty program award chart"
+    },
+    {
+      "name": "Paris Marriott Champs Elysees",
+      "area": "city centre",
+      "priceBand": "mid",
+      "why": "Only hotel directly on the Champs-Elysees; shoulder-season dips to 70k.",
+      "bookAhead": false,
+      "priceEstimate": "$600-900/night (award-chart estimate, not live)",
+      "source": "marriott loyalty program award chart"
+    },
+    {
+      "name": "Park Hyatt Paris-Vendome",
+      "area": "city centre",
+      "priceBand": "luxury",
+      "why": "Palace-rated on rue de la Paix; award space unusually open in winter at the 35-45k tiers.",
+      "bookAhead": true,
+      "priceEstimate": "$1,500/night (award-chart estimate, not live)",
+      "source": "hyatt loyalty program award chart"
+    },
+    {
+      "name": "Raffles Le Royal Monceau",
+      "area": "city centre",
+      "priceBand": "luxury",
+      "why": "Philippe Starck-designed palace hotel off the Champs-Elysees.",
+      "bookAhead": true,
+      "priceEstimate": "$1,200/night (award-chart estimate, not live)",
+      "source": "accor loyalty program award chart"
+    }
+  ]
+}

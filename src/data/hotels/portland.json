@@ -1,0 +1,48 @@
+{
+  "city": "Portland",
+  "checkedOn": "2026-07-29",
+  "hotels": [
+    {
+      "name": "Ace Hotel Portland",
+      "area": "Downtown/West End",
+      "priceBand": "budget",
+      "why": "Bohemian-chic converted 1912 union hall with shared and private room options.",
+      "bookAhead": false
+    },
+    {
+      "name": "Sentinel Hotel",
+      "area": "Downtown",
+      "priceBand": "mid",
+      "why": "Old-school charm with velvet walls, wool throws, and leather accents.",
+      "bookAhead": false
+    },
+    {
+      "name": "Hotel Vintage Portland",
+      "area": "Downtown",
+      "priceBand": "mid",
+      "why": "Wine-themed boutique hotel with a nightly hosted tasting hour.",
+      "bookAhead": false
+    },
+    {
+      "name": "Hotel deLuxe",
+      "area": "Downtown/Arts District",
+      "priceBand": "luxury",
+      "why": "Old Hollywood glam decor just blocks from Powell's Books.",
+      "bookAhead": false
+    },
+    {
+      "name": "The Nines, A Luxury Collection Hotel",
+      "area": "Downtown",
+      "priceBand": "luxury",
+      "why": "Sleek modern design atop the historic Meier & Frank building.",
+      "bookAhead": true
+    },
+    {
+      "name": "The Ritz-Carlton, Portland",
+      "area": "Downtown",
+      "priceBand": "luxury",
+      "why": "Portland's newest major luxury opening, with elevated skyline views.",
+      "bookAhead": true
+    }
+  ]
+}

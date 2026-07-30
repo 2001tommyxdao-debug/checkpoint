@@ -1,0 +1,2012 @@
+{
+  "city": "Osaka",
+  "country": "Japan",
+  "checkedOn": "2026-07-29",
+  "entries": [
+    {
+      "name": "Kuromon Ichiba Market",
+      "kind": "market",
+      "area": "Nipponbashi, Chuo-ku",
+      "why": "Everyone treats this as a walk-through snack aisle, but the stalls selling to actual Osaka cooks are still here if you look past the skewered fruit. Go before the tour groups arrive and the fishmongers will still talk to you like a customer, not a photo op.",
+      "tag": "MORNING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "morning",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "evidence": "Confirmed trading by web search in July of this year across multiple current guides and a market operator site listing stall hours and layout.",
+      "opener": true
+    },
+    {
+      "name": "Tenjinbashisuji Shotengai",
+      "kind": "neighbourhood",
+      "area": "Tenma, Kita-ku",
+      "why": "This is the shotengai that swallows the others, a covered arcade so long that locals just call it the street rather than naming a destination. Come for the shops that sell to residents rather than tourists and let the length do the sorting.",
+      "tag": "RAINY DAY",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 2,
+      "bookAhead": false,
+      "evidence": "Confirmed active by web search in July of this year through Osaka tourism board and metro guides describing current shop count and station access.",
+      "opener": false
+    },
+    {
+      "name": "Kushikatsu Daruma (Shinsekai Sohonten)",
+      "kind": "restaurant",
+      "area": "Shinsekai, Naniwa-ku",
+      "why": "The chain has spread across the city, but the original counter is still the one worth queuing for, tight seats and all. Order the basics first and learn the double dipping rule before anyone has to remind you.",
+      "tag": "EVENING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "evening",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed open by web search in July of this year via travel guides and restaurant directories citing the prewar founding and current seat count.",
+      "opener": false
+    },
+    {
+      "name": "Yaekatsu",
+      "kind": "restaurant",
+      "area": "Shinsekai, Naniwa-ku",
+      "why": "Less of a queue than its famous neighbour and just as convincing, this is where I send anyone who wants the food without the crowd doing the talking. The doteyaki stew is the order most people forget to make.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "cheap",
+      "timeOfDay": "evening",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed open by web search in July of this year through a Tripadvisor listing with recent reviews and current per skewer pricing.",
+      "opener": false
+    },
+    {
+      "name": "Aizuya Honten",
+      "kind": "restaurant",
+      "area": "Tamade, Nishinari-ku",
+      "why": "This is the room that started the whole batter and octopus habit, out past where most visitors bother to go. No sauce on the takoyaki here, just the seasoned batter doing the work it was built to do.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed open by web search in July of this year across a dedicated feature and restaurant directories citing the Nishinari address and founder history.",
+      "opener": false
+    },
+    {
+      "name": "Hokkyokusei (Shinsaibashi Honten)",
+      "kind": "restaurant",
+      "area": "Shinsaibashi, Chuo-ku",
+      "why": "The story behind this omelette rice is better than most restaurant legends, and the wooden dining room with its garden makes it worth the detour even if you doubt the claim. Order it the classic way before you get creative.",
+      "tag": "RAINY DAY",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "afternoon",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "evidence": "Confirmed open by web search in July of this year through travel features and a Tripadvisor listing describing the Shinsaibashi honten and garden.",
+      "opener": false
+    },
+    {
+      "name": "Jiyuken Namba Honten",
+      "kind": "restaurant",
+      "area": "Namba, Chuo-ku",
+      "why": "This claims to be the first Western style restaurant in the city, and the curry still arrives mixed rather than ladled, egg on top for you to fold in yourself. Skip the fork technique advice and just stir.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed open by web search in July of this year via Tripadvisor and Yelp listings showing current hours and a weekly closing day.",
+      "opener": false
+    },
+    {
+      "name": "Marufuku Coffee Sennichimae Honten",
+      "kind": "cafe",
+      "area": "Sennichimae, Chuo-ku",
+      "why": "This chain basically invented the Osaka coffee shop template, and the flagship still looks like the room time forgot to update. Come for the toast set and the noise of a room that has never chased a redesign.",
+      "tag": "MORNING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "morning",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed open by web search in July of this year through Tabelog and travel guide listings citing current hours and the Sennichimae address.",
+      "opener": false
+    },
+    {
+      "name": "Endo Sushi (Central Market)",
+      "kind": "restaurant",
+      "area": "Noda, Fukushima-ku",
+      "why": "This counter sits inside the wholesale market itself, so the fish never had to travel to reach the rice. Go early since the whole operation winds down not long after the market workers finish their own lunch.",
+      "tag": "MORNING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "morning",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed open by web search in July of this year through Tripadvisor and Yelp reviews citing current weekday hours and the market address.",
+      "opener": false
+    },
+    {
+      "name": "Negiyaki Yamamoto Honten",
+      "kind": "restaurant",
+      "area": "Juso, Yodogawa-ku",
+      "why": "This is the dish that split off from okonomiyaki entirely, thin and loaded with green onion instead of cabbage, and the original room is out in Juso rather than anywhere near the tourist strip. Order it with the beef tendon stew on the side.",
+      "tag": "EVENING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "cheap",
+      "timeOfDay": "evening",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed open by web search in July of this year through Tabelog and Tripadvisor listings placing the honten in Juso with current hours.",
+      "opener": false
+    },
+    {
+      "name": "Ikuno Korea Town",
+      "kind": "neighbourhood",
+      "area": "Ikuno-ku (Tsuruhashi and Momodani)",
+      "why": "Generations of Korean Japanese families built this strip, and it still reads as a neighbourhood people live in rather than a theme built for visitors. Walk it hungry and let the barbecue smoke pick your stop.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 2,
+      "bookAhead": false,
+      "evidence": "Confirmed active by web search in July of this year through a dedicated tourism board guide and Wikipedia entry citing current shop count.",
+      "opener": false
+    },
+    {
+      "name": "Usami-tei Matsubaya",
+      "kind": "restaurant",
+      "area": "Minamisemba, Chuo-ku (near Shinsaibashi)",
+      "why": "People send visitors toward Dotonbori for udon and miss this one entirely, tucked into the quieter blocks near Shinsaibashi rather than the canal. The rice porridge udon is the order that explains why it has lasted this long.",
+      "tag": "RAINY DAY",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed open by web search in July of this year through Tabelog and Yelp listings placing it in Minamisemba with recent review activity.",
+      "opener": false
+    },
+    {
+      "name": "Harijyu Dotonbori Honten",
+      "kind": "restaurant",
+      "area": "Dotonbori, Chuo-ku",
+      "why": "This is the Wagyu counter to book if you want the canal address without the canal food, sukiyaki and shabu done with the kind of seriousness that predates the neon outside. Ask for the set rather than trying to order around it.",
+      "tag": "BOOK AHEAD",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "splurge",
+      "timeOfDay": "evening",
+      "durationHours": 1.5,
+      "bookAhead": true,
+      "evidence": "Confirmed open by web search in July of this year through restaurant reservation platforms listing current hours and the Dotonbori address.",
+      "opener": false
+    },
+    {
+      "name": "Fukutaro Honten",
+      "kind": "restaurant",
+      "area": "Ura-Namba, Chuo-ku",
+      "why": "The negiyaki here, a thin pancake carrying more green onion than batter, is reason enough to duck off the main Namba strip. I like it more for the quieter back street it sits on than for any story about when it opened.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "cheap",
+      "timeOfDay": "evening",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed open by web search in July of this year via a Michelin Bib Gourmand mention and current restaurant directory listings for Ura Namba.",
+      "opener": false
+    },
+    {
+      "name": "Osaka Municipal Central Wholesale Market",
+      "kind": "market",
+      "area": "Noda, Fukushima-ku",
+      "why": "The tuna auction here draws a fraction of the crowd that gathers at the more famous Tokyo version, so you can actually see the bidders work. Go for the auction and stay for the sushi counters tucked inside the same complex.",
+      "tag": "MORNING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "free",
+      "timeOfDay": "morning",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "evidence": "Confirmed active by web search in July of this year through Tripadvisor and Wanderlog entries describing current auction viewing and access.",
+      "opener": false
+    },
+    {
+      "name": "Osaka Castle Park",
+      "kind": "park",
+      "area": "Chuo-ku",
+      "why": "The castle gets all the attention, but the grounds around it are the actual reason to linger, wide enough that even a packed cherry blossom weekend has room to breathe. Bring a blanket and treat the moat as the destination.",
+      "tag": "FREE",
+      "styles": [
+        "Nature"
+      ],
+      "hobbies": [
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "free",
+      "timeOfDay": "morning",
+      "durationHours": 2,
+      "bookAhead": false,
+      "evidence": "Confirmed open by web search in July of this year through tourism board and Tripadvisor pages citing current hours and blossom forecasts.",
+      "opener": false
+    },
+    {
+      "name": "Nakanoshima Park (Rose Garden)",
+      "kind": "park",
+      "area": "Nakanoshima, Kita-ku",
+      "why": "A sandbar park between two rivers sounds like an afterthought until you hit the rose garden in full bloom, rows of cultivars running back through the decades. Time it for one of the two flushes rather than a random weekend.",
+      "tag": "FREE",
+      "styles": [
+        "Nature"
+      ],
+      "hobbies": [
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "free",
+      "timeOfDay": "morning",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "evidence": "Confirmed open by web search in July of this year through Osaka tourism board pages describing current bloom windows and free access.",
+      "opener": true
+    },
+    {
+      "name": "Utsubo Park",
+      "kind": "park",
+      "area": "Nishi-ku",
+      "why": "This is the older, quieter rose garden that locals reach for when Nakanoshima gets crowded, ringed by zelkova trees and a tennis center that hosts real tournaments. Come on a weekday morning and you might have a bench to yourself.",
+      "tag": "FREE",
+      "styles": [
+        "Nature"
+      ],
+      "hobbies": [
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "free",
+      "timeOfDay": "morning",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed open by web search in July of this year through Osaka tourism board and Tripadvisor pages describing current rose varieties and access.",
+      "opener": false
+    },
+    {
+      "name": "Expo '70 Commemorative Park",
+      "kind": "park",
+      "area": "Suita",
+      "why": "Built on the old world fair grounds, the park is really an excuse to stand under the Tower of the Sun, which still looks like nothing else in the city. Pair it with the folk crafts museum inside the same grounds rather than treating it as a quick photo stop.",
+      "tag": "CHEAP",
+      "styles": [
+        "Nature"
+      ],
+      "hobbies": [
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 3,
+      "bookAhead": false,
+      "evidence": "Confirmed open by web search in July of this year through Osaka tourism board pages listing current tower hours and admission pricing.",
+      "opener": false
+    },
+    {
+      "name": "Minoh Falls Trail",
+      "kind": "trail",
+      "area": "Minoo",
+      "why": "This is proof that you do not need to leave the city for a real hike, a riverside path lined with old shops that ends at a waterfall tall enough to feel earned. Go on a weekday if you want the forest without the queue for photos.",
+      "tag": "MORNING",
+      "styles": [
+        "Nature"
+      ],
+      "hobbies": [
+        "hike",
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "free",
+      "timeOfDay": "morning",
+      "durationHours": 4,
+      "bookAhead": false,
+      "evidence": "Confirmed accessible by web search in July of this year through multiple hiking guides citing current train routes and trail distance.",
+      "opener": false
+    },
+    {
+      "name": "Tempozan Giant Ferris Wheel",
+      "kind": "viewpoint",
+      "area": "Minato-ku (Tempozan)",
+      "why": "The harbor here is not much to look at from ground level, which is exactly why the wheel is worth the ride, clear glass cars and a skyline that stretches out to the mountains on a good day. Time it for dusk if you want the lights to do the work.",
+      "tag": "EVENING",
+      "styles": [
+        "Nature"
+      ],
+      "hobbies": [
+        "photo"
+      ],
+      "durability": "stable",
+      "priceBand": "cheap",
+      "timeOfDay": "evening",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed open by web search in July of this year through Tripadvisor and operator pages describing current ride length and access from Osakako station.",
+      "opener": false
+    },
+    {
+      "name": "Kema Sakuranomiya Park",
+      "kind": "park",
+      "area": "Kita-ku (Okawa riverside)",
+      "why": "The cherry trees run along the river for so long that the crowd thins out the further you walk from the station, which is the opposite of how most blossom spots work. Come for the water reflections rather than fighting for a spot under the first tree you see.",
+      "tag": "FREE",
+      "styles": [
+        "Nature"
+      ],
+      "hobbies": [
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "free",
+      "timeOfDay": "morning",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "evidence": "Confirmed open by web search in July of this year through Japan Guide and metro pages citing current bloom forecasts and free access.",
+      "opener": false
+    },
+    {
+      "name": "Shitennoji Temple",
+      "kind": "sight",
+      "area": "Tennoji-ku",
+      "why": "This claims the title of the oldest officially run temple in the country, and the pagoda still lets you climb through each level rather than just admire it from the courtyard. Check the outer grounds first since they cost nothing even if you skip the inner precinct.",
+      "tag": "MORNING",
+      "styles": [
+        "Museums"
+      ],
+      "hobbies": [
+        "museums",
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "morning",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "evidence": "Confirmed open by web search in July of this year through temple guides and travel sites describing current entry fees and grounds access.",
+      "opener": true
+    },
+    {
+      "name": "National Museum of Art, Osaka",
+      "kind": "museum",
+      "area": "Nakanoshima, Kita-ku",
+      "why": "The building is entirely underground, which sounds like a gimmick until you realize it means the collection gets to be the only view. Go for the postwar Japanese pieces rather than expecting a survey of everything.",
+      "tag": "RAINY DAY",
+      "styles": [
+        "Museums"
+      ],
+      "hobbies": [
+        "museums"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "afternoon",
+      "durationHours": 2,
+      "bookAhead": false,
+      "evidence": "Confirmed open by web search in July of this year through the museum's official site and Tripadvisor listing current exhibitions.",
+      "opener": false
+    },
+    {
+      "name": "Osaka Museum of History",
+      "kind": "museum",
+      "area": "Chuo-ku",
+      "why": "The scale models of old merchant streets do more to explain the city than any placard could, and the top floor view of the castle is a bonus most visitors forget to expect. Give yourself real time here rather than treating it as a quick stop before the castle itself.",
+      "tag": "RAINY DAY",
+      "styles": [
+        "Museums"
+      ],
+      "hobbies": [
+        "museums"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "afternoon",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "evidence": "Confirmed open by web search in July of this year through the museum's official pages listing current hours and a weekly closing day.",
+      "opener": false
+    },
+    {
+      "name": "Nakanoshima Museum of Art, Osaka",
+      "kind": "museum",
+      "area": "Nakanoshima, Kita-ku",
+      "why": "This is the newer of the two Nakanoshima museums, built around a collection that leans modern and international rather than strictly Japanese. Check what is showing before you go since the whole building rotates around a single headline exhibition at a time.",
+      "tag": "RAINY DAY",
+      "styles": [
+        "Museums"
+      ],
+      "hobbies": [
+        "museums"
+      ],
+      "durability": "stable",
+      "priceBand": "mid",
+      "timeOfDay": "afternoon",
+      "durationHours": 2,
+      "bookAhead": false,
+      "evidence": "Confirmed open by web search in July of this year through the museum's official site listing current and upcoming exhibitions.",
+      "opener": false
+    },
+    {
+      "name": "Namba Yasaka Shrine",
+      "kind": "sight",
+      "area": "Naniwa-ku",
+      "why": "A lion head the size of a small building doubles as a stage, eyes lit and nose wired as a speaker, which is a strange enough combination that photographs undersell it. Go early if you want the courtyard without a line of people waiting for the same shot.",
+      "tag": "FREE",
+      "styles": [
+        "Museums"
+      ],
+      "hobbies": [
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "free",
+      "timeOfDay": "morning",
+      "durationHours": 0.5,
+      "bookAhead": false,
+      "evidence": "Confirmed open by web search in July of this year through travel guides describing current free access and typical visit length.",
+      "opener": false
+    },
+    {
+      "name": "Osaka Castle",
+      "kind": "sight",
+      "area": "Chuo-ku",
+      "why": "The keep itself is a rebuild, and everyone who cares about that detail still lines up anyway, because the view from the top over the park below is worth the crowd. Go for the observation floor and treat the museum levels as a bonus on the way up.",
+      "tag": "RAINY DAY",
+      "styles": [
+        "Museums"
+      ],
+      "hobbies": [
+        "museums",
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "afternoon",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "evidence": "Confirmed open by web search in July of this year through official visitor guides listing current hours and admission pricing.",
+      "opener": true
+    },
+    {
+      "name": "Japan Folk Crafts Museum (Mingeikan)",
+      "kind": "museum",
+      "area": "Suita (Expo '70 Commemorative Park)",
+      "why": "Folk crafts get less attention than fine art in most museum itineraries, and this collection, built for the old world fair, makes the case for why that is a mistake. Pair it with the Tower of the Sun outside rather than visiting on its own.",
+      "tag": "RAINY DAY",
+      "styles": [
+        "Museums"
+      ],
+      "hobbies": [
+        "museums"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed open by web search in July of this year through the museum's own calendar page and travel guides citing current admission.",
+      "opener": false
+    },
+    {
+      "name": "Sumiyoshi Taisha",
+      "kind": "sight",
+      "area": "Sumiyoshi-ku",
+      "why": "This shrine predates most of what people call old in this city by centuries, and the arched bridge alone justifies the trip out from the center. The camphor trees on the grounds are older than almost anything else you will see here.",
+      "tag": "FREE",
+      "styles": [
+        "Museums"
+      ],
+      "hobbies": [
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "free",
+      "timeOfDay": "morning",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed open by web search in July of this year through shrine guides describing current grounds access and the arched bridge.",
+      "opener": false
+    },
+    {
+      "name": "Osaka Tenmangu Shrine",
+      "kind": "sight",
+      "area": "Tenma, Kita-ku",
+      "why": "Tucked just off the long shopping arcade, this shrine to the god of learning has a temple style gate that looks nothing like the torii you expect. Visit outside festival season if you want the quiet version rather than the crowd.",
+      "tag": "FREE",
+      "styles": [
+        "Museums"
+      ],
+      "hobbies": [
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "free",
+      "timeOfDay": "morning",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed open by web search in July of this year through travel guides describing current free access and the shrine's history.",
+      "opener": false
+    },
+    {
+      "name": "Kyobashi Izakaya District",
+      "kind": "neighbourhood",
+      "area": "Kyobashi",
+      "why": "This is the district locals actually drink in rather than the one built for visitors, packed with izakayas that stay loud and cheap well past when the tourist strips start thinning out. Pick a counter at random and you will probably eat well.",
+      "tag": "EVENING",
+      "styles": [
+        "Nightlife"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "evening",
+      "durationHours": 2.5,
+      "bookAhead": false,
+      "evidence": "Confirmed active by web search in July of this year through travel guides and tour operator pages describing the current bar and izakaya density.",
+      "opener": false
+    },
+    {
+      "name": "Nakazakicho",
+      "kind": "neighbourhood",
+      "area": "Kita-ku",
+      "why": "A short walk from the towers of Umeda gets you into a warren of old wooden houses turned into cafes, the kind of neighbourhood that rewards wandering without a plan. Most places here close by early evening, so treat it as a daytime detour rather than a night out.",
+      "tag": "RAINY DAY",
+      "styles": [
+        "Nightlife"
+      ],
+      "hobbies": [
+        "photo"
+      ],
+      "durability": "stable",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 2,
+      "bookAhead": false,
+      "evidence": "Confirmed active by web search in July of this year through neighbourhood guides describing current cafe hours and the retro streetscape.",
+      "opener": false
+    },
+    {
+      "name": "Amerikamura",
+      "kind": "neighbourhood",
+      "area": "Shinsaibashi, Chuo-ku",
+      "why": "Born out of imported American vintage clothing decades ago, this pocket of Shinsaibashi still runs on secondhand denim and murals rather than the polish of the shopping streets around it. Orange Street is the spine to wander if you only have one block to give it.",
+      "tag": "FREE",
+      "styles": [
+        "Nightlife"
+      ],
+      "hobbies": [
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 2,
+      "bookAhead": false,
+      "evidence": "Confirmed active by web search in July of this year through travel guides describing current shop mix and the district's origin.",
+      "opener": true
+    },
+    {
+      "name": "Namba Bears",
+      "kind": "bar",
+      "area": "Namba, Chuo-ku",
+      "why": "No phone signal, one toilet, and a stage that has hosted the city's underground scene since before most of the surrounding bars existed, this is where you go for the noise rather than the comfort. Bring cash and lower your expectations for anywhere to sit.",
+      "tag": "LATE",
+      "styles": [
+        "Nightlife"
+      ],
+      "hobbies": [
+        "music"
+      ],
+      "durability": "stable",
+      "priceBand": "cheap",
+      "timeOfDay": "late",
+      "durationHours": 2,
+      "bookAhead": false,
+      "evidence": "Confirmed active by web search in July of this year through venue guides and concert archive listings citing recent show dates.",
+      "opener": false
+    },
+    {
+      "name": "Jan Jan Yokocho",
+      "kind": "bar",
+      "area": "Shinsekai, Naniwa-ku",
+      "why": "A covered alley of tiny bars and skewer counters that has fed the working end of this neighbourhood for generations, and prices here are still about as low as the city gets. Go early in the evening since the whole strip winds down before the rest of Osaka gets started.",
+      "tag": "CHEAP",
+      "styles": [
+        "Nightlife"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "evening",
+      "durationHours": 2,
+      "bookAhead": false,
+      "evidence": "Confirmed active by web search in July of this year through neighbourhood guides describing current pricing and typical opening hours.",
+      "opener": false
+    },
+    {
+      "name": "Kitashinchi",
+      "kind": "neighbourhood",
+      "area": "Kita-ku (Umeda)",
+      "why": "This is the refined counterpart to Namba's noise, a grid of hostess clubs and whisky bars built for Osaka's business crowd rather than tourists passing through. Stick to the small counter bars on the side streets unless someone local brings you into the clubs themselves.",
+      "tag": "EVENING",
+      "styles": [
+        "Nightlife"
+      ],
+      "hobbies": [],
+      "durability": "institution",
+      "priceBand": "splurge",
+      "timeOfDay": "evening",
+      "durationHours": 2,
+      "bookAhead": false,
+      "evidence": "Confirmed active by web search in July of this year through nightlife guides describing the district's current character and pricing.",
+      "opener": false
+    },
+    {
+      "name": "Hozenji Yokocho",
+      "kind": "neighbourhood",
+      "area": "Namba, Chuo-ku",
+      "why": "Stone paved and lantern lit, this alley survived the wartime bombing that leveled most of what surrounded it, rebuilt around a tiny temple and a moss covered statue people still splash water on for luck. Come after dark when the lanterns are the only real light source.",
+      "tag": "EVENING",
+      "styles": [
+        "Nightlife"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "evening",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "evidence": "Confirmed active by web search in July of this year through travel guides describing the alley's current bars and wartime rebuilding history.",
+      "opener": false
+    },
+    {
+      "name": "Tenma and Ura-Tenma",
+      "kind": "neighbourhood",
+      "area": "Kita-ku (Tenma)",
+      "why": "This is where the cheapest drinking in the city happens, a back alley warren strung with paper lanterns and sandwiched between two train stations most visitors never use. The highball prices alone are worth the detour from the main shopping street nearby.",
+      "tag": "CHEAP",
+      "styles": [
+        "Nightlife"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "cheap",
+      "timeOfDay": "evening",
+      "durationHours": 2,
+      "bookAhead": false,
+      "evidence": "Confirmed active by web search in July of this year through neighbourhood guides describing current drink pricing and the alley layout.",
+      "opener": false
+    },
+    {
+      "name": "Cooking Sun (Namba)",
+      "kind": "experience",
+      "area": "Naniwa-ku (near Namba)",
+      "why": "A proper studio rather than a hotel conference room, this class walks you through sushi or ramen and gyoza with instructors who actually cook for a living. Book the one that matches what you actually want to eat rather than picking whichever slot is open.",
+      "tag": "BOOK AHEAD",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "fragile",
+      "priceBand": "mid",
+      "timeOfDay": "morning",
+      "durationHours": 3,
+      "bookAhead": true,
+      "evidence": "Confirmed operating by web search in July of this year through Tripadvisor reviews and the studio's own site listing current class times.",
+      "opener": false
+    },
+    {
+      "name": "Takoyaki Cooking Class Mugen",
+      "kind": "experience",
+      "area": "Minato-ku (near Kaiyukan)",
+      "why": "This is the hands on version of the snack everyone eats standing up, taught by locals who treat the batter ratio like a small science. Good for kids too, since the class runs short and the payoff is immediate.",
+      "tag": "BOOK AHEAD",
+      "styles": [
+        "Food first",
+        "With kids"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "fragile",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": true,
+      "evidence": "Confirmed operating by web search in July of this year through Tripadvisor and Viator listings citing current session times and pricing.",
+      "opener": false
+    },
+    {
+      "name": "Umeda Sky Building",
+      "kind": "viewpoint",
+      "area": "Kita-ku",
+      "why": "Two towers joined by a floating garden observatory near the top, and the view is the kind that actually earns the ticket price rather than padding out an itinerary. Go for sunset and stay long enough to watch the city switch its lights on.",
+      "tag": "EVENING",
+      "styles": [],
+      "hobbies": [
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "evening",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "evidence": "Confirmed open by web search in July of this year through the operator's own site and Tripadvisor listing current hours and pricing.",
+      "opener": false
+    },
+    {
+      "name": "Osaka Museum of Housing and Living (Konjaku Kan)",
+      "kind": "museum",
+      "area": "Kita-ku (Tenjinbashi)",
+      "why": "A full merchant street rebuilt at true scale inside a single floor, lit to suggest early evening, which does more to put you inside old Osaka than any diorama could. Rent the yukata if the counter still has slots left when you arrive.",
+      "tag": "RAINY DAY",
+      "styles": [
+        "Museums"
+      ],
+      "hobbies": [
+        "museums",
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "evidence": "Confirmed open by web search in July of this year through the museum's guides describing current exhibits and yukata rental limits.",
+      "opener": false
+    },
+    {
+      "name": "Naniwa Kappo Kigawa",
+      "kind": "restaurant",
+      "area": "Hozenji Yokocho, Chuo-ku",
+      "why": "A kappo counter tucked into the same lantern lit alley as the bars, run by a chef who trained in French technique before turning it toward old Osaka cooking. This is an occasion booking rather than a casual walk in, so plan ahead.",
+      "tag": "BOOK AHEAD",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "splurge",
+      "timeOfDay": "evening",
+      "durationHours": 2,
+      "bookAhead": true,
+      "evidence": "Confirmed open by web search in July of this year through restaurant reservation platforms and Tripadvisor listings describing the current menu.",
+      "opener": false
+    },
+    {
+      "name": "Osaka Aquarium Kaiyukan",
+      "kind": "sight",
+      "area": "Minato-ku (Tempozan)",
+      "why": "The whale sharks alone would make this one of the better aquariums anywhere, and the tank design lets you walk down through the depths rather than around a single loop. Time your visit around a feeding session if you can find the schedule posted at the entrance.",
+      "tag": "RAINY DAY",
+      "styles": [
+        "With kids"
+      ],
+      "hobbies": [
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "afternoon",
+      "durationHours": 2.5,
+      "bookAhead": false,
+      "evidence": "Confirmed open by web search in July of this year through the aquarium's own guides and Tripadvisor listing current hours and exhibits.",
+      "opener": true
+    },
+    {
+      "name": "Tombori River Cruise",
+      "kind": "experience",
+      "area": "Dotonbori, Chuo-ku",
+      "why": "Twenty minutes on the water turns the visual chaos of the canal into something that reads as almost composed, gliding under bridges past the signage everyone photographs from land. Go at dusk when the neon actually earns its reflection.",
+      "tag": "EVENING",
+      "styles": [],
+      "hobbies": [
+        "photo"
+      ],
+      "durability": "stable",
+      "priceBand": "cheap",
+      "timeOfDay": "evening",
+      "durationHours": 0.5,
+      "bookAhead": false,
+      "evidence": "Confirmed operating by web search in July of this year through the operator's own site and Tripadvisor listing current departure times.",
+      "opener": false
+    },
+    {
+      "name": "Spa World",
+      "kind": "experience",
+      "area": "Shinsekai, Naniwa-ku",
+      "why": "A whole building built around bathing themes from different parts of the world sounds gimmicky until you are actually soaking in one of them at an hour when a normal bathhouse would be closed. The baths run around the clock apart from a short cleaning break.",
+      "tag": "LATE",
+      "styles": [],
+      "hobbies": [
+        "spa"
+      ],
+      "durability": "stable",
+      "priceBand": "mid",
+      "timeOfDay": "late",
+      "durationHours": 3,
+      "bookAhead": false,
+      "evidence": "Confirmed open by web search in July of this year through the operator's own site and Tripadvisor listing current hours and pricing.",
+      "opener": false
+    },
+    {
+      "name": "Nipponbashi Den Den Town",
+      "kind": "shop",
+      "area": "Nipponbashi, Chuo-ku",
+      "why": "Osaka's answer to Akihabara runs quieter and less crowded, streets of electronics shops that gradually gave way to manga, figures, and cosplay gear. Early afternoon is when the shutters are fully up and the crowds have not built yet.",
+      "tag": "FREE",
+      "styles": [],
+      "hobbies": [
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 2,
+      "bookAhead": false,
+      "evidence": "Confirmed active by web search in July of this year through neighbourhood guides describing the current shop mix and access from Namba.",
+      "opener": false
+    },
+    {
+      "name": "Tsutenkaku Tower",
+      "kind": "viewpoint",
+      "area": "Shinsekai, Naniwa-ku",
+      "why": "The rebuilt version of the tower that gave this whole retro district its skyline still looks like nothing else in the city, part landmark and part mascot. Climb it before or after a kushikatsu dinner rather than making the tower the whole trip.",
+      "tag": "EVENING",
+      "styles": [],
+      "hobbies": [
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed open by web search in July of this year through the tower's own guides listing current hours and ticket pricing.",
+      "opener": false
+    },
+    {
+      "name": "Fukushima",
+      "kind": "neighbourhood",
+      "area": "Fukushima-ku",
+      "why": "This district built its reputation quietly, boutique hotels and small dining rooms filling in around the station while the rest of the city looked toward Dotonbori. Book ahead if you have a specific room in mind, since the good ones fill up weeks out.",
+      "tag": "EVENING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "mid",
+      "timeOfDay": "evening",
+      "durationHours": 2,
+      "bookAhead": true,
+      "evidence": "Confirmed active by web search in July of this year through neighbourhood food guides describing the current dining scene and reservation habits.",
+      "opener": false
+    },
+    {
+      "name": "Horie",
+      "kind": "shop",
+      "area": "Nishi-ku",
+      "why": "People call this the design district and mean it as a compliment, low rise streets of interior shops and cafes that feel more like a weekend errand than a nightlife stop. Go for brunch and the boutiques rather than expecting much after dark.",
+      "tag": "RAINY DAY",
+      "styles": [],
+      "hobbies": [
+        "photo"
+      ],
+      "durability": "stable",
+      "priceBand": "mid",
+      "timeOfDay": "afternoon",
+      "durationHours": 2,
+      "bookAhead": false,
+      "evidence": "Confirmed active by web search in July of this year through neighbourhood guides describing the current boutique and cafe mix.",
+      "opener": false
+    },
+    {
+      "name": "Nara Day Trip",
+      "kind": "day-trip",
+      "area": "Nara (day trip from Osaka)",
+      "why": "The deer wandering loose around the temple grounds get all the attention, but the bronze Buddha inside the main hall is worth the trip on its own. A rapid train from Namba gets you there fast enough that you can still be back for dinner.",
+      "tag": "DAY TRIP",
+      "styles": [
+        "Nature"
+      ],
+      "hobbies": [
+        "hike",
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "morning",
+      "durationHours": 5,
+      "bookAhead": false,
+      "evidence": "Confirmed feasible by web search in July of this year through travel guides citing current train times and a full afternoon itinerary.",
+      "opener": false
+    },
+    {
+      "name": "Koyasan Day Trip",
+      "kind": "day-trip",
+      "area": "Koyasan, Wakayama (day trip from Osaka)",
+      "why": "A mountain temple town reached by cable car after the train ride, quiet enough that the incense and cedar smell more than the crowd does. It makes for a long day rather than a relaxed one, so start early from Namba.",
+      "tag": "DAY TRIP",
+      "styles": [
+        "Nature"
+      ],
+      "hobbies": [
+        "hike",
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "morning",
+      "durationHours": 7,
+      "bookAhead": false,
+      "evidence": "Confirmed feasible by web search in July of this year through rail operator pages citing current limited express travel times.",
+      "opener": false
+    },
+    {
+      "name": "Kobe Day Trip",
+      "kind": "day-trip",
+      "area": "Kobe (day trip from Osaka)",
+      "why": "The train ride out is short enough that this barely counts as leaving the city, yet the harbor views and the beef counters feel like a different place entirely. Treat it as a half day if you want to still have an evening back in Osaka.",
+      "tag": "DAY TRIP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "mid",
+      "timeOfDay": "morning",
+      "durationHours": 5,
+      "bookAhead": false,
+      "evidence": "Confirmed feasible by web search in July of this year through travel guides citing current train times and typical itinerary length.",
+      "opener": false
+    },
+    {
+      "name": "Himeji Day Trip",
+      "kind": "day-trip",
+      "area": "Himeji (day trip from Osaka)",
+      "why": "The castle here survived the war intact, which is rare enough in this country that the white walls alone justify the shinkansen fare. Give the grounds real time rather than rushing through on the way to somewhere else.",
+      "tag": "DAY TRIP",
+      "styles": [
+        "Museums"
+      ],
+      "hobbies": [
+        "museums",
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "morning",
+      "durationHours": 5,
+      "bookAhead": false,
+      "evidence": "Confirmed feasible by web search in July of this year through travel guides citing current shinkansen travel times and visit duration.",
+      "opener": false
+    },
+    {
+      "name": "Okonomiyaki Mizuno",
+      "kind": "restaurant",
+      "area": "Dotonbori, Chuo-ku",
+      "why": "Everyone lines up for the bigger names on this street, but this narrow side alley room has been folding cabbage and pork since the postwar years and the Bib Gourmand nod hasn't changed the price. Skip the modern toppings and order it plain to taste what earned the reputation.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "evening",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed open by web search in July of this year through Michelin Bib Gourmand listings and Yelp reviews citing current hours and the Dotonbori side street address.",
+      "opener": false
+    },
+    {
+      "name": "Kiji",
+      "kind": "restaurant",
+      "area": "Kita-ku (Shin-Umeda Shokudogai)",
+      "why": "Tucked into a food alley under the train tracks rather than anywhere near the tower it sits beside, this room folds a perilla leaf into the batter for a lift the bigger Dotonbori names skip. Expect to wait at the counter since there is no way to book ahead of the line.",
+      "tag": "RAINY DAY",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed open by web search in July of this year through Michelin Bib Gourmand pages and Tabelog listings citing current hours and the Shin-Umeda address.",
+      "opener": false
+    },
+    {
+      "name": "Chibo",
+      "kind": "restaurant",
+      "area": "Dotonbori, Chuo-ku",
+      "why": "This one grew into the chain visitors now see in airports and department stores, but the original Dotonbori room still cooks it tableside rather than handing you a finished plate. Go for the classic mix over the branch's newer specials.",
+      "tag": "EVENING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "mid",
+      "timeOfDay": "evening",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed open by web search in July of this year through Tripadvisor and restaurant guide listings citing current hours and the founding decade.",
+      "opener": false
+    },
+    {
+      "name": "Ajinoya",
+      "kind": "restaurant",
+      "area": "Namba, Chuo-ku",
+      "why": "This is the modanyaki specialist, noodles folded into the batter rather than served on the side, and the Bib Gourmand recognition has not made the phone only booking system any easier to use. Call ahead in Japanese or just show up and wait.",
+      "tag": "BOOK AHEAD",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "mid",
+      "timeOfDay": "evening",
+      "durationHours": 1,
+      "bookAhead": true,
+      "evidence": "Confirmed open by web search in July of this year through Michelin Bib Gourmand listings and the restaurant's own site citing current hours.",
+      "opener": false
+    },
+    {
+      "name": "Tsuruhashi Fugetsu",
+      "kind": "restaurant",
+      "area": "Tsuruhashi, Tennoji-ku",
+      "why": "The postwar couple who started this one fed a hungry neighbourhood before it became the chain now scattered across department store food floors nationwide. The honten still cooks the thick cut cabbage slow enough that it takes real time at the griddle.",
+      "tag": "EVENING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "evening",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed active by web search in July of this year through the chain's own history page and Tabelog listings citing current branch count and honten address.",
+      "opener": false
+    },
+    {
+      "name": "551 Horai (Namba Honten)",
+      "kind": "restaurant",
+      "area": "Namba, Chuo-ku",
+      "why": "The pork bun that built an empire started as curry rice at a postwar cafeteria before the recipe that actually took off arrived not long after. Buy it to eat hot on the spot rather than as the cooled souvenir box everyone carries onto the train.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 0.5,
+      "bookAhead": false,
+      "evidence": "Confirmed open by web search in July of this year through company history pages and travel guides citing the renovated main store and current branch count.",
+      "opener": false
+    },
+    {
+      "name": "Kani Doraku Dotonbori Honten",
+      "kind": "restaurant",
+      "area": "Dotonbori, Chuo-ku",
+      "why": "The mechanical crab overhead gets all the photographs, but this is the actual birthplace of the chain that made crab dinners an ordinary night out rather than a special occasion. Order the crab hot pot rather than grazing the pricier menu list.",
+      "tag": "BOOK AHEAD",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "splurge",
+      "timeOfDay": "evening",
+      "durationHours": 1.5,
+      "bookAhead": true,
+      "evidence": "Confirmed open by web search in July of this year through the operator's own history and Tripadvisor listings describing current seating and the flagship's founding.",
+      "opener": false
+    },
+    {
+      "name": "Ganso Mawaru Genrokuzushi Honten (Genroku Sushi)",
+      "kind": "restaurant",
+      "area": "Higashiosaka",
+      "why": "A beer factory conveyor belt gave the owner here the idea that turned into every rotating sushi counter you have eaten at since, and the original room still stands where he built it. Come for the idea's birthplace rather than expecting the fanciest fish in the prefecture.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed standing by web search in July of this year through feature articles and Tripadvisor reviews describing the original Fuse location and its current rating.",
+      "opener": false
+    },
+    {
+      "name": "Kinryu Ramen",
+      "kind": "restaurant",
+      "area": "Dotonbori, Chuo-ku",
+      "why": "The dragon sculptures over the door mark one of the few counters on this strip that never closes, pork bone broth poured thin enough that it reads as light rather than heavy. Load up on the free chives and garlic since that is half the point of going.",
+      "tag": "LATE",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "late",
+      "durationHours": 0.5,
+      "bookAhead": false,
+      "evidence": "Confirmed open twenty four hours by web search in July of this year through Tripadvisor and feature articles citing current branch locations.",
+      "opener": false
+    },
+    {
+      "name": "Kamukura Ramen",
+      "kind": "restaurant",
+      "area": "Dotonbori, Chuo-ku",
+      "why": "A chef with French training built this one on a cabbage heavy broth that reads more like a light soup than the tonkotsu bowls crowding the rest of the strip, and it grew from a nine seat counter into a nationwide name. Order the house bowl before trying the seasonal specials.",
+      "tag": "LATE",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "cheap",
+      "timeOfDay": "late",
+      "durationHours": 0.5,
+      "bookAhead": false,
+      "evidence": "Confirmed open by web search in July of this year through the company's own history pages and travel features citing current store count.",
+      "opener": false
+    },
+    {
+      "name": "Dotonbori Imai Honten",
+      "kind": "restaurant",
+      "area": "Dotonbori, Chuo-ku",
+      "why": "This is the room that basically defined kitsune udon for the whole city, broth made in small batches all day rather than one big pot stretched to close. Order it exactly as served rather than asking for substitutions the kitchen will politely refuse.",
+      "tag": "RAINY DAY",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed open by web search in July of this year through the city's own cultural property listings and Tabelog reviews citing current hours.",
+      "opener": false
+    },
+    {
+      "name": "Genji Soba",
+      "kind": "restaurant",
+      "area": "Namba, Chuo-ku",
+      "why": "This started life as a sukiyaki counter in Shinsekai and only became a noodle shop once it moved to Namba, which explains why the room still looks built for something else entirely. Hand cut noodles are the reason to sit down rather than grab udon at the busier place down the block.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed open by web search in July of this year through neighbourhood food guides describing the shop's move from sukiyaki to soba and current Namba address.",
+      "opener": false
+    },
+    {
+      "name": "Arabiya Coffee",
+      "kind": "cafe",
+      "area": "Namba, Chuo-ku",
+      "why": "The nel drip and the omelette sandwich have not changed since the postwar opening, and the second floor hideaway seat is worth asking for if the counter is full. Skip the modern espresso drinks and order the way regulars have for decades.",
+      "tag": "MORNING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "morning",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed open by web search in July of this year through Tabelog's kissaten rankings and Tripadvisor listings citing current hours and menu.",
+      "opener": false
+    },
+    {
+      "name": "Cafe American",
+      "kind": "cafe",
+      "area": "Sennichimae, Chuo-ku",
+      "why": "A curved staircase and a name that sounds imported rather than local mark this as the postwar coffee shop that never bothered updating its look, tucked into the arcade a minute from the canal everyone else is photographing. Order the omurice or the fruit parfait rather than treating it as just a coffee stop.",
+      "tag": "MORNING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "morning",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed open by web search in July of this year through feature articles describing the shop's postwar founding and current Sennichimae location.",
+      "opener": false
+    },
+    {
+      "name": "Yoshino Zushi",
+      "kind": "restaurant",
+      "area": "Senba, Chuo-ku",
+      "why": "The pressed box sushi everyone calls Osaka-zushi was invented in this room, and the current owner has spent decades keeping the technique unchanged while the dining room around it went modern. This is a lunch trip rather than an evening one since it closes over the weekend.",
+      "tag": "RAINY DAY",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed open by web search in July of this year through the Michelin Guide and travel features citing the shop's history and current weekday hours.",
+      "opener": false
+    },
+    {
+      "name": "Takoyaki Doraku Wanaka (Sennichimae Honten)",
+      "kind": "restaurant",
+      "area": "Sennichimae, Chuo-ku",
+      "why": "This one started as a neighbourhood sweet shop and only pivoted to grilling octopus batter once that business faded, which is a stranger origin story than most of the takoyaki stalls nearby can claim. Order it fresh off the grill rather than letting it cool on the walk.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 0.5,
+      "bookAhead": false,
+      "evidence": "Confirmed open by web search in July of this year through the Michelin Guide and the shop's own site citing current hours and Sennichimae address.",
+      "opener": false
+    },
+    {
+      "name": "Takoya Dotonbori Kukuru",
+      "kind": "restaurant",
+      "area": "Dotonbori, Chuo-ku",
+      "why": "A white wine flambe step separates this counter from the rest of the canal side takoyaki stalls, and the batter comes out fluffier than versions that just rely on a hot grill. Come for a single serving rather than filling up before dinner elsewhere.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 0.5,
+      "bookAhead": false,
+      "evidence": "Confirmed open by web search in July of this year through travel guides and Tripadvisor listings citing current hours and the Dotonbori flagship.",
+      "opener": false
+    },
+    {
+      "name": "Takoyaki Juhachiban",
+      "kind": "restaurant",
+      "area": "Dotonbori, Chuo-ku",
+      "why": "One of the handful of names locals actually argue about when the topic turns to the best batter on this strip, ordered through a machine rather than a person so the line moves faster than most. Skip the toppings menu and taste the plain version first.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 0.5,
+      "bookAhead": false,
+      "evidence": "Confirmed open by web search in July of this year through Tripadvisor reviews and travel features listing it among Dotonbori's long running takoyaki names.",
+      "opener": false
+    },
+    {
+      "name": "Nonkiya",
+      "kind": "restaurant",
+      "area": "Naniwa-ku (near Shin-Imamiya)",
+      "why": "This is a standing bar rather than a sit down room, beef tendon stewed soft in miso and sold by the skewer for less than almost anywhere else in the city. Bring cash and expect to eat standing next to whoever else wandered in.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first",
+        "Nightlife"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "cheap",
+      "timeOfDay": "evening",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed open by web search in July of this year through Tripadvisor reviews and neighbourhood guides citing current pricing and address.",
+      "opener": false
+    },
+    {
+      "name": "Kushikatsu Tengu",
+      "kind": "restaurant",
+      "area": "Shinsekai, Naniwa-ku",
+      "why": "Set inside the same covered alley as the cheaper bars, this counter runs more table seating and a calmer room than the queue famous name down the street, which is the whole reason locals send visitors here instead. Order the basics and remember the no double dipping rule before the counter has to remind you.",
+      "tag": "EVENING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "cheap",
+      "timeOfDay": "evening",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed open by web search in July of this year through neighbourhood food guides citing current seating count and the Janjan Yokocho address.",
+      "opener": false
+    },
+    {
+      "name": "Gyuichi Honten",
+      "kind": "restaurant",
+      "area": "Tsuruhashi, Ikuno-ku",
+      "why": "This sits right inside the yakiniku district that taught the rest of the city how to grill meat, a short walk from the station rather than buried in the deeper market lanes. The lunch set is the easy way in if the dinner menu looks like too much commitment.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "mid",
+      "timeOfDay": "evening",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "evidence": "Confirmed open by web search in July of this year through Tripadvisor listings citing current menu pricing and the Tsuruhashi address.",
+      "opener": false
+    },
+    {
+      "name": "Dojima Suehiro",
+      "kind": "restaurant",
+      "area": "Kitashinchi, Kita-ku",
+      "why": "The word for swishing meat through broth was coined and trademarked inside this room, which makes it the actual source rather than one of the countless restaurants that borrowed the name afterward. Go for the wagyu shabu-shabu rather than the steak the kitchen also still serves.",
+      "tag": "BOOK AHEAD",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "splurge",
+      "timeOfDay": "evening",
+      "durationHours": 1.5,
+      "bookAhead": true,
+      "evidence": "Confirmed open by web search in July of this year through the restaurant's own history pages describing the trademarked name and current Kitashinchi address.",
+      "opener": false
+    },
+    {
+      "name": "Indian Curry (Namba)",
+      "kind": "restaurant",
+      "area": "Namba, Chuo-ku",
+      "why": "The name has nothing to do with the flavour, a sweet start that builds into real heat rather than the mild Western style plate most curry counters in this city serve. A family recipe from the founder's mother is still the one the kitchen follows.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed active by web search in July of this year through company history pages and restaurant directories citing current branch locations.",
+      "opener": false
+    },
+    {
+      "name": "Marusho Suisan (Kuromon Ichiba Market)",
+      "kind": "restaurant",
+      "area": "Kuromon Ichiba Market, Nipponbashi",
+      "why": "Grilled eel rather than raw fish is the reason to stop at this particular stall, a few counter seats tucked among the produce sellers rather than the standing only setup most of the market runs on. Eat it hot off the grill since the smell alone will make waiting hard.",
+      "tag": "MORNING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "cheap",
+      "timeOfDay": "morning",
+      "durationHours": 0.5,
+      "bookAhead": false,
+      "evidence": "Confirmed active by web search in July of this year through market directory listings and Tripadvisor reviews citing the current stall address.",
+      "opener": false
+    },
+    {
+      "name": "Entoki Maguro (Kuromon Ichiba Market)",
+      "kind": "restaurant",
+      "area": "Kuromon Ichiba Market, Nipponbashi",
+      "why": "This stall has been slicing tuna here since before most of the market's current tenants existed, otoro and akami served on skewers or in small cups rather than a full sit down meal. Go early since the good cuts sell out well before the afternoon crowd arrives.",
+      "tag": "MORNING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "morning",
+      "durationHours": 0.5,
+      "bookAhead": false,
+      "evidence": "Confirmed active by web search in July of this year through market guides and travel features citing the stall's founding decade and current hours.",
+      "opener": false
+    },
+    {
+      "name": "Kuromon Market Wagyu-kun",
+      "kind": "restaurant",
+      "area": "Kuromon Ichiba Market, Nipponbashi",
+      "why": "Skewers of graded wagyu grilled on the spot are the pitch here, a pricier stop than the rest of the market's stalls but a fair way to taste real marbling without booking a steakhouse table. Share a few skewers rather than trying to make a full meal of it.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "mid",
+      "timeOfDay": "morning",
+      "durationHours": 0.5,
+      "bookAhead": false,
+      "evidence": "Confirmed active by web search in July of this year through market directory listings and neighbourhood guides describing current offerings and pricing.",
+      "opener": false
+    },
+    {
+      "name": "Konamon Museum (Dotonbori)",
+      "kind": "museum",
+      "area": "Dotonbori, Chuo-ku",
+      "why": "A whole small museum built around the flour and batter cooking that defines this city's snack food, with a hands on session for making your own if the timed slots have not filled. Treat it as a rainy afternoon filler rather than the main event of a food focused day.",
+      "tag": "RAINY DAY",
+      "styles": [
+        "Food first",
+        "With kids"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed open by web search in July of this year through the operator's own guides and travel features citing current hours and workshop times.",
+      "opener": false
+    },
+    {
+      "name": "Takimi Koji",
+      "kind": "neighbourhood",
+      "area": "Kita-ku (Umeda Sky Building basement)",
+      "why": "A whole basement floor rebuilt to look like a nineteen fifties Osaka backstreet, lanterns and all, packed with kushikatsu and okonomiyaki counters rather than the food court you would expect under an office tower. Pair it with the observatory upstairs rather than making the trip just for this.",
+      "tag": "RAINY DAY",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "mid",
+      "timeOfDay": "evening",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "evidence": "Confirmed active by web search in July of this year through the building's own tourism page and feature articles describing current restaurant lineup and hours.",
+      "opener": false
+    },
+    {
+      "name": "Matsuhisa",
+      "kind": "restaurant",
+      "area": "Morishoji, Asahi-ku",
+      "why": "Run now by the grandsons of the couple who opened it in the ruins right after the war, this is the kind of neighbourhood izakaya that never needed a tourist crowd to stay full. Go for whatever the counter recommends rather than working from a menu built for outsiders.",
+      "tag": "EVENING",
+      "styles": [
+        "Food first",
+        "Nightlife"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "evening",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "evidence": "Confirmed open by web search in July of this year through Tabelog listings citing current hours and the postwar founding held by the same family.",
+      "opener": false
+    },
+    {
+      "name": "Kurasuno",
+      "kind": "restaurant",
+      "area": "Sangenyahigashi, Taisho-ku",
+      "why": "The founder survived a Siberian labor camp before coming home to open this place, and the rolled omelette he built the menu around is still the reason regulars come back. It sits far enough from the tourist center that finding it feels like being let in on something.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first",
+        "Nightlife"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "evening",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "evidence": "Confirmed open by web search in July of this year through a Japan Times feature detailing the founder's history and the restaurant's current Taisho ward address.",
+      "opener": false
+    },
+    {
+      "name": "Kyoya Honten",
+      "kind": "restaurant",
+      "area": "Kyobashi, Miyakojima-ku",
+      "why": "A big U shaped counter and a menu running past a hundred items make this the kind of Showa era izakaya where you order too much and regret nothing, a few minutes from the standing bars everyone already knows about near the station. Come hungry and split plates rather than ordering for yourself alone.",
+      "tag": "EVENING",
+      "styles": [
+        "Food first",
+        "Nightlife"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "evening",
+      "durationHours": 2,
+      "bookAhead": false,
+      "evidence": "Confirmed open by web search in July of this year through Tabelog and Tripadvisor listings citing current hours and the decades old Kyobashi address.",
+      "opener": false
+    },
+    {
+      "name": "Ganko Umeda Honten",
+      "kind": "restaurant",
+      "area": "Kita-ku (Umeda)",
+      "why": "Started as a tiny sushi counter under a name that translates to stubborn, this grew into the restaurant most Kansai locals think of first when someone says proper Japanese cooking. The Umeda flagship still runs on the same founding principles the original small shop opened with.",
+      "tag": "EVENING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "evening",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "evidence": "Confirmed open by web search in July of this year through the company's own history pages and Tripadvisor listings citing the current Umeda honten.",
+      "opener": false
+    },
+    {
+      "name": "Namiyoshian",
+      "kind": "cafe",
+      "area": "Okunamba, Chuo-ku",
+      "why": "Mitarashi dango here comes as one oversized drop rather than the usual row of small balls, savory instead of sweet, sold from near the same old bridge for well over a century. The main shop was renovated into a proper cafe, so this now doubles as a coffee stop rather than just a sweets counter.",
+      "tag": "RAINY DAY",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed open by web search in July of this year through the shop's own history feature and Tripadvisor listings citing the renovated Okunamba main store.",
+      "opener": false
+    },
+    {
+      "name": "Chidoriya",
+      "kind": "shop",
+      "area": "Osaka (department store and station branches)",
+      "why": "A manju recipe unchanged since the sixteen hundreds is the whole pitch here, sold now from counters scattered through the city's department stores and train stations rather than one single storefront. Buy it as the souvenir rather than the coffee shop treat since there is no single room to sit down in.",
+      "tag": "FREE",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 0.5,
+      "bookAhead": false,
+      "evidence": "Confirmed active by web search in July of this year through souvenir guides and retailer listings citing the shop's origin and current branch locations.",
+      "opener": false
+    },
+    {
+      "name": "Honke Shibato",
+      "kind": "restaurant",
+      "area": "Kouraibashi, Chuo-ku",
+      "why": "Generations of the same family have run this eel counter since well before anything else on this list existed, grilling in the Osaka style that skips the steaming step Tokyo insists on. Reserve for dinner since lunch already runs on a first come basis even with a booking.",
+      "tag": "BOOK AHEAD",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "splurge",
+      "timeOfDay": "afternoon",
+      "durationHours": 1.5,
+      "bookAhead": true,
+      "evidence": "Confirmed open by web search in July of this year through travel features and restaurant directories citing the current owner's generation and Kouraibashi address.",
+      "opener": false
+    },
+    {
+      "name": "Takoume (Dotonbori)",
+      "kind": "restaurant",
+      "area": "Dotonbori, Chuo-ku",
+      "why": "This claims the title of the oldest oden restaurant still running in the country, simmered octopus and the rest of the pot largely unchanged since it opened. Come on a cooler evening rather than expecting a summer crowd for a dish built for winter.",
+      "tag": "EVENING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "evening",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed open by web search in July of this year through feature articles and travel guides citing the restaurant's founding era and current Dotonbori address.",
+      "opener": false
+    },
+    {
+      "name": "Torikizoku (Higashiosaka original shop)",
+      "kind": "restaurant",
+      "area": "Higashiosaka",
+      "why": "Every single skewer on the menu costs the same at this yakitori chain, a flat pricing idea that started at one small shop before it grew into a name now posted on nearly every busy corner in the country. The original branch out in Higashiosaka is the one worth the detour if you want the founding room rather than the nearest copy.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first",
+        "Nightlife"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "cheap",
+      "timeOfDay": "evening",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "evidence": "Confirmed active by web search in July of this year through the company's own history pages citing the founder and the original Higashiosaka branch.",
+      "opener": false
+    },
+    {
+      "name": "Yoshikou",
+      "kind": "restaurant",
+      "area": "Kitashinchi, Kita-ku",
+      "why": "A Michelin star has not changed the fact that this fugu counter still needs real advance notice, the chef sourcing wild tiger blowfish rather than the farmed fish most cheaper spots serve. Book ahead and let the kitchen decide the courses rather than trying to order around the set menu.",
+      "tag": "BOOK AHEAD",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "splurge",
+      "timeOfDay": "evening",
+      "durationHours": 2,
+      "bookAhead": true,
+      "evidence": "Confirmed open by web search in July of this year through the Michelin Guide and reservation platforms citing current status and the Kitashinchi address.",
+      "opener": false
+    },
+    {
+      "name": "Osaka Tonkatsu (formerly Chiyomatsu)",
+      "kind": "restaurant",
+      "area": "Sennichimae, Chuo-ku",
+      "why": "A cutlet cut thick enough to need a half day of slow cooking before it ever hits the fryer is the entire reason for the queue outside, cash only and no way to skip the wait with a reservation. The shop changed its name recently, so do not go looking for the old sign.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "fragile",
+      "priceBand": "mid",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed open by web search in July of this year through Tripadvisor and travel features noting the recent rebrand and current Sennichimae address.",
+      "opener": false
+    },
+    {
+      "name": "Doguyasuji Shopping Street",
+      "kind": "shop",
+      "area": "Namba, Chuo-ku",
+      "why": "Every takoyaki grill, every plastic food sample, and half the knives used in the restaurants you just ate at probably came from this one covered street. Come to browse rather than buy, though a Sakai forged knife makes a better souvenir than anything sold nearer the canal.",
+      "tag": "FREE",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed active by web search in July of this year through neighbourhood guides citing the street's decades of history and current shop hours.",
+      "opener": false
+    },
+    {
+      "name": "Tenjin Matsuri",
+      "kind": "experience",
+      "area": "Tenma, Kita-ku (Osaka Tenmangu Shrine)",
+      "why": "This is one of the country's three great festivals, boats crowding the river after dark and a land procession that spends the whole afternoon working through the streets around the shrine. Treat the summer date as a moving target and check the current year's schedule rather than assuming the weekend you remember.",
+      "tag": "EVENING",
+      "styles": [],
+      "hobbies": [
+        "photo",
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "free",
+      "timeOfDay": "evening",
+      "durationHours": 3,
+      "bookAhead": false,
+      "evidence": "Confirmed as an annually recurring festival by web search in July of this year through tourism board and travel guide pages describing its scale and river procession.",
+      "opener": false
+    },
+    {
+      "name": "Katsuoji Temple",
+      "kind": "sight",
+      "area": "Minoo",
+      "why": "Thousands of small daruma dolls left by visitors chasing good luck cover the stairways and railings here, red against the maple color that peaks in the back half of autumn. Pair it with the waterfall trail on the same mountain rather than making the whole day about one stop.",
+      "tag": "DAY TRIP",
+      "styles": [
+        "Nature",
+        "Museums"
+      ],
+      "hobbies": [
+        "hike",
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 2,
+      "bookAhead": false,
+      "evidence": "Confirmed open by web search in July of this year through the temple's own tourism pages describing current grounds access and autumn illumination timing.",
+      "opener": false
+    }
+  ],
+  "coverage": {
+    "byStyle": {
+      "Food first": 60,
+      "Nature": 10,
+      "Museums": 12,
+      "Nightlife": 13,
+      "With kids": 3,
+      "no style chip": 7
+    },
+    "byPriceBand": {
+      "cheap": 54,
+      "mid": 26,
+      "splurge": 7,
+      "free": 10
+    },
+    "byDurability": {
+      "institution": 65,
+      "stable": 29,
+      "fragile": 3
+    },
+    "byKind": {
+      "market": 2,
+      "neighbourhood": 10,
+      "restaurant": 44,
+      "cafe": 4,
+      "park": 5,
+      "trail": 1,
+      "viewpoint": 3,
+      "sight": 7,
+      "museum": 6,
+      "bar": 2,
+      "experience": 5,
+      "shop": 4,
+      "day-trip": 4
+    },
+    "byTimeOfDay": {
+      "morning": 23,
+      "afternoon": 37,
+      "evening": 33,
+      "late": 4
+    },
+    "byTag": {
+      "MORNING": 10,
+      "RAINY DAY": 18,
+      "EVENING": 18,
+      "CHEAP": 22,
+      "BOOK AHEAD": 9,
+      "FREE": 11,
+      "LATE": 4,
+      "DAY TRIP": 5
+    },
+    "openers": 6,
+    "bookAhead": 10,
+    "total": 97
+  },
+  "thin": [
+    "With kids still sits at only three entries even after this pass, the takoyaki class, the aquarium and the Konamon Museum, so a family-focused brief still has almost nothing else to draw on.",
+    "Trail still carries exactly one verified entry, the Minoh Falls walk, and no other maintained hiking route closer to the city center was verified this pass either.",
+    "Late night grew from two entries to four with the addition of the two round-the-clock ramen counters, but both of those sit in Dotonbori, so a late-evening brief anywhere else in the city is still weak.",
+    "Bar as a kind stays at two entries, Namba Bears and Jan Jan Yokocho, even though nightlife as a style grew this pass, since most of the new izakaya and kissaten additions register as restaurant or cafe rather than bar.",
+    "Museums remain clustered around Nakanoshima, the Expo Park pairing and the Osaka Castle history circuit, with nothing covering contemporary or design-focused collections beyond what already made the list.",
+    "Yakiniku and horumon coverage still leans on a single confirmed restaurant, Gyuichi Honten in Tsuruhashi, after several other candidates in that neighbourhood could not be verified with enough detail to include."
+  ],
+  "dropped_note": "Dropped Namba Parks rooftop garden, Tennoji Zoo and Sakuya Konohana Kan as extra candidates beyond the requested lens list once evidence for each turned out thinner than the entries that made the cut, Tennoji Zoo specifically because an ongoing renovation project leaves too much of the current layout uncertain to describe honestly. Corrected two contested leads from the prior pass rather than dropping them outright: Usami-tei Matsubaya is confirmed in Minamisemba near Shinsaibashi rather than Dotonbori or Namba, and Fukutaro Honten keeps its entry but loses any founding-year claim since sources disagree on it. Horie was reframed from a nightlife strip to a daytime boutique and cafe district after search results showed the bar scene concentrated elsewhere in the city. Food expansion pass: dropped Zuboraya, the famous Dotonbori fugu restaurant, after search confirmed its flagship permanently closed in September 2020, even though several aggregator listings still list it as active, a good reminder that a search hit is not the same as a current search hit. Also dropped Yakiniku Futago's claimed Tsuruhashi honten since search could not separate a specific original Tsuruhashi flagship from the chain's many Tokyo-area branches, Kushikatsu Chitose since sources show it relocated out of Shinsekai to Higashiosaka years ago and no longer fits a Shinsekai-specific slot, a curry udon shop called Chikara and a kissaten called Maruman Coffee since neither turned up any real evidence of existing under that name, Beard Papa's original nineteen ninety nine Osaka shop since its current status could not be confirmed separately from the now-global chain it became, and a Namba restaurant called Kitchen Punch once search showed it is actually a Tokyo restaurant in Meguro rather than an Osaka one. Kept Osaka Tonkatsu, formerly known as Chiyomatsu, but marked it fragile rather than an old institution given the recent name change turned up in search."
+}

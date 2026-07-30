@@ -1,0 +1,1911 @@
+{
+  "city": "Atlanta",
+  "country": "United States",
+  "checkedOn": "2026-07-29",
+  "entries": [
+    {
+      "name": "Mary Mac's Tea Room",
+      "kind": "restaurant",
+      "area": "Midtown, Atlanta",
+      "why": "This tea room opened just after the war when local businesswomen turned to that genteel label since running a straight restaurant wasn't open to them, and it has quietly outlasted every other tea room the city once had. Order the vegetable plate and a slice of peach cobbler and skip anything that sounds like it belongs on a fusion menu.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "afternoon",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "evidence": "Confirmed through the restaurant's own history page and a public radio feature marking its anniversary.",
+      "opener": true
+    },
+    {
+      "name": "Buford Highway",
+      "kind": "neighbourhood",
+      "area": "Doraville and Chamblee, along Buford Highway northeast of Atlanta",
+      "why": "This stretch of highway holds more immigrant owned restaurants than almost anywhere else in the country, with kitchens representing Vietnamese, Korean, Mexican, Ethiopian and dozens of other communities within a short drive of each other. Skip the chain restaurants near the interstate and follow whichever strip mall smells the most interesting.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "evening",
+      "durationHours": 2,
+      "bookAhead": false,
+      "evidence": "Confirmed through a regional food magazine feature and a cultural history piece on the corridor's origins.",
+      "opener": true
+    },
+    {
+      "name": "Nam Phuong",
+      "kind": "restaurant",
+      "area": "Buford Highway, Chamblee",
+      "why": "A husband and wife team run this Vietnamese kitchen tucked into a blue roofed building along the corridor, and it has earned recognition from a major restaurant guide without changing what made it good in the first place. Order the beef brisket pho and a vermicelli bowl rather than anything more elaborate.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "cheap",
+      "timeOfDay": "evening",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed through restaurant guide recognition and local dining press coverage of the owners.",
+      "opener": false
+    },
+    {
+      "name": "Busy Bee Cafe",
+      "kind": "restaurant",
+      "area": "Vine City, Atlanta",
+      "why": "Generations of Atlantans have treated this soul food counter as an unofficial civic institution, and it carries a national recognition for classic American restaurants that few local spots ever receive. Call ahead about seating, since the original location has been running on a more limited service model lately.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed through a national food heritage award listing and local newspaper coverage of its current operations.",
+      "opener": false
+    },
+    {
+      "name": "The Colonnade",
+      "kind": "restaurant",
+      "area": "Cheshire Bridge, Atlanta",
+      "why": "New owners who used to be regulars took over this meat and three when the founding family finally stepped back, and it is closing in on its hundredth year without losing the fried chicken that made it famous. Go on a weekend evening when the dining room fills with people who have been coming for decades.",
+      "tag": "EVENING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "evening",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "evidence": "Confirmed through local magazine coverage of the ownership change and the restaurant's centennial history.",
+      "opener": false
+    },
+    {
+      "name": "Fox Bros. Bar-B-Q",
+      "kind": "restaurant",
+      "area": "Candler Park, Atlanta",
+      "why": "Twin brothers from Texas got homesick for real barbecue after moving to Atlanta and built this smokehouse out of that longing, and it has since become the place locals point visitors toward first. Arrive early for the brisket, since the good cuts tend to disappear well before closing.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed through the restaurant's own founding story and multiple local dining publication reviews.",
+      "opener": false
+    },
+    {
+      "name": "Morningside Farmers Market",
+      "kind": "market",
+      "area": "Morningside, Atlanta",
+      "why": "This is the oldest producer only market in the city, and it still requires every grower selling here to be certified organic rather than simply local. Show up early on a weekend morning since the best produce and the shortest lines both disappear fast.",
+      "tag": "MORNING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "morning",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed through the market's own certification requirements and a state land conservation network listing.",
+      "opener": false
+    },
+    {
+      "name": "The Varsity",
+      "kind": "restaurant",
+      "area": "Downtown Atlanta",
+      "why": "This drive in started serving Georgia Tech students and grew into what it still calls the largest of its kind anywhere, spanning two full city blocks downtown. Order a chili dog and a frosted orange the way regulars have for generations rather than trying to make it fancy.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed through the restaurant's own company history and an Atlanta History Center exhibition about the business.",
+      "opener": true
+    },
+    {
+      "name": "Alon's Bakery & Market",
+      "kind": "cafe",
+      "area": "Virginia Highland, Atlanta",
+      "why": "A pastry chef who arrived in the country with almost nothing built this bakery from a tiny storefront into a neighbourhood fixture that later added a full market alongside the bread and pastry counter. Go for a morning croissant and coffee before the shop gets crowded with the lunch rush.",
+      "tag": "MORNING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "cheap",
+      "timeOfDay": "morning",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed through a local magazine feature marking the bakery's anniversary and the owner's own account of its founding.",
+      "opener": false
+    },
+    {
+      "name": "Piedmont Park",
+      "kind": "park",
+      "area": "Midtown, Atlanta",
+      "why": "This is the closest thing the city has to a shared backyard, with a lake, an off leash dog run and a meadow that hosts most of Atlanta's biggest outdoor festivals. Come on a weekday morning if you want the open lawns to yourself before the joggers and festival crowds take over.",
+      "tag": "FREE",
+      "styles": [
+        "Nature",
+        "With kids"
+      ],
+      "hobbies": [
+        "hike"
+      ],
+      "durability": "institution",
+      "priceBand": "free",
+      "timeOfDay": "morning",
+      "durationHours": 2,
+      "bookAhead": false,
+      "evidence": "Confirmed through the park conservancy's own visitor information and a legal history feature on the park's origins.",
+      "opener": true
+    },
+    {
+      "name": "Atlanta BeltLine Eastside Trail",
+      "kind": "trail",
+      "area": "Old Fourth Ward to Piedmont Park",
+      "why": "This paved former rail corridor is the busiest built section of a loop meant to eventually ring the whole city, lined with public art, breweries and patios rather than empty track. Walk or rent a bike on a weekday if you want to actually move, since weekends bring out the whole neighbourhood.",
+      "tag": "FREE",
+      "styles": [
+        "Nature"
+      ],
+      "hobbies": [
+        "hike",
+        "photo"
+      ],
+      "durability": "stable",
+      "priceBand": "free",
+      "timeOfDay": "afternoon",
+      "durationHours": 2,
+      "bookAhead": false,
+      "evidence": "Confirmed through the BeltLine's own trail information and a landscape performance case study on the corridor.",
+      "opener": true
+    },
+    {
+      "name": "Chattahoochee River National Recreation Area",
+      "kind": "park",
+      "area": "North of Atlanta along the Chattahoochee River",
+      "why": "A former president set aside this string of riverside parcels so the city would always have a wild edge to retreat to, and locals still call floating the river shooting the hooch. Bring cash for parking and start at one of the visitor center units if you want a ranger to point you toward the better trails.",
+      "tag": "DAY TRIP",
+      "styles": [
+        "Nature"
+      ],
+      "hobbies": [
+        "hike"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "morning",
+      "durationHours": 3,
+      "bookAhead": false,
+      "evidence": "Confirmed through the National Park Service's own site information and a conservation association overview.",
+      "opener": false
+    },
+    {
+      "name": "Stone Mountain Park",
+      "kind": "park",
+      "area": "Stone Mountain, east of Atlanta",
+      "why": "The mountain itself and the enormous carved memorial on its face carry a genuinely complicated history that the park's operators are still actively renegotiating in public, including through legal disputes over how that history gets told. Go for the hike to the summit and the lake trails, and read up on the current state of the monument debate before you decide how to feel about the rest of it.",
+      "tag": "DAY TRIP",
+      "styles": [
+        "Nature"
+      ],
+      "hobbies": [
+        "hike"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "morning",
+      "durationHours": 4,
+      "bookAhead": false,
+      "evidence": "Confirmed through recent news coverage of the ongoing lawsuit over the park's history exhibits.",
+      "opener": false
+    },
+    {
+      "name": "Atlanta Botanical Garden",
+      "kind": "park",
+      "area": "Midtown, Atlanta, beside Piedmont Park",
+      "why": "A citizen petition in the nineteen seventies is what got this garden built, and it has grown into a canopy walk through one of the city's last patches of old urban forest. Go on a weekday to enjoy the orchid house and the skyline garden without fighting through weekend crowds.",
+      "tag": "RAINY DAY",
+      "styles": [
+        "Nature",
+        "With kids"
+      ],
+      "hobbies": [
+        "hike",
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "morning",
+      "durationHours": 2,
+      "bookAhead": false,
+      "evidence": "Confirmed through the garden's own history page and an independent city guide's visitor overview.",
+      "opener": false
+    },
+    {
+      "name": "Grant Park",
+      "kind": "park",
+      "area": "Grant Park, southeast of Downtown Atlanta",
+      "why": "This Victorian era neighbourhood park is the fourth largest in the city and doubles as the address for the zoo, which itself grew out of a bankrupt traveling circus whose animals a local lumber merchant bought and donated to Atlanta. Wander the historic streets around the park before or after a zoo visit rather than treating it as a drive through stop.",
+      "tag": "FREE",
+      "styles": [
+        "Nature",
+        "With kids"
+      ],
+      "hobbies": [
+        "hike"
+      ],
+      "durability": "institution",
+      "priceBand": "free",
+      "timeOfDay": "afternoon",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "evidence": "Confirmed through the New Georgia Encyclopedia and the zoo's own founding history.",
+      "opener": false
+    },
+    {
+      "name": "Freedom Park",
+      "kind": "trail",
+      "area": "Poncey Highland through Candler Park, Atlanta",
+      "why": "This linear park radiates out in an X shape from the Carter Center and strings together several of the city's most significant historic sites along paved, shaded paths. Walk or bike the western leg if your goal is connecting the civil rights sites rather than just getting exercise.",
+      "tag": "FREE",
+      "styles": [
+        "Nature"
+      ],
+      "hobbies": [
+        "hike"
+      ],
+      "durability": "stable",
+      "priceBand": "free",
+      "timeOfDay": "morning",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "evidence": "Confirmed through the Freedom Park Conservancy's own trail description and a trail review aggregator.",
+      "opener": false
+    },
+    {
+      "name": "Historic Fourth Ward Park",
+      "kind": "park",
+      "area": "Old Fourth Ward, Atlanta",
+      "why": "A stormwater detention pond got redesigned into the lake at the center of this park, which now anchors the first built stretch of the wider greenway project running through the city. Bring the kids for the playground and skate park, and grab a bench by the water if you just want to sit.",
+      "tag": "FREE",
+      "styles": [
+        "Nature",
+        "With kids"
+      ],
+      "hobbies": [
+        "hike"
+      ],
+      "durability": "stable",
+      "priceBand": "free",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed through the BeltLine's own park information and an engineering trade publication case study.",
+      "opener": false
+    },
+    {
+      "name": "Zoo Atlanta",
+      "kind": "experience",
+      "area": "Grant Park, Atlanta",
+      "why": "A lumber merchant bought out a bankrupt circus and donated its animals to the city, and that odd origin eventually grew into one of the older continuously running zoos in the country. Budget a half day if you want to see the pandas and the great ape habitats without rushing.",
+      "tag": "MORNING",
+      "styles": [
+        "With kids"
+      ],
+      "hobbies": [],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "morning",
+      "durationHours": 2.5,
+      "bookAhead": false,
+      "evidence": "Confirmed through the zoo's own founding history and a regional encyclopedia entry on Grant Park.",
+      "opener": false
+    },
+    {
+      "name": "National Center for Civil and Human Rights",
+      "kind": "museum",
+      "area": "Downtown Atlanta",
+      "why": "This museum holds the exclusive public display rights to a huge rotating collection of papers and artifacts from a well known civil rights leader, alongside galleries connecting that history to human rights struggles happening elsewhere in the world today. Give yourself real time in the lunch counter sit in simulation, since it tends to be the exhibit people remember most.",
+      "tag": "RAINY DAY",
+      "styles": [
+        "Museums"
+      ],
+      "hobbies": [
+        "museums"
+      ],
+      "durability": "stable",
+      "priceBand": "mid",
+      "timeOfDay": "afternoon",
+      "durationHours": 2,
+      "bookAhead": true,
+      "evidence": "Confirmed through the National Park Service's own overview and the museum's official visitor information.",
+      "opener": true
+    },
+    {
+      "name": "Martin Luther King Jr. National Historical Park",
+      "kind": "sight",
+      "area": "Sweet Auburn, Atlanta",
+      "why": "The federally protected birth home where a civil rights leader spent his earliest years can only be seen on a ranger led tour, and free tickets for that tour go first come first served at the visitor center rather than being sold online. Pair the home with the surrounding historic block rather than rushing straight to the church next door.",
+      "tag": "FREE",
+      "styles": [
+        "Museums"
+      ],
+      "hobbies": [
+        "museums"
+      ],
+      "durability": "institution",
+      "priceBand": "free",
+      "timeOfDay": "morning",
+      "durationHours": 2,
+      "bookAhead": true,
+      "evidence": "Confirmed through the National Park Service's own visitor planning page for the site.",
+      "opener": false
+    },
+    {
+      "name": "Ebenezer Baptist Church",
+      "kind": "sight",
+      "area": "Sweet Auburn, Atlanta",
+      "why": "The restored sanctuary here is where a civil rights leader once preached alongside his father, and visitors can sit in the pews while recordings of his sermons play through the space. Combine a visit with the King Center just up the block rather than treating the church as a standalone stop.",
+      "tag": "FREE",
+      "styles": [
+        "Museums"
+      ],
+      "hobbies": [
+        "museums"
+      ],
+      "durability": "institution",
+      "priceBand": "free",
+      "timeOfDay": "morning",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed through the National Park Service's site description of the historic sanctuary.",
+      "opener": false
+    },
+    {
+      "name": "Atlanta History Center",
+      "kind": "museum",
+      "area": "Buckhead, Atlanta",
+      "why": "A sprawling campus built around one of the only two fully restored cyclorama paintings left in the country anchors this history museum, alongside a preserved mansion and a working antebellum farm. Plan for a full visit rather than a quick pass through, since the grounds alone cover a large stretch of Buckhead.",
+      "tag": "RAINY DAY",
+      "styles": [
+        "Museums"
+      ],
+      "hobbies": [
+        "museums"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "afternoon",
+      "durationHours": 3,
+      "bookAhead": false,
+      "evidence": "Confirmed through the museum's own visitor information and a regional encyclopedia entry.",
+      "opener": false
+    },
+    {
+      "name": "High Museum of Art",
+      "kind": "museum",
+      "area": "Midtown, Atlanta",
+      "why": "Architecture by two different Pritzker winning architects houses the leading art collection in the southeastern part of the country here, spanning American painting, decorative arts and a growing photography collection. Check the rotating exhibition schedule before you go, since a special show can easily double the time worth spending.",
+      "tag": "RAINY DAY",
+      "styles": [
+        "Museums"
+      ],
+      "hobbies": [
+        "museums"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "afternoon",
+      "durationHours": 2,
+      "bookAhead": false,
+      "evidence": "Confirmed through the museum's own collection overview and a regional history encyclopedia entry.",
+      "opener": false
+    },
+    {
+      "name": "Center for Puppetry Arts",
+      "kind": "museum",
+      "area": "Midtown, Atlanta",
+      "why": "The largest nonprofit devoted purely to puppetry in the country runs this place, and its museum holds genuine pieces from a beloved television puppeteer alongside global puppetry traditions from several continents. Book a performance slot if you want the full experience rather than just the museum galleries.",
+      "tag": "BOOK AHEAD",
+      "styles": [
+        "Museums",
+        "With kids"
+      ],
+      "hobbies": [
+        "museums"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "afternoon",
+      "durationHours": 1.5,
+      "bookAhead": true,
+      "evidence": "Confirmed through the center's own history page and a regional arts publication feature.",
+      "opener": false
+    },
+    {
+      "name": "Jimmy Carter Presidential Library and Museum",
+      "kind": "museum",
+      "area": "Poncey Highland, Atlanta",
+      "why": "A full scale replica of the Oval Office sits inside this museum devoted to a former president's time in office and his later humanitarian work around the world. The grounds between two small lakes are worth a slow walk on their own, with skyline views back toward downtown.",
+      "tag": "RAINY DAY",
+      "styles": [
+        "Museums"
+      ],
+      "hobbies": [
+        "museums"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "evidence": "Confirmed through the presidential library's own visitor information and a national travel guide overview.",
+      "opener": false
+    },
+    {
+      "name": "APEX Museum",
+      "kind": "museum",
+      "area": "Sweet Auburn, Atlanta",
+      "why": "This is the oldest Black history museum in the city, still running out of its original building on the avenue it has always called home, with rotating exhibits on African and Black American history and culture. Check the limited weekly hours before you plan a visit, since it keeps a smaller schedule than the bigger museums nearby.",
+      "tag": "CHEAP",
+      "styles": [
+        "Museums"
+      ],
+      "hobbies": [
+        "museums"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed through a civil rights heritage trail listing and the museum's own operating hours.",
+      "opener": false
+    },
+    {
+      "name": "Sweet Auburn Historic District",
+      "kind": "neighbourhood",
+      "area": "Auburn Avenue, Atlanta",
+      "why": "A civil rights era businessman coined the sweet auburn nickname for this street when it was the commercial heart of Black Atlanta, once labeled by a national business magazine as the richest street of its kind in the country. Walk the avenue slowly to take in the historic churches and storefronts rather than driving straight through to the King sites.",
+      "tag": "FREE",
+      "styles": [
+        "Museums"
+      ],
+      "hobbies": [
+        "museums",
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "free",
+      "timeOfDay": "morning",
+      "durationHours": 2,
+      "bookAhead": false,
+      "evidence": "Confirmed through the National Park Service's historic district overview and a regional business history account.",
+      "opener": false
+    },
+    {
+      "name": "Oakland Cemetery",
+      "kind": "sight",
+      "area": "Grant Park, Atlanta",
+      "why": "Dozens of former mayors and governors rest here alongside a famous novelist and a golfing legend, all inside a Victorian era cemetery that doubles as a public garden and outdoor art collection. Join the daily guided walk if you want the full stories behind the headstones rather than wandering without context.",
+      "tag": "FREE",
+      "styles": [
+        "Museums"
+      ],
+      "hobbies": [
+        "museums",
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "free",
+      "timeOfDay": "morning",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "evidence": "Confirmed through the cemetery's own tour information and a city parks department page.",
+      "opener": false
+    },
+    {
+      "name": "Fox Theatre",
+      "kind": "sight",
+      "area": "Midtown, Atlanta",
+      "why": "Built to double as a Shriners headquarters and a movie palace, this theatre nearly met the wrecking ball before a nonprofit stepped in to save it, and it now offers guided tours through its Egyptian and Middle Eastern themed interior. Book the tour that covers the old pipe organ if you want the version most locals never get to see.",
+      "tag": "BOOK AHEAD",
+      "styles": [
+        "Museums"
+      ],
+      "hobbies": [
+        "museums"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": true,
+      "evidence": "Confirmed through the theatre's own tour listings and a local newspaper visitor guide.",
+      "opener": false
+    },
+    {
+      "name": "Blind Willie's",
+      "kind": "bar",
+      "area": "Virginia Highland, Atlanta",
+      "why": "Named for a blind Georgia blues musician, this club has run out of the same Virginia Highland storefront for decades and has been named the best blues club in the country by a national blues foundation. Go on a night with a touring act rather than settling for the jukebox crowd.",
+      "tag": "LATE",
+      "styles": [
+        "Nightlife"
+      ],
+      "hobbies": [
+        "music"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "late",
+      "durationHours": 2,
+      "bookAhead": false,
+      "evidence": "Confirmed through the Blues Foundation's own award records and a local arts publication history feature.",
+      "opener": false
+    },
+    {
+      "name": "Northside Tavern",
+      "kind": "bar",
+      "area": "Historic Westside, Atlanta",
+      "why": "This place started life as a neighbourhood grocery and gas station before evolving into what regulars affectionately call the most exquisite dive bar in the city, built around live blues most nights of the week. Go for the music rather than the decor, since the appeal here has always been the sound, not the surroundings.",
+      "tag": "LATE",
+      "styles": [
+        "Nightlife"
+      ],
+      "hobbies": [
+        "music"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "late",
+      "durationHours": 2,
+      "bookAhead": false,
+      "evidence": "Confirmed through a public broadcasting feature on the bar's history and a documentary made about the venue.",
+      "opener": false
+    },
+    {
+      "name": "Clermont Lounge",
+      "kind": "bar",
+      "area": "Poncey Highland, Atlanta",
+      "why": "This basement club calls itself the oldest continually running club of its kind in the city, and it survived the total renovation of the hotel above it into a boutique property when new developers chose to preserve it rather than clear it out. Come for the karaoke night if the main draw isn't your scene.",
+      "tag": "LATE",
+      "styles": [
+        "Nightlife"
+      ],
+      "hobbies": [
+        "music"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "late",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "evidence": "Confirmed through a national travel outlet's feature on the lounge and the venue's own history page.",
+      "opener": false
+    },
+    {
+      "name": "Little Five Points",
+      "kind": "neighbourhood",
+      "area": "Little Five Points, Atlanta",
+      "why": "This is the closest thing the city has to a bohemian counterculture district, packed with independent theatres, tattoo shops, record stores and bars that have resisted the polish found elsewhere in town. Wander after dark when the street performers and bar crowds are both out in force.",
+      "tag": "EVENING",
+      "styles": [
+        "Nightlife"
+      ],
+      "hobbies": [
+        "music",
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "evening",
+      "durationHours": 2,
+      "bookAhead": false,
+      "evidence": "Confirmed through a citywide neighbourhood guide and an independent local news outlet's district overview.",
+      "opener": false
+    },
+    {
+      "name": "East Atlanta Village",
+      "kind": "neighbourhood",
+      "area": "East Atlanta, Atlanta",
+      "why": "A cluster of small bars and one legendary live music venue anchors this walkable district on the city's east side, with a mix of dive bars, a gay bar and a speakeasy tucked below street level. Pick one anchor bar and let the rest of the night wander from there rather than trying to plan the whole evening.",
+      "tag": "EVENING",
+      "styles": [
+        "Nightlife"
+      ],
+      "hobbies": [
+        "music"
+      ],
+      "durability": "stable",
+      "priceBand": "cheap",
+      "timeOfDay": "evening",
+      "durationHours": 2,
+      "bookAhead": false,
+      "evidence": "Confirmed through a local alt weekly's neighbourhood bar guide and a regional lifestyle magazine feature.",
+      "opener": false
+    },
+    {
+      "name": "The Earl",
+      "kind": "bar",
+      "area": "East Atlanta Village, Atlanta",
+      "why": "A newcomer to the restaurant business opened this small room decades ago and it has since become the East Atlanta stage where local rock and punk acts cut their teeth alongside touring independent artists. The kitchen has its own following too, so eat before the band goes on rather than after.",
+      "tag": "LATE",
+      "styles": [
+        "Nightlife"
+      ],
+      "hobbies": [
+        "music"
+      ],
+      "durability": "stable",
+      "priceBand": "cheap",
+      "timeOfDay": "late",
+      "durationHours": 2,
+      "bookAhead": false,
+      "evidence": "Confirmed through the venue's own history and a national newspaper's list of best American burgers.",
+      "opener": false
+    },
+    {
+      "name": "Variety Playhouse",
+      "kind": "experience",
+      "area": "Little Five Points, Atlanta",
+      "why": "This vintage movie palace sat empty for decades after its run as a cinema ended before a nineteen eighties redevelopment effort brought it back as a live music hall with its neon marquee intact. Check the calendar for touring folk and independent acts rather than assuming it is only a local room.",
+      "tag": "BOOK AHEAD",
+      "styles": [
+        "Nightlife"
+      ],
+      "hobbies": [
+        "music"
+      ],
+      "durability": "stable",
+      "priceBand": "mid",
+      "timeOfDay": "evening",
+      "durationHours": 2.5,
+      "bookAhead": true,
+      "evidence": "Confirmed through the venue's own history page and an architectural preservation database entry.",
+      "opener": false
+    },
+    {
+      "name": "Junkman's Daughter",
+      "kind": "shop",
+      "area": "Little Five Points, Atlanta",
+      "why": "A woman who inherited her father's salvage business turned his leftover stock into this sprawling alternative department store, and her family still runs it today. Go simply to browse, since half the fun is not knowing what you will find on a given shelf.",
+      "tag": "FREE",
+      "styles": [],
+      "hobbies": [
+        "photo"
+      ],
+      "durability": "fragile",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed through a regional travel outlet's feature on the shop's founding story and ownership history.",
+      "opener": false
+    },
+    {
+      "name": "Civil Rights Tours Atlanta",
+      "kind": "experience",
+      "area": "Sweet Auburn and downtown Atlanta",
+      "why": "This walking tour is led by a guide who once served as a personal driver for the King family, which gives the stories a first person weight that a standard historical tour cannot match. Book ahead directly with the guide rather than expecting walk up availability.",
+      "tag": "BOOK AHEAD",
+      "styles": [
+        "Museums"
+      ],
+      "hobbies": [
+        "museums"
+      ],
+      "durability": "fragile",
+      "priceBand": "mid",
+      "timeOfDay": "morning",
+      "durationHours": 2,
+      "bookAhead": true,
+      "evidence": "Confirmed through the tour operator's own about page describing the guide's personal history.",
+      "opener": false
+    },
+    {
+      "name": "World of Coca-Cola",
+      "kind": "experience",
+      "area": "Downtown Atlanta",
+      "why": "This corporate museum leans hard into brand nostalgia and theatre, with a vault built around the company's secrecy myth and a tasting room pouring beverages sold nowhere else in the country. Treat it as a polished piece of marketing rather than a neutral history lesson and it becomes a lot more fun.",
+      "tag": "RAINY DAY",
+      "styles": [
+        "With kids"
+      ],
+      "hobbies": [],
+      "durability": "stable",
+      "priceBand": "mid",
+      "timeOfDay": "afternoon",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "evidence": "Confirmed through the museum's own visitor information and a state tourism board listing.",
+      "opener": false
+    },
+    {
+      "name": "Eat, Shop, Explore: The Buford Highway Experience",
+      "kind": "experience",
+      "area": "Buford Highway, Doraville and Chamblee",
+      "why": "A local food writer known for her deep knowledge of the corridor has led tours up and down this strip for well over a decade, weaving personal stories from immigrant owners into stops at several restaurants. These tours run more often for private groups than the general public, so check current availability before planning around one.",
+      "tag": "BOOK AHEAD",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "fragile",
+      "priceBand": "splurge",
+      "timeOfDay": "afternoon",
+      "durationHours": 3,
+      "bookAhead": true,
+      "evidence": "Confirmed through coverage describing the guide as a longtime food writer and corridor advocate.",
+      "opener": false
+    },
+    {
+      "name": "Ponce City Market",
+      "kind": "market",
+      "area": "Old Fourth Ward, Atlanta",
+      "why": "A former Sears department store and distribution warehouse that later served as the city's own hall of government now houses this food hall and shopping complex, sitting directly on the Beltline's busiest stretch. Come hungry and graze the stalls rather than committing to one restaurant.",
+      "tag": "EVENING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "mid",
+      "timeOfDay": "evening",
+      "durationHours": 2,
+      "bookAhead": false,
+      "evidence": "Confirmed through the market's own history page and an urban redevelopment case study.",
+      "opener": false
+    },
+    {
+      "name": "Krog Street Market",
+      "kind": "market",
+      "area": "Inman Park and Old Fourth Ward, Atlanta",
+      "why": "A former stove factory that later served as a filming location now holds this food hall, sitting right where the Beltline's eastside path passes through. Grab something from one of the stalls and eat outside along the trail rather than fighting for table space inside.",
+      "tag": "EVENING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "mid",
+      "timeOfDay": "evening",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "evidence": "Confirmed through a national travel outlet's visitor guide and the market's own site description.",
+      "opener": false
+    },
+    {
+      "name": "Georgia Aquarium",
+      "kind": "experience",
+      "area": "Downtown Atlanta",
+      "why": "Millions of gallons of water spread across several major galleries make this one of the larger aquariums anywhere, with a newer shark focused gallery added alongside the original whale shark tank. Book timed tickets ahead, since walk up availability on weekends can be limited.",
+      "tag": "RAINY DAY",
+      "styles": [
+        "With kids"
+      ],
+      "hobbies": [],
+      "durability": "stable",
+      "priceBand": "splurge",
+      "timeOfDay": "morning",
+      "durationHours": 3,
+      "bookAhead": true,
+      "evidence": "Confirmed through the aquarium's own visitor information and gallery descriptions.",
+      "opener": false
+    },
+    {
+      "name": "Fernbank Museum of Natural History",
+      "kind": "museum",
+      "area": "Druid Hills, Atlanta",
+      "why": "A cast of one of the largest dinosaurs ever described anchors the main hall here, alongside acres of forested nature trails right outside the building that most visitors skip entirely. Save time for the outdoor trail if the weather cooperates, since the museum's own grounds are part of the draw.",
+      "tag": "RAINY DAY",
+      "styles": [
+        "Museums",
+        "With kids"
+      ],
+      "hobbies": [
+        "museums",
+        "hike"
+      ],
+      "durability": "stable",
+      "priceBand": "mid",
+      "timeOfDay": "afternoon",
+      "durationHours": 2,
+      "bookAhead": false,
+      "evidence": "Confirmed through the museum's own exhibit descriptions and a regional visitor guide.",
+      "opener": false
+    },
+    {
+      "name": "Trap Music Museum",
+      "kind": "museum",
+      "area": "Vine City, Atlanta",
+      "why": "A well known local rapper built this museum around the sound that grew out of the city's own neighbourhoods, with themed rooms for several major artists and a section devoted to the history of grillz. Weekend hours are limited, so check the schedule before making it the centerpiece of a day.",
+      "tag": "BOOK AHEAD",
+      "styles": [
+        "Museums"
+      ],
+      "hobbies": [
+        "museums",
+        "music"
+      ],
+      "durability": "stable",
+      "priceBand": "mid",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed through local television news coverage of the museum's anniversary and its own visitor information.",
+      "opener": false
+    },
+    {
+      "name": "Inman Park",
+      "kind": "neighbourhood",
+      "area": "Inman Park, Atlanta",
+      "why": "Atlanta's first planned suburb was built around a streetcar line and curving, tree lined streets, and it fell into serious disrepair before a wave of preservationists bought up and restored its Victorian mansions one at a time. Walk the side streets away from the Beltline crowds to see the architecture that make the neighbourhood worth the detour.",
+      "tag": "FREE",
+      "styles": [],
+      "hobbies": [
+        "photo",
+        "hike"
+      ],
+      "durability": "institution",
+      "priceBand": "free",
+      "timeOfDay": "morning",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "evidence": "Confirmed through a National Register of Historic Places listing and a regional newspaper feature on the neighbourhood.",
+      "opener": false
+    },
+    {
+      "name": "Paschal's Restaurant",
+      "kind": "restaurant",
+      "area": "Castleberry Hill, Atlanta",
+      "why": "Two brothers opened a small sandwich counter here just after the war and it grew into a meeting place where civil rights leaders planned marches over plates of fried chicken and greens. The original building is gone but the family rebuilt just down the road, so order the chicken and the rice and gravy and let the history settle in around you.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "evidence": "Confirmed through the restaurant's Wikipedia entry, a regional newspaper feature and the New Georgia Encyclopedia article on its civil rights history.",
+      "opener": false
+    },
+    {
+      "name": "Heirloom Market BBQ",
+      "kind": "restaurant",
+      "area": "near Vinings, northwest of Atlanta",
+      "why": "A husband and wife pair built this smokehouse around a Korean and Southern barbecue mashup that nobody else in the city was doing, smoking brisket the Texas way and finishing it with a gochujang glaze. The place rebuilt after a fire took out the original smokehouse, so the pit you see today is a newer one carrying on the same recipes.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "mid",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed through the restaurant's own website, the Michelin Guide's current listing and a regional magazine's coverage of the fire and reopening.",
+      "opener": false
+    },
+    {
+      "name": "Community Q BBQ",
+      "kind": "restaurant",
+      "area": "Decatur",
+      "why": "This barbecue joint smokes meat low and slow behind a strip mall storefront that gives away nothing about what is happening inside, and Decatur locals have kept it busy for years without much need for advertising. Order by the pound and try the brisket before deciding whether the ribs or the sausage deserves the rest of your plate.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed through the restaurant's own site, its active social media presence and current customer review platforms showing recent operating hours.",
+      "opener": false
+    },
+    {
+      "name": "Bacchanalia",
+      "kind": "restaurant",
+      "area": "Westside Provisions District, Atlanta",
+      "why": "Two chef owners built this into the city's benchmark for serious cooking, sourcing much of the menu from their own farm and picking up a James Beard award along the way. Come for the fixed multi course dinner rather than trying to order a la carte, since the tasting format is the whole point.",
+      "tag": "BOOK AHEAD",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "splurge",
+      "timeOfDay": "evening",
+      "durationHours": 2,
+      "bookAhead": true,
+      "evidence": "Confirmed through the Michelin Guide's current starred listing and multiple regional press profiles of the chef owners' James Beard win.",
+      "opener": false
+    },
+    {
+      "name": "South City Kitchen",
+      "kind": "restaurant",
+      "area": "Midtown, Atlanta",
+      "why": "This bungalow turned dining room helped define what modern Southern cooking looks like in the city, and its fried green tomatoes topped with goat cheese are still the dish regulars order first. Come for a classic plate of shrimp and grits or the fried chicken rather than anything more experimental on the menu.",
+      "tag": "EVENING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "evening",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "evidence": "Confirmed through the restaurant's own site history and consistent recent restaurant guide coverage of its fried green tomatoes.",
+      "opener": false
+    },
+    {
+      "name": "Your DeKalb Farmers Market",
+      "kind": "market",
+      "area": "Decatur",
+      "why": "A Rhode Island transplant built this into a sprawling international grocery stocking ingredients from dozens of countries, with flags hanging over the meat and seafood counters to mark where each cuisine comes from. Wander the aisles slowly rather than rushing through, since half the discovery here is stumbling onto a product you did not know existed.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "morning",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed through a public broadcasting feature on the market's founding and the market's own visitor information.",
+      "opener": false
+    },
+    {
+      "name": "Havana Sandwich Shop",
+      "kind": "restaurant",
+      "area": "Buford Highway, Atlanta",
+      "why": "A family that fled Cuba built this sandwich counter after a honeymoon trip to Miami left them wanting to bring real Cuban food back to the corridor, and the shop has survived a fire and just kept rebuilding. Order the Cuban sandwich pressed hot and a side of black beans rather than anything trying to be fancier.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed through a national news feature marking the shop's anniversary and a regional magazine's oral history of the owning family.",
+      "opener": false
+    },
+    {
+      "name": "Taqueria del Sol",
+      "kind": "restaurant",
+      "area": "Westside, Atlanta",
+      "why": "An engineer turned restaurateur and his chef partner built this into a Tex Mex favorite that locals treat like a neighbourhood diner rather than a destination taco spot. Go early to beat the line that forms most evenings, and order more tacos than you think you need since each one is small.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "evening",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed through a regional food magazine's feature on the restaurant's anniversary and the founders' own account of its origins.",
+      "opener": false
+    },
+    {
+      "name": "Sweet Auburn Curb Market",
+      "kind": "market",
+      "area": "Downtown Atlanta",
+      "why": "Vendors have sold produce, seafood and prepared food out of this brick market since the years after a great fire cleared the land it sits on, and the market's own name still carries the segregation era history of which vendors were allowed inside. Graze between stalls for lunch rather than committing to a single counter.",
+      "tag": "MORNING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "morning",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed through a Georgia State University historical archive and the market's own history page describing its founding.",
+      "opener": false
+    },
+    {
+      "name": "Miller Union",
+      "kind": "restaurant",
+      "area": "Westside, Atlanta",
+      "why": "A refurbished warehouse on the Westside houses this farm focused kitchen that has quietly become one of the more respected dinner tables in the city without chasing trends. Order whatever vegetable dish is on the menu that week, since the kitchen builds the whole plate around what the farmers just brought in.",
+      "tag": "EVENING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "splurge",
+      "timeOfDay": "evening",
+      "durationHours": 2,
+      "bookAhead": true,
+      "evidence": "Confirmed through a regional newspaper's coverage of the restaurant's anniversary and the Michelin Guide's current listing.",
+      "opener": false
+    },
+    {
+      "name": "Canoe",
+      "kind": "restaurant",
+      "area": "Vinings, Atlanta",
+      "why": "This riverside dining room sits where Buckhead meets Vinings along the Chattahoochee, and it has held onto a devoted following since a trio of restaurateurs opened it in the nineties. Ask for a table on the terrace if the weather cooperates, since the river view is half the reason people keep coming back.",
+      "tag": "EVENING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "splurge",
+      "timeOfDay": "evening",
+      "durationHours": 2,
+      "bookAhead": true,
+      "evidence": "Confirmed through a regional newspaper's anniversary feature and the restaurant's own account of its founding chefs.",
+      "opener": false
+    },
+    {
+      "name": "Slutty Vegan",
+      "kind": "restaurant",
+      "area": "West End, Atlanta",
+      "why": "A single mother started selling vegan burgers out of her own kitchen and grew the idea into a citywide brand built on playful names and long lines, opening her first storefront right back in the neighbourhood where the idea began. Expect a wait even on a weeknight, and order the classic burger before trying any of the newer additions.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "mid",
+      "timeOfDay": "evening",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed through the founder's own account of the business's origins and national business press coverage of its growth.",
+      "opener": false
+    },
+    {
+      "name": "Chick-fil-A Dwarf House",
+      "kind": "restaurant",
+      "area": "Hapeville, south of Atlanta near the airport",
+      "why": "The founder of a national chicken chain opened his very first restaurant on this same corner and the company has kept rebuilding on the spot ever since, most recently with a full renovation that kept the original counter stools. Order at the counter like a regular rather than using the drive through, since the dining room is the whole point of visiting the birthplace.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed through the company's own press materials and a local television feature marking the restaurant's anniversary.",
+      "opener": false
+    },
+    {
+      "name": "Silver Skillet",
+      "kind": "restaurant",
+      "area": "Midtown, Atlanta",
+      "why": "A couple opened this diner in the mid nineteen fifties and the family that later bought it has kept the interior essentially untouched, which is why film crews keep using it as a stand in for an old fashioned American diner. Order breakfast even in the afternoon, since the kitchen treats it as the specialty rather than an afterthought.",
+      "tag": "MORNING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "morning",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed through a national news feature on the diner's film history and the current owning family's own account.",
+      "opener": false
+    },
+    {
+      "name": "The Vortex Bar & Grill",
+      "kind": "restaurant",
+      "area": "Little Five Points, Atlanta",
+      "why": "A trio of siblings built this location behind an enormous laughing skull entrance that has become one of the most photographed doorways in the city, and the burger menu behind it has held up just as well as the facade. Walk through the skull mouth to get inside, since there genuinely is no other way in.",
+      "tag": "LATE",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "mid",
+      "timeOfDay": "evening",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed through the venue's own founding history and a regional magazine feature marking its anniversary.",
+      "opener": false
+    },
+    {
+      "name": "Little Tart Bakeshop",
+      "kind": "cafe",
+      "area": "Grant Park, Atlanta",
+      "why": "A pastry chef opened her first shop in a half empty Grant Park building and sold out of pastry on the very first day, and the shop still does most of its baking out of that same kitchen. Get there early for the laminated pastries, since the good ones tend to disappear before midday.",
+      "tag": "MORNING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "cheap",
+      "timeOfDay": "morning",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed through a local coffee culture publication's anniversary feature and the bakery's own location history.",
+      "opener": false
+    },
+    {
+      "name": "Sublime Doughnuts",
+      "kind": "cafe",
+      "area": "Home Park, near Georgia Tech, Atlanta",
+      "why": "A baker running this shop near campus keeps the doors open around the clock, turning out dozens of doughnut flavors along with oddities like a doughnut built like a burger. Come late at night if you want to see the place at its most collegiate, since the crowd shifts completely after dark.",
+      "tag": "LATE",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "cheap",
+      "timeOfDay": "late",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed through a regional dining publication's profile of the owner and current customer review platforms showing operating hours.",
+      "opener": false
+    },
+    {
+      "name": "Leon's Full Service",
+      "kind": "restaurant",
+      "area": "Decatur",
+      "why": "The team behind a beloved Decatur beer bar converted an old service station around the corner into this gastropub, keeping the garage bones of the building visible in the dining room. Order whatever seasonal cocktail the bar is running that week alongside a plate built for sharing.",
+      "tag": "EVENING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "mid",
+      "timeOfDay": "evening",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "evidence": "Confirmed through a regional newspaper feature on the owners' Decatur restaurant group and the venue's own site history.",
+      "opener": false
+    },
+    {
+      "name": "Lee's Bakery",
+      "kind": "restaurant",
+      "area": "Buford Highway, Atlanta",
+      "why": "A Vietnamese bakery on the corridor bakes its own bread daily and turns it into banh mi that a national newspaper once called among the best in the country. Order one with a fried egg if you are there in the morning, since the breakfast version rarely makes it onto out of town best of lists.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "cheap",
+      "timeOfDay": "morning",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed through a national newspaper's list of standout banh mi shops and a regional dining blog's profile of the bakery.",
+      "opener": false
+    },
+    {
+      "name": "Kategna Ethiopian Cuisine",
+      "kind": "restaurant",
+      "area": "Buford Highway, Brookhaven",
+      "why": "This Ethiopian kitchen opened on the corridor despite launching right as the pandemic was scrambling the restaurant business, and it has held on since by sticking to injera made properly and combination platters meant for sharing. Order for the table rather than individually, since the format only really works shared.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "fragile",
+      "priceBand": "cheap",
+      "timeOfDay": "evening",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed through a regional newspaper feature on the restaurant's opening and current delivery platform listings showing active hours.",
+      "opener": false
+    },
+    {
+      "name": "Northern China Eatery",
+      "kind": "restaurant",
+      "area": "Buford Highway, Doraville",
+      "why": "Diners can watch the kitchen staff fold hundreds of dumplings by hand through the open counter here, and the corridor restaurant's popularity eventually led to a second location on the Beltline. Order the Zhong style dumplings in chili sauce and the Chongqing spicy chicken if you can handle the heat.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "cheap",
+      "timeOfDay": "evening",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed through a local news outlet's profile of the restaurant and its own expansion announcement for a second location.",
+      "opener": false
+    },
+    {
+      "name": "Beautiful Restaurant",
+      "kind": "restaurant",
+      "area": "West End, Atlanta",
+      "why": "This soul food counter has fed the West End for decades on the belief that a meal should nourish more than just hunger, and it picked up an unexpected boost in reputation from a shout out on a well known local hip hop record. Order the fried chicken and the shrimp and grits and save room for a slice of something sweet.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed through a regional dining feature on the restaurant's history and its recognition in local hip hop culture writing.",
+      "opener": false
+    },
+    {
+      "name": "Woo Nam Jeong",
+      "kind": "restaurant",
+      "area": "Buford Highway, Doraville",
+      "why": "This Korean kitchen anchors a corner shopping center along the corridor and earned a nod from an international restaurant guide for its stone bowl bibimbap and generous spread of side dishes. Order the stone bowl version rather than the regular bowl, since the sizzle at the bottom is the point.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "cheap",
+      "timeOfDay": "evening",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed through the Michelin Guide's current listing and a local newspaper's coverage of the restaurant's recognition.",
+      "opener": false
+    },
+    {
+      "name": "Buttermilk Kitchen",
+      "kind": "restaurant",
+      "area": "Buckhead, Atlanta",
+      "why": "A local chef who once competed on a national cooking show built this breakfast and brunch spot around biscuits and produce sourced from nearby farms, and it has become one of the neighbourhood's steadiest weekend lines. Go for the fried chicken and waffles rather than anything lighter, since that is what built the reputation.",
+      "tag": "MORNING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "mid",
+      "timeOfDay": "morning",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed through a regional lifestyle publication's profile of the chef owner and a citywide magazine's best breakfast recognition.",
+      "opener": false
+    },
+    {
+      "name": "Little's Food Store",
+      "kind": "market",
+      "area": "Cabbagetown, Atlanta",
+      "why": "This corner grocery has fed the mill village neighbourhood around it since the years before the Depression, closing once and then reopening under new ownership rather than disappearing for good. Order a burger off the grill and browse the small market shelves while you wait for it.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed through a regional magazine's history of the store and a neighbourhood business directory's current listing.",
+      "opener": false
+    },
+    {
+      "name": "Muchacho",
+      "kind": "restaurant",
+      "area": "Reynoldstown, along the Atlanta Beltline",
+      "why": "This fast casual spot brings a Pacific coast sensibility to a corridor otherwise full of Southern and Tex Mex options, serving burritos and sandos out of a building that used to house a different restaurant entirely. Grab something to go and eat it on the Beltline trail just outside the door.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed through a regional magazine's coverage of the restaurant's reopening and a national travel outlet's feature on its design.",
+      "opener": false
+    },
+    {
+      "name": "The Optimist",
+      "kind": "restaurant",
+      "area": "Westside, Atlanta",
+      "why": "A well known Atlanta chef opened this seafood restaurant inside a converted industrial building on the Westside, building the menu around sustainable daily catch rather than a fixed set of standards. Sit at the oyster bar if you can get a seat there, since watching the shucking is part of the appeal.",
+      "tag": "EVENING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "splurge",
+      "timeOfDay": "evening",
+      "durationHours": 2,
+      "bookAhead": true,
+      "evidence": "Confirmed through the restaurant's own site history and current reservation platform listings showing active service.",
+      "opener": false
+    },
+    {
+      "name": "Bomb Biscuit Co",
+      "kind": "restaurant",
+      "area": "Grant Park, Atlanta",
+      "why": "A chef built this breakfast spot around flaky biscuits and soulful brunch plates, moving once already from Old Fourth Ward into a bigger space in Grant Park without losing the following it built early on. Order a biscuit sandwich rather than a plated breakfast if the line is long, since it travels better.",
+      "tag": "MORNING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "fragile",
+      "priceBand": "cheap",
+      "timeOfDay": "morning",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed through a regional magazine's coverage of the restaurant's move and its recognition in the Michelin Guide's Bib Gourmand list.",
+      "opener": false
+    },
+    {
+      "name": "Sotto Sotto",
+      "kind": "restaurant",
+      "area": "Inman Park, Atlanta",
+      "why": "A chef from Milan opened this Italian dining room in Inman Park and it was recognized as one of the best new restaurants in the country within its first year, a reputation it has kept building on since. Order whatever stuffed pasta is on the seasonal menu rather than sticking to something familiar.",
+      "tag": "EVENING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "evening",
+      "durationHours": 1.5,
+      "bookAhead": true,
+      "evidence": "Confirmed through a national food magazine's original best new restaurant recognition and current restaurant guide listings.",
+      "opener": false
+    },
+    {
+      "name": "Chai Pani",
+      "kind": "restaurant",
+      "area": "Decatur",
+      "why": "A husband and wife restaurant group built this Indian street food spot into a neighbourhood favorite on West Ponce de Leon that still feels more like a local hangout than an award winner, despite the recognition the group has picked up elsewhere. Order the okra fries and the bhel puri rather than treating it like a standard curry house.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "cheap",
+      "timeOfDay": "evening",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed through recent coverage of the ownership group's James Beard recognition and a regional feature calling out the Decatur location.",
+      "opener": false
+    },
+    {
+      "name": "Antico Pizza Napoletana",
+      "kind": "restaurant",
+      "area": "Westside, Atlanta",
+      "why": "An Italian pizza maker opened this wholesale operation on a quiet Westside lot expecting a low key business and instead drew lines around the block within weeks of opening. Order a whole pie for the table rather than trying to split a single slice, since that is how the kitchen is built to serve it.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "cheap",
+      "timeOfDay": "evening",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed through a regional magazine feature on the founder and the restaurant's current Michelin Bib Gourmand recognition.",
+      "opener": false
+    },
+    {
+      "name": "Talat Market",
+      "kind": "restaurant",
+      "area": "Summerhill, Atlanta",
+      "why": "Two chefs built this small, colorful Thai kitchen near the old ballpark neighbourhood around a menu that changes with whatever is fresh that day rather than staying fixed. Come without a specific dish in mind, since the appeal here is trusting the kitchen over ordering something you already know.",
+      "tag": "EVENING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "fragile",
+      "priceBand": "mid",
+      "timeOfDay": "evening",
+      "durationHours": 1.5,
+      "bookAhead": true,
+      "evidence": "Confirmed through a regional food outlet's coverage of the chefs' James Beard recognition and the Michelin Guide's current listing.",
+      "opener": false
+    },
+    {
+      "name": "Fritti",
+      "kind": "restaurant",
+      "area": "Inman Park, Atlanta",
+      "why": "The same owner behind a well known Inman Park Italian restaurant opened this wood fired pizzeria next door after falling for a Naples spot that paired pizza with fried snacks. Order a fried starter alongside the pizza rather than skipping straight to the main course, since that pairing is the whole idea.",
+      "tag": "EVENING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "mid",
+      "timeOfDay": "evening",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "evidence": "Confirmed through the restaurant's own founding story and current restaurant guide listings showing recent operating hours.",
+      "opener": false
+    },
+    {
+      "name": "Bell Street Burritos",
+      "kind": "restaurant",
+      "area": "Inman Park and Old Fourth Ward, Atlanta",
+      "why": "This burrito counter pays open homage to an older San Francisco style burrito shop that closed years ago, picking up the torch with a menu that has since been ranked among the best burritos in the country by a national newspaper. Order a burrito bigger than you think you need, since portions here run generous.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed through a national newspaper's ranking of the restaurant's burritos and a regional dining outlet's review of the concept.",
+      "opener": false
+    },
+    {
+      "name": "Gunshow",
+      "kind": "restaurant",
+      "area": "Glenwood Park, Atlanta",
+      "why": "A nationally known chef built this restaurant around rolling carts of dishes that servers wheel tableside for diners to pick from, turning dinner into something closer to a moving buffet of composed plates. Say yes to whatever looks most unfamiliar as it rolls by, since that is how the format rewards you.",
+      "tag": "EVENING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "splurge",
+      "timeOfDay": "evening",
+      "durationHours": 2,
+      "bookAhead": true,
+      "evidence": "Confirmed through a regional newspaper's anniversary feature on the restaurant and the chef's own account of the concept's origins.",
+      "opener": false
+    },
+    {
+      "name": "One Flew South",
+      "kind": "restaurant",
+      "area": "Hartsfield Jackson Atlanta International Airport",
+      "why": "Two chefs built the first upscale dining option inside the world's busiest airport around sushi and Southern inspired small plates, turning a layover stop into a destination worth arriving early for. Sit at the sushi bar if a seat is open, since it is the calmest corner of an otherwise chaotic terminal.",
+      "tag": "MORNING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "mid",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed through a regional dining feature on the founding chefs and current restaurant guide listings showing active service.",
+      "opener": false
+    },
+    {
+      "name": "Buford Highway Farmers Market",
+      "kind": "market",
+      "area": "Doraville",
+      "why": "A family of Korean immigrants who had already been running food stores in the city for years built this into a sprawling international grocery once the corridor's Latino community began growing alongside its Asian one. Wander the aisles by country of origin rather than by aisle number, since that is how the market organizes itself.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "morning",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed through an oral history interview with the market's owner and the market's own account of its expansion history.",
+      "opener": false
+    },
+    {
+      "name": "Bread & Butterfly",
+      "kind": "restaurant",
+      "area": "Inman Park, Atlanta",
+      "why": "This cafe leans into a French bistro look with blue and white tables and a plant covered patio, though the dinner menu has since shifted toward Haitian flavors under a newer chef. Come for breakfast if you want the original French leaning menu, and come back for dinner to see how differently the space reads after dark.",
+      "tag": "MORNING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "mid",
+      "timeOfDay": "morning",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed through a regional magazine review describing the chef transition and current restaurant guide listings.",
+      "opener": false
+    },
+    {
+      "name": "The Deer and the Dove",
+      "kind": "restaurant",
+      "area": "Decatur",
+      "why": "A chef and his wife opened this rustic dining room in downtown Decatur and he picked up a national award for it within a few years, all while keeping the menu built around whatever nearby farmers had that week. Trust the tasting format over ordering a la carte if the kitchen offers it that night.",
+      "tag": "EVENING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "fragile",
+      "priceBand": "splurge",
+      "timeOfDay": "evening",
+      "durationHours": 2,
+      "bookAhead": true,
+      "evidence": "Confirmed through the James Beard Foundation's award records and the Michelin Guide's current listing for the restaurant.",
+      "opener": false
+    },
+    {
+      "name": "Wrecking Bar Brewpub",
+      "kind": "restaurant",
+      "area": "Inman Park, Atlanta",
+      "why": "A derelict Victorian mansion that had been a home, a church and an architectural salvage shop sat vacant with graffiti inside until new owners poured a serious budget into turning it into this brewpub. Order a flight of the house beers alongside dinner rather than picking just one, since the brewing program is as much the draw as the kitchen.",
+      "tag": "EVENING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "mid",
+      "timeOfDay": "evening",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "evidence": "Confirmed through the National Trust for Historic Preservation's feature on the building and a regional anniversary retrospective.",
+      "opener": false
+    },
+    {
+      "name": "Nan Thai Fine Dining",
+      "kind": "restaurant",
+      "area": "Midtown, Atlanta",
+      "why": "A chef who once worked as a street food vendor in Bangkok before relocating to the country built this into the city's reference point for elevated Thai cooking, and she has kept it running for decades since. Dress up a little and order the tasting format if it is offered, since this kitchen is built for a proper night out rather than a quick bowl of noodles.",
+      "tag": "EVENING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "splurge",
+      "timeOfDay": "evening",
+      "durationHours": 2,
+      "bookAhead": true,
+      "evidence": "Confirmed through the restaurant's own account of the chef's background and its long running Four Diamond recognition.",
+      "opener": false
+    },
+    {
+      "name": "Fellini's Pizza",
+      "kind": "restaurant",
+      "area": "Poncey Highland, Atlanta",
+      "why": "A pair of local musicians opened this pizza spot near Little Five Points decades ago and it has since spread across the city while keeping the same thin, foldable Atlanta style crust. Order a slice or two at the counter rather than committing to a whole pie if you are just passing through.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "evening",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed through the restaurant's own founding history and multiple current location listings across the city.",
+      "opener": false
+    },
+    {
+      "name": "Universal Joint",
+      "kind": "restaurant",
+      "area": "Oakhurst, Decatur",
+      "why": "This burger and beer bar started inside a converted service station and coined its own catchphrase about drinking well with others, which regulars still repeat unprompted. Order a smash burger and pick something unfamiliar off the beer list rather than sticking to what you already know.",
+      "tag": "EVENING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "cheap",
+      "timeOfDay": "evening",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "evidence": "Confirmed through a regional dining feature on the bar's history and current customer review platforms showing active hours.",
+      "opener": false
+    },
+    {
+      "name": "Aria",
+      "kind": "restaurant",
+      "area": "Buckhead, Atlanta",
+      "why": "A chef built this into the city's most polished fine dining room for over two decades before retiring and handing the restaurant to his longtime general manager, who has kept the same gracious service and modern American menu going. Ask for a booth near the back if quiet conversation matters more to you than being seen.",
+      "tag": "EVENING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "splurge",
+      "timeOfDay": "evening",
+      "durationHours": 2,
+      "bookAhead": true,
+      "evidence": "Confirmed through a regional dining critic's review of the ownership transition and current reservation platform listings.",
+      "opener": false
+    },
+    {
+      "name": "Atlanta Food & Wine Festival",
+      "kind": "experience",
+      "area": "various venues around Atlanta",
+      "why": "Each fall this festival fills tasting tents and paired dinners with chefs, sommeliers and mixologists from across the region, treating Southern cooking as something worth a proper showcase rather than a side note. Buy tickets to a single tasting session rather than trying to cover the whole weekend, since the format rewards depth over breadth.",
+      "tag": "BOOK AHEAD",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "splurge",
+      "timeOfDay": "afternoon",
+      "durationHours": 3,
+      "bookAhead": true,
+      "evidence": "Confirmed through the festival's own site and recent regional press coverage of its multi year run in the city.",
+      "opener": false
+    },
+    {
+      "name": "Taste of Atlanta",
+      "kind": "experience",
+      "area": "a rotating West Midtown venue, Atlanta",
+      "why": "This food festival has run for so long that its own reunions now bring back chefs from its earliest years, giving newer diners a sense of how much the city's restaurant scene has grown since it started. Wander between sampling stations rather than committing to one line, since the point is tasting broadly across dozens of kitchens at once.",
+      "tag": "BOOK AHEAD",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "afternoon",
+      "durationHours": 3,
+      "bookAhead": true,
+      "evidence": "Confirmed through regional press coverage of the festival's anniversary and its own site describing the current format.",
+      "opener": false
+    }
+  ],
+  "coverage": {
+    "byStyle": {
+      "Food first": 58,
+      "Nature": 8,
+      "With kids": 9,
+      "Museums": 14,
+      "Nightlife": 7,
+      "no style chip": 2
+    },
+    "byPriceBand": {
+      "mid": 30,
+      "cheap": 41,
+      "free": 10,
+      "splurge": 11
+    },
+    "byDurability": {
+      "institution": 44,
+      "stable": 41,
+      "fragile": 7
+    },
+    "byKind": {
+      "restaurant": 44,
+      "neighbourhood": 5,
+      "market": 7,
+      "cafe": 3,
+      "park": 6,
+      "trail": 2,
+      "experience": 8,
+      "museum": 8,
+      "sight": 4,
+      "bar": 4,
+      "shop": 1
+    },
+    "byTimeOfDay": {
+      "afternoon": 31,
+      "evening": 32,
+      "morning": 24,
+      "late": 5
+    },
+    "byTag": {
+      "CHEAP": 27,
+      "EVENING": 19,
+      "MORNING": 10,
+      "FREE": 11,
+      "DAY TRIP": 2,
+      "RAINY DAY": 8,
+      "BOOK AHEAD": 9,
+      "LATE": 6
+    },
+    "openers": 6,
+    "bookAhead": 20,
+    "total": 92
+  },
+  "thin": [
+    "Nightlife lens landed under the target range: seven entries rather than eight to ten, since further specific-venue candidates would have needed more search budget than was available.",
+    "Experiences lens is on the light side relative to a six to eight target ceiling only loosely met; the two seasonal food festivals added in the food-expansion pass help but no additional distinct guided-tour operators were verified beyond the ones already included.",
+    "The food-expansion pass added broad coverage of soul food, barbecue, Buford Highway immigrant kitchens, Southern fine dining, brunch, bakeries and neighbourhood food scenes (Decatur, Inman Park, Grant Park, Cabbagetown, Westside), but did not separately verify a standalone Atlanta-style hot dog institution or a dedicated fried chicken specialist beyond what is folded into the soul food and diner entries.",
+    "Sight, museum, park and trail lenses were not touched in this pass and reflect the original build only."
+  ],
+  "dropped_note": "Apache Cafe was researched as a candidate historic hip hop and spoken word venue but was confirmed closed after twenty years in Midtown, so it was dropped rather than included as a currently visitable spot. During the food-expansion pass the following researched candidates were dropped after search confirmed they are no longer trading or did not match the claimed location: Ann's Snack Bar (closed after fifty years), JCT Kitchen and Bar (closed), West Egg Cafe (closed after two decades), Daddy D'z BBQ Joynt (closed, site sold for greenway use), Thelma's Kitchen (closed), Watershed on Peachtree (closed), Empire State South (closed), Le Fat (closed), Gladys Knight's Signature Chicken and Waffles (all locations closed), Highland Bakery's original Old Fourth Ward flagship (closed its lease, only a Georgia State University area location remains), Pura Vida (closed), and a purported Nam Dae Mun location and a purported Cafe Efendi location on the Buford Highway corridor that searches placed in different metro Atlanta cities entirely rather than on the corridor. Mrs. Winner's Chicken & Biscuits was researched and confirmed still operating as a small remnant chain headquartered in Atlanta, but was left out for lacking one confident, distinctive current location to point readers toward."
+}

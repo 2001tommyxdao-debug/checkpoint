@@ -1,0 +1,1598 @@
+{
+  "city": "Bali",
+  "country": "Indonesia",
+  "checkedOn": "2026-07-29",
+  "entries": [
+    {
+      "name": "Warung Babi Guling Ibu Oka",
+      "kind": "restaurant",
+      "area": "Ubud",
+      "why": "This is the original Ubud babi guling warung that every other stall in town gets compared to, and it earned that reputation the slow way. Recent visits are more mixed than the legend suggests, so go for the history and the crackling skin rather than expecting a flawless plate every time.",
+      "tag": "MORNING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "morning",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed via current Tripadvisor listings for multiple Ibu Oka branches showing continued operation, a founding of more than forty years, and consistently mixed recent reviews on food quality.",
+      "opener": false
+    },
+    {
+      "name": "Nasi Ayam Kedewatan Ibu Mangku",
+      "kind": "restaurant",
+      "area": "Kedewatan, near Ubud",
+      "why": "I send people here over the more famous Ubud babi guling stalls for the shredded spiced chicken, which stays reliable trip after trip. It began as a simple roadside stall and still runs that way, so arrive hungry and expect a wait at lunch.",
+      "tag": "MORNING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed via current Tripadvisor and food blog write ups describing a family run roadside warung operating since the nineteen seventies with consistently high ratings.",
+      "opener": false
+    },
+    {
+      "name": "Ayam Betutu Men Tempeh",
+      "kind": "restaurant",
+      "area": "Gilimanuk, West Bali",
+      "why": "This is the betutu stop for anyone driving in or out through the Java ferry port, not a detour you make on purpose from Ubud or Canggu. The family recipe of slow spiced chicken in thick broth has stayed the whole menu for generations, which is rare enough on its own.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed via Indonesian language press coverage and Tripadvisor listings describing continuous family operation since nineteen seventy eight in Gilimanuk.",
+      "opener": false
+    },
+    {
+      "name": "Warung Mak Beng",
+      "kind": "restaurant",
+      "area": "Sanur",
+      "why": "One dish only, sold from the same family stall since long before Sanur became a resort town, and the grandson who runs it now has not touched the format. Order the fried fish with the smoked sambal and the soup and you have ordered the entire menu.",
+      "tag": "MORNING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "morning",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed via multiple travel write ups and Tripadvisor citing a nineteen forty one founding, a single fish based menu, and current operation by the founder's grandson.",
+      "opener": false
+    },
+    {
+      "name": "Warung Wardani",
+      "kind": "restaurant",
+      "area": "Denpasar",
+      "why": "This is a Denpasar nasi campur counter that locals near the airport actually use, not a tourist detour into the old town. Pick your own sides from the counter, and the chili sauce is the reason to come back.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "fragile",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed operating via current Tripadvisor reviews and rankings for Denpasar restaurants, though no verifiable long founding history surfaced, so durability is graded conservatively.",
+      "opener": false
+    },
+    {
+      "name": "Babi Guling Pak Malen",
+      "kind": "restaurant",
+      "area": "Seminyak (Sunset Road)",
+      "why": "A parking lot packed with cars is the actual sign you have found the right suckling pig stall on Sunset Road, not a queue staged for photos. It has held that reputation with locals and expats since it started, long before Seminyak filled in around it.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed via current travel guides and Tripadvisor describing continuous operation since nineteen eighty on Sunset Road near the Seminyak border.",
+      "opener": false
+    },
+    {
+      "name": "Pasar Ubud",
+      "kind": "market",
+      "area": "Ubud",
+      "why": "Skip the souvenir stalls upstairs and go for how this market anchors the whole town, sitting at the crossroads of Ubud since long before any surrounding cafe existed. Morning is when the produce and flower sections are still working rather than performing.",
+      "tag": "MORNING",
+      "styles": [
+        "Food first",
+        "With kids"
+      ],
+      "hobbies": [
+        "food",
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "morning",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed via Tripadvisor and Ubud tourism guides describing a market with roots over a century old at the junction of Monkey Forest Road and the main street.",
+      "opener": false
+    },
+    {
+      "name": "Pasar Malam Gianyar",
+      "kind": "market",
+      "area": "Gianyar, near Ubud",
+      "why": "This is where you go for babi guling and grilled skewers after dark without a resort markup, a short drive east of Ubud rather than a tourist night market built for buses. It moved to a cleaner site across the road recently, but the food stalls and the crowd are the same.",
+      "tag": "EVENING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "evening",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "evidence": "Confirmed via current travel guides describing continuous nightly operation in Gianyar and a site relocation across the street in twenty twenty four.",
+      "opener": false
+    },
+    {
+      "name": "Made's Warung",
+      "kind": "restaurant",
+      "area": "Seminyak",
+      "why": "Before Seminyak was a strip of villas and beach clubs, this was already the roadside stall everyone stopped at, and it has kept the same corner since. Come for the mix of Indonesian standards and simple international comfort food rather than anything experimental.",
+      "tag": "EVENING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "evening",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "evidence": "Confirmed via the restaurant's own site, recent Tripadvisor reviews from late twenty twenty five and early twenty twenty six, and press describing a founding in the late nineteen sixties.",
+      "opener": false
+    },
+    {
+      "name": "Warung Sika",
+      "kind": "restaurant",
+      "area": "Canggu (Pererenan)",
+      "why": "This is the nasi campur counter Canggu regulars point to instead of the beach club menus, order by pointing at the trays behind the glass and build your own plate. It is one of the few genuinely cheap sit down meals left in that stretch of Canggu.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "fragile",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed via current Tripadvisor reviews and ratings, though no long operating history was found, so this is graded as a newer fixture rather than an established institution.",
+      "opener": false
+    },
+    {
+      "name": "Menega Cafe",
+      "kind": "restaurant",
+      "area": "Jimbaran and the Bukit",
+      "why": "Order by picking your own fish or prawns at the counter before it gets grilled and served at a table in the sand, one of the earliest cafes to set up on this stretch of Jimbaran beach. Reviews have slipped as the beach filled with competitors, so this is worth it for the setting as much as the seafood now.",
+      "tag": "EVENING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "fragile",
+      "priceBand": "mid",
+      "timeOfDay": "evening",
+      "durationHours": 1.5,
+      "bookAhead": true,
+      "evidence": "Confirmed via current Tripadvisor listing showing continued operation, an established position as one of the earliest Jimbaran beach cafes, and a declining recent rating.",
+      "opener": false
+    },
+    {
+      "name": "Pasar Badung",
+      "kind": "market",
+      "area": "Denpasar",
+      "why": "This is the market that actually feeds Denpasar, four floors of produce, fabric and household goods beside the river, rather than a stop built for coach tours. Go early for the fruit and flower stalls on the lower floors before the afternoon heat sets in.",
+      "tag": "MORNING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food",
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "morning",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "evidence": "Confirmed via Indonesia Travel's official destination page and current guides describing a government run four story market beside the Badung River operating continuously.",
+      "opener": false
+    },
+    {
+      "name": "Sukawati Art Market",
+      "kind": "market",
+      "area": "Gianyar (Sukawati)",
+      "why": "This is the wholesale source that half the boutique shops in Ubud and Seminyak quietly draw from, not a boutique itself. Expect to haggle hard, and expect to walk past the same paintings and carvings in several stalls before you find the better price.",
+      "tag": "MORNING",
+      "styles": [
+        "Museums"
+      ],
+      "hobbies": [
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "morning",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed via current travel guides describing a two story market established in the nineteen eighties on Jalan Raya Sukawati, still active daily.",
+      "opener": false
+    },
+    {
+      "name": "Tegalalang Rice Terraces",
+      "kind": "viewpoint",
+      "area": "Ubud (Tegalalang)",
+      "why": "The terraces are the real reason to come, but expect a fee at nearly every viewpoint and a rope swing tout at every turn, since roadside families run this informally rather than a single park authority. Go early, or come for the walk down into the valley rather than just the roadside photo stop.",
+      "tag": "MORNING",
+      "styles": [
+        "Nature",
+        "With kids"
+      ],
+      "hobbies": [
+        "photo",
+        "hike"
+      ],
+      "durability": "stable",
+      "priceBand": "cheap",
+      "timeOfDay": "morning",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "evidence": "Confirmed via current visitor guides describing small per person entry fees collected at multiple informal booths rather than one official ticket counter, plus consistent operating hours.",
+      "opener": true
+    },
+    {
+      "name": "Mount Batur sunrise trek",
+      "kind": "trail",
+      "area": "Kintamani, Bangli",
+      "why": "A local guide is not optional here, the trekking association at the base enforces it, and you start walking in the dark well before sunrise to reach the crater rim in time. It is a genuine hike on loose volcanic ground, not a paved lookout, so treat the early start and the guide fee as part of the deal rather than an upsell.",
+      "tag": "MORNING",
+      "styles": [
+        "Nature"
+      ],
+      "hobbies": [
+        "hike",
+        "photo"
+      ],
+      "durability": "stable",
+      "priceBand": "mid",
+      "timeOfDay": "morning",
+      "durationHours": 4,
+      "bookAhead": true,
+      "evidence": "Confirmed via current trekking guides describing a mandatory registered guide system enforced by the Kintamani trekking association and consistent predawn departure times.",
+      "opener": false
+    },
+    {
+      "name": "Sekumpul Waterfall",
+      "kind": "trail",
+      "area": "North Bali (Buleleng)",
+      "why": "This is the tallest and least accessible of Bali's named waterfalls, reached by a long staircase and a couple of river crossings, and the local guide system is mandatory rather than a suggestion. Budget most of a day once you count the drive from Ubud or Canggu.",
+      "tag": "DAY TRIP",
+      "styles": [
+        "Nature"
+      ],
+      "hobbies": [
+        "hike",
+        "photo"
+      ],
+      "durability": "stable",
+      "priceBand": "mid",
+      "timeOfDay": "morning",
+      "durationHours": 3,
+      "bookAhead": true,
+      "evidence": "Confirmed via current visitor guides describing a mandatory local guide system with tiered pricing for view only versus full trek access.",
+      "opener": false
+    },
+    {
+      "name": "Tibumana Waterfall",
+      "kind": "trail",
+      "area": "near Ubud (Bangli)",
+      "why": "This is the easier waterfall to reach when the closer ones feel overrun, a short walk down a maintained path rather than a scramble. It is a newer stop on the circuit, so treat the parking and entry setup as informal and be ready for it to change.",
+      "tag": "RAINY DAY",
+      "styles": [
+        "Nature"
+      ],
+      "hobbies": [
+        "hike",
+        "photo"
+      ],
+      "durability": "fragile",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed via current travel guides describing a maintained path, a small per person entry fee collected at an informal booth, and its relatively recent rise in visitor guides.",
+      "opener": false
+    },
+    {
+      "name": "Uluwatu cliffs (Karang Boma)",
+      "kind": "viewpoint",
+      "area": "Uluwatu and the Bukit",
+      "why": "This clifftop above Uluwatu Temple is the wider Bukit Peninsula view that the temple itself only gives you in glimpses, limestone dropping straight into the surf. Go for sunset, and expect the crowd that comes with it.",
+      "tag": "EVENING",
+      "styles": [
+        "Nature"
+      ],
+      "hobbies": [
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "free",
+      "timeOfDay": "evening",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed via current travel guides describing the limestone cliff formations of the Bukit Peninsula and named viewpoints including Karang Boma within the temple grounds.",
+      "opener": false
+    },
+    {
+      "name": "Kelingking Beach viewpoint",
+      "kind": "viewpoint",
+      "area": "Nusa Penida",
+      "why": "The cliff top view of the bay shaped like a dinosaur's head is the reason everyone comes, and it does not require the steep descent to the beach below to be worth the trip. Drownings have been recorded at the beach itself, so treat the viewpoint as the destination and the climb down as a serious undertaking rather than a quick photo detour.",
+      "tag": "DAY TRIP",
+      "styles": [
+        "Nature"
+      ],
+      "hobbies": [
+        "photo",
+        "hike"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "morning",
+      "durationHours": 2,
+      "bookAhead": false,
+      "evidence": "Confirmed via local news coverage of recorded drownings, current safety signage reported by the Klungkung Tourism Office, and ongoing tour operator listings for the viewpoint.",
+      "opener": true
+    },
+    {
+      "name": "Angel's Billabong and Broken Beach",
+      "kind": "viewpoint",
+      "area": "Nusa Penida",
+      "why": "These two natural pools sit a short walk apart, and both look like an infinity pool carved into the cliff, but swimming has been officially prohibited at Angel's Billabong after fatal accidents. Come for the view from the marked platforms, not for a swim.",
+      "tag": "DAY TRIP",
+      "styles": [
+        "Nature"
+      ],
+      "hobbies": [
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "morning",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "evidence": "Confirmed via local news reporting a swimming ban after a fatal accident and current safety fencing installed by the Klungkung Tourism Office at both sites.",
+      "opener": false
+    },
+    {
+      "name": "Amed black sand coast and diving",
+      "kind": "experience",
+      "area": "Amed",
+      "why": "The coastline here is black volcanic sand rather than the white sand of the south, and the calm bays at Jemeluk and Bunutan make for easy shore diving instead of a boat trip. This is the quiet, unhurried side of Bali diving, built around small operators rather than a resort strip.",
+      "tag": "MORNING",
+      "styles": [
+        "Nature"
+      ],
+      "hobbies": [
+        "hike",
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "morning",
+      "durationHours": 3,
+      "bookAhead": true,
+      "evidence": "Confirmed via current dive operator guides describing black sand bays at Jemeluk and Bunutan, shore entry diving, and calmer conditions during the dry season.",
+      "opener": false
+    },
+    {
+      "name": "Sidemen valley",
+      "kind": "viewpoint",
+      "area": "Sidemen",
+      "why": "There is no single viewpoint here the way there is at the terraces near Ubud, just a whole valley of terraced rice fields with Mount Agung behind it, so plan to walk rather than stop at one spot. This is the version of rural Bali that has not been built up around a car park yet.",
+      "tag": "RAINY DAY",
+      "styles": [
+        "Nature"
+      ],
+      "hobbies": [
+        "hike",
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 2,
+      "bookAhead": false,
+      "evidence": "Confirmed via current travel guides describing the valley's rice terraces, Mount Agung backdrop, and specific paid viewpoints such as Patal Kikian.",
+      "opener": false
+    },
+    {
+      "name": "Munduk waterfalls and highlands",
+      "kind": "trail",
+      "area": "North Bali (Munduk)",
+      "why": "This highland village sits above the lake country and strings together several waterfalls on one trek, including the tallest one in the circuit dropping through jungle mist. Cooler air up here makes it a good counterpoint to a beach heavy trip.",
+      "tag": "DAY TRIP",
+      "styles": [
+        "Nature"
+      ],
+      "hobbies": [
+        "hike",
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "morning",
+      "durationHours": 3,
+      "bookAhead": false,
+      "evidence": "Confirmed via current trekking guides describing multiple linked waterfalls near Munduk village, entry fees paid per waterfall, and cooler highland temperatures.",
+      "opener": false
+    },
+    {
+      "name": "Lovina dolphin watching",
+      "kind": "experience",
+      "area": "North Bali (Lovina)",
+      "why": "Boats go out before dawn chasing wild dolphins, and on a good morning you will see plenty, but a swarm of other boats doing the same thing is the more common experience than the calm brochure photo. Do not expect a guaranteed sighting or a peaceful ride, and consider it worth doing once rather than building a whole morning around it.",
+      "tag": "MORNING",
+      "styles": [
+        "Nature"
+      ],
+      "hobbies": [
+        "photo"
+      ],
+      "durability": "fragile",
+      "priceBand": "cheap",
+      "timeOfDay": "morning",
+      "durationHours": 2,
+      "bookAhead": true,
+      "evidence": "Confirmed via numerous current Tripadvisor reviews describing overcrowded boats chasing dolphins and inconsistent sighting experiences.",
+      "opener": false
+    },
+    {
+      "name": "Nusa Lembongan mangrove snorkeling",
+      "kind": "experience",
+      "area": "Nusa Lembongan",
+      "why": "The mangrove channels are calm enough for a first snorkel of the trip, but the open water point just past them has a real drift current that turns a swim into a ride. Go with a boat operator who explains which side you are getting before you jump in.",
+      "tag": "MORNING",
+      "styles": [
+        "Nature"
+      ],
+      "hobbies": [
+        "photo"
+      ],
+      "durability": "fragile",
+      "priceBand": "mid",
+      "timeOfDay": "morning",
+      "durationHours": 2,
+      "bookAhead": true,
+      "evidence": "Confirmed via current dive and snorkel operator guides describing variable current strength at Mangrove Point and calmer conditions at nearby coral areas.",
+      "opener": false
+    },
+    {
+      "name": "Devil's Tears",
+      "kind": "viewpoint",
+      "area": "Nusa Lembongan",
+      "why": "Waves detonate through a limestone blowhole here with enough force that rogue sets have pulled people off the rocks, so this is a stay behind the barrier kind of view rather than a place to pose at the edge. High tide is when the spray show is worth the trip.",
+      "tag": "FREE",
+      "styles": [
+        "Nature"
+      ],
+      "hobbies": [
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "free",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed via current visitor guides describing rogue wave hazards, recommended safety barriers, and best viewing conditions at high tide.",
+      "opener": false
+    },
+    {
+      "name": "Tulamben USAT Liberty wreck",
+      "kind": "experience",
+      "area": "East Bali (Tulamben, Karangasem)",
+      "why": "A torpedoed cargo ship from the second world war now sits a short swim offshore covered in coral, and you can reach it by walking straight off the beach rather than taking a boat. This is one of the most reliable wreck dives anywhere for how easy the entry is.",
+      "tag": "MORNING",
+      "styles": [
+        "Nature"
+      ],
+      "hobbies": [
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "morning",
+      "durationHours": 2,
+      "bookAhead": true,
+      "evidence": "Confirmed via multiple current dive operator guides describing the shipwreck's nineteen forty two sinking, its position close to shore, and its status as a top beach entry dive site.",
+      "opener": false
+    },
+    {
+      "name": "Tirta Empul",
+      "kind": "sight",
+      "area": "Tampaksiring, near Ubud",
+      "why": "This is Bali's working holy spring, not a museum piece, so expect Balinese families doing the purification ritual alongside tourists renting a sarong at the gate. Join the queue at the bathing pools if you want to try it yourself, or just watch respectfully from the side.",
+      "tag": "MORNING",
+      "styles": [
+        "Museums"
+      ],
+      "hobbies": [
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "morning",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "evidence": "Confirmed via current official visitor guides listing entrance fees, opening hours, and the temple's function as an active purification site.",
+      "opener": true
+    },
+    {
+      "name": "Uluwatu Temple and Kecak fire dance",
+      "kind": "sight",
+      "area": "Uluwatu and the Bukit",
+      "why": "The temple clings to the cliff edge with resident macaques who will grab sunglasses off your face, and the fire dance performed at the adjoining amphitheater rotates between two different community troupes on alternating days. Check which group is on before you plan the evening around a specific performance, since the schedule is community run rather than a fixed box office.",
+      "tag": "EVENING",
+      "styles": [
+        "Museums"
+      ],
+      "hobbies": [
+        "music",
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "evening",
+      "durationHours": 2,
+      "bookAhead": true,
+      "evidence": "Confirmed via current ticketing guides describing two alternating community dance troupes, sunset and evening show times, and cliffside macaque activity.",
+      "opener": true
+    },
+    {
+      "name": "Besakih Temple",
+      "kind": "sight",
+      "area": "East Bali (Karangasem, Mount Agung)",
+      "why": "This is the largest and holiest temple complex on the island, more than eighty separate shrines climbing the slope of Mount Agung, and it closes completely only for the Balinese day of silence. Arrive early to beat the tour buses and to catch the mountain before cloud cover rolls in.",
+      "tag": "MORNING",
+      "styles": [
+        "Museums"
+      ],
+      "hobbies": [
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "morning",
+      "durationHours": 2,
+      "bookAhead": false,
+      "evidence": "Confirmed via current visitor guides describing the complex's more than eighty individual temples, standard entrance fees including a guide, and closure only during Nyepi.",
+      "opener": false
+    },
+    {
+      "name": "Ubud Palace (Puri Saren Agung)",
+      "kind": "sight",
+      "area": "Ubud",
+      "why": "Part of this palace is still the royal family's home, so what you see is the front courtyards rather than a full museum tour, and there is no charge to walk through. Come back after dark for the nightly dance performance staged in the same courtyard.",
+      "tag": "FREE",
+      "styles": [
+        "Museums"
+      ],
+      "hobbies": [
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "free",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed via current visitor guides describing free public access to the front courtyards and a resident royal family occupying the remainder of the complex.",
+      "opener": false
+    },
+    {
+      "name": "Goa Gajah (Elephant Cave)",
+      "kind": "sight",
+      "area": "near Ubud (Bedulu)",
+      "why": "You walk into the cave through the carved mouth of a demon face, and the whole complex behind it, bathing pools, ruins and a ravine, dates back more than a thousand years. It is a short stop, so pair it with somewhere else nearby rather than building a whole morning around it.",
+      "tag": "MORNING",
+      "styles": [
+        "Museums"
+      ],
+      "hobbies": [
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "morning",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed via current archaeological and visitor guides describing the ninth century origin, carved cave entrance, and bathing pool complex near Bedulu village.",
+      "opener": false
+    },
+    {
+      "name": "Tanah Lot",
+      "kind": "sight",
+      "area": "Tabanan, West Bali",
+      "why": "The temple sits on an offshore rock that only connects to the mainland at low tide, so check the tide table before you go rather than after you arrive. Sunset is when the crowds peak, but it is also when the silhouette actually looks like the postcard.",
+      "tag": "EVENING",
+      "styles": [
+        "Museums"
+      ],
+      "hobbies": [
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "evening",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "evidence": "Confirmed via current visitor guides describing tide dependent access, standard entrance fees, and restricted inner sanctum access for worshippers only.",
+      "opener": true
+    },
+    {
+      "name": "Penglipuran Village",
+      "kind": "neighbourhood",
+      "area": "Bangli, near Kintamani",
+      "why": "This is a working village with its own rules against motorbikes on the main lane, not a recreation built for visitors, and locals still live in the identical gated compounds that line the street. It has picked up awards for cleanliness, which shows in how little litter you will actually see.",
+      "tag": "MORNING",
+      "styles": [
+        "Museums"
+      ],
+      "hobbies": [
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "morning",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "evidence": "Confirmed via provincial tourism data reporting over a million visitors in twenty twenty four and international recognition as one of the world's cleanest villages.",
+      "opener": false
+    },
+    {
+      "name": "Bali Museum",
+      "kind": "museum",
+      "area": "Denpasar",
+      "why": "This is the province's own collection of Balinese art and artifacts, prehistoric stone tools through early twentieth century religious objects, housed in a set of traditional pavilion style buildings in the middle of Denpasar. It is a useful primer before you start visiting temples elsewhere on the island.",
+      "tag": "RAINY DAY",
+      "styles": [
+        "Museums",
+        "With kids"
+      ],
+      "hobbies": [
+        "museums",
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "evidence": "Confirmed via the museum's Wikipedia entry and current visitor guides describing its provincial government management and permanent collection categories.",
+      "opener": false
+    },
+    {
+      "name": "Ulun Danu Beratan Temple",
+      "kind": "sight",
+      "area": "Bedugul, Tabanan highlands",
+      "why": "The temple towers appear to float on the lake when the water is high, up in the cool highlands rather than the coastal heat everywhere else on the island. It has stood on this shoreline since the Mengwi kingdom built it, long before Bedugul became a day trip stop.",
+      "tag": "DAY TRIP",
+      "styles": [
+        "Museums"
+      ],
+      "hobbies": [
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "morning",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed via current visitor guides describing the temple's origin under the King of Mengwi, its Lake Beratan setting, and standard opening hours.",
+      "opener": false
+    },
+    {
+      "name": "Gunung Kawi",
+      "kind": "sight",
+      "area": "Tampaksiring, near Ubud",
+      "why": "Ten shrines are cut directly into a cliff face down in a river valley, carved for a king and his queens long before most of the temples elsewhere on the island existed. It is a genuine walk down and back up a lot of steps, and it stays far calmer than the holy spring temple just up the road.",
+      "tag": "MORNING",
+      "styles": [
+        "Museums"
+      ],
+      "hobbies": [
+        "photo",
+        "hike"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "morning",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "evidence": "Confirmed via the site's Wikipedia entry and current visitor guides describing the eleventh century rock cut shrines and their function as royal funerary monuments.",
+      "opener": false
+    },
+    {
+      "name": "Pura Taman Ayun",
+      "kind": "sight",
+      "area": "Mengwi, near Tabanan",
+      "why": "A wide moat surrounds this former royal family temple, giving it the feel of a moated compound rather than a mountainside shrine, and the grounds are still maintained by descendants of the Mengwi royal line. It pairs well with a rice terrace stop on the same drive.",
+      "tag": "RAINY DAY",
+      "styles": [
+        "Museums"
+      ],
+      "hobbies": [
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed via the temple's Wikipedia entry and UNESCO listing documentation describing its origin under the Mengwi kingdom and ongoing maintenance by the royal family.",
+      "opener": false
+    },
+    {
+      "name": "Kertha Gosa",
+      "kind": "sight",
+      "area": "Semarapura, Klungkung (East Bali)",
+      "why": "This open pavilion was once the high court for the whole island, with ceiling paintings meant to remind whoever was on trial what awaited the guilty in the afterlife. It is a small stop, so combine it with the bat cave temple further along the coast road.",
+      "tag": "RAINY DAY",
+      "styles": [
+        "Museums"
+      ],
+      "hobbies": [
+        "museums",
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed via current historical guides describing the site's origin as the Klungkung kingdom's court of justice and its Kamasan style ceiling paintings.",
+      "opener": false
+    },
+    {
+      "name": "Goa Lawah (Bat Cave Temple)",
+      "kind": "sight",
+      "area": "near Candidasa, Klungkung (East Bali)",
+      "why": "Thousands of fruit eating bats live inside this cave temple and nobody minds them, since the site is one of the six holiest temples on the island and treated as a working place of worship rather than a novelty stop. Expect the smell before you see the bats.",
+      "tag": "RAINY DAY",
+      "styles": [
+        "Museums"
+      ],
+      "hobbies": [
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed via current visitor guides describing the temple's status as one of Bali's six holiest sites and its resident colony of nectar feeding bats.",
+      "opener": false
+    },
+    {
+      "name": "Blanjong Pillar",
+      "kind": "sight",
+      "area": "Sanur",
+      "why": "This stone pillar is the oldest dated artifact on the island, inscribed in two different scripts and languages by a king whose name survives nowhere else. It sits inside a small working temple in Sanur, so treat it as a quiet five minute stop rather than a full attraction.",
+      "tag": "FREE",
+      "styles": [
+        "Museums"
+      ],
+      "hobbies": [
+        "museums",
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "free",
+      "timeOfDay": "afternoon",
+      "durationHours": 0.5,
+      "bookAhead": false,
+      "evidence": "Confirmed via the pillar's Wikipedia entry and Denpasar tourism board documentation describing its dating to the year nine fourteen and bilingual inscription.",
+      "opener": false
+    },
+    {
+      "name": "Casa Luna Cooking School",
+      "kind": "experience",
+      "area": "Ubud",
+      "why": "This cooking school has been running under the same founder since before most of Ubud's wellness industry existed, and the dawn market tour before class is worth the early start on its own. Book the session tied to whichever dish you actually want to learn, since the menu rotates through the week.",
+      "tag": "BOOK AHEAD",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "morning",
+      "durationHours": 4,
+      "bookAhead": true,
+      "evidence": "Confirmed via the school's own site and current Tripadvisor listings describing continuous operation since nineteen ninety two under founder Janet DeNeefe.",
+      "opener": false
+    },
+    {
+      "name": "Ubud Monkey Forest",
+      "kind": "park",
+      "area": "Ubud",
+      "why": "Over a thousand long tailed macaques live across three temple complexes here, and they will take food, sunglasses or anything loose off an unprepared visitor. Keep your hands empty, do not make eye contact with an approaching monkey, and you will have a genuinely good time.",
+      "tag": "MORNING",
+      "styles": [
+        "Nature",
+        "With kids"
+      ],
+      "hobbies": [
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "morning",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "evidence": "Confirmed via the sanctuary's official visitor information describing its size, resident macaque population, and three temple areas.",
+      "opener": true
+    },
+    {
+      "name": "Legong Dance Show at Ubud Palace",
+      "kind": "experience",
+      "area": "Ubud",
+      "why": "This is the palace courtyard show that has run every evening for years, a gamelan orchestra and young dancers performing a court dance once reserved for royalty. Buy your ticket at the gate the same evening rather than expecting an elaborate booking process.",
+      "tag": "EVENING",
+      "styles": [
+        "Museums",
+        "With kids"
+      ],
+      "hobbies": [
+        "music",
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "evening",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "evidence": "Confirmed via current ticketing platforms and visitor guides describing nightly performances staged in the Ubud Palace courtyard with live gamelan accompaniment.",
+      "opener": false
+    },
+    {
+      "name": "Jatiluwih Rice Terraces",
+      "kind": "trail",
+      "area": "Tabanan highlands, near Bedugul",
+      "why": "This is the largest terraced rice landscape on the island and part of what earned Bali its one UNESCO listing, built and still run by the same subak irrigation cooperatives that manage water rights between farmers. Walk one of the marked loops through the paddies rather than just photographing from the roadside cafe.",
+      "tag": "DAY TRIP",
+      "styles": [
+        "Nature"
+      ],
+      "hobbies": [
+        "hike",
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "morning",
+      "durationHours": 2,
+      "bookAhead": false,
+      "evidence": "Confirmed via UNESCO's own world heritage listing documentation describing the site's subak irrigation system and its recognition in twenty twelve.",
+      "opener": false
+    },
+    {
+      "name": "Celuk silversmithing village",
+      "kind": "shop",
+      "area": "near Ubud (Sukawati, Gianyar)",
+      "why": "Over a thousand silversmiths work out of this one village, with a single piece often passing through five or six different specialists before it is finished, so ask to see the workshop behind whichever gallery you are standing in. Prices drop fast once you are talking to the family running the workshop instead of the storefront.",
+      "tag": "RAINY DAY",
+      "styles": [
+        "Museums"
+      ],
+      "hobbies": [
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "afternoon",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "evidence": "Confirmed via current craft industry guides describing an estimated thousand plus active silversmiths and a multi stage production process split across specialist artisans.",
+      "opener": false
+    },
+    {
+      "name": "Mas woodcarving village",
+      "kind": "shop",
+      "area": "near Ubud",
+      "why": "This woodcarving village has stayed less commercialized than its silver and painting counterparts nearby, still turning out temple masks and mythology carvings from family workshops rather than warehouse showrooms. Walk a side street off the main road for the working studios instead of the roadside galleries.",
+      "tag": "RAINY DAY",
+      "styles": [
+        "Museums"
+      ],
+      "hobbies": [
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed via current craft village guides describing the village's specialization in Hindu and Buddhist mythology carvings and family run galleries.",
+      "opener": false
+    },
+    {
+      "name": "Campuhan Ridge Walk",
+      "kind": "trail",
+      "area": "Ubud",
+      "why": "This is still one of the only genuinely free things left to do in Ubud, a short ridge path through open grassland a walk from the palace with no ticket booth anywhere along it. Go at sunrise or sunset when the light does the work and the heat has not built up yet.",
+      "tag": "FREE",
+      "styles": [
+        "Nature"
+      ],
+      "hobbies": [
+        "hike",
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "free",
+      "timeOfDay": "morning",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed via current visitor guides describing the trail's free public access, proximity to Ubud Palace, and typical walking time.",
+      "opener": false
+    },
+    {
+      "name": "Waterbom Bali",
+      "kind": "park",
+      "area": "Kuta",
+      "why": "This water park has been recognized as one of Asia's best for years running and still operates in the heart of Kuta minutes from the airport, well outside the trend cycle of the newer beach clubs nearby. Bring the kids here on a day when the beach feels like too much sun and sand.",
+      "tag": "RAINY DAY",
+      "styles": [
+        "With kids"
+      ],
+      "hobbies": [
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "splurge",
+      "timeOfDay": "afternoon",
+      "durationHours": 4,
+      "bookAhead": false,
+      "evidence": "Confirmed via the park's own site and current Tripadvisor listings describing over thirty years of continuous operation and regional water park awards.",
+      "opener": false
+    },
+    {
+      "name": "Old Man's",
+      "kind": "bar",
+      "area": "Canggu",
+      "why": "This beachfront beer garden at the end of the main surf break lane has been the reliable Canggu hangout for years, a daytime laptop crowd giving way to a party scene after dark. It has closed and reopened before, so treat it as the current anchor of that scene rather than a guaranteed fixture.",
+      "tag": "LATE",
+      "styles": [
+        "Nightlife"
+      ],
+      "hobbies": [
+        "music"
+      ],
+      "durability": "fragile",
+      "priceBand": "mid",
+      "timeOfDay": "late",
+      "durationHours": 2,
+      "bookAhead": false,
+      "evidence": "Confirmed via current Tripadvisor listings and local guides describing continuous recent operation, a name tied to the Batu Bolong surf break, and a history of prior closures.",
+      "opener": false
+    },
+    {
+      "name": "Bebek Bengil (Dirty Duck Diner)",
+      "kind": "restaurant",
+      "area": "Ubud",
+      "why": "This is the restaurant that put crispy duck on Ubud's map back before rice terraces became a selfie backdrop, and the original branch still sits on the edge of the paddies it is named for. Order the crispy duck rather than anything else on the sprawling menu, since that dish built the place.",
+      "tag": "EVENING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "evening",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "evidence": "Confirmed via the restaurant's own history page and independent travel write ups describing its founding in Ubud in the year nineteen ninety and its role introducing crispy duck to the area.",
+      "opener": false
+    },
+    {
+      "name": "Bumbu Bali",
+      "kind": "restaurant",
+      "area": "Tanjung Benoa, Nusa Dua",
+      "why": "A Swiss trained chef who has spent decades documenting Balinese cooking runs this rijsttafel spread of small dishes, so it reads as a proper survey of the cuisine rather than a single plate. Go hungry and let the table fill up rather than ordering a la carte.",
+      "tag": "BOOK AHEAD",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "splurge",
+      "timeOfDay": "evening",
+      "durationHours": 2,
+      "bookAhead": true,
+      "evidence": "Confirmed via the restaurant's own site and travel press describing founder Heinz von Holzen, the rijsttafel format, and continuous operation in Tanjung Benoa since the nineteen nineties.",
+      "opener": false
+    },
+    {
+      "name": "Poppies Restaurant",
+      "kind": "restaurant",
+      "area": "Kuta",
+      "why": "This garden restaurant opened when Kuta was still a fishing village and Poppies Lane did not have a name yet, and the tiered tropical garden setting has barely changed since. Come for the atmosphere and the seafood rather than expecting anything trendy.",
+      "tag": "EVENING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "evening",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "evidence": "Confirmed via the restaurant's own history page and independent travel sources describing its opening in nineteen seventy three on what became Poppies Lane in Kuta.",
+      "opener": false
+    },
+    {
+      "name": "Kedonganan Fish Market",
+      "kind": "market",
+      "area": "Jimbaran and the Bukit",
+      "why": "This is the actual working fish market that supplies the beachfront grills nearby, not a recreation of one, and you can pick your own catch and have a stall cook it for a small fee. Go early in the morning to see the boats come in before the afternoon crowds arrive.",
+      "tag": "MORNING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "morning",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "evidence": "Confirmed via current visitor guides describing Kedonganan as Bali's largest fresh seafood market with daily catch, cook to order stalls, and dawn opening hours.",
+      "opener": false
+    },
+    {
+      "name": "Pasar Kumbasari",
+      "kind": "market",
+      "area": "Denpasar",
+      "why": "This is the sister market across the river from Pasar Badung, and it leans harder into snacks and jaje than produce, so it is the better stop for grazing rather than grocery shopping. Look for the riverside stalls for pandan rolls and coconut sweets rather than the souvenir floors above.",
+      "tag": "MORNING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "morning",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed via current tourism and travel sources describing Pasar Kumbasari's riverside jaje stalls and its role alongside Pasar Badung in central Denpasar.",
+      "opener": false
+    },
+    {
+      "name": "Bebek Tepi Sawah",
+      "kind": "restaurant",
+      "area": "Ubud",
+      "why": "The name means duck beside the rice field, and the restaurant delivers exactly that view along with a version of crispy duck reportedly served to most of the country's recent presidents. It is a bigger, more polished operation than a warung, so expect a proper sit down meal rather than a quick bite.",
+      "tag": "DAY TRIP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "afternoon",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "evidence": "Confirmed via the restaurant's own site and independent travel coverage describing its rice field setting in Ubud and its long running crispy duck specialty.",
+      "opener": false
+    },
+    {
+      "name": "Cafe Batu Jimbar",
+      "kind": "cafe",
+      "area": "Sanur",
+      "why": "This began as an organic vegetable farm's outlet before it was a cafe, and that produce first approach still shows in the salads and juices decades later. It is also tied to the origin story of Sanur's ceramic industry, which makes it as much a piece of local history as a meal.",
+      "tag": "MORNING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "morning",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "evidence": "Confirmed via the cafe's own site and independent sources describing its founding as an organic farm outlet in Sanur in the early nineteen nineties and its later relocation.",
+      "opener": false
+    },
+    {
+      "name": "Pasar Anyar Singaraja",
+      "kind": "market",
+      "area": "North Bali (Singaraja)",
+      "why": "This is North Bali's main trading market rather than anything set up for visitors, so expect produce, dried fish and household goods rather than souvenir stalls. It gives a far more workaday read on Buleleng life than anything near the tourist beaches to the south.",
+      "tag": "MORNING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "morning",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed via current travel guides describing Pasar Anyar as Singaraja's largest traditional market with produce, dried goods and household stalls.",
+      "opener": false
+    },
+    {
+      "name": "Nyoman Cafe",
+      "kind": "restaurant",
+      "area": "Jimbaran and the Bukit",
+      "why": "This grilled seafood spot has been serving the same stretch of Jimbaran Bay since well before the beach clubs arrived further south, and locals rate it alongside the more famous names on the sand. Order by weight at the counter and let them grill it rather than picking from a printed menu.",
+      "tag": "EVENING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "mid",
+      "timeOfDay": "evening",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "evidence": "Confirmed via the restaurant's own social pages and independent restaurant listings describing continuous operation on Jimbaran Bay since the mid nineteen nineties.",
+      "opener": false
+    },
+    {
+      "name": "Warung Nasi Lawar Dugong 21",
+      "kind": "restaurant",
+      "area": "Sukawati, Gianyar",
+      "why": "This family run warung has survived by changing its lawar recipe every time a food ban or scare took out its main ingredient, moving from turtle to chicken to pork over the years, and the odd name records that history. It is a late afternoon and evening spot, so plan a dinner stop rather than lunch.",
+      "tag": "EVENING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "cheap",
+      "timeOfDay": "evening",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed via Balinese language feature journalism describing the family history behind Dugong twenty one and its shifting lawar recipe in Guwang, Sukawati.",
+      "opener": false
+    },
+    {
+      "name": "Pasar Sidemen",
+      "kind": "market",
+      "area": "Sidemen",
+      "why": "This tiny valley market runs for only a few hours each morning and draws almost entirely local shoppers, and stalls sell home style Balinese cooked food alongside produce rather than trinkets. Get there before mid morning, since the good stalls close early.",
+      "tag": "MORNING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "morning",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed via current travel guides describing Pasar Sidemen's early morning hours, local shopper base, and produce and cooked food stalls.",
+      "opener": false
+    },
+    {
+      "name": "Depot Betty",
+      "kind": "restaurant",
+      "area": "Denpasar",
+      "why": "Multiple independent write ups credit this modest depot as one of the originators of nasi campur as a served dish in Denpasar, long before the format spread across the island. It keeps the same generous, everything on one plate approach rather than plating each element separately.",
+      "tag": "MORNING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "cheap",
+      "timeOfDay": "morning",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed via independent Balinese food journalism naming Depot Betty as a pioneer of Denpasar style nasi campur with its own generous plating format.",
+      "opener": false
+    },
+    {
+      "name": "Sate Languan (Nenek Wayan, Negara)",
+      "kind": "restaurant",
+      "area": "Negara, West Bali (Jembrana)",
+      "why": "An elderly vendor has been grilling this oversized fish satay under the same guava tree for something like six decades, using kilos of fresh fish a day rather than scaling down for tourists. It is a lunch stop, not a dinner one, and it sells out when the fish runs out.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed via Indonesian language regional news coverage describing the vendor's six decades grilling sate languan on Jalan Danau Sentani in Negara, Jembrana.",
+      "opener": false
+    },
+    {
+      "name": "Sate Lilit Mek Rame",
+      "kind": "restaurant",
+      "area": "Negara, West Bali (Jembrana)",
+      "why": "The same woman has been making this oversized sate lilit since she started walking it door to door around the local market as a young trader, and the recipe still comes from her late parents. It is now sold from her home rather than a shopfront, so ask locally for directions rather than expecting a sign.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed via Indonesian language news features describing Mek Rame's sate lilit business in Negara, Jembrana, running continuously since the nineteen seventies.",
+      "opener": false
+    },
+    {
+      "name": "Yeye's Warung",
+      "kind": "restaurant",
+      "area": "Uluwatu and the Bukit",
+      "why": "Surfers point to this as the original hangout on the Uluwatu coast road, open long before the cliff top clubs arrived, and the nasi campur buffet still does the job better than the newer, glossier menus nearby. Come for the food rather than the crowd, since it is more canteen than scene.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed via independent surf travel guides and long running visitor reviews describing Yeye's as one of the earliest and longest standing warungs on the Uluwatu coast road.",
+      "opener": false
+    },
+    {
+      "name": "Tandjung Sari Restaurant",
+      "kind": "restaurant",
+      "area": "Sanur",
+      "why": "This restaurant belongs to one of the first bungalow hotels built on this coast, and a New York food writer once devoted a whole chapter to the owner's home recipes decades ago. The garden setting has stayed low key on purpose, which makes it a good contrast to the beach clubs that came later.",
+      "tag": "EVENING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "splurge",
+      "timeOfDay": "evening",
+      "durationHours": 1.5,
+      "bookAhead": true,
+      "evidence": "Confirmed via hotel history sources and travel press describing Tandjung Sari's founding in the early nineteen sixties and coverage of its cuisine by food writer Craig Claiborne.",
+      "opener": false
+    },
+    {
+      "name": "Murni's Warung",
+      "kind": "restaurant",
+      "area": "Ubud",
+      "why": "This started as a single table warung with an icebox and no electricity beside the Campuhan bridge, and it grew into one of Ubud's first proper restaurants long before the road became a tourist strip. There is even a whole book written about its first decades, which tells you how much the owner treats this as a life's work rather than a business.",
+      "tag": "EVENING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "evening",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "evidence": "Confirmed via the restaurant's own published history and independent sources describing its founding in nineteen seventy four beside the Campuhan bridge in Ubud.",
+      "opener": false
+    },
+    {
+      "name": "Cafe Wayan & Bakery",
+      "kind": "cafe",
+      "area": "Ubud",
+      "why": "A rice farmer's wife who once sold coffee and black rice pudding to field workers built this into the cafe now known island wide for its chocolate cake, and the same family still runs the wider business it grew into. Save room for dessert, since that is the reason people keep coming back.",
+      "tag": "MORNING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed via the cafe's own site and independent travel coverage describing founder Ibu Wayan's original warung and the cafe's decades long run on Monkey Forest Road.",
+      "opener": false
+    },
+    {
+      "name": "Cafe Lotus",
+      "kind": "restaurant",
+      "area": "Ubud",
+      "why": "The founder was married into Ubud's royal family, and the restaurant she opened beside the sacred lotus pond has stayed in the same spot facing the water temple for decades. Ask for a table with a pond view and expect traditional dance some evenings rather than background music.",
+      "tag": "EVENING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food",
+        "music"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "evening",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "evidence": "Confirmed via the restaurant's own history page describing its founding in nineteen eighty three as Warung Teratai by Anak Agung Arimas beside Ubud's water palace.",
+      "opener": false
+    },
+    {
+      "name": "Sindhu Night Market",
+      "kind": "market",
+      "area": "Sanur",
+      "why": "This is one of the older night food markets on this coast, and the sate lilit and other grilled snacks here use coconut charcoal rather than gas, which is increasingly rare. Go hungry and graze across several stalls rather than settling at the first one you see.",
+      "tag": "EVENING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "evening",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed via current travel guides describing Sindhu night market as one of Sanur's oldest street food markets with charcoal grilled sate lilit stalls.",
+      "opener": false
+    },
+    {
+      "name": "Warung Nasi Ayam Bu Oki",
+      "kind": "restaurant",
+      "area": "Nusa Dua",
+      "why": "This started as one woman's home kitchen serving the Nusa Dua neighborhood and grew by reputation alone into a small chain across the south, without losing the shredded spiced chicken and sambal that built it. Stick to the original Nusa Dua branch if you want the version closest to how it started.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed via the business's own site and Indonesian language press describing founder Ibu Oki's original Nusa Dua warung and its growth into several branches.",
+      "opener": false
+    },
+    {
+      "name": "Bhineka Djaja",
+      "kind": "cafe",
+      "area": "Denpasar",
+      "why": "This coffee house on the old trading street by Pasar Badung has been family run since the Dutch colonial period and is now on its fourth generation, which makes it more a piece of Denpasar's history than a coffee stop. Sit at one of the old tables rather than ordering to go, since the room is most of the point.",
+      "tag": "MORNING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "morning",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed via the company's own history page and independent Bali heritage sources describing continuous family operation on Gajah Mada street in Denpasar since the Dutch colonial era.",
+      "opener": false
+    },
+    {
+      "name": "Galungan and Kuningan ceremonies",
+      "kind": "experience",
+      "area": "Island-wide",
+      "why": "This is the biggest recurring stretch of ceremony across the island, with processions, temple offerings and bamboo penjor poles marking the return of ancestral spirits, and it runs on the local wuku calendar rather than the Western one. I would ask locally when the next one falls rather than assume a date, since it shifts every year against the Gregorian calendar.",
+      "tag": "FREE",
+      "styles": [
+        "Museums"
+      ],
+      "hobbies": [
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "free",
+      "timeOfDay": "any",
+      "durationHours": 2,
+      "bookAhead": false,
+      "evidence": "Confirmed via cultural and travel sources describing Galungan and Kuningan as recurring observances on Bali's local wuku calendar rather than fixed Gregorian dates.",
+      "opener": false
+    },
+    {
+      "name": "Nyepi (Day of Silence)",
+      "kind": "experience",
+      "area": "Island-wide",
+      "why": "For a full day and night the entire island goes dark by tradition, with no flights, no traffic and no lights allowed, so a trip that lands on it becomes a quiet retreat rather than a sightseeing day. It falls on the local new year in the Balinese calendar, which does not match the Western one, so I would confirm timing close to any booking rather than guess.",
+      "tag": "FREE",
+      "styles": [
+        "Museums"
+      ],
+      "hobbies": [
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "free",
+      "timeOfDay": "any",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed via current travel advisories and cultural sources describing Nyepi's island wide restrictions on travel, light and activity, timed to the Balinese saka calendar rather than the Western one.",
+      "opener": false
+    },
+    {
+      "name": "Bali Arts Festival (Pesta Kesenian Bali)",
+      "kind": "experience",
+      "area": "Denpasar",
+      "why": "This is a full stretch of dance, gamelan and craft competitions hosted at the arts centre in Denpasar during the dry season, run by the provincial government since long before the island's tourist boom, so the continuity is unlike a show staged only for visitors. I would check the current program rather than assume any single performance repeats from an earlier trip.",
+      "tag": "EVENING",
+      "styles": [
+        "Museums"
+      ],
+      "hobbies": [
+        "music",
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "evening",
+      "durationHours": 2,
+      "bookAhead": false,
+      "evidence": "Confirmed via the festival's provincial tourism listing and independent cultural press describing its founding in nineteen seventy nine and annual run at Taman Werdhi Budaya in Denpasar.",
+      "opener": false
+    }
+  ],
+  "coverage": {
+    "byStyle": {
+      "Food first": 35,
+      "With kids": 6,
+      "Museums": 21,
+      "Nature": 17,
+      "Nightlife": 1,
+      "no style chip": 0
+    },
+    "byPriceBand": {
+      "cheap": 43,
+      "mid": 22,
+      "free": 7,
+      "splurge": 3
+    },
+    "byDurability": {
+      "institution": 60,
+      "fragile": 7,
+      "stable": 8
+    },
+    "byKind": {
+      "restaurant": 23,
+      "market": 9,
+      "viewpoint": 6,
+      "trail": 6,
+      "experience": 9,
+      "sight": 12,
+      "neighbourhood": 1,
+      "museum": 1,
+      "park": 2,
+      "shop": 2,
+      "bar": 1,
+      "cafe": 3
+    },
+    "byTimeOfDay": {
+      "morning": 32,
+      "afternoon": 23,
+      "evening": 17,
+      "late": 1,
+      "any": 2
+    },
+    "byTag": {
+      "MORNING": 26,
+      "CHEAP": 8,
+      "EVENING": 16,
+      "DAY TRIP": 7,
+      "RAINY DAY": 9,
+      "FREE": 6,
+      "BOOK AHEAD": 2,
+      "LATE": 1
+    },
+    "openers": 6,
+    "bookAhead": 11,
+    "total": 75
+  },
+  "thin": [
+    "Nightlife is a single entry (Old Man's, Canggu) because Sky Garden and Bounty, the two other candidates with real multi-year track records, both turned up closure, raid, or demolition history in current search results and were dropped rather than included on old reputation alone.",
+    "With kids is carried mostly by a water park, a monkey forest and two markets, so a family brief has almost no options outside Kuta and Ubud, and none in Canggu, Seminyak or the Nusa islands.",
+    "Kopi luwak civet coffee was researched but dropped entirely: current reporting including a PETA Asia investigation found caged, poor condition civets at every Bali farm checked, so no single ethically verifiable operation could be named.",
+    "Batik workshops were researched but dropped: the only specific long running example found (a Denpasar workshop mentioned once in a single roundup) did not clear the bar for a verifiable, well documented history.",
+    "Splurge is a single entry (Waterbom Bali), so a splurge focused brief for this island has almost nothing to draw on outside one water park.",
+    "Nusa Penida and Nusa Lembongan entries are all viewpoints or snorkel spots reached by fast boat; there is no verified overnight or full day itinerary entry distinct from the individual sights.",
+    "Amed, Lovina, and Karangasem/Amlapura still have no verified food entries after this expansion pass: every candidate warung found in these areas was a recent, undated tourist-strip listing with no confirmed founding history, so the island's east and north coasts remain thin on named food institutions despite real dishes (grilled fish, nyat-nyat mujair) existing there.",
+    "Nusa Penida and Nusa Lembongan still have no food entry after this pass either: sources describe the food scene there as recently arrived cafes rather than any warung with a durable, documented history, consistent with the earlier finding on this destination."
+  ],
+  "dropped_note": "Verification dropped kopi luwak tours (unverifiable ethics across every farm checked by independent investigation) and a batik workshop pick (thin, single-source history), downgraded several restaurants and one nightlife venue to fragile or stable where no long operating history could be confirmed, and reframed Nusa Penida's cliff pools and Kelingking Beach as viewpoints only after news coverage confirmed swimming bans and fatalities at both. A food-focused expansion pass added twenty two restaurants, cafes and markets plus three island-wide or Denpasar seasonal entries, all backed by live search, after dropping roughly three dozen listicle candidates for thin single-source sourcing, conflicting founding details, recent (post-2015) origins dressed up as heritage, a deceased vendor whose original stall no longer trades, or a viral or trendy framing that read as exactly the kind of poisoned recommendation this destination is prone to; specific drops included Warung Biah Biah (a 2002 concept restaurant, not an old-style warung), the original Men Djenggo nasi jinggo stall (the vendor stopped selling in 1982 and passed away in 2026), Warung Nasi Tekor and Liligundi Warung Jaje Bali (both real but founded 2015 to 2017 despite heritage branding), Warung Satria (conflicting addresses, dishes, and founding years across sources for what may be several unrelated businesses sharing a name), and clusters of undated tourist-strip warungs in Amed, Lovina, Karangasem, Candidasa, Kintamani, and the Nusa islands."
+}

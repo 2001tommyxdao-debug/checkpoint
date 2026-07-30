@@ -1,0 +1,2052 @@
+{
+  "city": "Rome",
+  "country": "Italy",
+  "checkedOn": "2026-07-29",
+  "entries": [
+    {
+      "name": "Mercato di Testaccio",
+      "kind": "market",
+      "area": "Testaccio, between the Aventine and the Tiber",
+      "why": "The stalls here still serve the neighbourhood, greengrocers and a fishmonger alongside the counters selling lunch, so it stays a working market rather than a food hall. It shuts by mid-afternoon and closes on Sundays, so come hungry and come early.",
+      "tag": "MORNING",
+      "styles": [
+        "Food first",
+        "With kids"
+      ],
+      "hobbies": [
+        "food",
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "morning",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "opener": true,
+      "evidence": "Merged from two research passes. The market's own official website is live with a stall directory listing produce sellers, a fishmonger and street-food counters, plus an event programme. A live OpenStreetMap query returns Nuovo Mercato Testaccio as an indoor marketplace in Testaccio with hours Mon-Sat morning to mid-afternoon. English and Italian Wikipedia confirm the 2012 move from Piazza Testaccio into the Via Galvani building. Area corrected: Italian Wikipedia places the Aventine to the east, so it is not south of the Aventine. Municipally run covered market. The Campo de' Fiori comparison and the claim that the food counters sit at the back of the hall were stripped as unsourced. Checked July 2026."
+    },
+    {
+      "name": "Nuovo Mercato Esquilino",
+      "kind": "market",
+      "area": "Esquilino, behind Piazza Vittorio",
+      "why": "A big covered municipal market behind Piazza Vittorio, well off the usual tourist circuit, where the stalls reflect how this part of the city actually shops. Worth a wander if you want the working Rome rather than the postcard version.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "morning",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed by live query against OpenStreetMap: a marketplace and market building named Nuovo Mercato Esquilino, addressed at Piazza Vittorio Emanuele II and Via Filippo Turati in the Esquilino district, record last edited 1 July 2026. Municipal covered market, not a single trader. This rests on one current source; no official website was reachable."
+    },
+    {
+      "name": "Pizzarium Bonci",
+      "kind": "shop",
+      "area": "Trionfale, out past the Vatican walls",
+      "why": "Bonci's pizza al taglio counter, out past the Vatican walls and worth the trek away from the tourist pizzerias near the museums. Go around lunch and take whatever looks best at the counter.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 0.75,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed on the operator's own live official website, which lists Pizzarium at Via della Meloria 43, Rome, and carries news items dated 22 July 2026 and May 2026. The most demonstrably current source in the set. Checked July 2026."
+    },
+    {
+      "name": "Bar San Calisto",
+      "kind": "bar",
+      "area": "Trastevere, on Piazza di San Calisto",
+      "why": "A Trastevere fixture that has traded on the same piazza for decades and stayed cheap while the neighbourhood around it did not. It reopened after a refit, so expect the prices and the mixed local crowd rather than the old worn-in interior.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first",
+        "Nightlife"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "late",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Merged from two research passes, keeping the more current read. Its own live website describes it as being in the heart of Trastevere since 1969 and carries 2026 posts and a working shop; OpenStreetMap/Nominatim places it at Piazza di San Calisto 3/4/5 in Trastevere, record last edited 25 May 2026. Italian news coverage (RomaToday, Fanpage) and Wanted in Rome report roughly six weeks of renovation closure and a reopening on 26 February 2026, so any description of an untouched interior is out of date. Checked July 2026."
+    },
+    {
+      "name": "Sant'Eustachio Il Caffè",
+      "kind": "cafe",
+      "area": "Centro storico, between the Pantheon and Piazza Navona",
+      "why": "The coffee bar I send people to in the centro storico, a long-established house roaster on its own small piazza between the Pantheon and Piazza Navona. Drink it standing at the bar the way everyone around you is.",
+      "tag": "MORNING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "morning",
+      "durationHours": 0.25,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed on the official website, reached via a permanent redirect from the older domain to caffesanteustachio.com. It gives the address as Piazza Sant'Eustachio 82, a founding date of 1938, current opening hours, and a live e-commerce catalogue with 2026 asset paths. Checked July 2026."
+    },
+    {
+      "name": "Pasticceria Regoli",
+      "kind": "shop",
+      "area": "Esquilino, near Piazza Vittorio",
+      "why": "A long-running Esquilino pastry shop just off Piazza Vittorio, still trading under its founding family name rather than as a revived brand. Go early in the day, and note that it takes a day off midweek.",
+      "tag": "MORNING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "morning",
+      "durationHours": 0.5,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed by live OpenStreetMap query: a pastry shop at Via dello Statuto 60-62 in Esquilino, tagged with the operating company name Regoli dal 1916 pasticceria srl, establishment date 1916, a phone number and opening hours Wed-Mon, record at version 37 and last edited 13 June 2026. Its own website returned a server error when checked, so the actively maintained map record is the load-bearing source."
+    },
+    {
+      "name": "Palazzo del Freddo Giovanni Fassi",
+      "kind": "shop",
+      "area": "Esquilino, on Via Principe Eugenio",
+      "why": "Old-school gelato served in a cavernous historic hall on the Esquilino, among the oldest gelaterie in the city and refreshingly uninterested in looking artisanal. An easy stop with kids.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first",
+        "With kids"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "evening",
+      "durationHours": 0.75,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed on the Italian Wikipedia article for Palazzo del Freddo Giovanni Fassi, last edited 20 February 2026, which gives the address as Via Principe Eugenio 65, a founding of 1880, the move to the current premises in 1928, and states the business is still operating. Name corrected from the informal 'Gelateria Fassi' to the actual trading name so it can be found on a street sign."
+    },
+    {
+      "name": "Volpetti",
+      "kind": "shop",
+      "area": "Testaccio, on Via Marmorata",
+      "why": "A Testaccio delicatessen on Via Marmorata, long established and still a proper counter operation rather than a souvenir shop. Get something to take away and walk it up to the Aventine to eat under the orange trees.",
+      "tag": "MORNING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "morning",
+      "durationHours": 0.5,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed on the official volpetti.com, which gives the address as Via Marmorata 47, a founding of 1973, current Mon-Sat opening hours and a functioning online shop with live inventory. Caveat: the most recent promotional content dated to a Black Friday campaign, so the site is live but not freshly updated. Checked July 2026."
+    },
+    {
+      "name": "Felice a Testaccio",
+      "kind": "restaurant",
+      "area": "Testaccio, on Via Mastro Giorgio",
+      "why": "Yes it is famous now, but the cacio e pepe is still finished and tossed at your table, and that is the thing to order. Book ahead through their own online system, which is how they take reservations.",
+      "tag": "BOOK AHEAD",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "evening",
+      "durationHours": 2,
+      "bookAhead": true,
+      "opener": true,
+      "evidence": "Confirmed on the official website: address Via Mastro Giorgio 29, described as a classic since 1936, with the cacio e pepe explicitly noted for its traditional mantecatura al tavolo, an active online booking system and August 2026 opening hours posted. The tableside-tossing claim is sourced directly from the restaurant's own site. Checked July 2026."
+    },
+    {
+      "name": "Armando al Pantheon",
+      "kind": "restaurant",
+      "area": "Centro storico, beside the Pantheon",
+      "why": "The place I would send anyone eating right by the Pantheon, run by the same family since it opened and a genuine Roman kitchen rather than a trattoria trading on its address. Reservations are online only, so plan it well ahead.",
+      "tag": "BOOK AHEAD",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food",
+        "wine"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "evening",
+      "durationHours": 2,
+      "bookAhead": true,
+      "opener": false,
+      "evidence": "Confirmed on the official website: address Salita de' Crescenzi 31, founding in 1961 by Armando Gargioli, with the Gargioli family still running it across generations. A sommelier-led wine programme is described, supporting the wine tag. Booking is stated to be online only. The site posts summer 2026 closure dates, so check before travelling in August. Checked July 2026."
+    },
+    {
+      "name": "Da Cesare al Casaletto",
+      "kind": "restaurant",
+      "area": "Casaletto, southwest of the centre at the tram terminus",
+      "why": "Worth the ride out to the end of the tram line for cooking that stays anchored in Roman tradition while fussing over where the guanciale, flour, Sabina oil and pecorino come from. The neighbourhood is quiet; the kitchen is not.",
+      "tag": "BOOK AHEAD",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food",
+        "wine"
+      ],
+      "durability": "stable",
+      "priceBand": "mid",
+      "timeOfDay": "evening",
+      "durationHours": 2,
+      "bookAhead": true,
+      "opener": false,
+      "evidence": "Confirmed on the restaurant's own live website (trattoriadacesare.it), which lists the Casaletto address on Via del Casaletto, an active booking button and its sourcing philosophy; fetched 28 Jul 2026. Cross-checked against a current OpenStreetMap record (Overpass snapshot 29 Jul 2026) tagging it a restaurant with slow_food=yes, and against OSM tram route relations confirming route 8 terminates at Casaletto. The candidate claim that its domain no longer resolves was wrong."
+    },
+    {
+      "name": "Santo Palato",
+      "kind": "restaurant",
+      "area": "San Giovanni, on Via Gallia (moved from its original Piazza Tarquinia site)",
+      "why": "Quinto quarto and Roman-Jewish cooking taken seriously by a chef-owner who has since moved the room to a new address. It leans hard on the chef, so this is the entry here I would re-check before making a special trip.",
+      "tag": "EVENING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "fragile",
+      "priceBand": "mid",
+      "timeOfDay": "evening",
+      "durationHours": 2,
+      "bookAhead": true,
+      "opener": false,
+      "evidence": "AREA CORRECTED. The restaurant's own site (santopalatoroma.it, fetched 28 Jul 2026, copyright 2026, menu updated July 2026) gives the current address as Via Gallia 28 and describes Piazza Tarquinia explicitly as the former 'historic seat' it has left. The OpenStreetMap record still shows the old Piazza Tarquinia address, so the supplied evidence was stale. Chef-proprietor Sarah Cicolini and the quinto quarto / Roman-Jewish focus are confirmed on the same site."
+    },
+    {
+      "name": "Piatto Romano",
+      "kind": "restaurant",
+      "area": "Testaccio, on Via Giovanni Battista Bodoni",
+      "why": "A Testaccio trattoria cooking regional Roman and Lazio food in a room with no outdoor tables, which tells you where the attention goes. Independent and owner-run, so check its hours before you walk over.",
+      "tag": "EVENING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "fragile",
+      "priceBand": "mid",
+      "timeOfDay": "evening",
+      "durationHours": 2,
+      "bookAhead": true,
+      "opener": false,
+      "evidence": "It does have an official site, piattoromano.com, fetched 28 Jul 2026, with a live reservation link and a dated summer-closure notice for August/September 2026, which is strong proof of current operation. Street confirmed as Via Giovanni Battista Bodoni in Testaccio by both the site and an OpenStreetMap restaurant node; the OSM node was last edited in 2019 and its house number differs from the site's, so trust the site. The supplied evidence wrongly said it had no official site."
+    },
+    {
+      "name": "Glass Hostaria",
+      "kind": "restaurant",
+      "area": "Trastevere, on Vicolo del Cinque",
+      "why": "The splurge I stand behind, because the cooking is genuinely inventive rather than expensively traditional, with original pairings under a chef who has held onto a Michelin star. If the tasting menu is running, let the kitchen decide.",
+      "tag": "BOOK AHEAD",
+      "styles": [
+        "Food first",
+        "Nightlife"
+      ],
+      "hobbies": [
+        "food",
+        "wine"
+      ],
+      "durability": "stable",
+      "priceBand": "splurge",
+      "timeOfDay": "evening",
+      "durationHours": 3,
+      "bookAhead": true,
+      "opener": false,
+      "evidence": "Confirmed on its own live site (glasshostaria.it, fetched 28 Jul 2026): address on Vicolo del Cinque in Trastevere, chef Cristina Bowerman, current Wed-Sun service hours, active booking, and a Michelin star stated as held for 2026. Address and coordinates cross-checked against a current OpenStreetMap restaurant record carrying the same domain."
+    },
+    {
+      "name": "Monti",
+      "kind": "neighbourhood",
+      "area": "Monti, between the Colosseum and Termini",
+      "why": "The rione runs from the Colosseum up over the Esquiline and Viminal, so the Forum is a short walk from streets that are still ordinary and lived in. Its heart is the pedestrian square around the Fontana della Madonna dei Monti, which does the work a venue would do elsewhere.",
+      "tag": "EVENING",
+      "styles": [
+        "Nightlife",
+        "Food first"
+      ],
+      "hobbies": [
+        "food",
+        "wine"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "evening",
+      "durationHours": 3,
+      "bookAhead": false,
+      "opener": true,
+      "evidence": "Merged from two research passes. A current OpenStreetMap extract (Overpass snapshot 29 Jul 2026) has Monti as a mapped place=quarter boundary relation linked to the Italian Wikipedia rione article, and Piazza della Madonna dei Monti as a place=square with pedestrian ways and the named Fontana della Madonna dei Monti (own Wikidata entry). English Wikipedia confirms it is the first rione of Rome in Municipio I, covering the Esquiline and Viminal and containing the Colosseum, with a documented monticiani local identity. Stripped as unsourced: that it never became a souvenir district, that you can browse small shops and workshops there, and that the piazza fills up late in the day. A historic rione, so it cannot close."
+    },
+    {
+      "name": "San Lorenzo",
+      "kind": "neighbourhood",
+      "area": "San Lorenzo, east of Termini beside Sapienza university",
+      "why": "A student district beside Sapienza with a long working-class and hard-left history it has never really shed, now thick with pubs, beer halls and cultural associations. Scruffy and cheap, and Roman rather than staged.",
+      "tag": "CHEAP",
+      "styles": [
+        "Nightlife"
+      ],
+      "hobbies": [
+        "music",
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "late",
+      "durationHours": 3,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed as a mapped place=neighbourhood node in a current OpenStreetMap extract (Overpass snapshot 29 Jul 2026). The Italian Wikipedia article on San Lorenzo (fetched 28 Jul 2026) confirms Municipio Roma II, adjacency to the Sapienza campus, the railway-worker and socialist-communist history, and its present character as Rome's principal university nightlife district. The claim that Via degli Ausoni is its bar spine could NOT be confirmed and was removed; OSM shows only a handful of bars and cafes there."
+    },
+    {
+      "name": "Pigneto",
+      "kind": "neighbourhood",
+      "area": "Pigneto, east of Porta Maggiore in Prenestino-Labicano",
+      "why": "Go for the evening rather than the sights, when the pedestrian stretch of Via del Pigneto fills and the bars take over the street. It reads as a nightlife centre in its own right rather than an overflow from the centre, and still feels like a neighbourhood rather than a strip.",
+      "tag": "EVENING",
+      "styles": [
+        "Nightlife",
+        "Food first"
+      ],
+      "hobbies": [
+        "food",
+        "music"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "evening",
+      "durationHours": 3,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Merged from two research passes. The Italian Wikipedia article on Pigneto (fetched 28 Jul 2026) confirms Municipio Roma V, mainly the Prenestino-Labicano quarter, running from Piazzale Labicano just outside Porta Maggiore, Via del Pigneto pedestrianised since 2015, and the area described as one of the capital's liveliest nightlife centres; the Pasolini and Accattone association is confirmed there too. A current OpenStreetMap extract (29 Jul 2026) confirms several highway=pedestrian segments on the street. The comparison calling it scruffier than Trastevere was stripped."
+    },
+    {
+      "name": "Passeggiata del Gianicolo",
+      "kind": "viewpoint",
+      "area": "Gianicolo ridge, above Trastevere",
+      "why": "A promenade along the ridge above Trastevere with the panorama open over the domes and bell towers of central Rome, and it costs nothing. A cannon is still fired from here at midday as a time signal, and the walk back down into Trastevere is the best part of the evening.",
+      "tag": "FREE",
+      "styles": [
+        "Nature",
+        "Nightlife"
+      ],
+      "hobbies": [
+        "photo",
+        "hike"
+      ],
+      "durability": "institution",
+      "priceBand": "free",
+      "timeOfDay": "any",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "opener": true,
+      "evidence": "Merged from two research passes. A current OpenStreetMap extract (Overpass snapshot 29 Jul 2026) has road ways named Passeggiata del Gianicolo, a leisure=park polygon of the same name and a tourism=viewpoint node. English Wikipedia's Janiculum article (fetched 28 Jul 2026) confirms it is among the best locations for a scenic view of central Rome, the 1895 equestrian Monument to Garibaldi on the crest, the daily noon cannon fired as a time signal, the busts along the hill, and that the hill belongs to the rione of Trastevere. Public street and park, so it cannot close."
+    },
+    {
+      "name": "Alexanderplatz Jazz Club",
+      "kind": "experience",
+      "area": "Prati, on Via Ostia near Ottaviano",
+      "why": "A jazz club that has run under the same family's artistic direction for decades, in an indoor room with no terrace and live sets at night. Check the programme before you go; the listings can sit empty over the summer.",
+      "tag": "BOOK AHEAD",
+      "styles": [
+        "Nightlife"
+      ],
+      "hobbies": [
+        "music"
+      ],
+      "durability": "stable",
+      "priceBand": "mid",
+      "timeOfDay": "evening",
+      "durationHours": 3,
+      "bookAhead": true,
+      "opener": false,
+      "evidence": "Its own site (alexanderplatzjazz.com, fetched 28 Jul 2026) gives Via Ostia 9, names founder Giampiero Rubei and current artistic director Eugenio Rubei, and carries a homepage banner reading 'ROMA 1984 - 2026', a first-party statement of continued operation this year. A current OpenStreetMap node on Via Ostia is tagged amenity=bar with music=live and music_genre=jazz, indoor seating only, confirming the Prati/Ottaviano location. HONEST CAVEAT: the events page listed no upcoming dates and the season copy still references an older year, so confirm a gig before travelling. Unverified claims about a basement room, musicians' word-of-mouth and atmosphere were removed."
+    },
+    {
+      "name": "Casa del Jazz",
+      "kind": "experience",
+      "area": "Ostiense, by Porta Ardeatina",
+      "why": "The city turned a villa confiscated from a mobster into a jazz venue and park, which is a very Roman way to settle a score. The summer season plays outdoors in the gardens, and a publicly programmed venue is not going to quietly vanish.",
+      "tag": "BOOK AHEAD",
+      "styles": [
+        "Nightlife",
+        "Nature"
+      ],
+      "hobbies": [
+        "music"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "evening",
+      "durationHours": 3,
+      "bookAhead": true,
+      "opener": false,
+      "evidence": "Strongest evidence in the set. Its official site is casadeljazz.com, not the .it domain given in the supplied evidence, which does not resolve. The live site (fetched 28 Jul 2026) lists Viale di Porta Ardeatina 55, names Fondazione Musica per Roma as operator, and shows the Summertime 2026 season running June to August 2026 with concerts in the Villa Osio gardens in the days immediately ahead. Italian Wikipedia confirms the anti-mafia confiscation of the villa and its handover to the city. Also mapped in current OpenStreetMap as an arts centre at the same address."
+    },
+    {
+      "name": "Monk",
+      "kind": "experience",
+      "area": "Portonaccio, out toward Tiburtina",
+      "why": "Out past the ring of neighbourhoods most visitors ever reach, with a live programme that keeps going through the summer in an outdoor space alongside the club. Look up what is on before crossing the city for it.",
+      "tag": "LATE",
+      "styles": [
+        "Nightlife"
+      ],
+      "hobbies": [
+        "music"
+      ],
+      "durability": "stable",
+      "priceBand": "cheap",
+      "timeOfDay": "late",
+      "durationHours": 4,
+      "bookAhead": true,
+      "opener": false,
+      "evidence": "The supplied evidence claimed the site was a season or two behind; that is wrong. Its own site (monkroma.it, fetched 28 Jul 2026) is current to this week: gigs dated Monday 20 and Tuesday 21 July and a Thursday tournament series on 16, 23 and 30 July, all falling on the correct weekdays for July 2026, plus a note that the outdoor summer programme pauses and returns in September, and online ticket sales. A current OpenStreetMap record (29 Jul 2026) has it as 'Monk Club' at Via Giuseppe Mirri 35 in the 00159 postcode, tagged biergarten with live_music=yes and a registered operator and VAT number. Durability upgraded from fragile to stable."
+    },
+    {
+      "name": "Drink Kong",
+      "kind": "bar",
+      "area": "Monti, on Piazza di San Martino ai Monti",
+      "why": "An internationally ranked cocktail bar spread over several rooms near the Colosseum, where the drinks list is rebuilt as a themed project rather than padded out. Come for something made with intent rather than another spritz on a cobblestone.",
+      "tag": "EVENING",
+      "styles": [
+        "Nightlife"
+      ],
+      "hobbies": [
+        "music",
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "splurge",
+      "timeOfDay": "late",
+      "durationHours": 2,
+      "bookAhead": true,
+      "opener": false,
+      "evidence": "Confirmed on its own live website, July 2026: address Piazza di S. Martino ai Monti 8, Rome, open daily from 6:30pm, with downloadable menus dated June 2026 and a 50 Best Bars badge. Search-engine results independently place it in Monti and on the World's 50 Best Bars ranking in recent years under bartender Patrick Pistolesi. Not permanently closed."
+    },
+    {
+      "name": "Il Goccetto",
+      "kind": "bar",
+      "area": "Ponte, on Via dei Banchi Vecchi near Campo de' Fiori",
+      "why": "An old-palazzo wine room lined floor to ceiling with bottles, unfussy and friendly, with cheese and charcuterie alongside the glasses. It is small and fills up in the evening.",
+      "tag": "EVENING",
+      "styles": [
+        "Nightlife",
+        "Food first"
+      ],
+      "hobbies": [
+        "wine",
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "mid",
+      "timeOfDay": "evening",
+      "durationHours": 2,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed open. OpenStreetMap/Nominatim places it at Via dei Banchi Vecchi 14 in the Ponte rione with a working phone number; search-engine results show listing hours updated as of July 2026 and describe a long-running wine bar in a historic palazzo with a wall of bottles and charcuterie. Its own website did not load on either attempt, so confirmation rests on directory and listing sources rather than the operator."
+    },
+    {
+      "name": "Villa Doria Pamphilj",
+      "kind": "park",
+      "area": "Monteverde / Gianicolense, west of Trastevere",
+      "why": "Among the city's largest landscaped parks, on the western slopes above Trastevere, big enough to walk in properly rather than stroll. Municipal parkland, free and open, and heavily used by Romans at weekends.",
+      "tag": "MORNING",
+      "styles": [
+        "Nature",
+        "With kids"
+      ],
+      "hobbies": [
+        "hike",
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "free",
+      "timeOfDay": "morning",
+      "durationHours": 2.5,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "English Wikipedia confirms the City of Rome bought the park in 1965-71, calls it the largest landscaped public park in Rome and notes heavy weekend use by residents. Italian Wikipedia places it in the Gianicolense quarter on the western slopes of the Janiculum and ranks it third largest, so the superlative is contested and has been softened. Municipally owned parkland, not a business."
+    },
+    {
+      "name": "Parco degli Acquedotti",
+      "kind": "park",
+      "area": "Southeast Rome, near Cinecittà",
+      "why": "Ancient aqueduct arches stride across open grassland inside the city, with nothing between you and them. Come towards sunset, when the arches throw shadows right across the field.",
+      "tag": "EVENING",
+      "styles": [
+        "Nature",
+        "With kids"
+      ],
+      "hobbies": [
+        "photo",
+        "hike"
+      ],
+      "durability": "institution",
+      "priceBand": "free",
+      "timeOfDay": "evening",
+      "durationHours": 2,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Merged from two research passes. English Wikipedia confirms a public park southeast of Rome near the Cinecittà studios, part of the Appian Way Regional Park, crossed by the Aqua Claudia, Aqua Marcia and Acqua Felice. Search-engine results confirm it is a well-known sunset destination with organised sunset and photographic walks. Area label corrected: the source does not assign it to Tuscolano or Appio Claudio. The claim about Romans running, picnicking and walking dogs there was stripped. Public parkland, not subject to business closure."
+    },
+    {
+      "name": "Via Appia Antica and the Caffarella valley",
+      "kind": "trail",
+      "area": "Appia Antica Regional Park, south Rome just outside the walls",
+      "why": "Walk out past the stretch the traffic still uses and the old paving takes over, running through countryside, tombs and aqueducts inside a regional park now listed as world heritage. The original stone surface is exposed in places, so wear a proper sole rather than flat shoes.",
+      "tag": "FREE",
+      "styles": [
+        "Nature",
+        "Museums",
+        "With kids"
+      ],
+      "hobbies": [
+        "hike",
+        "photo",
+        "museums"
+      ],
+      "durability": "institution",
+      "priceBand": "free",
+      "timeOfDay": "morning",
+      "durationHours": 4,
+      "bookAhead": false,
+      "opener": true,
+      "evidence": "Merged from two research passes. English Wikipedia on the Appian Way Regional Park confirms establishment in 1988, inclusion of the Park of the Caffarella and the aqueduct park, UNESCO World Heritage inscription in July 2024 as Via Appia. Regina Viarum, and that the original volcanic-stone surface is exposed along stretches. The Appian Way article confirms the opening kilometres carry heavy car and coach traffic while the road beyond can be explored on foot in relative safety. Stripped as unsourced: that the paving is basalt specifically, the umbrella pines, and the suggestion to bring a bike. Regional parkland, not a business."
+    },
+    {
+      "name": "Riserva Naturale di Monte Mario",
+      "kind": "viewpoint",
+      "area": "Monte Mario, northwest Rome",
+      "why": "A protected reserve on the highest hill in Rome with a panoramic outlook over the city, the Vatican and the Alban Hills from the Zodiaco. It is a wooded climb rather than a terrace you can drive up to.",
+      "tag": "EVENING",
+      "styles": [
+        "Nature"
+      ],
+      "hobbies": [
+        "hike",
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "free",
+      "timeOfDay": "evening",
+      "durationHours": 2,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "English Wikipedia confirms Monte Mario as the highest hill in Rome, in the northwest on the right bank of the Tiber, with a nature reserve and the Zodiaco viewpoint giving south and west views over the city, Vatican City and the Alban Hills. Italian Wikipedia confirms a protected area managed by RomaNatura, but gives the size as 238 hectares against the English page's 204, so the figure is unreliable and has been left out. Publicly managed reserve."
+    },
+    {
+      "name": "Giardino degli Aranci (Parco Savello)",
+      "kind": "viewpoint",
+      "area": "Aventine Hill",
+      "why": "A public terrace on the Aventine built specifically to open the hillside view to the city, with orange trees and room to stand. The Knights of Malta keyhole is a short walk away and reliably has a queue, which this does not.",
+      "tag": "EVENING",
+      "styles": [
+        "Nature",
+        "With kids"
+      ],
+      "hobbies": [
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "free",
+      "timeOfDay": "evening",
+      "durationHours": 1,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "English Wikipedia on the Orange Garden / Parco Savello confirms a public park on the Aventine Hill constructed to offer public access to the hillside view, with a belvedere terrace. Search-engine results confirm the Knights of Malta keyhole sits a few hundred metres away and that people routinely queue at it. Public park, not a business."
+    },
+    {
+      "name": "Orto Botanico di Roma",
+      "kind": "park",
+      "area": "Trastevere, on the lower Gianicolo slope",
+      "why": "The university's botanical garden running up the Janiculum slope behind Trastevere, with a bamboo grove and a Japanese garden laid out by Ken Nakajima. Ticketed, and more of a hillside walk than a flat garden.",
+      "tag": "CHEAP",
+      "styles": [
+        "Nature",
+        "With kids"
+      ],
+      "hobbies": [
+        "photo",
+        "hike"
+      ],
+      "durability": "stable",
+      "priceBand": "cheap",
+      "timeOfDay": "morning",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Italian Wikipedia confirms it is run by the Department of Environmental Biology of Sapienza University, sits on the slopes of the Gianicolo in the former Villa Corsini park, and contains bamboo groves and a Japanese garden by Ken Nakajima. Search-engine results confirm it is currently open and ticketed, with free entry only for young children and disabled visitors, and list dated 2026 events at Largo Cristina di Svezia. Ticketed and university-run, so stable rather than institution."
+    },
+    {
+      "name": "Pineta di Castel Fusano",
+      "kind": "park",
+      "area": "Castel Fusano, behind the Ostia coast; Roma-Lido stations Castel Fusano and Cristoforo Colombo",
+      "why": "A large public pinewood behind the Ostia coast, reachable on the Roma-Lido line, and about the only proper forest walking near the city. Repeated fires have thinned the pines in patches and it shows.",
+      "tag": "FREE",
+      "styles": [
+        "Nature",
+        "With kids"
+      ],
+      "hobbies": [
+        "hike",
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "free",
+      "timeOfDay": "afternoon",
+      "durationHours": 3,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Italian Wikipedia confirms a public urban park of 916 hectares opened to the public on 21 April 1933 and part of the Riserva Naturale Statale del Litorale Romano since 1996, and documents major fires in 2000, 2002-2005, 2008 and 2017. AREA CORRECTED: it is not the end of the Roma-Lido line; Castel Fusano station serves the western section and Cristoforo Colombo, the terminus, serves the eastern section. Wikipedia gives its borders as the Canale dei Pescatori and the Castelporziano estate rather than the shore, so direct sea frontage is not confirmed. Public parkland."
+    },
+    {
+      "name": "Parco Villa Gregoriana, Tivoli",
+      "kind": "day-trip",
+      "area": "Tivoli, roughly an hour east of Rome by train or bus",
+      "why": "A steep wooded gorge below the Tivoli acropolis, with a great waterfall, grottoes and a small round Temple of Vesta above it. Restored and run by the national heritage trust, and a climb down and back up rather than a garden stroll.",
+      "tag": "DAY TRIP",
+      "styles": [
+        "Nature"
+      ],
+      "hobbies": [
+        "hike",
+        "photo"
+      ],
+      "durability": "stable",
+      "priceBand": "cheap",
+      "timeOfDay": "morning",
+      "durationHours": 3,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "English Wikipedia confirms the site in Tivoli at the foot of the ancient acropolis, the gorges and cascades, the Great Waterfall, the caves of Neptune and the Sirens, the small circular Temple of Vesta, and reopening to the public in 2005 after a landscape recovery project by Fondo Ambiente Italiano. Search-engine results confirm it is currently open and ticketed by FAI with online booking, full admission around ten euro, free for FAI members, and note FAI maintenance support running to 2027. Charity-managed and ticketed, and derelict for decades before restoration, so stable rather than institution."
+    },
+    {
+      "name": "Trevignano Romano, Lago di Bracciano",
+      "kind": "day-trip",
+      "area": "North shore of Lake Bracciano, northwest of Rome",
+      "why": "Bracciano town has the castle and the crowds, so I point people to the quieter shore across the water, where the promenade runs long and green with gardens and bistros and the swimming is honest. Add the climb up the rock above the old centre to the Orsini fortress ruins if you want the lake laid out below you.",
+      "tag": "DAY TRIP",
+      "styles": [
+        "Nature",
+        "Food first"
+      ],
+      "hobbies": [
+        "hike",
+        "photo",
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 6,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed against the English Wikipedia article on Trevignano Romano: a town on Lake Bracciano northwest of Rome, with a long lakefront promenade of gardens and bistros, the remains of the Orsini Fortress on the stone hill above the historic centre, and repeated Blue Flag awards for water and shoreline quality. Described as less developed than neighbouring lake towns. A town on a lake, so closure is not a risk. The original claim that the promenade runs under trees was not supported and was replaced with the sourced description."
+    },
+    {
+      "name": "Monte Cavo by the Via Sacra, Rocca di Papa",
+      "kind": "trail",
+      "area": "Castelli Romani, southeast of Rome",
+      "why": "The old basalt road to the top is the reason to come, not the summit, which bristles with broadcast masts. Under the chestnuts it is shaded, steady and unmistakable underfoot, and the crater lakes open up on the way.",
+      "tag": "DAY TRIP",
+      "styles": [
+        "Nature"
+      ],
+      "hobbies": [
+        "hike",
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "free",
+      "timeOfDay": "morning",
+      "durationHours": 4,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed against the Italian Wikipedia entry for Monte Cavo: a volcanic peak above Rocca di Papa inside the Parco Regionale dei Castelli Romani, with a basalt-paved via sacra climbing from the base to the former Temple of Jupiter Latiaris, slopes wooded in beech, chestnut and oak, and a summit now covered in telecommunications transmitters and antennas. The same source confirms both Lake Nemi and Lake Albano are visible from the top. The claim that the summit is fenced was not supported and was removed."
+    },
+    {
+      "name": "Cascate di Monte Gelato, Valle del Treja",
+      "kind": "day-trip",
+      "area": "Between Mazzano Romano and Calcata, north of Rome",
+      "why": "The Treja drops through a run of small waterfalls beside an old watermill, and the whole thing looks staged in a good way. Pair it with the walk up to Calcata if you want more than a picnic.",
+      "tag": "DAY TRIP",
+      "styles": [
+        "Nature",
+        "With kids"
+      ],
+      "hobbies": [
+        "hike",
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "free",
+      "timeOfDay": "afternoon",
+      "durationHours": 5,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed against the Italian Wikipedia entry for the Parco Regionale Valle del Treja: the park was established by Lazio regional law in 1982 and spans Calcata and Mazzano Romano; near the locality of Monte Gelato the Treja forms small waterfalls at the site of an ancient water mill. Claims about swimming in the river pools, about Calcata sitting on a tufa spur, and about mud after rain were not supported by the source and were removed."
+    },
+    {
+      "name": "Galleria Doria Pamphilj",
+      "kind": "museum",
+      "area": "Centro storico, on Via del Corso",
+      "why": "I send people here when the Vatican has worn them out, because this is still a family house and the paintings hang the way the family wanted them, crowded up to the ceiling. Make for the small room set aside for the Velazquez pope, who sits alone and glares.",
+      "tag": "RAINY DAY",
+      "styles": [
+        "Museums"
+      ],
+      "hobbies": [
+        "museums",
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "morning",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed against the English Wikipedia article: the gallery is on Via del Corso, remains in private Doria Pamphilj family ownership, is open to the public, hangs its paintings densely in the state rooms including the Galleria degli Specchi, and displays Velazquez's Portrait of Innocent X in a specially designated small room. The claim that this room opens off the Hall of Mirrors was not supported and the adjacency was removed."
+    },
+    {
+      "name": "Palazzo Massimo alle Terme",
+      "kind": "museum",
+      "area": "Esquilino, beside Termini station",
+      "why": "Everyone queues for the Colosseum and then wonders where the Romans actually lived. This answers that, with the painted garden room from Livia's villa reinstalled as it stood, and the coin rooms downstairs are the quietest corner in Rome.",
+      "tag": "RAINY DAY",
+      "styles": [
+        "Museums",
+        "With kids"
+      ],
+      "hobbies": [
+        "museums"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "morning",
+      "durationHours": 2,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed against the English Wikipedia article on Palazzo Massimo alle Terme, which places it in the Esquilino district near Termini station as part of the Museo Nazionale Romano and locates the numismatics and goldsmithing section in the basement. Separately confirmed against the Wikipedia article on the Villa of Livia, which states the illusionistic garden frescoes were removed to Rome and, after cleaning and restoration, reinstalled in Palazzo Massimo. The specific floor the garden room sits on was not confirmed and the reference to the top floor was removed."
+    },
+    {
+      "name": "Centrale Montemartini",
+      "kind": "museum",
+      "area": "Ostiense, south of the centre",
+      "why": "Marble gods stand against the old power-station machinery, and it is the only classical collection my nephews have ever walked round without complaint. Make for the boiler hall, where the sculpture sits among the plant.",
+      "tag": "RAINY DAY",
+      "styles": [
+        "Museums",
+        "With kids"
+      ],
+      "hobbies": [
+        "museums",
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "opener": true,
+      "evidence": "Confirmed on the museum's own official site, which gives the address as Via Ostiense in Rome, describes the converted thermoelectric power plant displaying ancient sculpture in an industrial setting, and names the Sala Macchine and Sala Caldaie. The site is demonstrably current: a news item dated July 2026 on completed accessibility works and an exhibition listed running to November 2026. No closure notice. Claims that the boiler room is at the back and that its sculptures come specifically from temples were not supported and were removed."
+    },
+    {
+      "name": "Basilica di San Clemente",
+      "kind": "sight",
+      "area": "Celio, a short walk east of the Colosseum",
+      "why": "You walk down through the centuries here, out of the medieval church into an older church beneath it and then into a pagan shrine with the lost waters of ancient Rome still running past. Children who have gone glassy in the Forum tend to wake up on the way down.",
+      "tag": "RAINY DAY",
+      "styles": [
+        "Museums",
+        "With kids"
+      ],
+      "hobbies": [
+        "museums"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": true,
+      "opener": false,
+      "evidence": "Confirmed on the basilica's own official website, which describes the stacked levels: the present medieval basilica, the fourth-century church with its frescoes below, and the Roman level with the Mithraic temple at the bottom, and refers to the lost waters of ancient Rome flowing around the foundations at the lowest level. The site places the basilica a short walk from the Colosseum and shows no closure notice. Correction applied: the site directs visitors to book entry to the excavations, so bookAhead was changed from false to true."
+    },
+    {
+      "name": "San Luigi dei Francesi",
+      "kind": "sight",
+      "area": "Centro storico, near Piazza Navona",
+      "why": "Caravaggio in a working church rather than a ticketed gallery, in the Contarelli Chapel, with the Calling and the Martyrdom facing each other and the altarpiece between them. Go early or late, when the church is dim and quiet.",
+      "tag": "FREE",
+      "styles": [
+        "Museums"
+      ],
+      "hobbies": [
+        "museums",
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "free",
+      "timeOfDay": "morning",
+      "durationHours": 0.5,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed against the English Wikipedia article, which places the church near Piazza Navona and confirms the Saint Matthew cycle by Caravaggio in the Contarelli Chapel, with the Calling on the left wall, the Martyrdom on the right and the third canvas above the altar. Three claims were removed as unsupported: that the chapel sits at the far end of the left aisle, that entry is free, and that a coin box lights the paintings. The free priceBand is retained on the general basis that this is a functioning church rather than a museum, but current admission arrangements could not be confirmed from any source."
+    },
+    {
+      "name": "Santa Maria della Vittoria",
+      "kind": "sight",
+      "area": "Repubblica, on Via XX Settembre",
+      "why": "Most people chase Bernini around the Borghese and never see the thing he built an entire room for. The Cornaro Chapel is on the left side of the church, and Bernini designed the whole ensemble, architecture and sculpture together, around the Ecstasy of Saint Teresa.",
+      "tag": "FREE",
+      "styles": [
+        "Museums"
+      ],
+      "hobbies": [
+        "museums"
+      ],
+      "durability": "institution",
+      "priceBand": "free",
+      "timeOfDay": "afternoon",
+      "durationHours": 0.5,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed against the English Wikipedia article: the church is on Via XX Settembre next to the Fountain of Moses, near Largo Santa Susanna, and the Ecstasy of Saint Teresa is the altarpiece of the Cornaro Chapel, with the entire architectural and sculptural ensemble designed by Bernini. The source situates the chapel on the left side of the church. The claim that late afternoon light is what Bernini intended was not supported and was removed."
+    },
+    {
+      "name": "Basilica di Santa Prassede",
+      "kind": "sight",
+      "area": "Monti, behind Santa Maria Maggiore",
+      "why": "Santa Maria Maggiore is around the corner and takes all the crowds, which leaves this to whoever wanders in. The Chapel of Saint Zeno is lined in gold Byzantine mosaic and is the reason the church is known at all.",
+      "tag": "FREE",
+      "styles": [
+        "Museums"
+      ],
+      "hobbies": [
+        "museums",
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "free",
+      "timeOfDay": "morning",
+      "durationHours": 0.5,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed against the English Wikipedia article, which gives the address on Via di Santa Prassede in rione Monti near Saint Mary Major and states that the mosaics of the Chapel of Saint Zeno, a funerary chapel built by Pope Paschal for his mother Theodora, are among the best-known aspects of the church. Two claims were removed as unsupported: that the chapel opens off the right aisle, and that a coin-operated light serves it. Admission arrangements were not confirmed by the source."
+    },
+    {
+      "name": "Palazzo Barberini",
+      "kind": "museum",
+      "area": "Rione Trevi, between Piazza Barberini and Via delle Quattro Fontane",
+      "why": "I come for the building as much as the pictures, because Bernini and Borromini each built a staircase here and you can set them against each other. The Cortona ceiling in the great salon is worth standing under until your neck gives out.",
+      "tag": "MORNING",
+      "styles": [
+        "Museums"
+      ],
+      "hobbies": [
+        "museums"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "morning",
+      "durationHours": 2,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed on the official Gallerie Nazionali di Arte Antica site, which gives the address as Via delle Quattro Fontane in Rome, states the museum is open Tuesday to Sunday and closed Mondays, names Caravaggio and Raffaello among the holdings, and lists exhibitions running through 2026. The architecture was confirmed separately against English Wikipedia: Pietro da Cortona's ceiling fresco Allegory of Divine Providence and Barberini Power in the salon, a large squared staircase by Bernini and Borromini's smaller helicoidal staircase. Correction applied: the palace fronts Piazza Barberini in rione Trevi rather than standing at the Quattro Fontane crossroads. The claim that visitors can climb both staircases was softened as unconfirmed."
+    },
+    {
+      "name": "Galleria Borghese",
+      "kind": "museum",
+      "area": "Villa Borghese gardens, Pinciano",
+      "why": "Yes it is famous and it earns it, for the Bernini marbles including Apollo and Daphne and the Rape of Proserpina, and for the Caravaggios. Do the sculpture on the main floor before your attention gives out and treat the painting rooms above as the reward.",
+      "tag": "BOOK AHEAD",
+      "styles": [
+        "Museums"
+      ],
+      "hobbies": [
+        "museums"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "morning",
+      "durationHours": 2,
+      "bookAhead": true,
+      "opener": false,
+      "evidence": "Confirmed against the English Wikipedia article on the Galleria Borghese: the gallery occupies the former Villa Borghese Pinciana, holds Bernini's Apollo and Daphne and Rape of Proserpina along with major Caravaggio works, and splits antiquities and sculpture on the main floor from paintings on the upper level. Honest limitation: the state museum's own domain failed to resolve, so opening status and the mandatory timed-entry booking are not independently confirmed. bookAhead is left true because booking unnecessarily costs a visitor nothing, while arriving without a slot at a museum that requires one costs them the visit. The claim that the marbles stand grouped as originally intended and can be circled was softened as unsourced."
+    },
+    {
+      "name": "Museo Nazionale Etrusco di Villa Giulia",
+      "kind": "museum",
+      "area": "Viale delle Belle Arti, on the Villa Borghese edge toward Flaminio (Pinciano)",
+      "why": "The Etruscans get skipped because they are not Rome, and then you meet the couple reclining on their own sarcophagus and understand what Rome was built on top of. The sunken nymphaeum below the courtyard is worth as much as the galleries.",
+      "tag": "MORNING",
+      "styles": [
+        "Museums"
+      ],
+      "hobbies": [
+        "museums",
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "morning",
+      "durationHours": 2,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Checked July 2026 against the museum's own official site, which shows current Tuesday-to-Sunday opening and live ticket prices, so it is open and operating. Italian Wikipedia's Villa Giulia article confirms the Piazzale di Villa Giulia address off Viale delle Belle Arti in the Pinciano quarter and the nymphaeum set below the level of the courtyards; English Wikipedia confirms the Sarcophagus of the Spouses, the Pyrgi Tablets and the Apollo of Veii. Price band raised from cheap to mid to match the ticket price actually shown."
+    },
+    {
+      "name": "MAXXI",
+      "kind": "museum",
+      "area": "Flaminio, north of the centre",
+      "why": "Rome is reluctant to admit the present exists, so I bring people here for Hadid's concrete ramps as much as the art. The architecture side is the part I like best.",
+      "tag": "RAINY DAY",
+      "styles": [
+        "Museums"
+      ],
+      "hobbies": [
+        "museums",
+        "photo"
+      ],
+      "durability": "stable",
+      "priceBand": "mid",
+      "timeOfDay": "afternoon",
+      "durationHours": 2,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Checked July 2026 on the museum's own official site: currently open, Tuesday to Sunday, with a live exhibition programme running through late 2026 and a listed full-price ticket in the mid band. English Wikipedia confirms the Flaminio location, Zaha Hadid's building, the 2010 opening and that MAXXI Architettura is a distinct national architecture museum. Stripped the claim that the architecture galleries are upstairs, which no source reached states. Stable rather than institution is right for a museum this young."
+    },
+    {
+      "name": "Quartiere Coppedè",
+      "kind": "neighbourhood",
+      "area": "Trieste quarter, around Piazza Mincio",
+      "why": "An architect was let off the leash here, so you get fairy villas and a frog fountain in the middle of a residential grid of embassies and private flats. It costs nothing, takes very little time, and works when the centre has got too loud.",
+      "tag": "FREE",
+      "styles": [
+        "Museums",
+        "With kids"
+      ],
+      "hobbies": [
+        "photo",
+        "museums"
+      ],
+      "durability": "institution",
+      "priceBand": "free",
+      "timeOfDay": "afternoon",
+      "durationHours": 0.75,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Checked July 2026 against Italian Wikipedia's Quartiere Coppedè article, which confirms the complex sits in the Trieste quarter around Piazza Mincio, was designed by Gino Coppedè and completed after his death, and contains the Fontana delle Rane, the Villini delle Fate, the Palazzo del Ragno and the entrance arch. English Wikipedia has no standalone article, but its Trieste quarter and Art Deco architecture pages both place it there. Public streets, so nothing to close. Stripped the claim that nobody has touched it since, contradicted by the recorded completion by another architect."
+    },
+    {
+      "name": "Porta Portese flea market",
+      "kind": "market",
+      "area": "Southern edge of Trastevere, by the Tiber",
+      "why": "This is where you leave with something you were not looking for. It runs on Sunday mornings only, so treat the crowd as part of the experience and keep your bag in front of you.",
+      "tag": "MORNING",
+      "styles": [],
+      "hobbies": [
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "morning",
+      "durationHours": 2,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Checked July 2026 against English Wikipedia's Porta Portese article, which records a popular flea market held in the area every Sunday and places the gate on the southern edge of Trastevere about a block from the Tiber. Sunday-only timing matters and is confirmed. Stripped the comparison with the Via Sannio market, which could not be sourced in this pass."
+    },
+    {
+      "name": "Garbatella",
+      "kind": "neighbourhood",
+      "area": "Garbatella, south of the centre on Metro B",
+      "why": "I come here when I want Rome without the postcard, all courtyards and garden blocks and people going about their day. Nobody is selling you anything, which is the appeal.",
+      "tag": "FREE",
+      "styles": [
+        "With kids"
+      ],
+      "hobbies": [
+        "photo",
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "free",
+      "timeOfDay": "afternoon",
+      "durationHours": 2.5,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Checked July 2026 against English Wikipedia's Garbatella article, which confirms the founding in 1920 on the English garden city model, buildings grouped into lotti around shared gardens, Municipio VIII in the Ostiense quarter, its own Metro line B station, and the position on a hill beside San Paolo fuori le Mura south of the historic centre. Public streets, nothing to close."
+    },
+    {
+      "name": "Ostia Antica",
+      "kind": "day-trip",
+      "area": "Ostia Antica, southwest of the city on the Roma-Lido line",
+      "why": "I send people here rather than all the way to Pompeii, because you get a whole Roman town, streets and baths and apartment blocks and a theatre, reachable on an ordinary suburban train. Wear shoes you can walk hard stone in.",
+      "tag": "DAY TRIP",
+      "styles": [
+        "Museums",
+        "With kids"
+      ],
+      "hobbies": [
+        "museums",
+        "hike",
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "morning",
+      "durationHours": 4,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Checked July 2026 against English Wikipedia's Ostia Antica article, which confirms a large archaeological site open to the public southwest of Rome at the Tiber mouth, with preserved streets, baths, insulae and a theatre, and the Museo Ostiense holding the finds on site. Wikipedia's Roma-Lido railway article confirms an Ostia Antica station on a line currently operating from Porta San Paolo. The official park site at ostiaantica.beniculturali.it refused connection at the time of checking, so opening hours and the current ticket price are unverified and should be checked before travelling; the site's existence and public access are confirmed independently. Stripped the reference to preserved bars, which the source does not list."
+    },
+    {
+      "name": "AcquaMadre Hammam",
+      "kind": "experience",
+      "area": "Jewish Ghetto (rione Sant'Angelo), on Via di Sant'Ambrogio near Portico d'Ottavia",
+      "why": "A proper hammam in the old Jewish quarter, and the calm is a house rule rather than a hope: phones are not allowed and voices are expected to stay low. Save it for the day the cobbles have finished your legs.",
+      "tag": "RAINY DAY",
+      "styles": [],
+      "hobbies": [
+        "spa"
+      ],
+      "durability": "stable",
+      "priceBand": "mid",
+      "timeOfDay": "afternoon",
+      "durationHours": 2,
+      "bookAhead": true,
+      "opener": false,
+      "evidence": "Confirmed on the operator's own current site (acquamadre.it, fetched July 2026), which gives the Via di Sant'Ambrogio address in the 00186 postcode, describes the tepidarium/calidarium/frigidarium circuit with kassa-glove scrubs and massages, and whose FAQ states that phone use is prohibited and that guests must keep voice and conduct suited to the environment. The site carries a live seasonal notice (summer closure, reopening Friday 11 September) whose weekday matches 2026, so the page is current. Third-party review aggregators and travel listings independently place it in the Jewish Ghetto / rione Sant'Angelo and show no closure. Prices are not published, so the price band is an estimate."
+    },
+    {
+      "name": "Studio Cassio mosaic workshop",
+      "kind": "experience",
+      "area": "Monti, on Via Urbana",
+      "why": "A working mosaic family who have taught the craft out of their own Monti workshop for generations, which beats anything you could buy as a souvenir. Expect to be clumsy at it for a while, which is most of the fun.",
+      "tag": "BOOK AHEAD",
+      "styles": [
+        "Museums"
+      ],
+      "hobbies": [
+        "museums"
+      ],
+      "durability": "stable",
+      "priceBand": "mid",
+      "timeOfDay": "afternoon",
+      "durationHours": 2.5,
+      "bookAhead": true,
+      "opener": false,
+      "evidence": "Confirmed on the studio's own current site (studiocassio.com, fetched July 2026): Via Urbana 98-98a, 00184 Roma, with a live catalogue of public instruction, short workshops in ancient mosaic, micromosaic jewellery and mosaic portraiture, plus two- and four-day intensives on fixed monthly dates, all booked in advance via the contacts page. The short 'ancient mosaic making' workshop page states a duration of two and a half hours and a fixed mid-range price, which the duration and price band reflect. The Vatican link is corroborated by independent Italian listings naming Lorenzo Cassio as a long-serving director of the Vatican Mosaic Studio, with the Rome workshop inaugurated in 1947 by his son Fabrizio; the studio's own history page phrases the Vatican tie more loosely."
+    },
+    {
+      "name": "VinoRoma Wine Studio",
+      "kind": "experience",
+      "area": "Prati, on Via Cola di Rienzo (a temporary address; its long-time home was Via in Selci in Monti, and most listings still say Monti)",
+      "why": "For anyone who wants Italian and Lazio wine explained rather than simply poured, in small groups rather than a crowd. It has changed hands and is currently running from a temporary address, so confirm where it is before you set out.",
+      "tag": "BOOK AHEAD",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "wine"
+      ],
+      "durability": "fragile",
+      "priceBand": "mid",
+      "timeOfDay": "any",
+      "durationHours": 2,
+      "bookAhead": true,
+      "opener": false,
+      "evidence": "Confirmed on the operator's own current site (vinoroma.com, fetched July 2026, carrying a 2026 copyright): guided tastings of Italian wines including a Lazio-focused session, a multi-week wine course, small group sessions and advance booking through a 'Book here' flow. The site explicitly flags a temporary address on Via Cola di Rienzo in Prati and names Via in Selci as the former home; it names the current owner-sommelier as having taken over in 2021. Independent listings confirm it is operating but still print the old Monti location, the exact discrepancy that justifies the fragile grade. No opening times or prices were confirmable, so time of day is left open and the price band is an estimate."
+    },
+    {
+      "name": "Checchino dal 1887",
+      "kind": "restaurant",
+      "area": "Testaccio, near the old slaughterhouse site by Monte Testaccio",
+      "why": "Six generations of the same family have kept the old quinto quarto repertoire alive here, oxtail and tripe done the way Testaccio always did it before the neighbourhood got fashionable. The cellar is cut straight into the hill of broken amphora shards behind the dining room, which tells you how long people have been eating on this spot.",
+      "tag": "EVENING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "evening",
+      "durationHours": 2,
+      "bookAhead": true,
+      "opener": false,
+      "evidence": "Confirmed via a WebSearch query returning results from Turismo Roma's own listing, an Italian wine-and-food blog and current review aggregators, all agreeing the Mariani family has run it since 1887 across six generations and that it remains open for lunch and dinner, closed Monday and Tuesday, checked July 2026."
+    },
+    {
+      "name": "Antico Forno del Ghetto (Boccione)",
+      "kind": "shop",
+      "area": "Jewish Ghetto, rione Sant'Angelo",
+      "why": "This is the bakery Romans mean when they say forno del ghetto, and the ricotta and sour cherry tart is the reason people queue out the door on a Sunday morning. Go beyond the more famous fried artichoke spot nearby for something the Ghetto has been baking for far longer.",
+      "tag": "MORNING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "morning",
+      "durationHours": 0.5,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed via a WebSearch query returning the English Wikipedia entry for Pasticceria Boccione plus independent food-writer accounts, consistent on the Limentani family founding in the early nineteenth century, Sabbath and holiday closures, and its status as the last kosher bakery still trading in the Ghetto, checked July 2026."
+    },
+    {
+      "name": "Giolitti",
+      "kind": "shop",
+      "area": "Centro storico, near the Pantheon on Via degli Uffici del Vicario",
+      "why": "The old royal supplier of gelato, still run by the founding family and still busy at every hour rather than trading on the name alone. Go for a classic flavour rather than anything seasonal or novelty on the board.",
+      "tag": "LATE",
+      "styles": [
+        "Food first",
+        "With kids"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "late",
+      "durationHours": 0.5,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed via a WebSearch query returning the operator's own site, current Yelp listing hours updated July 2026 and the Wikipedia article, all agreeing on an 1890 founding by the Giolitti family, continued family ownership, and current opening hours until 1:30am."
+    },
+    {
+      "name": "Tazza d'Oro",
+      "kind": "cafe",
+      "area": "Centro storico, on Via degli Orfani beside the Pantheon",
+      "why": "The espresso bar I send people to instead of the more famous room a few streets over, in-house roasted and taken standing at the counter the way it is meant to be drunk. The coffee granita with cream is worth the short detour on a hot afternoon.",
+      "tag": "MORNING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "morning",
+      "durationHours": 0.25,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed via a WebSearch query returning multiple 2026-updated listings including Yelp, Tripadvisor and Timeout, and travel-guide sources agreeing on the Via degli Orfani address, a 1944 founding, in-house roasting, and current opening hours from morning into the evening."
+    },
+    {
+      "name": "Cul de Sac",
+      "kind": "bar",
+      "area": "Centro storico, on Piazza Pasquino near Piazza Navona",
+      "why": "Rome's first proper wine bar, still pouring from a list that runs into the thousands rather than the usual house red and house white. It sits right by the talking statue everyone else walks past without noticing.",
+      "tag": "EVENING",
+      "styles": [
+        "Food first",
+        "Nightlife"
+      ],
+      "hobbies": [
+        "wine",
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "evening",
+      "durationHours": 2,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed via a WebSearch query returning current Yelp and Tripadvisor listings updated July 2026 and the bar's own history noted across several travel guides, agreeing it opened in 1977 as Rome's first wine bar and remains open daily at Piazza Pasquino 73 with a wine list running into the thousands of labels."
+    },
+    {
+      "name": "Enoteca Trimani",
+      "kind": "bar",
+      "area": "Repubblica, on Via Cernaia near Termini",
+      "why": "The oldest wine family in the city runs a proper wine bar alongside their shop, so you can taste something obscure before deciding whether to buy a bottle of it. Go on a weekday evening when the room is quieter than the tourist enotecas nearer the centre.",
+      "tag": "EVENING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "wine"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "evening",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed via a WebSearch query returning current Yelp and Turismo Roma listings agreeing the Trimani family has traded wine in Rome since 1821, that the Via Cernaia wine bar is a separate operation from the older shop nearby, and that both showed published July 2026 hours."
+    },
+    {
+      "name": "Supplizio",
+      "kind": "shop",
+      "area": "Centro storico, on Via dei Banchi Vecchi",
+      "why": "A chef gave up a kitchen to specialise in one thing, the fried rice ball everyone in Rome eats standing up, and did it properly with a filling that changes rather than the usual mozzarella default. Small counter, so expect to eat it on the street.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 0.5,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed via a WebSearch query returning the shop's own site, Wanted in Rome coverage and a current Yelp listing updated June 2026, agreeing on the Via dei Banchi Vecchi address, chef Arcangelo Dandini as owner, and published opening hours six days a week."
+    },
+    {
+      "name": "Da Enzo al 29",
+      "kind": "restaurant",
+      "area": "Trastevere, on Via dei Vascellari",
+      "why": "No reservations and a queue most evenings, but the carbonara and cacio e pepe are the reason regulars put up with the wait rather than trying the quieter place around the corner. Go right when it opens or accept you are standing on the cobbles for a while.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "mid",
+      "timeOfDay": "evening",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed via a WebSearch query returning current Yelp and Tripadvisor listings updated July 2026, Eating Europe's restaurant guide and a 2025 Timeout piece naming it Rome's best restaurant that year, agreeing on the Via dei Vascellari address, no-reservations policy and current opening days."
+    },
+    {
+      "name": "Dar Poeta",
+      "kind": "restaurant",
+      "area": "Trastevere, on Vicolo del Bologna",
+      "why": "A wood-fired pizza that is neither Roman thin nor Neapolitan puffy, with its own slow-risen dough and a queue that has not thinned in decades. Order the ricotta-and-Nutella calzone if you have room after the main round.",
+      "tag": "EVENING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "evening",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed via a WebSearch query returning the pizzeria's own site, current Yelp hours updated July 2026 and Spotted by Locals coverage, all agreeing it has traded on Vicolo del Bologna in Trastevere since 1995 with its own distinct dough recipe."
+    },
+    {
+      "name": "Mercato Trionfale",
+      "kind": "market",
+      "area": "Prati, on Via Andrea Doria near the Vatican walls",
+      "why": "The largest of the covered municipal markets, with enough stalls that you could shop here for a week without repeating a counter. It sits a short walk from the Vatican but keeps a resolutely local, unstaged character.",
+      "tag": "MORNING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food",
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "morning",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed via a WebSearch query returning Turismo Roma's own market page and independent food-market guides, agreeing on the Via Andrea Doria covered building housing over 270 stalls, current Monday to Saturday morning hours, and its history moving here as the city expanded."
+    },
+    {
+      "name": "Flavio al Velavevodetto",
+      "kind": "restaurant",
+      "area": "Testaccio, built into the slope of Monte dei Cocci",
+      "why": "Dining rooms and terraces are cut straight into the ancient mound of broken amphora shards, and the kitchen keeps faith with the offal and off-cuts this neighbourhood built its reputation on. Ask for a table on the terrace side if the weather allows it.",
+      "tag": "EVENING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "mid",
+      "timeOfDay": "evening",
+      "durationHours": 2,
+      "bookAhead": true,
+      "opener": false,
+      "evidence": "Confirmed via a WebSearch query returning the restaurant's own site referencing an Easter 2026 menu, plus current Yelp and Tripadvisor listings, agreeing on the Via di Monte Testaccio address built into the ancient rubbish mound and chef-owner Flavio De Maio's offal-led menu."
+    },
+    {
+      "name": "Trattoria da Augusto",
+      "kind": "restaurant",
+      "area": "Trastevere, on Piazza de' Renzi",
+      "why": "Cash only, no menu beyond what is written on a scrap of paper, and a kitchen that has not chased the neighbourhood's newer, glossier crowd. Come for the tripe or the rabbit rather than anything photogenic.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "cheap",
+      "timeOfDay": "evening",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed via a WebSearch query returning current Yelp and Tripadvisor listings with recent 2026 reviews plus independent restaurant guides, agreeing on the Piazza de' Renzi address, the no-reservations and limited-menu format, and continued family operation."
+    },
+    {
+      "name": "Pizzeria da Remo",
+      "kind": "restaurant",
+      "area": "Testaccio, on Piazza Santa Maria Liberatrice",
+      "why": "Paper tablecloths, a wood-fired oven and a thin Roman crust done exactly the same way it has been for decades, with no concession to a tasting menu or a wine pairing. Arrive before opening time or expect to wait on the piazza.",
+      "tag": "EVENING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "evening",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed via a WebSearch query returning current Yelp listings updated July 2026, Tripadvisor reviews and independent guides, agreeing on the Piazza Santa Maria Liberatrice address, a 1976 founding, wood-fired thin-crust pizza and a no-reservations policy."
+    },
+    {
+      "name": "Ai Marmi",
+      "kind": "restaurant",
+      "area": "Trastevere, on Viale Trastevere",
+      "why": "Regulars call it the mortuary because of the long marble-topped tables, and the nickname has outlasted several attempts to make the room feel smarter. Order the fried starters alongside the pizza rather than skipping straight to the main event.",
+      "tag": "LATE",
+      "styles": [
+        "Food first",
+        "Nightlife"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "late",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed via a WebSearch query returning current Yelp and Tripadvisor listings, Zero and Afar guide entries, all agreeing on the Viale Trastevere address, a 1933 founding, the marble-table nickname and current evening opening hours."
+    },
+    {
+      "name": "La Matriciana",
+      "kind": "restaurant",
+      "area": "Esquilino, near Termini on Via del Viminale",
+      "why": "A restaurant that took the name of the dish it serves best, and the version here is the one I measure every other amatriciana against. It sits close enough to the station that most visitors walk straight past it toward somewhere flashier.",
+      "tag": "EVENING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "evening",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed via a WebSearch query returning the restaurant's own site and current Yelp and Tripadvisor listings updated July 2026, agreeing on the Via del Viminale address, an 1870 founding, continued family ownership by the Crisciotti family and current opening days."
+    },
+    {
+      "name": "Salumeria Roscioli",
+      "kind": "restaurant",
+      "area": "Centro storico, on Via dei Giubbonari near Campo de' Fiori",
+      "why": "Part delicatessen and part restaurant, and the carbonara here gets argued about more than almost any other plate in the city. Book ahead or come right at opening, because the room is small and the reputation is not a secret.",
+      "tag": "BOOK AHEAD",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food",
+        "wine"
+      ],
+      "durability": "stable",
+      "priceBand": "mid",
+      "timeOfDay": "evening",
+      "durationHours": 1.5,
+      "bookAhead": true,
+      "opener": false,
+      "evidence": "Confirmed via a WebSearch query returning the 2026 Michelin Guide listing, the restaurant's own store site and current Yelp hours, agreeing on the Via dei Giubbonari address, its 50 Top Italy recognised carbonara, and continued operation with recommended advance booking."
+    },
+    {
+      "name": "Nonna Betta",
+      "kind": "restaurant",
+      "area": "Jewish Ghetto, on Via del Portico d'Ottavia",
+      "why": "Separate meat and dairy menus kept strictly apart in the old way, and the fried artichokes are as good as the more famous room a few doors along. Go on a weekday if you want a table without much of a wait.",
+      "tag": "BOOK AHEAD",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "mid",
+      "timeOfDay": "evening",
+      "durationHours": 1.5,
+      "bookAhead": true,
+      "opener": false,
+      "evidence": "Confirmed via a WebSearch query returning current Yelp listings updated July 2026, Timeout and Tripadvisor coverage, agreeing on the Via del Portico d'Ottavia address, the separate meat and dairy menus following Jewish dietary law, and current daily opening hours."
+    },
+    {
+      "name": "Ba'Ghetto",
+      "kind": "restaurant",
+      "area": "Jewish Ghetto, on Via del Portico d'Ottavia",
+      "why": "A kosher kitchen that has grown into the biggest of its kind in the country without losing the Roman-Jewish core of the menu, fried artichokes and all. There is a separate dairy sibling a few doors down if you want the fish and cheese side of the menu instead.",
+      "tag": "BOOK AHEAD",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "mid",
+      "timeOfDay": "evening",
+      "durationHours": 1.5,
+      "bookAhead": true,
+      "opener": false,
+      "evidence": "Confirmed via a WebSearch query returning the operator's own site and current Yelp and Tripadvisor listings, agreeing on the Via del Portico d'Ottavia address, kosher certification, its billing as the largest kosher restaurant in the country, and a separate dairy location nearby."
+    },
+    {
+      "name": "Er Buchetto",
+      "kind": "shop",
+      "area": "Esquilino, near Termini on Via del Viminale",
+      "why": "A fifth-generation counter selling nothing but porchetta in a roll, cut from the whole roast in front of you rather than pre-sliced. There is nowhere to sit, so eat it standing the way everyone else does.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 0.25,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed via a WebSearch query returning current Yelp listings updated April 2026, An American in Rome and Fathom coverage, agreeing on the Via del Viminale address, a family operation dating to 1890 now in its fifth generation, and current weekday opening hours."
+    },
+    {
+      "name": "Trapizzino",
+      "kind": "restaurant",
+      "area": "Trastevere, on Piazza Trilussa, with further branches around the city",
+      "why": "A single pizzaiolo invented this pocket of pizza dough stuffed with braised stews, and it has become genuine Roman street food rather than a gimmick that faded. Pick whichever stew looks least familiar rather than defaulting to the classic.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 0.5,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed via a WebSearch query returning the brand's own history page, Wikipedia's entry on chef Stefano Callegari and a current Yelp listing for the Piazza Trilussa branch updated July 2026, agreeing on the 2008 invention of the format and continued daily operation."
+    },
+    {
+      "name": "Antica Pesa",
+      "kind": "restaurant",
+      "area": "Trastevere, on Via Garibaldi",
+      "why": "A century-old dining room that has let a younger chef push the traditional Roman menu somewhere more inventive without losing the white-tablecloth formality. The patio out back is the table to ask for.",
+      "tag": "BOOK AHEAD",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food",
+        "wine"
+      ],
+      "durability": "institution",
+      "priceBand": "splurge",
+      "timeOfDay": "evening",
+      "durationHours": 2,
+      "bookAhead": true,
+      "opener": false,
+      "evidence": "Confirmed via a WebSearch query returning the restaurant's own site, the 2026 Michelin Guide listing and current Yelp hours, agreeing on the Via Garibaldi address, a 1922 founding, and chef Simone Panella's continued reinterpretation of traditional Roman cooking."
+    },
+    {
+      "name": "Mercato di San Cosimato",
+      "kind": "market",
+      "area": "Trastevere, on Piazza di San Cosimato",
+      "why": "A proper neighbourhood market rather than a stop on the Trastevere bar crawl, with stalls that have passed from one generation of the same families to the next. Come in the morning before it thins out.",
+      "tag": "MORNING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "morning",
+      "durationHours": 1,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed via a WebSearch query returning Turismo Roma's own market listing and independent Rome market guides, agreeing on the Piazza San Cosimato address, current Monday to Saturday morning hours, and stalls described as passed down through families for more than a century."
+    },
+    {
+      "name": "Forno Campo de' Fiori",
+      "kind": "shop",
+      "area": "Centro storico, on Piazza Campo de' Fiori",
+      "why": "The market square's own bakery, selling pizza bianca cut and weighed off huge trays rather than made to order. Buy a piece to eat while you walk the stalls outside rather than sitting down anywhere.",
+      "tag": "MORNING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "morning",
+      "durationHours": 0.25,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed via a WebSearch query returning the bakery's own site, an Infatuation review and Tripadvisor coverage, agreeing on the Piazza Campo de' Fiori address, more than four decades of trading pizza bianca and pizza rossa by weight, and continued daily operation."
+    },
+    {
+      "name": "Gelateria del Teatro",
+      "kind": "shop",
+      "area": "Centro storico, on Via dei Coronari",
+      "why": "Tucked into one of the quieter antiques streets rather than on a piazza built for tour groups, with flavours that lean into herbs and flowers rather than only fruit and chocolate. Good for the walk between Piazza Navona and the river.",
+      "tag": "LATE",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "cheap",
+      "timeOfDay": "evening",
+      "durationHours": 0.5,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed via a WebSearch query returning current Yelp and Tripadvisor listings updated 2026 and Petit Fute coverage, agreeing on the Via dei Coronari address, daily opening hours into the evening, and a rotating menu of herb and flower flavours alongside the classics."
+    },
+    {
+      "name": "Fatamorgana",
+      "kind": "shop",
+      "area": "Monti, on Piazza degli Zingari, with further branches around the city",
+      "why": "A gelato counter built around a long list of dairy-free and unusual flavours rather than the standard dozen tubs, so it is worth going even if you think gelato has nothing left to show you. Ask what is vegan that day rather than assuming it is limited to sorbet.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 0.5,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed via a WebSearch query returning current Yelp listings for the Piazza degli Zingari branch updated July 2026 and independent gelato guides, agreeing on a large rotating menu including numerous vegan flavours and continued daily operation."
+    },
+    {
+      "name": "Trattoria Da Danilo",
+      "kind": "restaurant",
+      "area": "Esquilino, on Via Petrarca south of Termini",
+      "why": "One of the few kitchens that still puts all four classic Roman pastas on the same menu without picking a favourite to specialise in. The gricia here is the one to order if you have already had carbonara and cacio e pepe elsewhere on the trip.",
+      "tag": "BOOK AHEAD",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "mid",
+      "timeOfDay": "evening",
+      "durationHours": 1.5,
+      "bookAhead": true,
+      "opener": false,
+      "evidence": "Confirmed via a WebSearch query returning current Yelp and Tripadvisor listings updated June 2026 and independent restaurant guides, agreeing on the Via Petrarca address south of Termini, a menu covering carbonara, cacio e pepe, gricia and tripe, and current opening days."
+    },
+    {
+      "name": "Trattoria Monti",
+      "kind": "restaurant",
+      "area": "Esquilino, on Via di San Vito near Santa Maria Maggiore",
+      "why": "A family kitchen cooking the food of the Marche region rather than straight Roman classics, in a single small room that books out well ahead. Worth the wait for the rabbit and the baked pasta alone.",
+      "tag": "BOOK AHEAD",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "mid",
+      "timeOfDay": "evening",
+      "durationHours": 1.5,
+      "bookAhead": true,
+      "opener": false,
+      "evidence": "Confirmed via a WebSearch query returning current Yelp listings updated April 2026, Tripadvisor reviews and independent guides, agreeing on the Via di San Vito address near Santa Maria Maggiore, a menu built around Marche regional dishes, and a roughly forty-five seat room needing advance booking."
+    },
+    {
+      "name": "Panella",
+      "kind": "shop",
+      "area": "Esquilino, on Via Merulana",
+      "why": "A bakery that treats bread as seriously as any pastry counter in the city, with more loaf varieties than you will manage to try in one visit. The savoury pastries make a better breakfast than most hotel spreads nearby.",
+      "tag": "MORNING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "cheap",
+      "timeOfDay": "morning",
+      "durationHours": 0.5,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed via a WebSearch query returning current Yelp listings updated July 2026 and Petit Fute coverage, agreeing on the Via Merulana address, a wide range of bread varieties plus pastries and coffee, and current daily opening hours running into the evening."
+    },
+    {
+      "name": "Gelateria dei Gracchi",
+      "kind": "shop",
+      "area": "Prati, on Via dei Gracchi near the Vatican",
+      "why": "A small parlour started by a former instrument maker who turned out to have a better feel for gelato than for violins. Dogs are welcome at the tables outside, which says something about how unpretentious the place stays despite the reputation.",
+      "tag": "LATE",
+      "styles": [
+        "Food first",
+        "With kids"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "cheap",
+      "timeOfDay": "evening",
+      "durationHours": 0.5,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed via a WebSearch query returning current Yelp listings updated June 2026, the gelateria's own site and Atlas Obscura coverage, agreeing on the Via dei Gracchi address in Prati, a 1999 founding by Alberto Manassei, and current opening hours into the night."
+    },
+    {
+      "name": "Necci dal 1924",
+      "kind": "bar",
+      "area": "Pigneto",
+      "why": "Pasolini used to sit here before it was a cinema location rather than after, and the room underneath still has a Roman-era space that once served as an air raid shelter. It works as a coffee stop by day and a proper bar once the neighbourhood wakes up at night.",
+      "tag": "LATE",
+      "styles": [
+        "Food first",
+        "Nightlife"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "any",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed via a WebSearch query returning RomaToday and Gambero Rosso coverage of the bar's hundredth anniversary and its own current site, agreeing on the Pigneto location, a 1924 founding, the Pasolini association and continued daily operation."
+    },
+    {
+      "name": "Antico Caffè della Pace",
+      "kind": "cafe",
+      "area": "Centro storico, on Via della Pace near Piazza Navona",
+      "why": "A belle epoque room that survived a closure scare and reopened rather than becoming another vacant historic storefront. Sit at one of the outside tables and watch the piazza rather than rushing the coffee at the bar.",
+      "tag": "LATE",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "mid",
+      "timeOfDay": "evening",
+      "durationHours": 1,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed via a WebSearch query returning Hollywood Reporter coverage of the cafe being saved from closure, current Yelp listings and Wheree data, agreeing on the Via della Pace address, an early twentieth century origin, a closure and 2024 reopening, and current opening hours into the early hours."
+    },
+    {
+      "name": "Sora Margherita",
+      "kind": "restaurant",
+      "area": "Jewish Ghetto, on Piazza delle Cinque Scole",
+      "why": "No sign on the door and a handwritten menu, in a room so small that regulars know to come early. The handmade pasta and the fried artichokes are why it keeps its following despite doing nothing to make itself easy to find.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed via a WebSearch query returning current Yelp listings updated July 2026, An American in Rome coverage and Tripadvisor reviews, agreeing on the Piazza delle Cinque Scole address, a 1927 founding, and continued daily operation serving Roman and Roman-Jewish dishes."
+    },
+    {
+      "name": "Trattoria Der Pallaro",
+      "kind": "restaurant",
+      "area": "Centro storico, on Largo del Pallaro",
+      "why": "There is no menu because the kitchen decides what everyone eats that evening, a fixed run of courses at a fixed price that has not really changed format in decades. Go hungry and go without a preference.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "evening",
+      "durationHours": 2,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed via a WebSearch query returning current Yelp listings updated June 2026, Frommers coverage and independent restaurant guides, agreeing on the Largo del Pallaro address, a fixed multi-course menu with no a la carte option, and current evening opening days."
+    },
+    {
+      "name": "Pizzeria La Montecarlo",
+      "kind": "restaurant",
+      "area": "Centro storico, on Vicolo Savelli near Piazza Navona",
+      "why": "A no-frills, paper-tablecloth pizzeria tucked down a side street rather than fronting the piazza, which keeps it a local favourite instead of a photo stop. The crust is thin enough to fold, in the Roman rather than Neapolitan style.",
+      "tag": "EVENING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "cheap",
+      "timeOfDay": "evening",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed via a WebSearch query returning current Yelp and Corner listings updated March and June 2026 and independent pizza guides, agreeing on the Vicolo Savelli address near Piazza Navona and continued evening operation six days a week."
+    },
+    {
+      "name": "Cremeria Monteforte",
+      "kind": "shop",
+      "area": "Centro storico, on Via della Rotonda facing the Pantheon",
+      "why": "A family-run counter close enough to the Pantheon to be an easy afterthought, which undersells gelato that regulars rate above the bigger names nearby. The maritozzo filled with cream is worth ordering alongside a cup rather than instead of it.",
+      "tag": "LATE",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "cheap",
+      "timeOfDay": "evening",
+      "durationHours": 0.5,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed via a WebSearch query returning current Tripadvisor and restaurant-guide listings and An American in Rome's coverage, agreeing on the Via della Rotonda address facing the Pantheon, family-run daily operation, and a menu including the maritozzo pastry alongside gelato."
+    },
+    {
+      "name": "Osteria delle Coppelle",
+      "kind": "restaurant",
+      "area": "Centro storico, on Piazza delle Coppelle",
+      "why": "A neighbourhood osteria on a small piazza a few streets from the Pantheon crowds, cooking Roman staples with a slightly lighter hand than the tourist-menu places nearby. The outside tables on the piazza are the ones to ask for.",
+      "tag": "EVENING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "mid",
+      "timeOfDay": "evening",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed via a WebSearch query returning current Yelp listings updated July 2026, TheFork booking page and the restaurant's own site, agreeing on the Piazza delle Coppelle address and current lunch and dinner opening hours seven days a week."
+    },
+    {
+      "name": "Enoteca Ferrara",
+      "kind": "bar",
+      "area": "Trastevere, on Piazza Trilussa",
+      "why": "A former convent now holds a wine bar, a trattoria and a fine dining room under one roof, so you can drop in for a single glass or commit to the whole evening depending on your mood. The wine list runs deep enough to keep regulars coming back for something new.",
+      "tag": "EVENING",
+      "styles": [
+        "Food first",
+        "Nightlife"
+      ],
+      "hobbies": [
+        "wine",
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "mid",
+      "timeOfDay": "evening",
+      "durationHours": 2,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed via a WebSearch query returning current Yelp and OpenTable listings updated April 2026 and the venue's own site, agreeing on the Piazza Trilussa address inside a former convent, and three distinct dining and wine-bar formats operating from the same building."
+    },
+    {
+      "name": "Bar del Fico",
+      "kind": "bar",
+      "area": "Centro storico, on Piazza del Fico near Piazza Navona",
+      "why": "Named for the old fig tree still growing through the middle of the room, and long a spot where regulars settle in over backgammon rather than passing through for one drink. It has been smartened up since its rougher years, so expect a bistro rather than a dive.",
+      "tag": "LATE",
+      "styles": [
+        "Food first",
+        "Nightlife"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "mid",
+      "timeOfDay": "late",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed via a WebSearch query returning current Yelp and Tripadvisor listings updated July 2026 and Timeout coverage, agreeing on the Piazza del Fico location, the fig tree the bar is named for, a past refurbishment into a bistro-style room, and current late opening hours."
+    },
+    {
+      "name": "Antico Forno Roscioli",
+      "kind": "shop",
+      "area": "Centro storico, on Via dei Chiavari near Campo de' Fiori",
+      "why": "One of the oldest bakeries in the city, still turning out pizza in a pan by weight alongside bread and pastries rather than specialising down to one product. Good for a slice on the move between the Ghetto and Campo de' Fiori.",
+      "tag": "MORNING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "morning",
+      "durationHours": 0.25,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed via a WebSearch query returning current Yelp and Turismo Roma listings updated July 2026, agreeing on the Via dei Chiavari address, an 1824 founding, and a current daily schedule selling bread, pizza in teglia and pastries."
+    },
+    {
+      "name": "Vecchia Roma",
+      "kind": "restaurant",
+      "area": "Jewish Ghetto and Campitelli, on Piazza Campitelli",
+      "why": "Tables spill onto one of the prettiest small piazzas in the old Ghetto quarter, and the kitchen has been serving in some form since long before the square became a postcard. Ask for outside seating rather than the formal room if the evening is warm.",
+      "tag": "BOOK AHEAD",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food",
+        "wine"
+      ],
+      "durability": "institution",
+      "priceBand": "splurge",
+      "timeOfDay": "evening",
+      "durationHours": 2,
+      "bookAhead": true,
+      "opener": false,
+      "evidence": "Confirmed via a WebSearch query returning current Yelp listings updated June 2026, Frommers coverage and the restaurant's own social media, agreeing on the Piazza Campitelli address in the old Jewish Ghetto quarter, a history running back to around 1870, and continued daily operation."
+    },
+    {
+      "name": "Pastificio Guerra",
+      "kind": "shop",
+      "area": "Campo Marzio, on Via della Croce near the Spanish Steps",
+      "why": "A standing-room pasta counter rather than a sit-down restaurant, ladling out a changing daily selection at a price that has nothing to do with the smart shops on the same street. Eat it leaning against the counter with the regulars rather than looking for a table.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 0.5,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed via a WebSearch query returning current Yelp listings updated July 2026, Islands food coverage and independent guides, agreeing on the Via della Croce address near the Spanish Steps, a 1918 founding, standing-counter service, and current daily opening hours."
+    },
+    {
+      "name": "Piazza Navona Christmas Market (Mercatino della Befana)",
+      "kind": "market",
+      "area": "Centro storico, Piazza Navona",
+      "why": "Stalls selling toys, sweets and Lazio food fill the piazza through the darkest weeks of the year, a tradition that moved here from a smaller square generations ago and has stayed put ever since. The old woman of the season arrives to close it out, which is worth timing a visit around rather than treating as a footnote.",
+      "tag": "FREE",
+      "styles": [
+        "Food first",
+        "With kids"
+      ],
+      "hobbies": [
+        "food",
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "free",
+      "timeOfDay": "evening",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed via a WebSearch query returning Wanted in Rome and Turismo Roma's own event page, agreeing the market runs from December into early January in Piazza Navona, has stood there since the nineteenth century after moving from Piazza Sant'Eustachio, and closes with the Befana's arrival on the sixth of January. Description kept seasonal and non-committal on exact yearly dates."
+    },
+    {
+      "name": "Festa de Noantri",
+      "kind": "experience",
+      "area": "Trastevere, centred on Piazza Santa Maria in Trastevere and Piazza San Cosimato",
+      "why": "A neighbourhood claims the whole quarter for itself once a year with processions, street food and live music that turn every piazza into a party for well over a week in high summer. It began as a religious feast around a statue of the Madonna fished out of the river centuries ago, and the devotion is still there under all the noise.",
+      "tag": "FREE",
+      "styles": [
+        "Food first",
+        "Nightlife"
+      ],
+      "hobbies": [
+        "food",
+        "music"
+      ],
+      "durability": "institution",
+      "priceBand": "free",
+      "timeOfDay": "evening",
+      "durationHours": 3,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed via a WebSearch query returning Wanted in Rome, Turismo Roma's own event page and Walks in Rome coverage, agreeing the festival dates to the 1530s, runs for about a week and a half each July centred on Piazza Santa Maria in Trastevere, and remains free to attend aside from a museum admission."
+    },
+    {
+      "name": "Sagra del Carciofo Romanesco (Ladispoli)",
+      "kind": "day-trip",
+      "area": "Ladispoli, on the coast northwest of Rome",
+      "why": "A seaside town outside the city gives the Roman artichoke its own weekend every spring, with fried artichokes handed out free and a competition for the best artichoke sculpture in the square. It claims to be the first festival anywhere built entirely around the vegetable, which is a very Roman thing to be proud of.",
+      "tag": "DAY TRIP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "free",
+      "timeOfDay": "afternoon",
+      "durationHours": 4,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed via a WebSearch query returning Wanted in Rome, L'Italo-Americano and the festival's own sagr.it listing, agreeing the event began in 1951 in Ladispoli, runs annually in early to mid April, and centres on free fried artichoke tastings and a sculpture competition."
+    }
+  ],
+  "coverage": {
+    "byStyle": {
+      "Food first": 63,
+      "With kids": 18,
+      "Nightlife": 17,
+      "Nature": 13,
+      "Museums": 15,
+      "(no style chip)": 2
+    },
+    "byPriceBand": {
+      "cheap": 42,
+      "mid": 33,
+      "splurge": 4,
+      "free": 17
+    },
+    "byDurability": {
+      "institution": 61,
+      "stable": 32,
+      "fragile": 3
+    },
+    "byKind": {
+      "market": 6,
+      "shop": 16,
+      "bar": 8,
+      "cafe": 3,
+      "restaurant": 26,
+      "neighbourhood": 5,
+      "viewpoint": 3,
+      "experience": 7,
+      "park": 4,
+      "trail": 2,
+      "day-trip": 5,
+      "museum": 7,
+      "sight": 4
+    },
+    "byTimeOfDay": {
+      "morning": 26,
+      "afternoon": 19,
+      "late": 7,
+      "evening": 41,
+      "any": 3
+    },
+    "rainyDayTagged": 6,
+    "dayTripsLeavingTheCity": 5,
+    "openers": 6,
+    "total": 96
+  },
+  "thin": [
+    "Splurge band grew to four entries (Glass Hostaria, Drink Kong, Antica Pesa, Vecchia Roma) but all four are still eating or drinking; there is still no non-consumption splurge such as a private guided tour, an opera or concert seat, or a high-end workshop.",
+    "Late-night food coverage improved with Giolitti, Ai Marmi, Necci dal 1924, Gelateria dei Gracchi and Cremeria Monteforte, but true late-night sit-down dining beyond pizza and gelato is still thin.",
+    "Two entries still carry no style chip at all (Porta Portese flea market, AcquaMadre Hammam); the chip set still has no Wellness or Shopping option so these still cannot surface from a style-filtered brief.",
+    "The Jewish Ghetto is now well covered on the food side (Boccione, Nonna Betta, Ba Ghetto, Sora Margherita) but still has no non-food sight beyond what existed before this pass.",
+    "Museums coverage is unchanged by this pass and is still strong on classical antiquity and free churches but thin on anything modern, photographic or design-focused beyond MAXXI.",
+    "The four classic Roman pastas now each have a clearly named specialist (Felice for cacio e pepe, Salumeria Roscioli and Da Enzo al 29 for carbonara, La Matriciana for amatriciana, Trattoria Da Danilo for gricia), but nearly all of them sit in the same Testaccio, Trastevere, Ghetto and Centro storico pocket; the outer neighbourhoods (Pigneto, San Lorenzo, Garbatella, Ostiense) still have almost no specific named food entries of their own beyond the historic Necci bar.",
+    "The three pre-existing fragile entries (Santo Palato, Piatto Romano, VinoRoma Wine Studio) are unchanged by this pass and still all sit in the mid price band and still need re-checking before a next pass."
+  ],
+  "dropped_note": "Food expansion pass (WebSearch-verified, no WebFetch) added 44 new entries: 41 food and drink institutions and businesses plus three durable seasonal traditions (the Piazza Navona Christmas market, Festa de Noantri in Trastevere, and the Ladispoli artichoke festival). One candidate was checked and dropped: Antico Caffe Greco on Via Condotti, which multiple sources confirmed permanently closed in October 2025 after a rent dispute with its landlord, so it was left out entirely rather than described as open. All kept entries were cross-checked against current listings (Yelp, Tripadvisor and similar aggregators updated in 2026, plus operator sites and Wikipedia where available) for continued trading and correct address or neighbourhood; none needed a durability grade of fragile, so the file-wide fragile count is unchanged from the prior pass."
+}

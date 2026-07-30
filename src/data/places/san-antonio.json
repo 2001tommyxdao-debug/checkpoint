@@ -1,0 +1,1100 @@
+{
+  "city": "San Antonio",
+  "country": "United States",
+  "checkedOn": "2026-07-29",
+  "entries": [
+    {
+      "name": "Ray's Drive Inn",
+      "kind": "restaurant",
+      "area": "West Side, San Antonio",
+      "why": "The puffy taco story in this city traces back to this family drive in, where a great grandmother's kitchen accident supposedly puffed a tortilla into the shape locals now treat as a birthright. I like it because it still runs like a neighborhood counter rather than a museum piece, so you eat the myth instead of just reading about it.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Verified via a web search covering food journalism and the restaurant's own account of the puffy taco origin story.",
+      "opener": false
+    },
+    {
+      "name": "Mi Tierra Cafe y Panaderia",
+      "kind": "restaurant",
+      "area": "Market Square",
+      "why": "Open since the early nineteen forties and still humming with mariachi most nights, this is less a restaurant than a permanent party that happens to serve Tex-Mex and pan dulce. I send people here first because it captures the city's mix of food, music, and family history in one room better than anywhere else.",
+      "tag": "RAINY DAY",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food",
+        "music"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "any",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "evidence": "Confirmed through multiple web searches on local news outlets and the family run restaurant group's own history page.",
+      "opener": true
+    },
+    {
+      "name": "La Fonda on Main",
+      "kind": "restaurant",
+      "area": "Monte Vista, near Trinity University",
+      "why": "This is the oldest continuously run Mexican restaurant in the city, serving interior Mexican and Tex-Mex in a converted historic house rather than a strip mall. I like it for a slower, dressier read on the cuisine after you have already done the drive ins.",
+      "tag": "EVENING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "evening",
+      "durationHours": 1.5,
+      "bookAhead": true,
+      "evidence": "Verified via web search results from food journalism outlets detailing its founding and continuous operation.",
+      "opener": false
+    },
+    {
+      "name": "Rosario's ComidaMex & Bar",
+      "kind": "restaurant",
+      "area": "Southtown",
+      "why": "Rosario's has anchored Southtown's dining scene since the early nineties and recently moved into a larger space with a rooftop, trading a little of its old scrappiness for room to breathe. I still recommend it for contemporary Mexican cooking with real Southtown energy rather than a River Walk tourist crowd.",
+      "tag": "EVENING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "mid",
+      "timeOfDay": "evening",
+      "durationHours": 1.5,
+      "bookAhead": true,
+      "evidence": "Verified via web search covering local news coverage of its relocation and multi decade Southtown history.",
+      "opener": false
+    },
+    {
+      "name": "Fuentes Barbacoa",
+      "kind": "restaurant",
+      "area": "South Side",
+      "why": "Family run since the mid nineties, this takeout counter does barbacoa, tamales, and lengua the old way without any interest in becoming a sit down destination. Go for a weekend breakfast taco run rather than a leisurely meal, since there is nowhere to linger.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "cheap",
+      "timeOfDay": "morning",
+      "durationHours": 0.5,
+      "bookAhead": false,
+      "evidence": "Confirmed through web search results from restaurant review aggregators describing its family ownership and menu.",
+      "opener": false
+    },
+    {
+      "name": "Panchito's Mexican Restaurant",
+      "kind": "restaurant",
+      "area": "Southwest Side and Uptown Broadway",
+      "why": "Started by a family on the southwest side in the early eighties, Panchito's built its name on menudo lovers who treat a bowl here as a weekend ritual. It is a plainer, less photographed stop than the Market Square spots, which is exactly the point.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "cheap",
+      "timeOfDay": "morning",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Verified via web search results describing the Reyes family founding and menudo reputation across local sources.",
+      "opener": false
+    },
+    {
+      "name": "La Panaderia",
+      "kind": "cafe",
+      "area": "Uptown Broadway and Downtown",
+      "why": "The bakers here learned their craft in a Mexico City bakery before bringing it to Texas, and the pan dulce leans traditional even though the cafe itself feels new. I like it as a modern counterpoint to the century old panaderia counter at Market Square.",
+      "tag": "MORNING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "cheap",
+      "timeOfDay": "morning",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed via web search covering the bakery's founding story and national recognition in food press.",
+      "opener": false
+    },
+    {
+      "name": "Schilo's Delicatessen",
+      "kind": "restaurant",
+      "area": "Downtown",
+      "why": "A German family opened this as a bar before Prohibition forced a pivot to deli food, and the split pea soup and homemade root beer have barely changed since. It is the clearest reminder that this city's food story is not only about Tex-Mex.",
+      "tag": "RAINY DAY",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Verified through web search results including a dedicated history page and long form food journalism coverage.",
+      "opener": false
+    },
+    {
+      "name": "Pearl Farmers Market",
+      "kind": "market",
+      "area": "Pearl District",
+      "why": "Vendors here come from within a fairly tight radius of the city, and the market splits its personality between a produce heavy Saturday and a more prepared food focused Sunday. It sits inside a converted brewery complex, so a market visit doubles easily as a walk through some of the city's better adaptive reuse.",
+      "tag": "MORNING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "morning",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "evidence": "Confirmed via web search results from local tourism and food publications detailing vendor rules and market history.",
+      "opener": true
+    },
+    {
+      "name": "Blanco Cafe",
+      "kind": "restaurant",
+      "area": "Monte Vista and North Central",
+      "why": "A father who wanted to feed his large family well opened this place decades ago, and it still serves breakfast all day because he understood everyone keeps different hours. Enchiladas are the reason locals argue this city deserves the Tex-Mex capital title, and this counter is where that argument usually starts.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "morning",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Verified via web search results detailing the San Miguel family founding story and its enchilada reputation.",
+      "opener": false
+    },
+    {
+      "name": "Chris Madrid's",
+      "kind": "restaurant",
+      "area": "Beacon Hill",
+      "why": "A marketing major with no restaurant experience opened this burger counter in the historic Beacon Hill neighborhood and built a local following almost by accident. The tostada burger, invented here after a customer's offhand suggestion, is still the reason people wait for a table.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed via web search results including local food writing on its founding and the tostada burger origin story.",
+      "opener": false
+    },
+    {
+      "name": "The Haven Southtown",
+      "kind": "restaurant",
+      "area": "Southtown",
+      "why": "A husband and wife opened this as a small taco counter on the south side and only landed on its current name after realizing another restaurant already used their first choice. Weekend mornings still draw a wait for the chorizo and egg tacos that made its name before Southtown got trendy.",
+      "tag": "MORNING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "morning",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Verified via web search results covering the Torres family founding story and its evolution into the current name.",
+      "opener": false
+    },
+    {
+      "name": "Earl Abel's",
+      "kind": "restaurant",
+      "area": "Broadway corridor",
+      "why": "This diner has survived so many moves and ownership changes that regulars have learned to treat any given location as temporary, and it recently reopened again under new owners after a closure. I would treat a visit as checking in on an old friend rather than counting on the version you remember.",
+      "tag": "RAINY DAY",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "fragile",
+      "priceBand": "mid",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed via web search results from local news outlets reporting on its closure and recent reopening under new ownership.",
+      "opener": false
+    },
+    {
+      "name": "Brackenridge Park",
+      "kind": "park",
+      "area": "Midtown, near Alamo Heights",
+      "why": "George Brackenridge donated the land that became this park at the close of the eighteen hundreds, and it still carries traces of the acequias Spanish colonists dug centuries earlier. It functions as the green backbone for several other entries on this list, including the zoo and river paths nearby.",
+      "tag": "FREE",
+      "styles": [
+        "Nature"
+      ],
+      "hobbies": [
+        "hike",
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "free",
+      "timeOfDay": "morning",
+      "durationHours": 2,
+      "bookAhead": false,
+      "evidence": "Verified via web search results covering the park's founding history and Spanish colonial acequia system.",
+      "opener": false
+    },
+    {
+      "name": "San Antonio River Walk",
+      "kind": "trail",
+      "area": "Downtown",
+      "why": "An architect drew up this plan after a catastrophic flood nearly convinced the city to just pave the river over, and what got built instead became the model for urban rivers everywhere. Skip the barge dinner circuit and just walk a stretch north of downtown to see it as the quiet linear park it was actually designed to be.",
+      "tag": "FREE",
+      "styles": [
+        "Nature"
+      ],
+      "hobbies": [
+        "hike",
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "free",
+      "timeOfDay": "any",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "evidence": "Confirmed via web search results detailing Robert Hugman's flood control plan and the river authority's own history page.",
+      "opener": true
+    },
+    {
+      "name": "Government Canyon State Natural Area",
+      "kind": "day-trip",
+      "area": "Northwest Bexar County",
+      "why": "This state natural area protects canyon and grassland terrain right at the edge of the Hill Country, with enough trail mileage that a casual visit and a serious hike both feel earned. Dinosaur tracks preserved in the limestone give it a hook beyond just being a quiet trail system.",
+      "tag": "DAY TRIP",
+      "styles": [
+        "Nature"
+      ],
+      "hobbies": [
+        "hike"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "morning",
+      "durationHours": 3,
+      "bookAhead": false,
+      "evidence": "Verified via web search results from state park guides describing trail mileage and the fossil track site.",
+      "opener": false
+    },
+    {
+      "name": "San Antonio Botanical Garden",
+      "kind": "park",
+      "area": "Midtown",
+      "why": "Two local women pushed for decades to get this garden built on old Brackenridge era parkland, and the conservatory added later is still one of the more architecturally ambitious greenhouses in the state. It rewards a slow walk more than a quick photo stop.",
+      "tag": "RAINY DAY",
+      "styles": [
+        "Nature"
+      ],
+      "hobbies": [
+        "hike",
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "afternoon",
+      "durationHours": 2,
+      "bookAhead": false,
+      "evidence": "Confirmed via web search results covering the garden's founding history and conservatory expansion.",
+      "opener": false
+    },
+    {
+      "name": "Eisenhower Park",
+      "kind": "trail",
+      "area": "Northwest San Antonio",
+      "why": "This Hill Country pocket inside the city limits mixes paved and rugged trail options, so a family and a serious trail runner can use the same park without getting in each other's way. The observation tower at the high point gives a wide view back toward downtown that most visitors never expect from a neighborhood park.",
+      "tag": "FREE",
+      "styles": [
+        "Nature",
+        "With kids"
+      ],
+      "hobbies": [
+        "hike"
+      ],
+      "durability": "institution",
+      "priceBand": "free",
+      "timeOfDay": "morning",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "evidence": "Verified via web search results describing trail mileage, the observation tower, and park amenities.",
+      "opener": false
+    },
+    {
+      "name": "Friedrich Wilderness Park",
+      "kind": "trail",
+      "area": "Northwest San Antonio",
+      "why": "A local family's land donation created this park, and its limestone canyons now pull birders chasing species like the golden cheeked warbler that will not tolerate less wild habitat. It feels remote for how close it actually sits to the city.",
+      "tag": "FREE",
+      "styles": [
+        "Nature"
+      ],
+      "hobbies": [
+        "hike"
+      ],
+      "durability": "institution",
+      "priceBand": "free",
+      "timeOfDay": "morning",
+      "durationHours": 2,
+      "bookAhead": false,
+      "evidence": "Confirmed via web search results detailing the Friedrich Ward family donation and the park's protected bird species.",
+      "opener": false
+    },
+    {
+      "name": "Guadalupe River State Park",
+      "kind": "day-trip",
+      "area": "Hill Country, north of the city",
+      "why": "A short drive north of downtown gets you to clear spring fed water, limestone bluffs, and a trail network that rewards an easy half day without requiring real backcountry commitment. It gets busy enough on weekends that showing up early matters more than it should.",
+      "tag": "DAY TRIP",
+      "styles": [
+        "Nature"
+      ],
+      "hobbies": [
+        "hike"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "morning",
+      "durationHours": 4,
+      "bookAhead": true,
+      "evidence": "Verified via web search results from Texas Parks and Wildlife and hiking guides describing access and trail length.",
+      "opener": false
+    },
+    {
+      "name": "Confluence Park",
+      "kind": "park",
+      "area": "South Side, along Mission Reach",
+      "why": "A nonprofit river group built this small park as a working demonstration of low impact design, and the concrete petal pavilion at its center is genuinely striking rather than just decorative. It sits along the Mission Reach path, so it pairs naturally with a bike ride toward the missions.",
+      "tag": "FREE",
+      "styles": [
+        "Nature"
+      ],
+      "hobbies": [
+        "hike",
+        "photo"
+      ],
+      "durability": "stable",
+      "priceBand": "free",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed via web search results including architecture press coverage of the pavilion's design and nonprofit backing.",
+      "opener": false
+    },
+    {
+      "name": "San Antonio Zoo",
+      "kind": "sight",
+      "area": "Brackenridge Park",
+      "why": "The zoo grew out of a small municipal animal collection inside an old rock quarry, and its early cageless exhibits were genuinely ahead of their time for American zoos. It sits inside the same park as several other entries here, so it is easy to combine with a longer Brackenridge day.",
+      "tag": "MORNING",
+      "styles": [
+        "With kids"
+      ],
+      "hobbies": [
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "morning",
+      "durationHours": 2.5,
+      "bookAhead": false,
+      "evidence": "Verified via web search results covering the zoo's founding history and early cageless exhibit design.",
+      "opener": false
+    },
+    {
+      "name": "The Alamo",
+      "kind": "sight",
+      "area": "Downtown, Alamo Plaza",
+      "why": "This site began as a Spanish mission before becoming the location of a battle that is still argued over more than most people realize, and it deserves a visit that treats it as a solemn historic site rather than a quick photo stop. Entry to the grounds costs nothing, though the church itself requires a timed pass.",
+      "tag": "MORNING",
+      "styles": [
+        "Museums"
+      ],
+      "hobbies": [
+        "museums",
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "free",
+      "timeOfDay": "morning",
+      "durationHours": 1.5,
+      "bookAhead": true,
+      "evidence": "Confirmed via web search results from the National Park Service and a Texas historical association covering its founding and battle history.",
+      "opener": true
+    },
+    {
+      "name": "Mission Concepcion",
+      "kind": "sight",
+      "area": "South Side, Mission Reach",
+      "why": "This is the oldest unrestored stone church in the country, and traces of the frescoes that once covered its walls are still visible if you look for them rather than rush through. It functions as both an active parish and a National Park Service site, so a Sunday visit plays out differently than a weekday one.",
+      "tag": "FREE",
+      "styles": [
+        "Museums"
+      ],
+      "hobbies": [
+        "museums",
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "free",
+      "timeOfDay": "morning",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Verified via web search results from the National Park Service detailing the church's construction and surviving frescoes.",
+      "opener": false
+    },
+    {
+      "name": "Mission San Jose",
+      "kind": "sight",
+      "area": "South Side, Mission Reach",
+      "why": "Known locally as the queen of the missions, this is the largest and most complete of the four in the park system, with a carved rose window that draws people back for a second look. A working gristmill on site is a good reminder these missions were self sustaining farming communities, not just churches.",
+      "tag": "FREE",
+      "styles": [
+        "Museums"
+      ],
+      "hobbies": [
+        "museums",
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "free",
+      "timeOfDay": "morning",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "evidence": "Confirmed via web search results from the National Park Service describing the mission's scale and architectural features.",
+      "opener": true
+    },
+    {
+      "name": "Mission San Juan",
+      "kind": "sight",
+      "area": "South Side, Mission Reach",
+      "why": "Moved to this site from east Texas in the seventeen thirties, this mission still has an irrigation system on the grounds that once fed its fields. It draws a fraction of the Alamo's crowds, which makes it a better place to actually slow down and read the exhibits.",
+      "tag": "FREE",
+      "styles": [
+        "Museums"
+      ],
+      "hobbies": [
+        "museums"
+      ],
+      "durability": "institution",
+      "priceBand": "free",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Verified via web search results from the National Park Service on the mission's relocation history and irrigation system.",
+      "opener": false
+    },
+    {
+      "name": "Mission Espada",
+      "kind": "sight",
+      "area": "South Side, Mission Reach",
+      "why": "The stone aqueduct near this mission is the oldest Spanish aqueduct still standing in the country, built to carry irrigation water across a creek using nothing but two arches and a support pillar. It is the farthest south of the four missions, so plan on it being the last stop of a Mission Reach day.",
+      "tag": "FREE",
+      "styles": [
+        "Museums"
+      ],
+      "hobbies": [
+        "museums",
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "free",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed via web search results describing the Espada Aqueduct's construction and National Historic Landmark status.",
+      "opener": false
+    },
+    {
+      "name": "McNay Art Museum",
+      "kind": "museum",
+      "area": "Alamo Heights",
+      "why": "A wealthy collector left her Spanish colonial revival mansion and its art collection to found what became the first modern art museum in Texas. The building itself, with gardens she designed personal touches into, is as much the draw as anything hanging on the walls.",
+      "tag": "RAINY DAY",
+      "styles": [
+        "Museums"
+      ],
+      "hobbies": [
+        "museums",
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "afternoon",
+      "durationHours": 2,
+      "bookAhead": false,
+      "evidence": "Verified via web search results covering Marion Koogler McNay's biography and the museum's founding.",
+      "opener": false
+    },
+    {
+      "name": "San Antonio Museum of Art",
+      "kind": "museum",
+      "area": "Midtown, near the River Walk",
+      "why": "Housed in a former brewery complex, this museum holds one of the strongest ancient Mediterranean collections in the region alongside a serious Latin American wing. It is a good rainy day counterweight to all the outdoor and historic site entries on this list.",
+      "tag": "RAINY DAY",
+      "styles": [
+        "Museums"
+      ],
+      "hobbies": [
+        "museums"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "afternoon",
+      "durationHours": 2,
+      "bookAhead": false,
+      "evidence": "Confirmed via web search results detailing the museum's founding in a converted brewery and its collection strengths.",
+      "opener": false
+    },
+    {
+      "name": "La Villita Historic Arts Village",
+      "kind": "neighbourhood",
+      "area": "Downtown, along the River Walk",
+      "why": "This started as housing for Spanish soldiers stationed near the Alamo and later became the staging ground for part of the battle itself before a mayor pushed to preserve it as an arts district. Galleries and studios now fill buildings that range from rough adobe to formal Texas limestone.",
+      "tag": "FREE",
+      "styles": [
+        "Museums"
+      ],
+      "hobbies": [
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "free",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Verified via web search results covering the district's Spanish colonial origins and its preservation under Mayor Maverick.",
+      "opener": false
+    },
+    {
+      "name": "Spanish Governor's Palace",
+      "kind": "sight",
+      "area": "Downtown, near Military Plaza",
+      "why": "Built as the residence and office of a presidio captain, this is the only surviving example in the state of an aristocratic eighteenth century Spanish colonial townhouse. It became the city's first municipally owned museum, and the modest scale of the rooms says more about actual colonial life here than any recreation could.",
+      "tag": "FREE",
+      "styles": [
+        "Museums"
+      ],
+      "hobbies": [
+        "museums"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed via web search results detailing its construction date and designation as a National Historic Landmark.",
+      "opener": false
+    },
+    {
+      "name": "Market Square",
+      "kind": "market",
+      "area": "Downtown, El Mercado",
+      "why": "This plaza has functioned as a public market since the Spanish crown granted it to the city's settlers, and the current buildings date to a nineteen thirties public works project. It is the largest Mexican market in the country by most accounts, and it works as well for browsing crafts as it does for a meal next door.",
+      "tag": "FREE",
+      "styles": [
+        "Museums"
+      ],
+      "hobbies": [
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "free",
+      "timeOfDay": "afternoon",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "evidence": "Verified via web search results covering the plaza's colonial origins and its current standing as the largest Mexican market in the country.",
+      "opener": false
+    },
+    {
+      "name": "San Fernando Cathedral",
+      "kind": "sight",
+      "area": "Downtown, Main Plaza",
+      "why": "Canary Island families founded this parish, and the walls of their original church still form part of the sanctuary today, making it the oldest standing church in the state. A flag raised from its tower during the siege of the Alamo remains one of the more chilling footnotes in that story.",
+      "tag": "FREE",
+      "styles": [
+        "Museums"
+      ],
+      "hobbies": [
+        "museums"
+      ],
+      "durability": "institution",
+      "priceBand": "free",
+      "timeOfDay": "afternoon",
+      "durationHours": 0.5,
+      "bookAhead": false,
+      "evidence": "Confirmed via web search results detailing the cathedral's founding by Canary Island settlers and its role during the Alamo siege.",
+      "opener": false
+    },
+    {
+      "name": "Briscoe Western Art Museum",
+      "kind": "museum",
+      "area": "Downtown, River Walk",
+      "why": "This museum took over the city's former public library building and now fills it with western art and artifacts, including a saddle once owned by Pancho Villa. It sits directly on the River Walk, so it is an easy add on to a riverside walk rather than a separate trip.",
+      "tag": "RAINY DAY",
+      "styles": [
+        "Museums"
+      ],
+      "hobbies": [
+        "museums"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "afternoon",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "evidence": "Verified via web search results describing the museum's building history and its western art collection.",
+      "opener": false
+    },
+    {
+      "name": "Southwest School of Art",
+      "kind": "museum",
+      "area": "Downtown, near the River Walk",
+      "why": "Ursuline nuns built this as a convent and girls academy in the mid eighteen hundreds, and the campus survived long enough to be reborn first as a craft center and later folded into a local university's arts program. Walking the grounds today feels closer to a small European cloister than anything else downtown.",
+      "tag": "FREE",
+      "styles": [
+        "Museums"
+      ],
+      "hobbies": [
+        "museums",
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "free",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed via web search results covering the Ursuline Academy origins and its later transition into an arts institution.",
+      "opener": false
+    },
+    {
+      "name": "Institute of Texan Cultures",
+      "kind": "museum",
+      "area": "Downtown, Frost Tower",
+      "why": "This museum spent a long stretch closed during a move out of its original Hemisfair building, and it recently reopened in a temporary downtown space that is expected to last only until a permanent home is chosen. Treat it as worth checking on before you plan around it, since its address has already changed once recently.",
+      "tag": "RAINY DAY",
+      "styles": [
+        "Museums"
+      ],
+      "hobbies": [
+        "museums"
+      ],
+      "durability": "fragile",
+      "priceBand": "mid",
+      "timeOfDay": "afternoon",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "evidence": "Verified via web search results from the university news office confirming its reopening date and temporary downtown location.",
+      "opener": false
+    },
+    {
+      "name": "Menger Bar",
+      "kind": "bar",
+      "area": "Downtown, near Alamo Plaza",
+      "why": "Built as a near copy of a London club room, this hotel bar claims to be the longest continuously running bar west of the Mississippi, and a former president once recruited volunteer soldiers from inside it. The gold plated spittoons and cherry paneling are original enough that you believe the history without needing a plaque to confirm it.",
+      "tag": "EVENING",
+      "styles": [
+        "Nightlife"
+      ],
+      "hobbies": [
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "evening",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed via web search results detailing the bar's construction history and its connection to the Rough Riders recruitment.",
+      "opener": false
+    },
+    {
+      "name": "Esquire Tavern",
+      "kind": "bar",
+      "area": "Downtown, River Walk",
+      "why": "This bar opened the day after prohibition ended and still has the longest wooden bar top in the state running the length of the room. It is the oldest bar directly on the river walk, which makes it a useful anchor point before the strip gets crowded with chain restaurants.",
+      "tag": "EVENING",
+      "styles": [
+        "Nightlife"
+      ],
+      "hobbies": [
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "evening",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Verified via web search results covering the tavern's opening date and its record setting bar top.",
+      "opener": false
+    },
+    {
+      "name": "Lerma's Nite Club",
+      "kind": "bar",
+      "area": "West Side",
+      "why": "Conjunto legends built their reputations on this modest stage for decades before a safety related shutdown nearly ended the building for good. A community preservation push eventually got the doors open again, and it remains one of the few places to hear the genre in something close to its original setting.",
+      "tag": "EVENING",
+      "styles": [
+        "Nightlife"
+      ],
+      "hobbies": [
+        "music"
+      ],
+      "durability": "stable",
+      "priceBand": "cheap",
+      "timeOfDay": "evening",
+      "durationHours": 2,
+      "bookAhead": false,
+      "evidence": "Confirmed via web search results from the National Park Service and preservation groups detailing its conjunto history and reopening.",
+      "opener": false
+    },
+    {
+      "name": "Bruno's Dive Bar",
+      "kind": "bar",
+      "area": "Southtown",
+      "why": "This corner spent decades as a working ice house before a period as a barbecue spot, and the current owners reopened it as a dive bar named for the original couple who ran it. A mural honoring them now covers the outside wall, which tells you the neighborhood still remembers who built the place.",
+      "tag": "CHEAP",
+      "styles": [
+        "Nightlife"
+      ],
+      "hobbies": [
+        "photo"
+      ],
+      "durability": "fragile",
+      "priceBand": "cheap",
+      "timeOfDay": "evening",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Verified via web search results detailing the ice house's history and its recent reopening as a tribute dive bar.",
+      "opener": false
+    },
+    {
+      "name": "Bar Loretta",
+      "kind": "bar",
+      "area": "King William",
+      "why": "Set inside a century old building in a neighborhood better known for its Victorian mansions than its nightlife, this bar pairs a serious cocktail list with modern Texas cooking. It works as a calmer alternative to the busier Southtown strip a few blocks away.",
+      "tag": "EVENING",
+      "styles": [
+        "Nightlife",
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "mid",
+      "timeOfDay": "evening",
+      "durationHours": 1.5,
+      "bookAhead": true,
+      "evidence": "Confirmed via web search results describing the bar's King William location and its building's age.",
+      "opener": false
+    },
+    {
+      "name": "Sam's Burger Joint",
+      "kind": "bar",
+      "area": "Tobin Hill",
+      "why": "What started as an uncooled metal shed with a lease signed at the end of the nineties has grown into one of the city's most consistently booked live music rooms. Touring acts across blues, indie rock, and country have all passed through a stage that still feels more neighborhood bar than proper venue.",
+      "tag": "EVENING",
+      "styles": [
+        "Nightlife"
+      ],
+      "hobbies": [
+        "music"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "evening",
+      "durationHours": 2,
+      "bookAhead": true,
+      "evidence": "Verified via web search results covering the venue's founding and its recognition as a top live music destination.",
+      "opener": false
+    },
+    {
+      "name": "Jazz, TX",
+      "kind": "bar",
+      "area": "Pearl District",
+      "why": "A local bandleader built this room inside the old bottling plant at the Pearl complex to cover jazz, blues, and Texas swing under one roof. It plays closer to an upscale listening room than a bar you talk over, so go for the music rather than a loud night out.",
+      "tag": "EVENING",
+      "styles": [
+        "Nightlife"
+      ],
+      "hobbies": [
+        "music"
+      ],
+      "durability": "stable",
+      "priceBand": "mid",
+      "timeOfDay": "evening",
+      "durationHours": 1.5,
+      "bookAhead": true,
+      "evidence": "Confirmed via web search results detailing the venue's founding by a local bandleader and its Pearl District location.",
+      "opener": false
+    },
+    {
+      "name": "The Friendly Spot Ice House",
+      "kind": "bar",
+      "area": "Southtown",
+      "why": "This reimagined ice house has run since the late two thousands with a rotating tap list and a sprawling outdoor space built more like a street fair than a bar patio. Bringing kids and dogs along is normal here, which sets it apart from most of the other entries in this section.",
+      "tag": "FREE",
+      "styles": [
+        "Nightlife",
+        "With kids"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "cheap",
+      "timeOfDay": "evening",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "evidence": "Verified via web search results describing the ice house's opening date, tap list size, and family friendly layout.",
+      "opener": false
+    },
+    {
+      "name": "Go Rio River Walk Cruises",
+      "kind": "experience",
+      "area": "Downtown, River Walk",
+      "why": "Electric barges glide the length of downtown while a guide narrates the history behind the buildings and bridges you pass, covering ground a walking tour would take much longer to manage. It is a genuinely useful orientation to the river before you start picking restaurants and bars along its banks.",
+      "tag": "BOOK AHEAD",
+      "styles": [
+        "Nature"
+      ],
+      "hobbies": [
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "any",
+      "durationHours": 1,
+      "bookAhead": true,
+      "evidence": "Confirmed via web search results from the tour operator and travel guides describing the route and boat type.",
+      "opener": false
+    },
+    {
+      "name": "Mission Reach Hike and Bike Trail",
+      "kind": "trail",
+      "area": "South Side, connecting the missions",
+      "why": "This trail extension was built as part of a large ecosystem restoration project that undid decades of channelizing the river, and it now links all four missions south of downtown with an easy, mostly flat path. Renting a bike and riding mission to mission is a far better way to grasp their scale than driving between parking lots.",
+      "tag": "DAY TRIP",
+      "styles": [
+        "Nature"
+      ],
+      "hobbies": [
+        "hike"
+      ],
+      "durability": "institution",
+      "priceBand": "free",
+      "timeOfDay": "morning",
+      "durationHours": 3,
+      "bookAhead": false,
+      "evidence": "Verified via web search results from the National Park Service and river authority describing the restoration project and trail length.",
+      "opener": false
+    },
+    {
+      "name": "Fiesta San Antonio",
+      "kind": "experience",
+      "area": "Citywide",
+      "why": "What began as a flower parade honoring the heroes of a past battle has grown into a sprawling spring tradition that now touches nearly every neighborhood in some form. Dates shift each year, so treat this as a recurring seasonal event to plan around rather than something you can show up for on a fixed date.",
+      "tag": "FREE",
+      "styles": [
+        "With kids"
+      ],
+      "hobbies": [
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "free",
+      "timeOfDay": "any",
+      "durationHours": 4,
+      "bookAhead": false,
+      "evidence": "Confirmed via web search results from the festival's own history page and a Texas historical association entry.",
+      "opener": false
+    },
+    {
+      "name": "Mariachi Extravaganza",
+      "kind": "experience",
+      "area": "Downtown, Lila Cockrell Theatre",
+      "why": "This annual competition and concert draws school mariachi programs from across the country alongside professional headliners, and it has run long enough to become a genuine institution rather than a one off tourist event. It is a better introduction to mariachi as a serious art form than a table side serenade ever could be.",
+      "tag": "BOOK AHEAD",
+      "styles": [
+        "Museums"
+      ],
+      "hobbies": [
+        "music"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "evening",
+      "durationHours": 3,
+      "bookAhead": true,
+      "evidence": "Verified via web search results describing the festival's multi decade run and its headline performers.",
+      "opener": false
+    },
+    {
+      "name": "Tower of the Americas",
+      "kind": "viewpoint",
+      "area": "Downtown, Hemisfair",
+      "why": "Built for a world's fair marking the city's anniversary, this observation tower still gives the widest single view of downtown and the missions corridor beyond it. It is a useful first stop for getting your bearings before the rest of the list starts to make geographic sense.",
+      "tag": "MORNING",
+      "styles": [
+        "With kids"
+      ],
+      "hobbies": [
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "morning",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed via web search results detailing the tower's construction for the Hemisfair and its observation deck height.",
+      "opener": true
+    },
+    {
+      "name": "The Saga at San Fernando Cathedral",
+      "kind": "experience",
+      "area": "Downtown, Main Plaza",
+      "why": "A French artist designed this projection show that plays directly on the cathedral facade, walking through the city's history in light and sound over roughly twenty minutes. It is free to watch from the plaza, which makes it an easy add on to an evening that already includes dinner downtown.",
+      "tag": "EVENING",
+      "styles": [
+        "With kids"
+      ],
+      "hobbies": [
+        "photo"
+      ],
+      "durability": "stable",
+      "priceBand": "free",
+      "timeOfDay": "evening",
+      "durationHours": 0.5,
+      "bookAhead": false,
+      "evidence": "Verified via web search results describing the artist behind the installation and its run schedule on the cathedral facade.",
+      "opener": false
+    },
+    {
+      "name": "Ghost City Tours San Antonio",
+      "kind": "experience",
+      "area": "Downtown",
+      "why": "Guides walk a compact downtown loop past the Alamo, the Menger, and the Governor's Palace while working through the ghost stories attached to each stop. Treat the stories as folklore rather than fact, since that is really the point of a walking tour like this.",
+      "tag": "EVENING",
+      "styles": [
+        "With kids"
+      ],
+      "hobbies": [
+        "photo"
+      ],
+      "durability": "stable",
+      "priceBand": "mid",
+      "timeOfDay": "evening",
+      "durationHours": 1.5,
+      "bookAhead": true,
+      "evidence": "Confirmed via web search results including review platforms detailing the tour route and company operating history.",
+      "opener": false
+    }
+  ],
+  "coverage": {
+    "byStyle": {
+      "Food first": 14,
+      "Nature": 10,
+      "Museums": 15,
+      "Nightlife": 8,
+      "With kids": 7,
+      "no style chip": 0
+    },
+    "byPriceBand": {
+      "free": 17,
+      "cheap": 14,
+      "mid": 20,
+      "splurge": 0
+    },
+    "byDurability": {
+      "institution": 37,
+      "stable": 11,
+      "fragile": 3
+    },
+    "byKind": {
+      "restaurant": 11,
+      "cafe": 1,
+      "market": 2,
+      "park": 3,
+      "trail": 4,
+      "day-trip": 2,
+      "sight": 8,
+      "museum": 5,
+      "neighbourhood": 1,
+      "bar": 8,
+      "experience": 5,
+      "viewpoint": 1
+    },
+    "byTimeOfDay": {
+      "afternoon": 17,
+      "any": 4,
+      "evening": 13,
+      "morning": 17
+    },
+    "byTag": {
+      "CHEAP": 6,
+      "RAINY DAY": 8,
+      "EVENING": 10,
+      "MORNING": 6,
+      "FREE": 16,
+      "DAY TRIP": 3,
+      "BOOK AHEAD": 2
+    },
+    "openers": 6,
+    "bookAhead": 10,
+    "total": 51
+  },
+  "thin": [
+    "Chicharrones and carnitas as their own San Antonio institution could not be independently verified beyond the barbacoa counters that also happen to sell them, so that specific food angle is thin.",
+    "German-Texan food heritage is represented by a single institution (Schilo's) rather than several.",
+    "Nightlife skews toward downtown, Southtown, and the Pearl; no verified West Side or far North Side venue beyond Lerma's Nite Club made the cut."
+  ],
+  "dropped_note": "Dropped El Mirador (confirmed permanently closed since 2018), The Squeezebox (confirmed permanently closed in 2023), Los Barrios (redundant puffy taco claim already covered by Ray's Drive Inn and an unverifiable menudo claim), and a proposed Robles Meat Market chicharrones entry that could not be confirmed to exist under that name in San Antonio."
+}

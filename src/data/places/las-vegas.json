@@ -1,0 +1,1904 @@
+{
+  "city": "Las Vegas",
+  "country": "United States",
+  "checkedOn": "2026-07-29",
+  "entries": [
+    {
+      "name": "Las Vegas Chinatown",
+      "kind": "neighbourhood",
+      "area": "Spring Mountain Road, Spring Valley",
+      "why": "This strip of Spring Mountain Road became the officially recognized heart of the city's Asian community decades ago and it still runs on family owned kitchens rather than a manufactured food hall. Wander block to block and let hunger pick the door rather than chasing a single famous name.",
+      "tag": "MORNING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food",
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 2,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed via the state's own historical district designation record and current business directories showing the district's continued mix of family restaurants."
+    },
+    {
+      "name": "Raku",
+      "kind": "restaurant",
+      "area": "Chinatown, Spring Mountain Road",
+      "why": "A Tokyo trained chef built a reputation here on charcoal grilled small plates rather than a flashy dining room, and serious cooks in the city still treat a seat at the counter as a reward. Come hungry for the grilled skewers and the housemade tofu rather than expecting a quick bite.",
+      "tag": "EVENING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "splurge",
+      "timeOfDay": "evening",
+      "durationHours": 1.5,
+      "bookAhead": true,
+      "opener": false,
+      "evidence": "Confirmed via independent restaurant press coverage and current listings describing continuous operation under its founding chef in the Chinatown strip mall."
+    },
+    {
+      "name": "Monta Japanese Noodle House",
+      "kind": "restaurant",
+      "area": "Chinatown, Spring Mountain Road",
+      "why": "This ramen counter has kept the same rich pork broth simmering long enough that it now reads as a Chinatown fixture rather than a passing trend. Go for the classic tonkotsu rather than whatever special is chalked on the board that day.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed via current business listings and reviewer coverage describing over a decade of continuous operation on Spring Mountain Road."
+    },
+    {
+      "name": "Kabuto Edomae Sushi",
+      "kind": "restaurant",
+      "area": "Chinatown, Spring Mountain Road",
+      "why": "There is no sign on the door here, just a single chef working an intimate counter in the old Tokyo style rather than running a big dining room. Seats are few and the omakase changes with whatever arrived that morning, so this whole experience lives or dies with one person behind the counter.",
+      "tag": "BOOK AHEAD",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "fragile",
+      "priceBand": "splurge",
+      "timeOfDay": "evening",
+      "durationHours": 2,
+      "bookAhead": true,
+      "opener": false,
+      "evidence": "Confirmed via independent dining critics and current reservation platforms describing the small counter format and daily changing omakase menu."
+    },
+    {
+      "name": "Lotus of Siam",
+      "kind": "restaurant",
+      "area": "Flamingo Road, east of the Strip",
+      "why": "A family from northern Thailand built this into one of the most decorated Thai kitchens in the country, and the drum style dishes and the wine list both punch far above the strip mall setting. Order the northern specialties rather than the safer pad thai if you want to see why critics keep coming back.",
+      "tag": "BOOK AHEAD",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food",
+        "wine"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "evening",
+      "durationHours": 1.5,
+      "bookAhead": true,
+      "opener": true,
+      "evidence": "Confirmed via national restaurant award coverage and current listings showing continued operation of the family run Flamingo Road location."
+    },
+    {
+      "name": "Golden Steer Steakhouse",
+      "kind": "restaurant",
+      "area": "West Sahara Avenue, off Strip",
+      "why": "Sources disagree on exactly when this steakhouse first opened its doors, so treat any specific founding date on the wall as marketing rather than settled fact, but nobody disputes that it has been feeding Rat Pack era regulars and their grandchildren for a very long run. Stick to the classic cuts and tableside service that made its name rather than chasing a trend on the menu.",
+      "tag": "EVENING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "splurge",
+      "timeOfDay": "evening",
+      "durationHours": 2,
+      "bookAhead": true,
+      "opener": false,
+      "evidence": "Confirmed via investigative restaurant journalism noting a documented discrepancy between the restaurant's marketed founding date and property records."
+    },
+    {
+      "name": "Esther's Kitchen",
+      "kind": "restaurant",
+      "area": "Arts District, Main Street",
+      "why": "A Las Vegas native chef opened this Italian spot in the Arts District and it became one of the neighborhood's hardest reservations almost overnight, built on wood fired pizza and handmade pasta rather than novelty. Sit at the counter facing the open kitchen if you can get it.",
+      "tag": "EVENING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "mid",
+      "timeOfDay": "evening",
+      "durationHours": 1.5,
+      "bookAhead": true,
+      "opener": false,
+      "evidence": "Confirmed via James Beard Foundation recognition of the chef and current reservation platforms showing ongoing operation in the Arts District."
+    },
+    {
+      "name": "Freed's Bakery",
+      "kind": "cafe",
+      "area": "South Eastern Avenue",
+      "why": "Three generations of the same family have run this bakery since the city was still small enough that everyone knew everyone, and the wedding cake business has since made it a Las Vegas institution in its own right. Grab something simple from the case rather than committing to a whole custom cake.",
+      "tag": "MORNING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "morning",
+      "durationHours": 1,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed via the bakery's own multigenerational company history and local press marking its long running family ownership."
+    },
+    {
+      "name": "Vickie's Diner",
+      "kind": "restaurant",
+      "area": "East Sahara Avenue, off Strip",
+      "why": "This old school counter spent decades as Tiffany's before a longtime waitress took it over and kept the pink booths, the vintage decor and the diner staples intact under a new name. It had to move to a new address after a forced closure, so treat the current location as the continuation of the original rather than a separate spot.",
+      "tag": "LATE",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "cheap",
+      "timeOfDay": "late",
+      "durationHours": 1,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed via local news coverage of the diner's relocation and reopening plus current listings at its new address."
+    },
+    {
+      "name": "Nora's Italian Cuisine",
+      "kind": "restaurant",
+      "area": "West Flamingo Road",
+      "why": "A Sicilian family opened this with a dozen seats and grew it into a proper standalone dining room without losing the homemade sauces that built its name. The portions run generous, so come hungry rather than planning to share a single plate between two people.",
+      "tag": "EVENING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "evening",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed via the restaurant's own multigenerational family history and current listings showing continued operation at its Flamingo Road building."
+    },
+    {
+      "name": "Downtown 3rd Farmers Market",
+      "kind": "market",
+      "area": "Casino Center Boulevard, downtown",
+      "why": "This is the market that actually draws downtown regulars on a weekly basis rather than tourists, produce and prepared food stalls set up a short walk from the Fremont casinos. Come with cash and an appetite rather than a shopping list, since the food stalls are the real draw.",
+      "tag": "MORNING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "cheap",
+      "timeOfDay": "morning",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed via current market listings and local visitor guides describing its continued weekly operation in downtown Las Vegas."
+    },
+    {
+      "name": "Rollin Smoke Barbeque",
+      "kind": "restaurant",
+      "area": "off Strip, multiple valley locations",
+      "why": "Two brothers drove a smoker out from Arkansas and started selling barbecue from a truck before it grew into a proper valley wide operation, and the Arkansas style sauce still sets it apart from the more generic barbecue around town. Get a plate to go rather than expecting a sit down dining room at every location.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed via local news coverage of the founders' origin story and current business listings showing multiple active valley locations."
+    },
+    {
+      "name": "El Torito Cafe",
+      "kind": "restaurant",
+      "area": "Boulder Highway, Henderson",
+      "why": "A family recipe book passed down from a great grandmother still runs this Henderson kitchen, now in its third generation behind the counter. This is the state's longest running Mexican restaurant, and it earns that title with unfussy plates rather than a flashy build out.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed via local news coverage marking the restaurant's status as the oldest continuously operating Mexican restaurant in the state."
+    },
+    {
+      "name": "Nanay Gloria's",
+      "kind": "restaurant",
+      "area": "Spring Mountain Road, Chinatown",
+      "why": "A steam table buffet here runs through Filipino breakfast dishes in the morning and moves into heavier plates like adobo and lechon as the day goes on, closer to a home kitchen than a restaurant menu. Note that another restaurant under a very similar name across town has closed, so double check you are headed to the Spring Mountain Road address.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed via current restaurant listings and reviews specific to the Spring Mountain Road address, distinct from a similarly named location that has closed."
+    },
+    {
+      "name": "Ethel M Chocolates Factory & Cactus Garden",
+      "kind": "shop",
+      "area": "Henderson",
+      "why": "A candy company built this factory and desert garden together outside the city, and you can watch the chocolate get made through the viewing windows before wandering out into rows of cacti gathered from across the desert southwest. The self guided tour costs nothing and ends with a free sample, so bring the kids without worrying about the bill.",
+      "tag": "FREE",
+      "styles": [
+        "Food first",
+        "With kids"
+      ],
+      "hobbies": [
+        "food",
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed via the company's own visitor information and current listings describing the free self guided factory tour and cactus garden."
+    },
+    {
+      "name": "Lindo Michoacan",
+      "kind": "restaurant",
+      "area": "East Desert Inn Road",
+      "why": "A chef from Michoacan opened this with a handful of tables and grew it into three dining rooms without moving the kitchen away from his grandparents' recipes. Stick to the original Desert Inn Road dining room rather than the newer branches if you want the place that built the name.",
+      "tag": "EVENING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "evening",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed via the restaurant's own company history and current listings showing continued operation at its original Desert Inn Road address."
+    },
+    {
+      "name": "Red Rock Canyon National Conservation Area",
+      "kind": "park",
+      "area": "Red Rock, west of the city",
+      "why": "A loop drive through red and buff sandstone sits close enough to the city to fit before lunch, but the busier months now require booking a timed entry slot in advance rather than just showing up. Go early regardless of the season, since the parking fills long before the heat does.",
+      "tag": "BOOK AHEAD",
+      "styles": [
+        "Nature"
+      ],
+      "hobbies": [
+        "hike",
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "morning",
+      "durationHours": 3,
+      "bookAhead": true,
+      "opener": true,
+      "evidence": "Confirmed via the federal land agency's own reservation system and current visitor guides describing the seasonal timed entry requirement."
+    },
+    {
+      "name": "Calico Tanks Trail",
+      "kind": "trail",
+      "area": "Red Rock Canyon",
+      "why": "A scramble over slickrock and sandy wash leads to a hidden seasonal pool tucked into the rock, and it remains the single most popular hike inside the conservation area for good reason. Bring more water than feels necessary, since there is no shade for most of the climb.",
+      "tag": "MORNING",
+      "styles": [
+        "Nature"
+      ],
+      "hobbies": [
+        "hike",
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "morning",
+      "durationHours": 2,
+      "bookAhead": true,
+      "opener": false,
+      "evidence": "Confirmed via the land agency's own trail descriptions and current hiking guides rating it the most heavily used trail in the park."
+    },
+    {
+      "name": "Ice Box Canyon",
+      "kind": "trail",
+      "area": "Red Rock Canyon Scenic Drive",
+      "why": "Tall limestone walls trap shade and cool air inside this narrow canyon, making it noticeably cooler than the open desert around it even in the middle of the day. Skip it entirely if a storm is anywhere nearby, since the same narrow walls turn dangerous in a flash flood.",
+      "tag": "MORNING",
+      "styles": [
+        "Nature"
+      ],
+      "hobbies": [
+        "hike",
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "morning",
+      "durationHours": 2,
+      "bookAhead": true,
+      "opener": false,
+      "evidence": "Confirmed via the land agency's trail safety guidance and current hiking guides describing the canyon's seasonal waterfalls and flash flood risk."
+    },
+    {
+      "name": "Valley of Fire State Park",
+      "kind": "day-trip",
+      "area": "Overton, north of the city",
+      "why": "Red sandstone formations here look genuinely lit from within at sunrise and sunset, which is how the park earned its name long before anyone worried about crowds. Some of the marquee trails close for the hottest stretch of the year, so check current trail status before driving out.",
+      "tag": "DAY TRIP",
+      "styles": [
+        "Nature"
+      ],
+      "hobbies": [
+        "hike",
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "morning",
+      "durationHours": 4,
+      "bookAhead": false,
+      "opener": true,
+      "evidence": "Confirmed via the state parks division's own seasonal trail closure notices and current visitor information for the park."
+    },
+    {
+      "name": "Mount Charleston",
+      "kind": "day-trip",
+      "area": "Spring Mountains, northwest of the city",
+      "why": "This is the mountain that gives the desert city an actual escape from the heat, cool pine forest and snow in season less than an hour from the Strip. Check current conditions before you go, since access and snow play areas shift a great deal between summer and winter.",
+      "tag": "DAY TRIP",
+      "styles": [
+        "Nature"
+      ],
+      "hobbies": [
+        "hike",
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "morning",
+      "durationHours": 4,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed via the resort's own seasonal operations updates and current visitor guides describing elevation and seasonal access changes."
+    },
+    {
+      "name": "Lake Mead National Recreation Area",
+      "kind": "park",
+      "area": "east of the city, toward Hoover Dam",
+      "why": "The reservoir behind Hoover Dam has dropped to historically low levels in recent years, so treat any description of marinas or boat ramps as provisional and check current conditions before planning a day on the water. The shoreline drives and overlooks still make for an easy afternoon regardless of the water level.",
+      "tag": "FREE",
+      "styles": [
+        "Nature"
+      ],
+      "hobbies": [
+        "hike",
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 2,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed via federal water management reports and recent news coverage of record low reservoir elevations affecting the recreation area."
+    },
+    {
+      "name": "Hoover Dam",
+      "kind": "sight",
+      "area": "Boulder City, on the Nevada Arizona line",
+      "why": "Walking across the top of the dam costs nothing, but the guided tours that take you down inside the structure are worth booking ahead since the better time slots sell out. Depression era engineering on this scale is rare enough that even visitors who find dams boring tend to come around.",
+      "tag": "BOOK AHEAD",
+      "styles": [
+        "Nature"
+      ],
+      "hobbies": [
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "morning",
+      "durationHours": 2,
+      "bookAhead": true,
+      "opener": false,
+      "evidence": "Confirmed via the dam's official visitor site describing current tour types, booking windows and free pedestrian access."
+    },
+    {
+      "name": "Bootleg Canyon",
+      "kind": "trail",
+      "area": "Boulder City",
+      "why": "A former mining canyon above Boulder City has become one of the more serious mountain bike networks in the country, with enough vertical drop and technical terrain to draw riders well past beginner level. Rent gear in town rather than hauling your own if you are only doing one day of it.",
+      "tag": "DAY TRIP",
+      "styles": [
+        "Nature"
+      ],
+      "hobbies": [
+        "hike"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "morning",
+      "durationHours": 3,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed via the city's own parks department trail information and current mountain biking guides describing the extensive trail network."
+    },
+    {
+      "name": "Seven Magic Mountains",
+      "kind": "sight",
+      "area": "south of the city, near Jean",
+      "why": "Stacked boulders painted in impossibly bright colors rise out of the empty desert south of the city, meant originally as a temporary art piece that has since been extended more than once. Treat it as a bonus stop on the way to somewhere else rather than a destination, since a public land art installation like this can come down without much notice.",
+      "tag": "DAY TRIP",
+      "styles": [
+        "Nature"
+      ],
+      "hobbies": [
+        "photo"
+      ],
+      "durability": "fragile",
+      "priceBand": "free",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed via recent news coverage of the installation's land use agreement and its history of repeated temporary extensions."
+    },
+    {
+      "name": "Spring Mountain Ranch State Park",
+      "kind": "park",
+      "area": "Blue Diamond, west of the city",
+      "why": "A working ranch that once belonged to a string of Hollywood adjacent owners now sits preserved inside the same conservation area as Red Rock, historic buildings and all. Walk the easy trails and let a docent explain the ranch house rather than skipping straight past it.",
+      "tag": "DAY TRIP",
+      "styles": [
+        "Nature"
+      ],
+      "hobbies": [
+        "hike",
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 2,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed via the state parks division's own historical information and current listings describing the preserved ranch buildings and grounds."
+    },
+    {
+      "name": "Historic Railroad Trail",
+      "kind": "trail",
+      "area": "Lake Mead, near Hoover Dam",
+      "why": "Old railbed tunnels built to haul construction material out to Hoover Dam now make for one of the easiest graded trails in the whole recreation area, flat enough for a family walk with a real payoff at the end. Bring a flashlight for the tunnels rather than relying on your phone.",
+      "tag": "MORNING",
+      "styles": [
+        "Nature",
+        "With kids"
+      ],
+      "hobbies": [
+        "hike",
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "free",
+      "timeOfDay": "morning",
+      "durationHours": 2,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed via the National Park Service's own trail history and current descriptions of the historic tunnels along the route."
+    },
+    {
+      "name": "The Neon Museum",
+      "kind": "museum",
+      "area": "North Las Vegas Boulevard",
+      "why": "Retired casino signs sit in an open air yard here rather than in a climate controlled gallery, which is the whole point given how much of the city's own history got torn down and hauled away. Go at dusk so the restored signs are actually lit rather than just sculptures sitting in the sun.",
+      "tag": "EVENING",
+      "styles": [
+        "Museums"
+      ],
+      "hobbies": [
+        "museums",
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "evening",
+      "durationHours": 1.5,
+      "bookAhead": true,
+      "opener": true,
+      "evidence": "Confirmed via the museum's own visitor information and current listings describing seasonal evening hours and heat related closure policies."
+    },
+    {
+      "name": "Mob Museum",
+      "kind": "museum",
+      "area": "Stewart Avenue, downtown",
+      "why": "A federal courthouse that once hosted real organized crime hearings now houses the exhibits about that same history, which gives the building itself as much weight as anything on display. Budget real time for the basement speakeasy and firing range simulator rather than treating them as an afterthought.",
+      "tag": "RAINY DAY",
+      "styles": [
+        "Museums"
+      ],
+      "hobbies": [
+        "museums",
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "afternoon",
+      "durationHours": 2,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed via the museum's own visitor site and current listings describing continued daily operation in the historic federal courthouse building."
+    },
+    {
+      "name": "Springs Preserve",
+      "kind": "museum",
+      "area": "Valley View Boulevard",
+      "why": "The city's original water source sits protected here alongside trails, gardens and hands on exhibits about desert living, run by the same utility that still keeps the valley's taps running. Give it a full visit rather than a quick pass through, since the grounds spread out further than the entrance suggests.",
+      "tag": "RAINY DAY",
+      "styles": [
+        "Museums",
+        "With kids"
+      ],
+      "hobbies": [
+        "museums",
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "afternoon",
+      "durationHours": 3,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed via current visitor listings and state grant announcements describing ongoing operation and expansion of the preserve's exhibits."
+    },
+    {
+      "name": "Clark County Museum",
+      "kind": "museum",
+      "area": "Boulder Highway, Henderson",
+      "why": "Restored historic buildings from across the valley have been moved onto this county owned property, so you can walk through actual homes and storefronts from earlier decades rather than reading about them behind glass. Wear real shoes, since the property spreads across a lot of open ground.",
+      "tag": "RAINY DAY",
+      "styles": [
+        "Museums"
+      ],
+      "hobbies": [
+        "museums",
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 2,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed via the county's own museum listing describing current hours, admission and the relocated historic building collection."
+    },
+    {
+      "name": "Arts District",
+      "kind": "neighbourhood",
+      "area": "18b Arts District, south of downtown",
+      "why": "A photographer turned an old warehouse into a gallery building decades ago and the surrounding blocks grew into the city's real arts district around it, well removed from anything resort built. Time a visit for the monthly art walk if you want the galleries, food trucks and street performers all running at once.",
+      "tag": "EVENING",
+      "styles": [
+        "Museums",
+        "Nightlife"
+      ],
+      "hobbies": [
+        "photo",
+        "music"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "evening",
+      "durationHours": 2,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed via the district's own event listings and local press describing the ongoing monthly art walk tradition and gallery scene."
+    },
+    {
+      "name": "Historic Fifth Street School",
+      "kind": "sight",
+      "area": "Fourth Street, downtown",
+      "why": "A Mission style schoolhouse from the city's early years survived long enough to become a city run cultural center rather than a teardown, which is a rarer outcome than it should be here. Check the events calendar before you go, since exhibits rotate through a working arts organization rather than a fixed permanent collection.",
+      "tag": "RAINY DAY",
+      "styles": [
+        "Museums"
+      ],
+      "hobbies": [
+        "museums",
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "free",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed via the city's own facility listing describing its status as a preserved historic building operated as a cultural center."
+    },
+    {
+      "name": "Fremont Street Experience",
+      "kind": "sight",
+      "area": "downtown, Fremont Street",
+      "why": "A canopy the length of several city blocks turns into a light show over the pedestrian mall here, pure spectacle rather than anything subtle, and it costs nothing to walk underneath it. Expect crowds and street performers working for tips rather than a quiet stroll.",
+      "tag": "FREE",
+      "styles": [
+        "Nightlife"
+      ],
+      "hobbies": [
+        "photo",
+        "music"
+      ],
+      "durability": "institution",
+      "priceBand": "free",
+      "timeOfDay": "evening",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "opener": true,
+      "evidence": "Confirmed via the venue's own current event calendar and recent local business press describing continued daily programming."
+    },
+    {
+      "name": "Atomic Liquors",
+      "kind": "bar",
+      "area": "East Fremont Street, downtown",
+      "why": "This was the first bar in the city allowed to pour drinks without being attached to a casino, and regulars once watched atomic tests from the roof before that stopped being an option. It still runs as a proper dive rather than a themed recreation of one.",
+      "tag": "EVENING",
+      "styles": [
+        "Nightlife"
+      ],
+      "hobbies": [
+        "music"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "evening",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "opener": true,
+      "evidence": "Confirmed via the bar's own documented history and current listings describing continued operation as the city's oldest freestanding bar."
+    },
+    {
+      "name": "Frankie's Tiki Room",
+      "kind": "bar",
+      "area": "North Charleston Boulevard, off Strip",
+      "why": "The same team behind the city's best known punk dive bar restored an old bar into a proper tiki room, built out by one of the last serious tiki designers still working. It runs around the clock, which used to be unusual even by this city's standards for a themed bar.",
+      "tag": "LATE",
+      "styles": [
+        "Nightlife"
+      ],
+      "hobbies": [
+        "music"
+      ],
+      "durability": "stable",
+      "priceBand": "mid",
+      "timeOfDay": "late",
+      "durationHours": 2,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed via independent bar journalism describing the venue's restoration history and current listings showing continuous operation."
+    },
+    {
+      "name": "Commonwealth",
+      "kind": "bar",
+      "area": "East Fremont Street, downtown",
+      "why": "A rooftop bar overlooking the Fremont Street lights hides a reservation only speakeasy downstairs that built an actual national reputation on its own, not just as a novelty add on. Book the hidden room ahead if that is the point of your visit, since walk ins are turned away.",
+      "tag": "BOOK AHEAD",
+      "styles": [
+        "Nightlife"
+      ],
+      "hobbies": [
+        "music"
+      ],
+      "durability": "stable",
+      "priceBand": "mid",
+      "timeOfDay": "evening",
+      "durationHours": 2,
+      "bookAhead": true,
+      "opener": false,
+      "evidence": "Confirmed via current reservation platforms and hospitality press describing the venue's continuous operation and acclaimed hidden bar."
+    },
+    {
+      "name": "The Griffin",
+      "kind": "bar",
+      "area": "Fremont Street, downtown",
+      "why": "Stone walls and fire pits give this one of the only genuinely moody rooms on a strip otherwise built for daylight, and it has outlasted most of the bars that opened around the same time on this block. It recently added daytime cafe hours, so it is no longer strictly a nights only stop.",
+      "tag": "EVENING",
+      "styles": [
+        "Nightlife"
+      ],
+      "hobbies": [
+        "music"
+      ],
+      "durability": "stable",
+      "priceBand": "mid",
+      "timeOfDay": "evening",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed via recent local press covering the bar's expansion into daytime cafe service and its status as one of the block's oldest businesses."
+    },
+    {
+      "name": "Golden Tiki",
+      "kind": "bar",
+      "area": "Chinatown",
+      "why": "Hundreds of custom shrunken heads watch over the room here, a maximalist take on tiki that reads more like a haunted house than a quiet cocktail lounge. It runs around the clock and has become the Chinatown bar locals actually vote for in reader polls rather than just a tourist photo stop.",
+      "tag": "LATE",
+      "styles": [
+        "Nightlife"
+      ],
+      "hobbies": [
+        "music"
+      ],
+      "durability": "stable",
+      "priceBand": "mid",
+      "timeOfDay": "late",
+      "durationHours": 2,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed via reader voting coverage from local media and current listings describing its continuous around the clock operation."
+    },
+    {
+      "name": "Velveteen Rabbit",
+      "kind": "bar",
+      "area": "Main Street, Arts District",
+      "why": "This was one of the very first serious cocktail bars in the Arts District, mismatched vintage furniture and all, and it predates most of the neighborhood's current wave of openings. Come for a seasonal cocktail list rather than a beer and expect it to change before your next visit.",
+      "tag": "EVENING",
+      "styles": [
+        "Nightlife"
+      ],
+      "hobbies": [
+        "music"
+      ],
+      "durability": "stable",
+      "priceBand": "mid",
+      "timeOfDay": "evening",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed via current listings and neighborhood guides describing its status as one of the earliest cocktail bars in the Arts District."
+    },
+    {
+      "name": "Downtown Container Park",
+      "kind": "sight",
+      "area": "Fremont East, downtown",
+      "why": "Shipping containers stacked into shops and bars around a play area sound like a gimmick, but the project actually helped kick off the wider revival of this end of downtown. A giant fire breathing praying mantis presides over the whole thing, which tells you what tone to expect.",
+      "tag": "FREE",
+      "styles": [
+        "Nightlife",
+        "With kids"
+      ],
+      "hobbies": [
+        "photo",
+        "music"
+      ],
+      "durability": "stable",
+      "priceBand": "cheap",
+      "timeOfDay": "evening",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed via current visitor listings describing the shipping container complex's continued operation as a shopping and entertainment venue."
+    },
+    {
+      "name": "Swan Dive",
+      "kind": "bar",
+      "area": "Main Street, Arts District",
+      "why": "This is the closest thing the Arts District has to a dedicated live music room, booking everything from indie rock to afrobeat rather than sticking to one genre. It just relocated to a new address with a new karaoke concept attached, so confirm it is still running before you build a night around it.",
+      "tag": "LATE",
+      "styles": [
+        "Nightlife"
+      ],
+      "hobbies": [
+        "music"
+      ],
+      "durability": "fragile",
+      "priceBand": "mid",
+      "timeOfDay": "late",
+      "durationHours": 2,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed via recent local music press covering the venue's relocation within the Arts District and its live music booking."
+    },
+    {
+      "name": "Penn & Teller",
+      "kind": "experience",
+      "area": "Rio, off Strip",
+      "why": "Two performers who have shared this stage for decades built one of the most enduring residencies in the city out of a mix of illusion, comedy and genuine audience participation rather than a big production spectacle. They just extended their run again, which says something given how many splashier shows around them have already come and gone.",
+      "tag": "BOOK AHEAD",
+      "styles": [
+        "Nightlife"
+      ],
+      "hobbies": [],
+      "durability": "institution",
+      "priceBand": "splurge",
+      "timeOfDay": "evening",
+      "durationHours": 2,
+      "bookAhead": true,
+      "opener": false,
+      "evidence": "Confirmed via recent entertainment press covering the duo's contract extension and their decades long residency at the same theater."
+    },
+    {
+      "name": "Absinthe",
+      "kind": "experience",
+      "area": "Caesars Palace, on the Strip",
+      "why": "A ringmaster in a gold suit hosts circus, burlesque and genuinely dangerous stunt work inside a small vintage tent set up right on the casino plaza, which puts the audience close enough to feel the risk. It is adults only and not for anyone easily offended by crude comedy between the acrobatics.",
+      "tag": "BOOK AHEAD",
+      "styles": [
+        "Nightlife"
+      ],
+      "hobbies": [],
+      "durability": "stable",
+      "priceBand": "splurge",
+      "timeOfDay": "evening",
+      "durationHours": 1,
+      "bookAhead": true,
+      "opener": false,
+      "evidence": "Confirmed via current ticketing platforms showing an active performance schedule extending well into next year."
+    },
+    {
+      "name": "Battlefield Vegas",
+      "kind": "experience",
+      "area": "off Strip, near the airport",
+      "why": "A five acre lot full of decommissioned military vehicles surrounds an indoor range here where you can rent everything from handguns up to genuine machine guns under supervision. This is a specialty tourist experience rather than a working range locals use, so price yourself accordingly.",
+      "tag": "BOOK AHEAD",
+      "styles": [],
+      "hobbies": [],
+      "durability": "stable",
+      "priceBand": "splurge",
+      "timeOfDay": "afternoon",
+      "durationHours": 2,
+      "bookAhead": true,
+      "opener": false,
+      "evidence": "Confirmed via the operator's own current facility information and recent visitor reviews describing the remodeled range and vehicle collection."
+    },
+    {
+      "name": "Another Side of Las Vegas Tours",
+      "kind": "experience",
+      "area": "downtown, starting near Fremont Street",
+      "why": "A guide walks you through the blocks around Fremont Street with the actual history of the mob money and casino wars that built the place, rather than the sanitized version painted on the tourist murals. Book the daytime version if you want the history over the nighttime version built more for photos of the lights.",
+      "tag": "MORNING",
+      "styles": [],
+      "hobbies": [
+        "photo"
+      ],
+      "durability": "stable",
+      "priceBand": "mid",
+      "timeOfDay": "morning",
+      "durationHours": 1.5,
+      "bookAhead": true,
+      "opener": false,
+      "evidence": "Confirmed via the tour operator's own current booking site describing an active daily schedule of downtown walking tours."
+    },
+    {
+      "name": "Pinball Hall of Fame",
+      "kind": "museum",
+      "area": "South Las Vegas Boulevard",
+      "why": "A nonprofit collector packed a warehouse with playable vintage pinball and arcade machines and sends the profits to charity instead of pocketing them, which is a rare business model for a tourist attraction. Bring quarters and expect to lose track of time among machines older than most of the visitors.",
+      "tag": "CHEAP",
+      "styles": [
+        "With kids"
+      ],
+      "hobbies": [
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 2,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed via the organization's own nonprofit status information and current listings describing its large collection and current building."
+    },
+    {
+      "name": "Tacos El Gordo",
+      "kind": "restaurant",
+      "area": "Sunset Road, off Strip",
+      "why": "A Tijuana taco stand chain built its name on tender adobada shaved off a spinning trompo rather than any Las Vegas invention, and the Sunset Road outpost keeps that same simple counter service long after the original truck days. Order the al pastor first and treat the salsa bar as part of the meal rather than a garnish.",
+      "tag": "LATE",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "cheap",
+      "timeOfDay": "late",
+      "durationHours": 1,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed via current business listings and reviewer coverage showing continued late night operation at the Sunset Road location."
+    },
+    {
+      "name": "Chubby Cattle",
+      "kind": "restaurant",
+      "area": "Chinatown, South Jones Boulevard",
+      "why": "A conveyor belt built for hot pot ingredients turns dinner here into something closer to a sushi train than a traditional simmering pot, a gimmick the kitchen backs up with genuinely good wagyu and lobster add ons. Book ahead on a weekend, since the tablet ordering system does not save you from a packed dining room.",
+      "tag": "BOOK AHEAD",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "mid",
+      "timeOfDay": "evening",
+      "durationHours": 1.5,
+      "bookAhead": true,
+      "opener": false,
+      "evidence": "Confirmed via current restaurant listings and food press describing the conveyor belt hot pot concept and continued operation on Jones Boulevard."
+    },
+    {
+      "name": "China Mama",
+      "kind": "restaurant",
+      "area": "Chinatown, South Jones Boulevard",
+      "why": "A family kitchen here has quietly built a name on soup dumplings rather than the flashier dishes on a typical Chinatown menu, and the broth inside each xiao long bao is the whole reason to come. Skip the sprawling menu and order straight from the dumpling section.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed via current restaurant listings and reviewer coverage describing continued family operation and its soup dumpling specialty."
+    },
+    {
+      "name": "Xiao Long Dumplings",
+      "kind": "restaurant",
+      "area": "Chinatown, Spring Mountain Road",
+      "why": "This independent dumpling house shares a name with its own signature dish rather than hiding behind a generic sounding restaurant name, and it holds up against the more famous soup dumpling spots nearby. Go early, since the most popular steamer baskets sell out well before closing.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed via local food journalism reviewing the restaurant's soup dumplings and current listings showing continued operation on Spring Mountain Road."
+    },
+    {
+      "name": "Viva Las Arepas",
+      "kind": "restaurant",
+      "area": "Gateway District, near downtown",
+      "why": "A Venezuelan chef started this out of a small kiosk and grew it into a proper dining room without losing the cornmeal arepas and grilled plates that built the following in the first place. Order a few arepas to share rather than committing to one filling, since the fun is in comparing them.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed via the restaurant's own founding story and current listings showing continued operation in the Gateway District dining room."
+    },
+    {
+      "name": "Dona Maria Tamales",
+      "kind": "restaurant",
+      "area": "downtown, Las Vegas Boulevard South",
+      "why": "A family recipe for tamales grew this from a handful of tables into a proper Mexican kitchen that locals still treat as a downtown standard bearer, especially heading into the holidays when the masa production alone becomes local news. Order the tamales themselves rather than the wider menu, since that is what built the name.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed via local news coverage of the restaurant's annual holiday tamale production and the family's own documented company history."
+    },
+    {
+      "name": "Peppermill Restaurant & Fireside Lounge",
+      "kind": "restaurant",
+      "area": "Las Vegas Boulevard South, off Strip",
+      "why": "A freestanding coffee shop and lounge from the old Strip era survived the corporate rebuild of everything around it, neon fire pit and all, and it still runs deep into the night on classic diner portions. Sit in the lounge for the fire pit atmosphere rather than the plain dining room if that is the point of your visit.",
+      "tag": "LATE",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "late",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed via the restaurant's own operating history and current listings describing its continued late night hours and original neon lounge."
+    },
+    {
+      "name": "The Coffee Cup",
+      "kind": "restaurant",
+      "area": "Boulder City",
+      "why": "A television crew once walked into this small town diner and turned its chili verde omelet into a minor celebrity dish, but the room has stayed the same unpretentious counter it was before the cameras showed up. Go for breakfast rather than lunch, since that is clearly where the kitchen puts its effort.",
+      "tag": "MORNING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "cheap",
+      "timeOfDay": "morning",
+      "durationHours": 1,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed via television food show coverage of the diner and current listings showing continued daily operation in Boulder City."
+    },
+    {
+      "name": "Good Pie",
+      "kind": "restaurant",
+      "area": "Arts District, Main Street",
+      "why": "A pizzaiolo with international competition credentials chose to build his Arts District shop around thick Detroit style squares rather than the thin crust that usually wins awards in this country. Get a square pie over a round one here, since that is clearly the specialty the kitchen is proudest of.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed via the restaurant's own founder background and current listings and press describing its Detroit style pizza and local award recognition."
+    },
+    {
+      "name": "PublicUs",
+      "kind": "cafe",
+      "area": "Fremont East, downtown",
+      "why": "A specialty coffee bar and bakery built long communal tables into a corner of Fremont East well before the rest of the block caught up, and it still bakes its own sourdough and pastries in house rather than trucking them in. Come for breakfast or an early lunch rather than expecting an evening crowd, since the kitchen closes well before dinner.",
+      "tag": "MORNING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "cheap",
+      "timeOfDay": "morning",
+      "durationHours": 1,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed via independent coffee industry press and current listings describing continued daily operation and morning to midafternoon hours."
+    },
+    {
+      "name": "Vesta Coffee Roasters",
+      "kind": "cafe",
+      "area": "Arts District, Casino Center Boulevard",
+      "why": "A home roaster who could not find the coffee he wanted anywhere in the city eventually built his own roastery inside a gutted historic brick building downtown, and the beans still get roasted on site rather than shipped in from somewhere else. Order a coffee made from whatever is roasting that week rather than always reaching for the same bag.",
+      "tag": "MORNING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "cheap",
+      "timeOfDay": "morning",
+      "durationHours": 1,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed via coffee industry press covering the roastery's founding and current listings describing continued operation in its Arts District building."
+    },
+    {
+      "name": "Carson Kitchen",
+      "kind": "restaurant",
+      "area": "downtown, in the restored Carson building",
+      "why": "A downtown restaurateur and a since passed celebrity chef friend opened this inside a rehabbed early era hotel building that now holds small businesses rather than overnight guests, open kitchen counter and rooftop bar included. Sit at the expo counter facing the kitchen rather than a regular table if you want to watch the cooks work.",
+      "tag": "EVENING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "mid",
+      "timeOfDay": "evening",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed via local business press describing the restored building's current use for small businesses rather than lodging and the restaurant's continued operation."
+    },
+    {
+      "name": "Le Thai",
+      "kind": "restaurant",
+      "area": "Fremont East, downtown",
+      "why": "A neighborhood Thai kitchen opened here back when the block around it had almost nothing else worth walking to, and its owner is largely credited with helping turn Fremont East into an actual dining strip. Order the three color curry or the waterfall beef rather than treating it like a generic Thai menu.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "cheap",
+      "timeOfDay": "evening",
+      "durationHours": 1,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed via local dining press crediting the restaurant with helping establish the Fremont East dining scene and current listings showing continued operation."
+    },
+    {
+      "name": "Gursha Ethiopian Restaurant",
+      "kind": "restaurant",
+      "area": "Valley View Boulevard, near the Strip",
+      "why": "A dining room here builds the whole experience around the Ethiopian custom of hand feeding a companion as a gesture of welcome, injera and stews meant to be torn and shared rather than plated individually. Come with a group willing to eat from the same platter, since that communal style is the entire point.",
+      "tag": "EVENING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "fragile",
+      "priceBand": "mid",
+      "timeOfDay": "evening",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed via current restaurant listings and reviews describing the restaurant's Ethiopian menu, hand feeding tradition and Valley View Boulevard address."
+    },
+    {
+      "name": "Cafe Breizh",
+      "kind": "cafe",
+      "area": "Summerlin, South Fort Apache Road",
+      "why": "A former resort pastry chef opened this French bakery and cafe well off the Strip and has kept it running on the same everything baked on site approach for the better part of a decade. Get a croissant or a galette straight from the morning bake rather than something that has been sitting in a case.",
+      "tag": "MORNING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "cheap",
+      "timeOfDay": "morning",
+      "durationHours": 1,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed via local dining press covering the chef's background and current listings showing continued daily bakery operation in Summerlin."
+    },
+    {
+      "name": "Marche Bacchus",
+      "kind": "restaurant",
+      "area": "Desert Shores, Summerlin",
+      "why": "This is the one Las Vegas restaurant where the dining room looks out over an actual lake with swans drifting past rather than a fountain built for a casino plaza, French bistro cooking and a retail wine shop attached. Ask for lakeside patio seating rather than the indoor room if the weather cooperates.",
+      "tag": "EVENING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food",
+        "wine"
+      ],
+      "durability": "stable",
+      "priceBand": "mid",
+      "timeOfDay": "evening",
+      "durationHours": 1.5,
+      "bookAhead": true,
+      "opener": false,
+      "evidence": "Confirmed via current restaurant listings and hospitality press describing the lakeside setting, attached wine shop and continued operation in Desert Shores."
+    },
+    {
+      "name": "Kung Fu Thai & Chinese Restaurant",
+      "kind": "restaurant",
+      "area": "Valley View Boulevard, west of the Strip",
+      "why": "One family has run this Thai and Chinese kitchen since long before Spring Mountain Road became an official Chinatown, and the oversized egg foo young patties still follow the same Cantonese style recipe rather than the smaller diner version most places serve. Order it alongside a Thai curry to see both sides of the menu at once.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed via the restaurant's own documented multigenerational family ownership and current listings showing continued operation on Valley View Boulevard."
+    },
+    {
+      "name": "The Bagel Cafe",
+      "kind": "cafe",
+      "area": "North Buffalo Drive, west of the Strip",
+      "why": "A family owned deli and bakery keeps New York style bagels kettle boiled from scratch and has smoked fish flown in on a weekly basis rather than settling for a shortcut version of a Jewish deli. Order a loaded bagel sandwich rather than just a plain bagel and coffee to get the full deli experience.",
+      "tag": "MORNING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "morning",
+      "durationHours": 1,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed via local dining coverage describing the cafe's decades of family ownership and current listings showing continued daily operation."
+    },
+    {
+      "name": "Echo & Rig",
+      "kind": "restaurant",
+      "area": "Tivoli Village, Summerlin",
+      "why": "A working butcher counter sits inside the same two story room as the dining tables here, so the steak on your plate was likely cut from a whole animal somewhere in the same building rather than delivered pre portioned. Stop by the butcher case on the way out if you want to cook the same cuts at home.",
+      "tag": "EVENING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "splurge",
+      "timeOfDay": "evening",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed via local dining press describing the restaurant's combined butcher shop and steakhouse concept and current listings showing continued operation at Tivoli Village."
+    },
+    {
+      "name": "Mae Daly's",
+      "kind": "restaurant",
+      "area": "north Strip, Las Vegas Boulevard South",
+      "why": "Its owner built this steakhouse and whiskey lounge as a deliberate standalone alternative to a casino dining room, aimed squarely at residents rather than a captive resort crowd. It is still new enough that its long term staying power has not really been tested yet, so treat it as a promising rather than proven pick.",
+      "tag": "EVENING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "fragile",
+      "priceBand": "splurge",
+      "timeOfDay": "evening",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed via local dining press describing the owner's stated intention to build a standalone steakhouse for residents and its recent opening date."
+    },
+    {
+      "name": "A Different Beast",
+      "kind": "restaurant",
+      "area": "Chinatown, Spring Mountain Road",
+      "why": "A small kitchen here brought an all you can eat format to Basque and Catalan pintxos, a pairing of cuisine and format that nobody else in the city is attempting. It only recently opened, so come curious about the concept rather than expecting a long proven track record.",
+      "tag": "EVENING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "fragile",
+      "priceBand": "mid",
+      "timeOfDay": "evening",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed via current restaurant listings describing the recently opened all you can eat Basque and Catalan pintxos concept on Spring Mountain Road."
+    },
+    {
+      "name": "Tambayan BBQ",
+      "kind": "restaurant",
+      "area": "South Decatur Boulevard",
+      "why": "A small Filipino grill here leans into street food rather than a steam table buffet, skewered pork and chicken alongside grilled offal for anyone willing to try it. It runs limited days and hours, so check before building a trip around it.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "fragile",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed via current restaurant listings and delivery platforms describing the restaurant's Filipino grilled street food menu and limited weekly hours."
+    },
+    {
+      "name": "Todd's Unique Dining",
+      "kind": "restaurant",
+      "area": "Henderson, East Sunset Road",
+      "why": "A chef who spent years opening restaurants for other companies finally built his own small dining room in Henderson, flying in seafood daily and rewriting the menu on a weekly basis rather than settling into a fixed one. Sign up for the newsletter if you want to know what is actually being served before you go.",
+      "tag": "EVENING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "splurge",
+      "timeOfDay": "evening",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed via the restaurant's own history and current listings describing continued operation under its founding chef in Henderson since the mid two thousands."
+    },
+    {
+      "name": "Chicago Joe's",
+      "kind": "restaurant",
+      "area": "downtown, near the Arts District",
+      "why": "A Sicilian family bought an old brick house near downtown and turned it into an Italian dining room without ever expanding much past the original small capacity, so a table here still feels like eating in someone's actual living room. Book ahead if you can, since the limited seating fills fast.",
+      "tag": "BOOK AHEAD",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "evening",
+      "durationHours": 1.5,
+      "bookAhead": true,
+      "opener": false,
+      "evidence": "Confirmed via local dining press describing the family's history and the restaurant's continued operation in its original converted house."
+    },
+    {
+      "name": "Metro Pizza",
+      "kind": "restaurant",
+      "area": "multiple valley locations",
+      "why": "Two cousins who grew up working a family pizzeria brought that same New York style dough recipe to the valley decades ago and still own and run the business themselves rather than franchising it out. Stick with a classic cheese or pepperoni pie rather than an overloaded specialty pizza to taste what actually earned the reputation.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "evening",
+      "durationHours": 1,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed via local news coverage of the founders' multigenerational pizza background and current listings showing multiple active valley locations."
+    },
+    {
+      "name": "Firefly Tapas Kitchen & Bar",
+      "kind": "restaurant",
+      "area": "Hughes Center, near the Strip",
+      "why": "A Spanish small plates kitchen built its following on shareable bites like bacon wrapped dates rather than a single showpiece entree, and it kept that following even after relocating out of its original Paradise Road home. Order several small plates for the table instead of a single main dish, since that is how the menu is built to work.",
+      "tag": "EVENING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "mid",
+      "timeOfDay": "evening",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed via current restaurant listings describing the tapas concept's relocation to Hughes Center and continued daily operation."
+    },
+    {
+      "name": "Chengdu Taste",
+      "kind": "restaurant",
+      "area": "Chinatown, Schiff Drive",
+      "why": "A Los Angeles Sichuan restaurant known for numbing, chili heavy cooking opened an outpost here that regulars consider just as serious as the original, no frills dining room included. Bring your own beer or wine, since the kitchen does not pour anything itself.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "cheap",
+      "timeOfDay": "evening",
+      "durationHours": 1,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed via current restaurant listings and reviews describing the Los Angeles based Sichuan restaurant's Chinatown outpost and bring your own alcohol policy."
+    },
+    {
+      "name": "Mint Indian Bistro",
+      "kind": "restaurant",
+      "area": "East Flamingo Road",
+      "why": "A full service Indian kitchen here runs North and South Indian dishes alongside Indo Chinese Hakka plates, plus a self serve wine and beer system that is unusual for a restaurant in this category. Ask about the Hakka style dishes rather than defaulting straight to butter chicken.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "mid",
+      "timeOfDay": "evening",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed via current restaurant listings describing the Flamingo Road location's Indian and Indo Chinese menu and self serve beverage system."
+    },
+    {
+      "name": "Egg Works",
+      "kind": "restaurant",
+      "area": "multiple valley locations",
+      "why": "A local breakfast chain built its name on classic diner style morning food long before the current wave of Instagram brunch spots showed up, and it still draws more locals than tourists despite sitting on well traveled roads. A couple of its original locations have closed recently, so check that your nearest one is still running before heading over.",
+      "tag": "MORNING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "cheap",
+      "timeOfDay": "morning",
+      "durationHours": 1,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed via recent local news coverage of the chain's history and store closures alongside current listings showing several locations still open."
+    },
+    {
+      "name": "Donut Bar",
+      "kind": "cafe",
+      "area": "downtown, near Fremont Street",
+      "why": "A donut shop near Fremont Street built a following on oversized specialty flavors like maple bacon rather than a basic glazed ring, and the trays tend to sell out well before the afternoon rush. Get there early in the day if you want a full selection rather than whatever is left.",
+      "tag": "MORNING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "cheap",
+      "timeOfDay": "morning",
+      "durationHours": 1,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed via current visitor guides and reviews describing the shop's specialty donuts and continued operation near downtown."
+    },
+    {
+      "name": "Pho Kim Long",
+      "kind": "restaurant",
+      "area": "Chinatown, Spring Mountain Road",
+      "why": "A Vietnamese kitchen on Spring Mountain Road keeps its broth going long enough into the night that it has become the default stop for a bowl of pho after everything else in Chinatown has closed. Order the beef noodle soup rather than wandering the rest of the menu on a first visit.",
+      "tag": "LATE",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "cheap",
+      "timeOfDay": "late",
+      "durationHours": 1,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed via current restaurant listings describing the restaurant's extended overnight hours and continued operation on Spring Mountain Road."
+    },
+    {
+      "name": "99 Ranch Market",
+      "kind": "market",
+      "area": "Chinatown, Spring Mountain Road",
+      "why": "A national Asian grocery chain anchors this stretch of Chinatown with a full seafood counter, bakery and hot deli rather than just packaged goods, and the free fish frying service alone is worth the stop. Wander the hot deli case for a cheap meal rather than treating it purely as a grocery run.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed via the chain's own company history and current listings describing continued operation of the Spring Mountain Road location."
+    },
+    {
+      "name": "Yui Edomae Sushi",
+      "kind": "restaurant",
+      "area": "Chinatown, Arville Street",
+      "why": "A former counter chef from the city's best known hidden sushi bar opened his own tiny room nearby, fish flown in daily and a handful of seats that make every visit feel like an invitation rather than a reservation. Budget for a serious tasting menu rather than treating this as a quick sushi dinner.",
+      "tag": "BOOK AHEAD",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "fragile",
+      "priceBand": "splurge",
+      "timeOfDay": "evening",
+      "durationHours": 2,
+      "bookAhead": true,
+      "opener": false,
+      "evidence": "Confirmed via local dining press describing the chef's background at a well known Chinatown sushi counter and the new restaurant's current reservation platform listings."
+    },
+    {
+      "name": "Lee's Sandwiches",
+      "kind": "cafe",
+      "area": "Chinatown, Spring Mountain Road",
+      "why": "A banh mi chain that started as a single Vietnamese sandwich shop in California has grown into dozens of locations, and the Chinatown outpost still bakes its baguettes in house throughout the day rather than shipping bread in. Get a traditional banh mi rather than one of the newer specialty sandwiches to taste what built the chain.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed via the chain's own company history and current listings showing continued operation of the Spring Mountain Road location."
+    },
+    {
+      "name": "Roberto's Taco Shop",
+      "kind": "restaurant",
+      "area": "multiple valley locations",
+      "why": "A San Diego taco chain expanded into the valley decades ago and several of its standalone locations never close their doors at all, which makes it a reliable stop when almost nothing else in town is still serving food. Get a carne asada fries order alongside the tacos if you want the fuller version of the menu.",
+      "tag": "LATE",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "late",
+      "durationHours": 1,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed via the chain's own history and current listings showing multiple around the clock valley locations."
+    },
+    {
+      "name": "Gen Korean BBQ House",
+      "kind": "restaurant",
+      "area": "West Sahara Avenue",
+      "why": "An all you can eat Korean barbecue chain runs a standalone location on Sahara Avenue well away from its other Las Vegas outpost tucked inside a Strip shopping mall, tabletop grills and unlimited banchan included. Pace yourself on the banchan, since the meat orders are really the point of the meal.",
+      "tag": "EVENING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "mid",
+      "timeOfDay": "evening",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed via current restaurant listings distinguishing the standalone Sahara Avenue location from the chain's other Las Vegas location inside a Strip shopping mall."
+    },
+    {
+      "name": "Bronze Cafe",
+      "kind": "cafe",
+      "area": "Summerlin, North Buffalo Drive",
+      "why": "A neighborhood sandwich and salad counter in Summerlin built a loyal following on scratch made bowls like curried quinoa and chickpea salad rather than a standard deli case. Order one of the specialty salads rather than a plain sandwich to see what regulars actually come back for.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed via current restaurant listings describing the cafe's scratch made menu and continued daily operation in Summerlin."
+    },
+    {
+      "name": "EllaEm's Soul Food",
+      "kind": "restaurant",
+      "area": "North Las Vegas, West Craig Road",
+      "why": "A family run kitchen in North Las Vegas turns out fried catfish and mac and cheese with the kind of unhurried, home style approach that regulars describe as being fed by someone's grandmother rather than served by a restaurant. Order a daily special rather than the standard menu if you want to see what the kitchen is proudest of that day.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed via multiple years of reviewer coverage describing the restaurant's soul food menu and continued operation in North Las Vegas."
+    },
+    {
+      "name": "MOiA Peruvian Restaurant",
+      "kind": "restaurant",
+      "area": "West Bonanza Road",
+      "why": "A modern Peruvian kitchen west of downtown runs ceviche and lomo saltado for a mostly local crowd rather than chasing Strip foot traffic, a rarer setup for this particular cuisine in the valley. Its track record is still fairly short, so treat it as a promising find rather than a sure thing.",
+      "tag": "EVENING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "fragile",
+      "priceBand": "mid",
+      "timeOfDay": "evening",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed via current restaurant listings and reviews describing the restaurant's Peruvian menu and continued operation on Bonanza Road."
+    },
+    {
+      "name": "Nittaya's Secret Kitchen",
+      "kind": "restaurant",
+      "area": "Summerlin, West Lake Mead Boulevard",
+      "why": "A chef who already built one award winning Thai restaurant in the city opened this smaller room specifically so she could get back behind the stove herself, small plates built more like Thai tapas than a standard curry and noodle menu. Order the spinach salad the kitchen is best known for rather than skipping past it for something more familiar.",
+      "tag": "BOOK AHEAD",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "mid",
+      "timeOfDay": "evening",
+      "durationHours": 1.5,
+      "bookAhead": true,
+      "opener": false,
+      "evidence": "Confirmed via the chef's own documented restaurant history and current listings showing continued operation of the Lake Mead Boulevard location."
+    },
+    {
+      "name": "EDC Las Vegas",
+      "kind": "experience",
+      "area": "Las Vegas Motor Speedway, north of the city",
+      "why": "A sprawling electronic music festival takes over the speedway grounds for one enormous overnight run each year, stages and art installations built from scratch for a hot late spring weekend and torn down again after. Plan for serious heat and serious crowds rather than treating this like a casual concert, since the grounds run until sunrise.",
+      "tag": "LATE",
+      "styles": [
+        "Nightlife"
+      ],
+      "hobbies": [
+        "music",
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "splurge",
+      "timeOfDay": "late",
+      "durationHours": 8,
+      "bookAhead": true,
+      "opener": false,
+      "evidence": "Confirmed via the festival's own official site and current ticketing platforms showing an active upcoming event at Las Vegas Motor Speedway marking several decades of continuous operation."
+    },
+    {
+      "name": "Magical Forest at Opportunity Village",
+      "kind": "experience",
+      "area": "West Oakey Boulevard, near the Strip",
+      "why": "A nonprofit that supports people with disabilities in the valley turns its own grounds into a holiday lights display each winter, train rides and a small carnival included, with every ticket funding the organization behind it rather than a private operator. Go on a cooler winter evening and treat it as a charity outing rather than a flashy resort spectacle.",
+      "tag": "EVENING",
+      "styles": [
+        "With kids"
+      ],
+      "hobbies": [
+        "photo"
+      ],
+      "durability": "stable",
+      "priceBand": "mid",
+      "timeOfDay": "evening",
+      "durationHours": 2,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed via the nonprofit's own press releases and current event listings describing the annual winter holiday lights display and its charitable funding model."
+    },
+    {
+      "name": "Las Vegas Restaurant Week",
+      "kind": "experience",
+      "area": "citywide, participating restaurants across the valley",
+      "why": "A local food bank turns a couple of weeks in early summer into a citywide prix fixe promotion, hundreds of restaurants donating a slice of each special menu toward fighting hunger in the valley rather than just running a marketing gimmick. Treat it as a chance to try a splurge restaurant at a lower price point while the meal itself is quietly doing some good.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "evening",
+      "durationHours": 1.5,
+      "bookAhead": true,
+      "opener": false,
+      "evidence": "Confirmed via the food bank's own press releases and local news coverage describing the annual charity dining promotion now in its second decade."
+    },
+    {
+      "name": "Summer Pool and Dayclub Season",
+      "kind": "experience",
+      "area": "citywide, resort pool decks across the valley",
+      "why": "Once the weather turns hot the city's pool decks flip into daytime nightclubs, DJs on the decks and cabana tables standing in for bottle service booths, a genuinely local seasonal ritual rather than just a marketing phrase. Book a table ahead if you want a guaranteed spot, since the better known pool decks fill up fast once the season gets going.",
+      "tag": "BOOK AHEAD",
+      "styles": [
+        "Nightlife"
+      ],
+      "hobbies": [
+        "music"
+      ],
+      "durability": "institution",
+      "priceBand": "splurge",
+      "timeOfDay": "afternoon",
+      "durationHours": 3,
+      "bookAhead": true,
+      "opener": false,
+      "evidence": "Confirmed via current hospitality press and seasonal guides describing the citywide dayclub and pool party season as an established annual pattern."
+    }
+  ],
+  "coverage": {
+    "byStyle": {
+      "Food first": 57,
+      "With kids": 6,
+      "Nature": 11,
+      "Museums": 6,
+      "Nightlife": 14,
+      "no style chip": 2
+    },
+    "byPriceBand": {
+      "cheap": 45,
+      "splurge": 12,
+      "mid": 30,
+      "free": 4
+    },
+    "byDurability": {
+      "institution": 40,
+      "stable": 42,
+      "fragile": 9
+    },
+    "byKind": {
+      "neighbourhood": 2,
+      "restaurant": 44,
+      "cafe": 8,
+      "market": 2,
+      "shop": 1,
+      "park": 3,
+      "trail": 4,
+      "day-trip": 2,
+      "sight": 5,
+      "museum": 5,
+      "bar": 7,
+      "experience": 8
+    },
+    "byTimeOfDay": {
+      "afternoon": 27,
+      "evening": 37,
+      "morning": 18,
+      "late": 9
+    },
+    "byTag": {
+      "MORNING": 14,
+      "EVENING": 21,
+      "CHEAP": 21,
+      "BOOK AHEAD": 13,
+      "LATE": 9,
+      "FREE": 4,
+      "DAY TRIP": 5,
+      "RAINY DAY": 4
+    },
+    "openers": 6,
+    "bookAhead": 23,
+    "total": 91
+  },
+  "thin": [
+    "Nightlife outside Fremont East and Chinatown is thin; the Arts District dive/live-music scene turns over fast and several strong-looking candidates (Bunkhouse Saloon, Beauty Bar, Downtown Cocktail Room) had closed by the time this was checked.",
+    "Culture sits at the lower end of the range; several additional Arts District galleries exist but lack the independent track record needed to grade above fragile, so only the anchor institutions made the cut.",
+    "A standalone Basque restaurant proper is thin on the ground; northern Nevada towns like Reno, Elko and Winnemucca carry the state's real Basque heritage, and the one Las Vegas entrant found (A Different Beast) is too new to call proven.",
+    "This food expansion pass pushed the file from the mid forties into the low nineties, with a heavier lean toward Chinatown and Spring Mountain Road than any other single corridor, since that is where standalone, verifiable, non-hotel restaurants are most concentrated."
+  ],
+  "dropped_note": "Dropped El Sombrero per the standing rule (defunct since 2014), Harbor Palace Seafood (closed, Chinatown), Champagnes Cafe (closed after decades as a dive bar), Bunkhouse Saloon (closed pre-pandemic, fire in 2021), Beauty Bar (liquor license revoked and evicted), Downtown Cocktail Room (closed late 2024), Eat. by Natalie Young (closed after over a decade), Chada Thai & Wine (closed), Weera Thai Kitchen (too recently opened at this location to grade as durable), and Sloan Canyon petroglyphs (parking and trailhead under active construction closure through late 2026, current access too uncertain to recommend). This food expansion pass additionally dropped: Sparrow + Wolf (Chinatown location closed, team says a possible pop-up or new site is unconfirmed), District One Kitchen & Bar (closed for a concept change), Zydeco Po-Boys (closed years ago), Salo-Salo Grill (closed, was the city's main sit-down Filipino spot), Retro Bakery (marked closed on current listings), M&M Soul Food Cafe (both valley locations marked closed), Chada Street (closed, replaced by a French restaurant), KJ Dim Sum & Seafood (excluded, it is located inside the Rio hotel and casino), Krung Siam (temporarily closed after fire damage to its Chinatown strip mall in late 2025 with no confirmed reopening date), and Bake Me Happy (insufficient current verification of location and standalone status to include confidently)."
+}

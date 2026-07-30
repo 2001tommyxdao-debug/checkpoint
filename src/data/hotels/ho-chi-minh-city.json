@@ -1,0 +1,57 @@
+{
+  "city": "Ho Chi Minh City",
+  "checkedOn": "2026-07-29",
+  "hotels": [
+    {
+      "name": "Park Hyatt Saigon",
+      "area": "Dong Khoi, District 1",
+      "priceBand": "luxury",
+      "why": "Top-rated luxury address for 8+ years running, near the Opera House and Notre Dame Cathedral.",
+      "bookAhead": false
+    },
+    {
+      "name": "Hotel Nikko Saigon",
+      "area": "District 1",
+      "priceBand": "luxury",
+      "why": "Polished 5-star with a 9.4 guest rating and dependable service.",
+      "bookAhead": false
+    },
+    {
+      "name": "InterContinental Saigon",
+      "area": "District 1",
+      "priceBand": "mid",
+      "why": "Downtown landmark a short walk from the Opera House and Notre Dame Cathedral.",
+      "bookAhead": false
+    },
+    {
+      "name": "Silverland Yen Hotel",
+      "area": "District 1",
+      "priceBand": "mid",
+      "why": "Quiet District 1 base with a rooftop pool and breakfast that beats the neighborhood cafes.",
+      "bookAhead": false
+    },
+    {
+      "name": "A&Em 280 Le Thanh Ton",
+      "area": "District 1",
+      "priceBand": "budget",
+      "why": "Best walkable Saigon location for the price.",
+      "bookAhead": false
+    },
+    {
+      "name": "Huong Sen Hotel",
+      "area": "Dong Khoi Street, District 1",
+      "priceBand": "budget",
+      "why": "3-star right on Dong Khoi Street with rooms around $40 a night.",
+      "bookAhead": false
+    },
+    {
+      "name": "Hotel des Arts Saigon MGallery",
+      "area": "city centre",
+      "priceBand": "mid",
+      "why": "Fixed Accor value - low points cost per night makes it a good place to dump small balances.",
+      "bookAhead": false,
+      "priceEstimate": "$120/night (award-chart estimate, not live)",
+      "source": "accor loyalty program award chart"
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "city": "Dallas",
+  "checkedOn": "2026-07-29",
+  "hotels": [
+    {
+      "name": "The Ritz-Carlton, Dallas",
+      "area": "Uptown",
+      "priceBand": "luxury",
+      "why": "Forbes five-star service and skyline views steps from Klyde Warren Park.",
+      "bookAhead": false
+    },
+    {
+      "name": "Hotel Crescent Court",
+      "area": "Uptown",
+      "priceBand": "luxury",
+      "why": "Beaux-Arts landmark with a full-service spa and manicured courtyard.",
+      "bookAhead": false
+    },
+    {
+      "name": "The Joule",
+      "area": "Downtown",
+      "priceBand": "mid",
+      "why": "Boutique landmark in a restored 1920s bank building with a cantilevered rooftop pool.",
+      "bookAhead": false
+    },
+    {
+      "name": "Warwick Melrose Dallas",
+      "area": "Oak Lawn",
+      "priceBand": "mid",
+      "why": "Historic 1920s boutique hotel near the Katy Trail with old-Dallas charm.",
+      "bookAhead": false
+    },
+    {
+      "name": "Omni Dallas Hotel",
+      "area": "Downtown",
+      "priceBand": "mid",
+      "why": "Big convention-friendly downtown tower with rooftop pool and skyline views.",
+      "bookAhead": false
+    },
+    {
+      "name": "Soka Suites Dallas - Las Colinas",
+      "area": "Las Colinas",
+      "priceBand": "budget",
+      "why": "Pet-friendly value pick with easy access to DFW airport.",
+      "bookAhead": false
+    }
+  ]
+}

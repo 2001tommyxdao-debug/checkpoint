@@ -1,0 +1,1 @@
+ALTER TABLE public.cost_samples ADD COLUMN IF NOT EXISTS simulated boolean NOT NULL DEFAULT false;

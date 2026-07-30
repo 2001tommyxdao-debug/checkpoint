@@ -1,0 +1,1774 @@
+{
+  "city": "Hanoi",
+  "country": "Vietnam",
+  "checkedOn": "2026-07-29",
+  "entries": [
+    {
+      "name": "Pho Gia Truyen",
+      "kind": "restaurant",
+      "area": "Bat Dan, Hoan Kiem Old Quarter",
+      "why": "This is the pho stall Hanoians queue for before work, not the polished tourist version down the street. Go for the split morning and evening service rather than a full day menu, and expect to eat standing if the stools fill up.",
+      "tag": "MORNING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "morning",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Verified via Michelin Guide Vietnam listing and multiple current travel write ups confirming split service hours and Bib Gourmand recognition.",
+      "opener": true
+    },
+    {
+      "name": "Pho Thin Lo Duc",
+      "kind": "restaurant",
+      "area": "Lo Duc, French Quarter (not the other Pho Thin brand)",
+      "why": "Insist on Lo Duc when you say the name, since a different Pho Thin trades under a similar sign elsewhere in the city. The stir fried beef pho here is a single dish done one way, which is the whole point.",
+      "tag": "MORNING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "morning",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed through Tripadvisor listings and food guides distinguishing this Lo Duc location from the unrelated same name branch.",
+      "opener": false
+    },
+    {
+      "name": "Bun Cha Dac Kim",
+      "kind": "restaurant",
+      "area": "Hang Manh, Hoan Kiem Old Quarter",
+      "why": "There are two overlapping bun cha listings at this address and I mean the original family operation, not a neighbour cashing in on the name. Ask for a seat outside if you want to watch the grill smoke drift down the street.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Verified against Michelin Guide Vietnam and Tripadvisor listings noting the founding family and the address on Hang Manh street.",
+      "opener": false
+    },
+    {
+      "name": "Bun Cha Huong Lien",
+      "kind": "restaurant",
+      "area": "Le Van Huu, Hai Ba Trung",
+      "why": "Everyone knows this as the place a former American president ate bun cha, and the crowds have not really thinned since. Come for the story as much as the food, and go early if you want the table on display.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed through travel guides and restaurant reviews describing the Le Van Huu location and its continued operation.",
+      "opener": false
+    },
+    {
+      "name": "Cha Ca Thang Long",
+      "kind": "restaurant",
+      "area": "Duong Thanh, Hoan Kiem Old Quarter",
+      "why": "Three shops share this street and this dish, and the Michelin nod goes to the one at this specific address, not the others nearby. The turmeric fish arrives sizzling in its own pan, and you finish the cooking yourself at the table.",
+      "tag": "EVENING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "evening",
+      "durationHours": 1.5,
+      "bookAhead": true,
+      "evidence": "Confirmed via the Michelin Guide Vietnam listing for the Duong Thanh street address and multiple restaurant review sites.",
+      "opener": false
+    },
+    {
+      "name": "Cha Ca La Vong",
+      "kind": "restaurant",
+      "area": "Cha Ca street, Hoan Kiem Old Quarter",
+      "why": "This is the original address the whole street and the dish are named after, so treat any similarly named shop elsewhere in the city as a separate business. The fish is grilled tableside with turmeric and dill, and there is nothing else on the menu.",
+      "tag": "EVENING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "evening",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "evidence": "Confirmed through Tripadvisor and CNN travel coverage of the historic Cha Ca street address as the founding location.",
+      "opener": false
+    },
+    {
+      "name": "Mien Luon Dong Thinh",
+      "kind": "restaurant",
+      "area": "Hang Dieu, Hoan Kiem Old Quarter",
+      "why": "Eel noodles sound like a hard sell until you taste the broth here, which is clean rather than muddy the way lesser versions can be. The storefront looks unremarkable, so follow the line of regulars rather than the signage.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "morning",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed via Michelin Guide recognition and long running food blog coverage of the Hang Dieu street shop.",
+      "opener": false
+    },
+    {
+      "name": "Banh Cuon Ba Hanh",
+      "kind": "restaurant",
+      "area": "Tho Xuong, Hoan Kiem Old Quarter",
+      "why": "Mind the spelling when you search for this one, since a similarly named shop with a different owner trades under an easily confused name elsewhere in the city. The rice sheets here are hand ground and thin enough to see through, filled simply with mushroom and bean sprout.",
+      "tag": "MORNING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "cheap",
+      "timeOfDay": "morning",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Verified through food guide write ups distinguishing the Tho Xuong address from the similarly spelled shop elsewhere in the city.",
+      "opener": false
+    },
+    {
+      "name": "Xoi Yen",
+      "kind": "restaurant",
+      "area": "Nguyen Huu Huan, Hoan Kiem Old Quarter",
+      "why": "Sticky rice does not sound like a destination dish until you see how many toppings this place stacks on top, from shredded chicken to pork roll to quail egg. It went through a rough patch and a reopening, so it is worth checking current hours before you plan a whole morning around it.",
+      "tag": "MORNING",
+      "styles": [
+        "Food first",
+        "With kids"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "cheap",
+      "timeOfDay": "morning",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed through recent travel guides and TasteAtlas coverage noting the reopening and continued operation on Nguyen Huu Huan street.",
+      "opener": false
+    },
+    {
+      "name": "Cafe Giang",
+      "kind": "cafe",
+      "area": "Nguyen Huu Huan, Hoan Kiem Old Quarter",
+      "why": "This is where egg coffee was invented, tucked down an alley rather than fronting the street, and the family still runs it the way it always has. Order the egg coffee and nothing else, since that is the entire reason to be here.",
+      "tag": "RAINY DAY",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food",
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed via the cafe's own history page and multiple travel guides describing the Nguyen Huu Huan alley location and family lineage.",
+      "opener": false
+    },
+    {
+      "name": "Cafe Dinh",
+      "kind": "cafe",
+      "area": "Dinh Tien Hoang, Hoan Kiem, behind a silk shop",
+      "why": "This branch of the egg coffee family sits behind a silk shop overlooking the lake, which throws people off the first time they look for the entrance. I send people here when the original alley is too crowded, not as a lesser substitute.",
+      "tag": "RAINY DAY",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food",
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed through travel guides describing the Dinh Tien Hoang address, the silk shop entrance, and the family connection to Cafe Giang.",
+      "opener": false
+    },
+    {
+      "name": "Banh Mi 25",
+      "kind": "restaurant",
+      "area": "Hang Ca, Hoan Kiem Old Quarter",
+      "why": "Rumours that this place shut down circulate online often enough that the owners addressed it directly on their own channels, so do not trust a closed listing without checking further. The sandwich itself earns the queue with a properly crackling baguette.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "cheap",
+      "timeOfDay": "morning",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Verified via the business's own social channels directly denying closure rumours plus current listings on Trip dot com and Tripadvisor.",
+      "opener": false
+    },
+    {
+      "name": "Kem Trang Tien",
+      "kind": "cafe",
+      "area": "Trang Tien street, Hoan Kiem (the No. 35 branch)",
+      "why": "The brand has spread into imitators all over the city, so I mean the branch on Trang Tien street itself and not a shop borrowing the name nearby. It is corporately run these days, which has not hurt the queue outside on a warm evening.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first",
+        "With kids"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed via Vinpearl and Vietnamnet coverage of the original Trang Tien street shop and its current corporate ownership.",
+      "opener": false
+    },
+    {
+      "name": "Dong Xuan Market and Food Alley",
+      "kind": "market",
+      "area": "Hang Chieu, Hoan Kiem Old Quarter",
+      "why": "The daytime market is a wholesale operation worth a walk through, but the food alley behind it is the reason to come back after dark. Cheap stalls, plastic stools, and a lane barely wide enough for two people is the whole appeal.",
+      "tag": "EVENING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food",
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "evening",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "evidence": "Confirmed through Tripadvisor and Origin Vietnam travel guides describing the food alley's evening hours and Hang Chieu street location.",
+      "opener": true
+    },
+    {
+      "name": "Quang Ba Flower Market",
+      "kind": "market",
+      "area": "Au Co street, Tay Ho",
+      "why": "This wholesale market only really wakes up after midnight, so treat it as a very late outing rather than an early one. Flower sellers here supply half the city, and watching the trade happen is more interesting than buying anything yourself.",
+      "tag": "LATE",
+      "styles": [
+        "Nature"
+      ],
+      "hobbies": [
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "free",
+      "timeOfDay": "late",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed via Tripadvisor and dedicated Hanoi travel guides describing the Au Co street location and overnight wholesale hours.",
+      "opener": false
+    },
+    {
+      "name": "Gia",
+      "kind": "restaurant",
+      "area": "Van Mieu, opposite the Temple of Literature",
+      "why": "The kitchen moved addresses a while back, so make sure any address you have predates the change and use the current one across from the Temple of Literature instead. It is a young, chef led fine dining room, so book ahead and expect the experience to hinge on who is in the kitchen that night.",
+      "tag": "BOOK AHEAD",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "fragile",
+      "priceBand": "splurge",
+      "timeOfDay": "evening",
+      "durationHours": 2,
+      "bookAhead": true,
+      "evidence": "Confirmed via the restaurant's own site, Michelin Guide Vietnam listing, and Facebook page all showing the current Van Mieu street address.",
+      "opener": false
+    },
+    {
+      "name": "Maison Marou",
+      "kind": "cafe",
+      "area": "Tho Nhuom, Hoan Kiem",
+      "why": "This is a bean to bar chocolate house rather than a generic dessert cafe, and you can watch the chocolate being made through the windows while you wait for a drink. It fills the bakery shaped gap in a city better known for coffee than pastry.",
+      "tag": "RAINY DAY",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "mid",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed via Tripadvisor and Trip dot com listings for the Tho Nhuom street flagship, both updated within the current year.",
+      "opener": false
+    },
+    {
+      "name": "Long Bien Bridge and Bai Giua Sandbank",
+      "kind": "sight",
+      "area": "Hoan Kiem to Long Bien, over the Red River",
+      "why": "Walk out onto the old French railway bridge for the view, then look for the trails down to the sandbank underneath for a completely different, quieter scene of banana groves and vegetable plots. It costs nothing and rewards an early start before the heat sets in.",
+      "tag": "FREE",
+      "styles": [
+        "Nature"
+      ],
+      "hobbies": [
+        "photo",
+        "hike"
+      ],
+      "durability": "institution",
+      "priceBand": "free",
+      "timeOfDay": "morning",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "evidence": "Confirmed via multiple current travel guides describing free, round the clock access to the bridge and the Bai Giua sandbank beneath it.",
+      "opener": true
+    },
+    {
+      "name": "Bach Thao Botanical Garden",
+      "kind": "park",
+      "area": "Ba Dinh, near the Ho Chi Minh Mausoleum",
+      "why": "This French era garden is the quiet counterpoint to Ba Dinh Square nearby, with old growth trees and a genuine sense of shade that most Hanoi parks lack. Entry is close to free, so treat it as a slow wander rather than a checklist stop.",
+      "tag": "CHEAP",
+      "styles": [
+        "Nature"
+      ],
+      "hobbies": [
+        "hike",
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "morning",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed via Tripadvisor and Vietnam Online guides describing the garden's hours and low entrance fee near Ba Dinh.",
+      "opener": false
+    },
+    {
+      "name": "Ninh Binh",
+      "kind": "day-trip",
+      "area": "Ninh Binh province, south of Hanoi",
+      "why": "Limestone karsts and rice paddies you reach by rowboat make this the day trip people mean when they say Halong Bay on land, without the overnight commitment. Leave early, since the drive plus the boat trip plus lunch fills a full day even on a good road.",
+      "tag": "DAY TRIP",
+      "styles": [
+        "Nature"
+      ],
+      "hobbies": [
+        "hike",
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "morning",
+      "durationHours": 8,
+      "bookAhead": true,
+      "evidence": "Confirmed via Vexere and Indie Traveller guides giving current expressway drive times and describing standard full day itineraries.",
+      "opener": false
+    },
+    {
+      "name": "Duong Lam Ancient Village",
+      "kind": "day-trip",
+      "area": "Son Tay, west of Hanoi",
+      "why": "Laterite brick houses that have stood for centuries make this feel like a working village rather than a preserved set, right down to the peanut candy workshops still running. Rent a bike once you arrive rather than walking the whole thing in the heat.",
+      "tag": "DAY TRIP",
+      "styles": [
+        "Nature"
+      ],
+      "hobbies": [
+        "hike",
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "morning",
+      "durationHours": 6,
+      "bookAhead": false,
+      "evidence": "Confirmed via Bestprice Travel and Tripadvisor listings describing the UNESCO recognised village and its day tour itineraries.",
+      "opener": false
+    },
+    {
+      "name": "Ba Vi National Park",
+      "kind": "day-trip",
+      "area": "Ba Vi, west of Hanoi",
+      "why": "French colonial ruins half swallowed by tree roots sit alongside genuine hiking trails here, which is a rarer combination than it sounds this close to a capital city. Pick a public bus if you want it cheap, or a private car if you want the whole day back for hiking.",
+      "tag": "DAY TRIP",
+      "styles": [
+        "Nature"
+      ],
+      "hobbies": [
+        "hike",
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "morning",
+      "durationHours": 6,
+      "bookAhead": false,
+      "evidence": "Confirmed via Viator and Asia Tour Advisor guides describing the park's distance from Hanoi, trekking routes, and colonial ruins.",
+      "opener": false
+    },
+    {
+      "name": "Perfume Pagoda",
+      "kind": "day-trip",
+      "area": "My Duc district, south of Hanoi",
+      "why": "A boat ride up the Yen stream through karst scenery gets you to the cave temple complex, and the journey is honestly as much the point as the destination. This is a pilgrimage site first, so expect it to be genuinely crowded around major Buddhist holidays.",
+      "tag": "DAY TRIP",
+      "styles": [
+        "Nature"
+      ],
+      "hobbies": [
+        "hike",
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "morning",
+      "durationHours": 7,
+      "bookAhead": true,
+      "evidence": "Confirmed via Viator and GetYourGuide listings describing the river cruise, hiking route, and standard day tour schedule from Hanoi.",
+      "opener": false
+    },
+    {
+      "name": "West Lake and Truc Bach",
+      "kind": "neighbourhood",
+      "area": "Tay Ho",
+      "why": "The city's two lakes side by side make for one of the best sunset walks in Hanoi, and the road dividing them is where locals actually go to watch it happen. Cafes and food stalls line both shores, so there is no need to plan the walk around a single destination.",
+      "tag": "EVENING",
+      "styles": [
+        "Nature"
+      ],
+      "hobbies": [
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "free",
+      "timeOfDay": "evening",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "evidence": "Confirmed via multiple current travel guides describing the lakes, the dividing road, and the surrounding cafe and food scene.",
+      "opener": false
+    },
+    {
+      "name": "Thong Nhat Park",
+      "kind": "park",
+      "area": "Hai Ba Trung, central Hanoi",
+      "why": "The fences that used to wall this park off from the surrounding streets have finally come down, turning what felt like a gated garden into a proper public space. Go for an early morning walk or run alongside the locals who have reclaimed it since the change.",
+      "tag": "FREE",
+      "styles": [
+        "Nature",
+        "With kids"
+      ],
+      "hobbies": [
+        "hike",
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "free",
+      "timeOfDay": "morning",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed via VnExpress International and Vietnam News reporting on the completed fence removal opening the park to free public access.",
+      "opener": false
+    },
+    {
+      "name": "Vietnam Military History Museum",
+      "kind": "museum",
+      "area": "Nam Tu Liem, western Hanoi (the new site, not the old Dien Bien Phu address)",
+      "why": "The museum moved to a huge new building out in Nam Tu Liem, so ignore any old address near the city centre since that site has closed for good. Tanks, aircraft, and a soaring victory tower give you a sense of scale the old building never had.",
+      "tag": "RAINY DAY",
+      "styles": [
+        "Museums"
+      ],
+      "hobbies": [
+        "museums",
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 2,
+      "bookAhead": false,
+      "evidence": "Confirmed via Vietnam Coracle and Asian Trails coverage of the new Nam Tu Liem location and the closure of the old Dien Bien Phu site.",
+      "opener": true
+    },
+    {
+      "name": "Vietnam Museum of Ethnology",
+      "kind": "museum",
+      "area": "Cau Giay",
+      "why": "The indoor galleries cover every recognised ethnic group in the country, but the outdoor grounds with full scale house replicas are the part people remember. Give yourself time to wander both halves rather than rushing the exhibits inside.",
+      "tag": "RAINY DAY",
+      "styles": [
+        "Museums"
+      ],
+      "hobbies": [
+        "museums",
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 2,
+      "bookAhead": false,
+      "evidence": "Confirmed via Tripadvisor and Bestprice Travel listings for current hours, admission, and the Cau Giay district location.",
+      "opener": false
+    },
+    {
+      "name": "Vietnam Fine Arts Museum",
+      "kind": "museum",
+      "area": "Nguyen Thai Hoc, opposite the Temple of Literature",
+      "why": "This one gets skipped for the bigger history museums nearby, which is a shame given how much Vietnamese painting and sculpture it covers across several centuries. The building itself, a former French colonial school, is worth a look on its own.",
+      "tag": "RAINY DAY",
+      "styles": [
+        "Museums"
+      ],
+      "hobbies": [
+        "museums",
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "evidence": "Confirmed via current listings on Excursion Mania and the Nomads Travel Guide describing hours and the Nguyen Thai Hoc address.",
+      "opener": false
+    },
+    {
+      "name": "Imperial Citadel of Thang Long",
+      "kind": "sight",
+      "area": "Ba Dinh",
+      "why": "Layers of royal Hanoi sit stacked underneath this site, from the earliest dynasties through the French and up to the more recent military command bunkers. The archaeological area next door is easy to miss but worth the extra steps if ruins interest you.",
+      "tag": "RAINY DAY",
+      "styles": [
+        "Museums"
+      ],
+      "hobbies": [
+        "museums",
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 2,
+      "bookAhead": false,
+      "evidence": "Confirmed via Tripadvisor and Bestprice Travel guides citing UNESCO World Heritage status and current entrance fees and hours.",
+      "opener": false
+    },
+    {
+      "name": "Hoa Lo Prison",
+      "kind": "museum",
+      "area": "Hoan Kiem, edge of the French Quarter",
+      "why": "Most of the original prison was demolished for a tower block, so what remains is a compressed but pointed telling of colonial rule and the wartime period American pilots knew as the Hanoi Hilton. It is a heavier visit than the other museums on this list, so pace yourself accordingly.",
+      "tag": "RAINY DAY",
+      "styles": [
+        "Museums"
+      ],
+      "hobbies": [
+        "museums",
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "evidence": "Confirmed via Ahoy Vietnam and Breathe Vietnam guides describing current hours, admission, and the Hoan Kiem street address.",
+      "opener": false
+    },
+    {
+      "name": "National Museum of Vietnamese History",
+      "kind": "museum",
+      "area": "Trang Tien, Hoan Kiem",
+      "why": "This is the broad survey museum to pair with Hoa Lo or the citadel if you want the fuller timeline, covering dynasties, colonial rule, and independence in one building. The midday lunch closure catches people out, so plan around the morning or afternoon session.",
+      "tag": "RAINY DAY",
+      "styles": [
+        "Museums"
+      ],
+      "hobbies": [
+        "museums"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "evidence": "Confirmed via the museum's Wikipedia entry and Heritage Hanoi guide describing current split morning and afternoon hours.",
+      "opener": false
+    },
+    {
+      "name": "Ta Hien Bia Hoi Corner",
+      "kind": "bar",
+      "area": "Ta Hien and Luong Ngoc Quyen junction, Old Quarter",
+      "why": "Plastic stools, cheap draft beer brewed fresh that morning, and a crowd that spills into the street once the sun goes down, this corner is the closest thing Hanoi has to a nightly street party. Go later in the evening on a weekend for the fullest version of it.",
+      "tag": "LATE",
+      "styles": [
+        "Nightlife"
+      ],
+      "hobbies": [],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "late",
+      "durationHours": 2,
+      "bookAhead": false,
+      "evidence": "Confirmed via multiple current nightlife guides describing the Ta Hien and Luong Ngoc Quyen junction and its evening crowd patterns.",
+      "opener": true
+    },
+    {
+      "name": "Hoan Kiem Weekend Walking Street",
+      "kind": "neighbourhood",
+      "area": "Around Hoan Kiem Lake",
+      "why": "Traffic gets shut out of a wide loop around the lake every weekend, turning it into street performances, food stalls, and families out for an evening stroll. It runs every weekend of the year bar a single holiday closure, so it is easy to build an evening around.",
+      "tag": "FREE",
+      "styles": [
+        "Nightlife",
+        "With kids"
+      ],
+      "hobbies": [
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "free",
+      "timeOfDay": "evening",
+      "durationHours": 2,
+      "bookAhead": false,
+      "evidence": "Confirmed via Vinwonders and Tripadvisor guides describing the weekend pedestrian hours and route around Hoan Kiem Lake.",
+      "opener": false
+    },
+    {
+      "name": "Xuan Dieu and To Ngoc Van",
+      "kind": "neighbourhood",
+      "area": "Tay Ho, around West Lake",
+      "why": "This pair of streets rather than any single venue is the pitch, since Tay Ho is where the more curated bars and clubs cluster compared to the backpacker density of the Old Quarter. Treat it as an area to wander between venues rather than a fixed itinerary stop.",
+      "tag": "EVENING",
+      "styles": [
+        "Nightlife"
+      ],
+      "hobbies": [],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "evening",
+      "durationHours": 2,
+      "bookAhead": false,
+      "evidence": "Confirmed via Origin Vietnam and Roampads nightlife guides describing Tay Ho as the neighbourhood hub around these two streets.",
+      "opener": false
+    },
+    {
+      "name": "Binh Minh Jazz Club",
+      "kind": "bar",
+      "area": "Trang Tien, Hoan Kiem",
+      "why": "This is the elder statesman of live jazz in the city, run by a musician family who have kept a nightly set going for a very long time. Arrive early enough to get a seat near the stage rather than at the back near the street noise.",
+      "tag": "EVENING",
+      "styles": [
+        "Nightlife"
+      ],
+      "hobbies": [
+        "music"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "evening",
+      "durationHours": 2,
+      "bookAhead": false,
+      "evidence": "Confirmed via Frommer's and Tripadvisor listings describing the Trang Tien street address and nightly live jazz schedule.",
+      "opener": false
+    },
+    {
+      "name": "Hanoi Rock City",
+      "kind": "bar",
+      "area": "To Ngoc Van, Tay Ho",
+      "why": "This is the venue for touring bands and local indie acts rather than a generic club night, with a garden bar out front and a proper live house behind it. Check the calendar before you go, since the crowd and cover charge depend entirely on who is playing.",
+      "tag": "EVENING",
+      "styles": [
+        "Nightlife"
+      ],
+      "hobbies": [
+        "music"
+      ],
+      "durability": "stable",
+      "priceBand": "mid",
+      "timeOfDay": "late",
+      "durationHours": 2,
+      "bookAhead": false,
+      "evidence": "Confirmed via Tripadvisor and the venue's Facebook page showing an active current year event calendar at the To Ngoc Van address.",
+      "opener": false
+    },
+    {
+      "name": "Swing Lounge",
+      "kind": "bar",
+      "area": "Trang Tien, Hoan Kiem",
+      "why": "A high floor lounge with nightly live singers gives this a slightly formal, old world feel compared to the street bars nearby. Go for the view over the lake area as much as the music.",
+      "tag": "EVENING",
+      "styles": [
+        "Nightlife"
+      ],
+      "hobbies": [
+        "music"
+      ],
+      "durability": "stable",
+      "priceBand": "mid",
+      "timeOfDay": "evening",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "evidence": "Confirmed via Foody and Hanoi Grapevine listings describing the Trang Tien street address and nightly live music format.",
+      "opener": false
+    },
+    {
+      "name": "Hanoi Social Club",
+      "kind": "cafe",
+      "area": "Hoi Vu, Old Quarter",
+      "why": "Tucked down a side street off Hang Bong, this old house turned cafe bar leans western and relaxed rather than trying to be a Vietnamese food destination. It works equally well as a daytime coffee stop or an evening drink.",
+      "tag": "RAINY DAY",
+      "styles": [
+        "Nightlife",
+        "Food first"
+      ],
+      "hobbies": [],
+      "durability": "stable",
+      "priceBand": "mid",
+      "timeOfDay": "evening",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "evidence": "Confirmed via Tripadvisor and Petit Fute listings describing the Hoi Vu side street location and current daily hours.",
+      "opener": false
+    },
+    {
+      "name": "Standing Bar",
+      "kind": "bar",
+      "area": "Truc Bach, Ba Dinh",
+      "why": "Craft beer taps that actually rotate and a proper view over Truc Bach lake set this apart from the bia hoi corners downtown. It leans toward an expat crowd, but nobody is going to stop you ordering a burger with your beer.",
+      "tag": "EVENING",
+      "styles": [
+        "Nightlife"
+      ],
+      "hobbies": [],
+      "durability": "stable",
+      "priceBand": "mid",
+      "timeOfDay": "evening",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "evidence": "Confirmed via the bar's own site and a Vietnam News restaurant review describing the Truc Bach lake location and rotating tap list.",
+      "opener": false
+    },
+    {
+      "name": "Ne Cocktail Bar",
+      "kind": "bar",
+      "area": "Tong Duy Tan, Hoan Kiem",
+      "why": "The signature pour here reworks a bowl of pho into a cocktail, complete with the spices you would expect in the broth, which sounds gimmicky until you actually taste it. Weekend nights bring in live music on the small stage as well.",
+      "tag": "EVENING",
+      "styles": [
+        "Nightlife"
+      ],
+      "hobbies": [
+        "music"
+      ],
+      "durability": "stable",
+      "priceBand": "mid",
+      "timeOfDay": "evening",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "evidence": "Confirmed via Fifty Best Discovery and current bar guides describing the Tong Duy Tan street address and signature cocktail.",
+      "opener": false
+    },
+    {
+      "name": "Polite and Co",
+      "kind": "bar",
+      "area": "Bao Khanh, Old Quarter",
+      "why": "This started life decades ago as one of the first proper pubs in the city, and it still runs on leather armchairs, vintage jazz, and a serious whisky list under the same family. Duck down the small alley off Bao Khanh to find it.",
+      "tag": "EVENING",
+      "styles": [
+        "Nightlife"
+      ],
+      "hobbies": [],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "evening",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "evidence": "Confirmed via current bar guides and Vietcetera coverage describing the pub's long history and Bao Khanh alley location.",
+      "opener": false
+    },
+    {
+      "name": "Tadioto",
+      "kind": "bar",
+      "area": "Tong Dan, Hoan Kiem",
+      "why": "The writer and broadcaster who built this place around his own taste in art and whisky passed away a few years back, and it now continues under people close to him rather than the original owner. Go in expecting a bar with a strong personality rather than a polished cocktail list.",
+      "tag": "LATE",
+      "styles": [
+        "Nightlife"
+      ],
+      "hobbies": [],
+      "durability": "fragile",
+      "priceBand": "mid",
+      "timeOfDay": "late",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "evidence": "Confirmed via Rusty Compass and Saigoneer coverage of the founder's death and the bar's continued operation at the Tong Dan address.",
+      "opener": false
+    },
+    {
+      "name": "Thang Long Water Puppet Theatre",
+      "kind": "experience",
+      "area": "Dinh Tien Hoang, by Hoan Kiem Lake",
+      "why": "This is the oldest water puppet theatre in the country, staging village legends and folk stories on a pool of water with live traditional musicians instead of spoken dialogue. Seats sell out fast around the evening shows, so treat the booking as part of the plan rather than an afterthought.",
+      "tag": "BOOK AHEAD",
+      "styles": [
+        "With kids",
+        "Museums"
+      ],
+      "hobbies": [
+        "museums",
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "evening",
+      "durationHours": 1,
+      "bookAhead": true,
+      "evidence": "Confirmed via current Trip dot com and Viator listings describing show schedules and the Dinh Tien Hoang street address.",
+      "opener": true
+    },
+    {
+      "name": "Hanoi Train Street",
+      "kind": "experience",
+      "area": "Phung Hung and around, Old Quarter",
+      "why": "Authorities have opened and closed access here more than once, and the current arrangement runs through cafe owners escorting visitors rather than free wandering onto the tracks. Check the latest access rules before you go, since this has changed more than most things on this list.",
+      "tag": "RAINY DAY",
+      "styles": [],
+      "hobbies": [
+        "photo"
+      ],
+      "durability": "fragile",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed via Vietcetera and Revitrip coverage describing the current managed access system and recent government restrictions.",
+      "opener": false
+    },
+    {
+      "name": "Bat Trang Ceramic Village",
+      "kind": "day-trip",
+      "area": "Gia Lam, southeast of Hanoi",
+      "why": "Generations of potters still work this village the way they always have, and you can sit down and shape something yourself rather than only watching. It pairs easily with a silk village on the other side of the city for a fuller craft village day.",
+      "tag": "DAY TRIP",
+      "styles": [],
+      "hobbies": [
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 3,
+      "bookAhead": false,
+      "evidence": "Confirmed via Tripadvisor and Excursion Mania guides describing the village's centuries long pottery history and current workshop access.",
+      "opener": false
+    },
+    {
+      "name": "Van Phuc Silk Village",
+      "kind": "day-trip",
+      "area": "Ha Dong, southwest of Hanoi",
+      "why": "Watching the looms actually run is more interesting than the shopping, though the shopping is why most people end up here. It sits close enough to the centre that you can fold it into a half day rather than committing a whole one.",
+      "tag": "DAY TRIP",
+      "styles": [],
+      "hobbies": [
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 2,
+      "bookAhead": false,
+      "evidence": "Confirmed via Vinpearl and Tripadvisor guides describing the silk weaving tradition and free entry to the Ha Dong village.",
+      "opener": false
+    },
+    {
+      "name": "Hanoi Cooking Centre",
+      "kind": "experience",
+      "area": "Chau Long, Ba Dinh, near Truc Bach",
+      "why": "An Australian chef built this from a proper culinary studio rather than a tourist trap kitchen, and the classes still run through a market visit before you cook. It has been going for a long time by local standards, which counts for something in a city with a lot of one season pop up classes.",
+      "tag": "BOOK AHEAD",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "mid",
+      "timeOfDay": "afternoon",
+      "durationHours": 3,
+      "bookAhead": true,
+      "evidence": "Confirmed via the centre's own about page and a Trip Canvas listing describing its founding and the Chau Long street location.",
+      "opener": false
+    },
+    {
+      "name": "Motorbike City Tours",
+      "kind": "experience",
+      "area": "Citywide pickup, Old Quarter and beyond",
+      "why": "A team of women drivers takes you into alleys a taxi could never reach, mixing sightseeing with food stops rather than just one or the other. It has built a genuine track record over a decade rather than being a one season pop up operator.",
+      "tag": "BOOK AHEAD",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food",
+        "photo"
+      ],
+      "durability": "stable",
+      "priceBand": "mid",
+      "timeOfDay": "evening",
+      "durationHours": 3,
+      "bookAhead": true,
+      "evidence": "Confirmed via the operator's own site and Tripadvisor reviews describing over a decade of tours led entirely by women drivers.",
+      "opener": false
+    },
+    {
+      "name": "Hanoikids Free Walking Tours",
+      "kind": "experience",
+      "area": "Citywide, meet in the Old Quarter",
+      "why": "University students volunteer their own time to walk visitors around in exchange for practicing English, which makes for a warmer and more personal guide than a paid tour ever manages. Tip generously, since the tours themselves cost nothing and the students are giving up a free day.",
+      "tag": "FREE",
+      "styles": [
+        "With kids"
+      ],
+      "hobbies": [
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "free",
+      "timeOfDay": "morning",
+      "durationHours": 3,
+      "bookAhead": true,
+      "evidence": "Confirmed via Tripadvisor and Grassroots Volunteering coverage of the student run club's long operating history and booking process.",
+      "opener": false
+    },
+    {
+      "name": "Ong Do Calligraphy Corner, Temple of Literature",
+      "kind": "experience",
+      "area": "Van Mieu, outside the Temple of Literature",
+      "why": "Robed calligraphers set up booths along the street outside the temple around Tet, writing wishes in traditional script for visitors to take home. This only really happens around the lunar new year, so it rewards planning a Hanoi trip around that window rather than showing up any random week.",
+      "tag": "RAINY DAY",
+      "styles": [
+        "Museums"
+      ],
+      "hobbies": [
+        "photo",
+        "museums"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed via Nhan Dan and Vietnam Plus coverage of the annual calligraphy festival along Van Mieu street during Tet.",
+      "opener": false
+    },
+    {
+      "name": "Dong Ho Folk Painting Village",
+      "kind": "day-trip",
+      "area": "Bac Ninh province, east of Hanoi",
+      "why": "Woodblock prints made the traditional way, using paper coated in crushed shell rather than anything modern, are a genuinely different craft from the ceramics and silk villages closer to the city. It sits further out than the other villages, so pair it with a full rather than half day.",
+      "tag": "DAY TRIP",
+      "styles": [],
+      "hobbies": [
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 3,
+      "bookAhead": false,
+      "evidence": "Confirmed via Local Vietnam and Go Global Today guides describing the woodblock printing tradition and distance from central Hanoi.",
+      "opener": false
+    },
+    {
+      "name": "Pho Suong",
+      "kind": "restaurant",
+      "area": "Trung Yen alley off Ta Hien, Hoan Kiem Old Quarter",
+      "why": "Broth purists point here first, since the beef and the clarity of the stock get more attention than any topping choice. Tucked down a tiny alley rather than fronting the street, it rewards knowing the name before you go looking for a sign.",
+      "tag": "MORNING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "cheap",
+      "timeOfDay": "morning",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Verified through multiple current Hanoi pho guides describing the Trung Yen alley location near Ta Hien and its reputation for broth quality.",
+      "opener": false
+    },
+    {
+      "name": "Pho 10 Ly Quoc Su",
+      "kind": "restaurant",
+      "area": "Ly Quoc Su, Hoan Kiem, near the cathedral",
+      "why": "This is the pho stop that became a reference point for first time visitors, with a Bib Gourmand nod backing up the queue outside. Go early or go late, since the doors stay open from breakfast hours through to nearly midnight.",
+      "tag": "MORNING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "cheap",
+      "timeOfDay": "morning",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed via the Michelin Guide Vietnam listing and current restaurant guru coverage of hours and the Ly Quoc Su street address.",
+      "opener": false
+    },
+    {
+      "name": "Pho Ga Nguyet",
+      "kind": "restaurant",
+      "area": "Phu Doan, Hoan Kiem Old Quarter",
+      "why": "Chicken pho gets overlooked next to the beef versions everywhere else on this list, and this is the shop that earned repeat Michelin recognition for doing it properly. The founder built her name from a market trading stall, so treat this as the local answer rather than a beginner substitute.",
+      "tag": "MORNING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "cheap",
+      "timeOfDay": "morning",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed via Michelin Guide Vietnam Bib Gourmand recognition spanning several consecutive years and the Phu Doan street address.",
+      "opener": false
+    },
+    {
+      "name": "Bun Cha 34 Hang Than",
+      "kind": "restaurant",
+      "area": "Hang Than, Ba Dinh",
+      "why": "Grilled fatty pork over charcoal draws a Bib Gourmand crowd here without any of the fame that follows the more famous bun cha addresses closer to the lake. Come at lunchtime, since the stall winds down well before evening.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed via the Michelin Guide Bib Gourmand listing and Tripadvisor reviews describing the Hang Than street address and daytime hours.",
+      "opener": false
+    },
+    {
+      "name": "Bun Cha Sinh Tu",
+      "kind": "restaurant",
+      "area": "Nguyen Khuyen, Dong Da",
+      "why": "The name comes from the old Sinh Tu street this stall started on, long before it took its current street name, and the grill has been going since the early years of the country's reunification. It has since spun off branches, but the original address is still the one worth seeking out.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed via Vietnamese language restaurant directories and food guides describing the founding decade and the Nguyen Khuyen street address.",
+      "opener": false
+    },
+    {
+      "name": "Bun Oc Co Them",
+      "kind": "restaurant",
+      "area": "Hang Chai, Hoan Kiem Old Quarter",
+      "why": "Snail noodle soup is a rarer order for visitors than the usual pho or bun cha, and this is a third generation family operation rather than a recent addition to the alley. The broth leans sour and peppery from tomato and vinegar, which is the whole point of the dish.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed via travel guides describing the Hang Chai street address and the family's three generations of running the shop.",
+      "opener": false
+    },
+    {
+      "name": "Bun Rieu Cua Hang Bac",
+      "kind": "restaurant",
+      "area": "Hang Bac, Hoan Kiem Old Quarter",
+      "why": "One dish only, cooked fresh each day by the same cook, is the whole business model here rather than a wider menu chasing every craving. Crab paste and tomato give the broth its tang, with fried tofu and herbs piled on top.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "cheap",
+      "timeOfDay": "morning",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed via food guides describing the Hang Bac street address and the single dish format served daily by the shop.",
+      "opener": false
+    },
+    {
+      "name": "Bun Dau Mam Tom Trung Huong",
+      "kind": "restaurant",
+      "area": "Phat Loc alley, Hoan Kiem Old Quarter",
+      "why": "Fermented shrimp paste is the dividing line for this dish, and this alley stall has been serving it for over three decades without changing the formula. Come hungry, since the plate of tofu, noodles, and herbs is meant to be shared rather than ordered solo.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed via Hanoi food guides describing the Phat Loc alley location and more than thirty years of continuous operation.",
+      "opener": false
+    },
+    {
+      "name": "Banh Cuon Thanh Van",
+      "kind": "restaurant",
+      "area": "Hang Ga, Hoan Kiem Old Quarter",
+      "why": "This family kitchen has held the same steamed rice roll recipe for more than half a century while other old quarter kitchens changed hands or closed outright. Order the version with mushroom and shrimp, then stay for the bun thang if the morning allows a second bowl.",
+      "tag": "MORNING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "morning",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed via Vietnamese restaurant guides describing the Hang Ga street address and more than fifty years of family run history.",
+      "opener": false
+    },
+    {
+      "name": "Banh Goi Ly Quoc Su",
+      "kind": "restaurant",
+      "area": "Ly Quoc Su, Hoan Kiem Old Quarter",
+      "why": "This pillow shaped fried pastry stall is easy to miss since it is little more than a woman and a fryer set up near the cathedral street. Mind that the operation is small enough to sell out or shift hours without notice, so treat any visit as a happy accident rather than a guarantee.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "fragile",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed via current street food guides describing the small stall on Ly Quoc Su street and its fried pillow shaped pastry.",
+      "opener": false
+    },
+    {
+      "name": "Che Bon Mua",
+      "kind": "cafe",
+      "area": "Hang Can, Hoan Kiem Old Quarter",
+      "why": "Four Seasons is the literal translation of the name, and the shop has been serving sweet soup here since before the country's reunification. Order the mixed version if you cannot decide, since it stacks jelly, beans, and coconut milk over crushed ice in one bowl.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed via Tripadvisor and Vietnamnet coverage describing the Hang Can street address and the shop predating reunification.",
+      "opener": false
+    },
+    {
+      "name": "Nem Ran Huyen",
+      "kind": "restaurant",
+      "area": "Hang Quat, Hoan Kiem Old Quarter",
+      "why": "Hand wrapped spring rolls fried to order are the entire pitch here, made from a family recipe rather than a shortcut filling. It works as a side order almost anywhere else in the old quarter, but this shop treats the roll as the main event.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed via current Hanoi street food guides describing the Hang Quat street address and the family recipe spring rolls.",
+      "opener": false
+    },
+    {
+      "name": "Bia Hoi Van Ho",
+      "kind": "bar",
+      "area": "Van Ho, Hai Ba Trung",
+      "why": "This beer garden has been pouring fresh draft since the early nineties and feels calmer than the crowded corner tourists usually get pointed toward. It draws an older, more local crowd, which is exactly the appeal if the Old Quarter corner already feels too busy.",
+      "tag": "EVENING",
+      "styles": [
+        "Nightlife"
+      ],
+      "hobbies": [],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "evening",
+      "durationHours": 2,
+      "bookAhead": false,
+      "evidence": "Confirmed via current nightlife guides describing the Van Ho location and its operation since the early nineteen nineties.",
+      "opener": false
+    },
+    {
+      "name": "Quan An Ngon",
+      "kind": "restaurant",
+      "area": "Phan Boi Chau, French Quarter",
+      "why": "The idea here is a courtyard full of street vendors pulled indoors, each stationed at their own stall inside a colonial villa rather than scattered across the city. It gets crowded and it gets compared to a food court, but the range covering north, central, and south Vietnamese dishes in one sitting is hard to match.",
+      "tag": "EVENING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "mid",
+      "timeOfDay": "evening",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "evidence": "Confirmed via the restaurant's long standing Michelin Guide listing and travel guides describing the Phan Boi Chau villa location.",
+      "opener": false
+    },
+    {
+      "name": "Anh Tuyet Restaurant",
+      "kind": "restaurant",
+      "area": "Ma May, Hoan Kiem Old Quarter",
+      "why": "A seventh generation Hanoi cook runs this dining room out of an old wooden house, serving the kind of home style dishes that rarely make it onto a printed menu elsewhere. The honey grilled chicken is the dish people specifically travel here for, and it has drawn praise well beyond Vietnam.",
+      "tag": "EVENING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "mid",
+      "timeOfDay": "evening",
+      "durationHours": 2,
+      "bookAhead": false,
+      "evidence": "Confirmed via the chef's own profile coverage and travel guides describing the Ma May street address and family culinary lineage.",
+      "opener": false
+    },
+    {
+      "name": "Banh Mi Pho Hue",
+      "kind": "restaurant",
+      "area": "Pho Hue, Hai Ba Trung",
+      "why": "A properly crackling baguette packed with pate, pork floss, and a savory gravy has kept this family shop busy since the mid seventies. It sits just outside the old quarter proper, which keeps it slightly quieter than the more famous sandwich queues closer to the lake.",
+      "tag": "MORNING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "morning",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed via food guides and a Medium feature describing the Pho Hue street address and the shop's history since the mid seventies.",
+      "opener": false
+    },
+    {
+      "name": "Pho Cuon Ngu Xa",
+      "kind": "neighbourhood",
+      "area": "Ngu Xa street, Truc Bach, Ba Dinh",
+      "why": "Rolled pho was invented on this short stretch of street when a vendor ran out of broth and pressed the noodles flat instead, and the whole lane has specialized in the dish ever since. Treat it as a street to wander between competing stalls rather than a single address to track down.",
+      "tag": "EVENING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "evening",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed via travel guides describing the Ngu Xa street origin story and the cluster of pho cuon restaurants along it.",
+      "opener": false
+    },
+    {
+      "name": "Banh Tom Ho Tay",
+      "kind": "restaurant",
+      "area": "Thanh Nien, Truc Bach, Ba Dinh",
+      "why": "Sweet potato and shrimp cakes fried fresh look plain on the plate but carry a family recipe passed down across generations at this lake front address. The plastic chair setting overlooking the water does most of the atmosphere work for you.",
+      "tag": "EVENING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "evening",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "evidence": "Confirmed via CNN travel coverage and Tripadvisor listings describing the Thanh Nien street address and the family recipe.",
+      "opener": false
+    },
+    {
+      "name": "Kem Thuy Ta",
+      "kind": "cafe",
+      "area": "Northwestern edge of Hoan Kiem Lake",
+      "why": "This ice cream house has been pouring cones and popsicles by the lake since the late fifties, which makes it the older sibling to the more famous Trang Tien brand rather than a competitor. Sit inside for the lake view rather than taking a cone to go.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food",
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed via the company's own history page and Tripadvisor reviews describing the lake edge address and founding decade.",
+      "opener": false
+    },
+    {
+      "name": "Cong Caphe",
+      "kind": "cafe",
+      "area": "Trieu Viet Vuong, Hai Ba Trung (original branch)",
+      "why": "Olive green walls, military memorabilia, and staff in old subsidy period uniforms turn a coffee order into a bit of theatre here. The iced coconut coffee is the drink to get, and this Trieu Viet Vuong address is where the whole chain began before it spread across the country and beyond.",
+      "tag": "RAINY DAY",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed via the Wikipedia entry and current cafe guides describing the original Trieu Viet Vuong branch and its military theme.",
+      "opener": false
+    },
+    {
+      "name": "Nom Bo Kho Street Vendors",
+      "kind": "neighbourhood",
+      "area": "Streets around Hoan Kiem Lake, Old Quarter",
+      "why": "Dried beef tossed with green papaya and roasted peanut turns up at wedding parties and death anniversaries across the north, and this cluster of streetside vendors is where Hanoians go to buy it by the bag. Look for the ladies with baskets rather than a shopfront, since nobody here works behind a counter.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed via Vietnamnet and regional food guides describing the dish's association with vendor clusters near Hoan Kiem Lake.",
+      "opener": false
+    },
+    {
+      "name": "O Mai Hang Duong Street",
+      "kind": "shop",
+      "area": "Hang Duong, Hoan Kiem Old Quarter",
+      "why": "Preserved apricots, plums, and kumquats treated with salt, sugar, and chili have been sold along this street since it traded under its old French name, the Street of Sugar. Hong Lam and Gia Loi are the two family shops worth stopping at first, though the whole street is worth a slow browse.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed via Vietnamnet coverage and Old Quarter street guides naming Hong Lam and Gia Loi as long running preserved fruit shops.",
+      "opener": false
+    },
+    {
+      "name": "Chay Nang Tam",
+      "kind": "restaurant",
+      "area": "Old Quarter, Hoan Kiem",
+      "why": "This was the first dedicated vegetarian restaurant in the city, and it still cooks without meat rather than substituting it with the mock versions common elsewhere. The dining room stays quiet and smoke free, which suits the food more than a bustling street stall would.",
+      "tag": "EVENING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "evening",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "evidence": "Confirmed via the restaurant's own listings and travel guides describing its founding as the city's first vegetarian restaurant.",
+      "opener": false
+    },
+    {
+      "name": "Tong Duy Tan Food Street",
+      "kind": "neighbourhood",
+      "area": "Tong Duy Tan, near Hang Bong, Hoan Kiem",
+      "why": "Every household along this short lane has gone into the food business, which is a rare kind of full commitment even by Hanoi standards. It gets busiest after dark, when the lanterns come on and the plastic tables spill further into the street.",
+      "tag": "EVENING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food",
+        "photo"
+      ],
+      "durability": "stable",
+      "priceBand": "cheap",
+      "timeOfDay": "evening",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "evidence": "Confirmed via Vietnam News Agency coverage of the food street's founding and its recent lantern lit renovation.",
+      "opener": false
+    },
+    {
+      "name": "Tra Chanh Nha Tho",
+      "kind": "experience",
+      "area": "Nha Tho street, around Saint Joseph's Cathedral, Hoan Kiem",
+      "why": "Cheap iced lime tea and a low plastic stool facing the cathedral is the actual local hangout, not a sit down cafe with a menu. Go in the early evening when the square fills with students who treat the whole street as their living room.",
+      "tag": "EVENING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food",
+        "photo"
+      ],
+      "durability": "stable",
+      "priceBand": "cheap",
+      "timeOfDay": "evening",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed via Vietnam Coracle and current travel guides describing the Nha Tho street tea vendors and cathedral square scene.",
+      "opener": false
+    },
+    {
+      "name": "Cafe Lam",
+      "kind": "cafe",
+      "area": "Nguyen Huu Huan, Hoan Kiem",
+      "why": "A coffee seller who once took paintings instead of cash from broke artist customers ended up sitting on a serious modern art collection, and the walls here still carry it. The coffee itself is a strong, dark roast rather than the point of the visit.",
+      "tag": "RAINY DAY",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food",
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed via a ThingsAsian feature and Tripadvisor reviews describing the founder's art collection and the Nguyen Huu Huan address.",
+      "opener": false
+    },
+    {
+      "name": "Uoc Le Village",
+      "kind": "day-trip",
+      "area": "Thanh Oai district, southwest of Hanoi",
+      "why": "Pork roll making here goes back to a royal era origin story, and the craft has stayed in the same families ever since rather than industrializing the way it has elsewhere. The old village gate, communal house, and pagoda make the trip worthwhile even if you skip the workshops entirely.",
+      "tag": "DAY TRIP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food",
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "morning",
+      "durationHours": 3,
+      "bookAhead": false,
+      "evidence": "Confirmed via Vietnamnet and Hanoi cultural heritage coverage describing the village's centuries old pork roll craft tradition.",
+      "opener": false
+    },
+    {
+      "name": "Cafe Pho Co",
+      "kind": "cafe",
+      "area": "Hang Gai, Hoan Kiem Old Quarter",
+      "why": "You reach this one by walking through a silk shop and climbing several narrow flights of stairs, which puts off exactly enough people to keep the rooftop uncrowded. The egg coffee is fine, but the reason to make the climb is the view straight over Hoan Kiem Lake.",
+      "tag": "RAINY DAY",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food",
+        "photo"
+      ],
+      "durability": "stable",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed via Tripadvisor and current cafe guides describing the Hang Gai silk shop entrance and rooftop lake view.",
+      "opener": false
+    },
+    {
+      "name": "Bun Moc Cau Dong",
+      "kind": "restaurant",
+      "area": "Near Cau Dong Market, Hoan Kiem",
+      "why": "Pork paste dumplings studded with wood ear mushroom keep the broth light rather than heavy, which is the appeal of this dish next to richer noodle soups nearby. The same woman has run this stall by the market gate for close to three decades.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "morning",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed via Vietnamnet coverage naming the owner and describing close to three decades of operation by the Cau Dong Market gate.",
+      "opener": false
+    },
+    {
+      "name": "Hang Luoc Tet Flower Market",
+      "kind": "market",
+      "area": "Hang Luoc, Hang Ma, and Hang Ruoi streets, Old Quarter",
+      "why": "This market only sets up once a year, spilling across several old quarter streets in the run up to the lunar new year with peach blossom and kumquat trees rather than everyday produce. Go in the evening when trading peaks and the whole lane turns into one long flower stall.",
+      "tag": "FREE",
+      "styles": [
+        "Nature"
+      ],
+      "hobbies": [
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "free",
+      "timeOfDay": "evening",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed via Vietnamese press coverage describing the annual Hang Luoc flower market and its Old Quarter street footprint before the new year.",
+      "opener": false
+    },
+    {
+      "name": "Tranh Khuc Banh Chung Village",
+      "kind": "day-trip",
+      "area": "Thanh Tri district, south of Hanoi",
+      "why": "Most households in this village spend the weeks before the lunar new year wrapping square sticky rice cakes by hand without a mold, a skill that supplies a good share of the capital's supply. Visit before the holiday itself, since the pace slows right back down once the new year passes.",
+      "tag": "DAY TRIP",
+      "styles": [
+        "Nature"
+      ],
+      "hobbies": [
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "morning",
+      "durationHours": 3,
+      "bookAhead": false,
+      "evidence": "Confirmed via Vietnam Plus and Saigoneer coverage describing the village's banh chung wrapping tradition ahead of the lunar new year.",
+      "opener": false
+    },
+    {
+      "name": "Com Lang Vong Season",
+      "kind": "shop",
+      "area": "Dich Vong ward, Cau Giay, and Old Quarter vendors citywide",
+      "why": "Young rice pounded fresh from the Vong village fields turns up wrapped in lotus leaf across the city for a short window each autumn, prized since the days it was sent as tribute to the royal court. Eat it plain with ripe banana rather than dressing it up, since that pairing is the traditional one.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "morning",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed via Vietnamnet and Silk Path coverage describing the Vong village origin and the short autumn season for young rice.",
+      "opener": false
+    },
+    {
+      "name": "Banh Trung Thu Bao Phuong",
+      "kind": "shop",
+      "area": "Thuy Khue, Tay Ho",
+      "why": "This bakery has queued customers from before dawn every year since the nineteen fifties, and it still refuses fussy packaging or card payment during the mid autumn rush. The lotus seed and mixed fillings are the ones regulars ask for by name.",
+      "tag": "MORNING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "morning",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed via VN Travel Live coverage describing the bakery's founding decade and its cash only mid autumn rush on Thuy Khue street.",
+      "opener": false
+    },
+    {
+      "name": "Winter Hotpot Season",
+      "kind": "experience",
+      "area": "Citywide, especially Old Quarter and lakeside restaurants",
+      "why": "Once the cold snap sets in, a shared simmering pot on a tabletop burner becomes the default way to eat with friends rather than a special occasion order. It is a season more than a single address, so pick any lau restaurant once the wind turns and treat the communal cooking as the real point.",
+      "tag": "EVENING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "evening",
+      "durationHours": 2,
+      "bookAhead": false,
+      "evidence": "Confirmed via VnExpress International and travel guides describing the seasonal surge in hotpot dining during Hanoi's cooler months.",
+      "opener": false
+    }
+  ],
+  "coverage": {
+    "byStyle": {
+      "Food first": 50,
+      "With kids": 6,
+      "Nature": 11,
+      "Museums": 8,
+      "Nightlife": 12,
+      "no style chip": 4
+    },
+    "byPriceBand": {
+      "cheap": 56,
+      "mid": 21,
+      "free": 7,
+      "splurge": 1
+    },
+    "byDurability": {
+      "institution": 56,
+      "stable": 25,
+      "fragile": 4
+    },
+    "byKind": {
+      "restaurant": 28,
+      "cafe": 10,
+      "market": 3,
+      "sight": 2,
+      "park": 2,
+      "day-trip": 9,
+      "neighbourhood": 6,
+      "museum": 5,
+      "bar": 9,
+      "experience": 8,
+      "shop": 3
+    },
+    "byTimeOfDay": {
+      "morning": 25,
+      "afternoon": 31,
+      "evening": 25,
+      "late": 4
+    },
+    "byTag": {
+      "MORNING": 10,
+      "CHEAP": 19,
+      "EVENING": 20,
+      "RAINY DAY": 15,
+      "LATE": 3,
+      "BOOK AHEAD": 4,
+      "FREE": 5,
+      "DAY TRIP": 9
+    },
+    "openers": 6,
+    "bookAhead": 8,
+    "total": 85
+  },
+  "thin": [
+    "Experiences lens landed at nine entries rather than the full ten to twelve range, since further candidates such as a standalone cyclo tour or a second cooking school could not clear the single reputable long track record bar without redundancy against Hanoi Cooking Centre and Motorbike City Tours.",
+    "Only one bakery style entry, Maison Marou, made it in; a second bakery candidate was not researched due to time.",
+    "This food expansion pass added thirty four entries against a soft target of forty; the gap is honest rather than padded, since several additional candidates researched for cha ca, bun ngan, and chim quay could not clear the single confirmed institution bar without risking a name collision or an unverifiable address, so they were left out rather than guessed at."
+  ],
+  "dropped_note": "Cuc Phuong was dropped in prior verification for failing the two hour day trip rule; XO Tours was researched as a motorbike food tour candidate but dropped once search confirmed it operates only in Ho Chi Minh City and Hoi An, not Hanoi, and was replaced with the verified Hanoi based Motorbike City Tours; a generic Old Quarter cyclo tour entry was considered and dropped since no single long running reputable operator could be confirmed among several small agencies. In this food expansion pass, a third cha ca entry was considered and dropped to avoid adding a fourth name to a dish already carrying a known collision trap between La Vong and Thang Long; a Chim Quay grilled pigeon entry was researched and dropped since several unrelated stalls on Hang Buom and nearby streets share the same generic name with no single confirmed long running address; a Bun Ngan entry was researched and dropped after search turned up multiple competing shops of the same name including one described as controversial, with no clear single institution to point to; and a Pho Bat Su candidate was dropped because its own branding as another Pho Gia Truyen too closely echoes the unrelated Pho Gia Truyen already in this file at the Bat Dan address, risking the exact kind of name collision this file is meant to avoid."
+}

@@ -1,0 +1,84 @@
+{
+  "city": "Bali",
+  "checkedOn": "2026-07-29",
+  "hotels": [
+    {
+      "name": "Four Seasons Resort Bali at Sayan",
+      "area": "Ubud",
+      "priceBand": "luxury",
+      "why": "Riverside villas set into a jungle gorge — serene, iconic, and quintessentially Ubud.",
+      "bookAhead": false
+    },
+    {
+      "name": "Capella Ubud",
+      "area": "Ubud",
+      "priceBand": "luxury",
+      "why": "Ultra-luxury tented jungle camp with private pool tents and very limited inventory.",
+      "bookAhead": true
+    },
+    {
+      "name": "W Bali Seminyak",
+      "area": "Seminyak",
+      "priceBand": "luxury",
+      "why": "Beachfront with a buzzy pool scene, right in the heart of Seminyak's nightlife.",
+      "bookAhead": false
+    },
+    {
+      "name": "Alaya Resort Seminyak",
+      "area": "Seminyak",
+      "priceBand": "mid",
+      "why": "Boutique pool resort in central Seminyak, close to restaurants and boutiques.",
+      "bookAhead": false
+    },
+    {
+      "name": "The Slow",
+      "area": "Canggu",
+      "priceBand": "mid",
+      "why": "Design-forward boutique set among rice paddies, popular with the digital-nomad crowd.",
+      "bookAhead": false
+    },
+    {
+      "name": "Tribal Bali",
+      "area": "Canggu",
+      "priceBand": "budget",
+      "why": "Social hostel with a pool and an easy walk to Canggu's beach clubs.",
+      "bookAhead": false
+    },
+    {
+      "name": "Mandapa, Ritz-Carlton Reserve",
+      "area": "Ubud",
+      "priceBand": "luxury",
+      "why": "The only Ritz Reserve bookable at these levels in Asia; riverside pool villas clear 2c.",
+      "bookAhead": true,
+      "priceEstimate": "$950-2,500/night (award-chart estimate, not live)",
+      "source": "marriott loyalty program award chart"
+    },
+    {
+      "name": "The St. Regis Bali Resort",
+      "area": "Nusa Dua",
+      "priceBand": "luxury",
+      "why": "Lagoon villas on points - redeem Jul to Aug and Christmas when cash pushes past $900.",
+      "bookAhead": true,
+      "priceEstimate": "$600/night (award-chart estimate, not live)",
+      "source": "marriott loyalty program award chart"
+    },
+    {
+      "name": "Conrad Bali",
+      "area": "Nusa Dua",
+      "priceBand": "budget",
+      "why": "Cheapest true Conrad in the portfolio - a normal Amex welcome bonus covers a week.",
+      "bookAhead": false,
+      "priceEstimate": "$250/night (award-chart estimate, not live)",
+      "source": "hilton loyalty program award chart"
+    },
+    {
+      "name": "Alila Villas Uluwatu",
+      "area": "Uluwatu Bali",
+      "priceBand": "luxury",
+      "why": "Cliff villas 100m above the Indian Ocean; base rooms are private pool villas.",
+      "bookAhead": true,
+      "priceEstimate": "$900/night (award-chart estimate, not live)",
+      "source": "hyatt loyalty program award chart"
+    }
+  ]
+}

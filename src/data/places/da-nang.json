@@ -1,0 +1,1084 @@
+{
+  "city": "Da Nang",
+  "country": "Vietnam",
+  "checkedOn": "2026-07-29",
+  "entries": [
+    {
+      "name": "Banh Xeo Ba Duong",
+      "kind": "restaurant",
+      "area": "Hoang Dieu, Hai Chau",
+      "why": "This is the crispy pancake stall locals queue for in a narrow alley off Hoang Dieu, not the glossier version that markets itself to tour buses down the road. The menu barely changes, and that is the whole appeal, so go for the peanut based dipping sauce rather than expecting variety.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed via Michelin Guide Vietnam listing and multiple recent Tripadvisor and travel blog reviews describing the alley location and peanut sauce.",
+      "opener": false
+    },
+    {
+      "name": "Bun Cha Ca 109",
+      "kind": "restaurant",
+      "area": "Nguyen Chi Thanh, Hai Chau",
+      "why": "A third generation family still runs this fish cake noodle soup counter, and the plastic stools have not gotten any fancier over the years. Order the classic bowl rather than an add on version, since the broth is the reason people keep coming back.",
+      "tag": "MORNING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "morning",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Verified through Michelin Guide Vietnam Bib Gourmand listing and Tripadvisor and food blog reviews describing the third generation ownership.",
+      "opener": false
+    },
+    {
+      "name": "Be Man",
+      "kind": "restaurant",
+      "area": "Vo Nguyen Giap, My Khe Beach",
+      "why": "Pick your own crab or squid from the tanks rather than trusting a printed photo menu, since the whole point of a beachfront seafood house is choosing what looks freshest that day. It sits right on the My Khe strip, so expect a wait if you turn up at the busiest stretch of the evening.",
+      "tag": "EVENING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "mid",
+      "timeOfDay": "evening",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "evidence": "Confirmed via Michelin Guide selection in recent editions and Tripadvisor and Trip.com listings describing the tank to table seafood format.",
+      "opener": false
+    },
+    {
+      "name": "Madame Lan",
+      "kind": "restaurant",
+      "area": "Bach Dang, Han riverbank, Hai Chau",
+      "why": "The lantern strewn yellow house by the river leans into Hoi An style decor more than most Da Nang restaurants bother with, and the home style Vietnamese cooking backs it up rather than coasting on the setting alone. Bring cash, since that is reportedly the only way to settle the bill.",
+      "tag": "EVENING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "mid",
+      "timeOfDay": "evening",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "evidence": "Confirmed via Michelin Guide Vietnam listing and Tripadvisor reviews citing the riverside yellow house and cash only policy.",
+      "opener": false
+    },
+    {
+      "name": "Nen Danang",
+      "kind": "restaurant",
+      "area": "Hai Chau, Da Nang",
+      "why": "This is the tasting menu place with its own farm out front, built around Vietnamese ingredients rather than a French inflected fusion approach most upscale spots default to. It earned recognition for its sustainability practices, so go in expecting a story with every course rather than a quick meal.",
+      "tag": "BOOK AHEAD",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "fragile",
+      "priceBand": "splurge",
+      "timeOfDay": "evening",
+      "durationHours": 2,
+      "bookAhead": true,
+      "evidence": "Confirmed as Vietnam's first Michelin Green Star restaurant through the Michelin Guide website and Vietnam Tourism board coverage.",
+      "opener": false
+    },
+    {
+      "name": "Mi Quang Ba Mua",
+      "kind": "restaurant",
+      "area": "Tran Binh Trong, Hai Chau",
+      "why": "The turmeric tinted noodle bowl here follows a family recipe passed down across generations, and the frog version is what locals point tourists toward when they want something less expected. There are several branches around the city, so double check which address you are heading to before you go.",
+      "tag": "MORNING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "morning",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Verified through Tripadvisor listings and Vietnamese food guides confirming the multiple branch addresses and long family history.",
+      "opener": false
+    },
+    {
+      "name": "Quan Tran",
+      "kind": "restaurant",
+      "area": "Hai Chau, Da Nang",
+      "why": "This is a one stop way to sample a handful of Da Nang specialties without hopping between different stalls across town, from grilled pork rolls to bun mam. It reads more like a comfortable local canteen than a destination restaurant, which is exactly the appeal.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "fragile",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed through Tripadvisor restaurant listings describing the multi dish Da Nang specialty menu and casual dining room.",
+      "opener": false
+    },
+    {
+      "name": "Banh Mi Ba Lan",
+      "kind": "restaurant",
+      "area": "Trung Nu Vuong, Hai Chau",
+      "why": "This bakery has kept the same pate forward sandwich formula going since long before banh mi became an international trend, and the queue that forms most evenings is proof enough it still works. Order the classic combination rather than anything fusion, since that is what built the reputation.",
+      "tag": "EVENING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "evening",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed via Wanderlog and Tripadvisor listings and food guides noting the long operating history and evening queues.",
+      "opener": false
+    },
+    {
+      "name": "Cho Con Market",
+      "kind": "market",
+      "area": "Hung Vuong, Hai Chau",
+      "why": "Built on a raised dune that gave the market its name, this is where locals still do their actual grocery shopping rather than where tour groups get steered for souvenirs. Go for the savory rice cake stalls tucked inside rather than the outer ring of clothing vendors.",
+      "tag": "MORNING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "morning",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed through multiple current Da Nang travel guides describing the market history, layout, and food stalls.",
+      "opener": false
+    },
+    {
+      "name": "Cho Han Market",
+      "kind": "market",
+      "area": "Tran Phu, Hai Chau",
+      "why": "This is the covered market closest to the river, rebuilt with two full floors of stalls and still the address locals use for fish sauce and beef sausage rather than trinkets. Go early in the day if you want the food section before it gets swallowed by the crowds upstairs shopping for fabric.",
+      "tag": "MORNING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "morning",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Verified through Tripadvisor and local tourism guides describing the two floor layout and riverside location near Tran Phu street.",
+      "opener": false
+    },
+    {
+      "name": "Che Xuan Trang",
+      "kind": "cafe",
+      "area": "Le Duan, Hai Chau",
+      "why": "Sidewalk tables and a menu of bean and coconut based sweet soups have kept this dessert counter going for close to half a century, which is unusual for a shop this small and simple. Order it cold rather than hot, since that is what most regulars are having even outside the hottest months.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed through Tripadvisor reviews and dessert guides citing the shop's long operating history and sidewalk seating.",
+      "opener": false
+    },
+    {
+      "name": "Tran Ke Xuong Bun Mam Street",
+      "kind": "neighbourhood",
+      "area": "Tran Ke Xuong, Hai Chau",
+      "why": "A whole short street of fermented fish noodle stalls sits here, each with its own loyal following, so the real move is picking whichever storefront has the fullest tables rather than hunting for one specific name. It runs from early morning into the night, which tells you how central this dish is to the neighborhood's routine.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed through Da Nang food guides and local blogs describing the concentration of bun mam eateries along this specific street.",
+      "opener": false
+    },
+    {
+      "name": "Goi Ca Nam O",
+      "kind": "experience",
+      "area": "Nam O Village, Lien Chieu",
+      "why": "Out in the old fishing village where this raw fish salad was born, the dish still comes wrapped the traditional way, in rice paper with foraged wild herbs and a fish broth dipping sauce. It is worth the trip out of the city center specifically for this, rather than settling for a version served in a downtown restaurant.",
+      "tag": "DAY TRIP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 2,
+      "bookAhead": false,
+      "evidence": "Confirmed through Vietnam News and Vietnamnet feature articles describing the century old tradition and preparation method in Nam O village.",
+      "opener": false
+    },
+    {
+      "name": "Banh Mi Phuong",
+      "kind": "restaurant",
+      "area": "Phan Chau Trinh, Hoi An Ancient Town",
+      "why": "A famous television chef once called the bread here the best in the world, and the queue outside has not let up since. The layered mayo, pate, and chili jam sauce is what separates this sandwich from simpler versions sold elsewhere in town, so let them build it their usual way rather than asking for substitutions.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "morning",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed via Tripadvisor listings and travel guides citing the long operating history since the late nineteen eighties and the chef endorsement.",
+      "opener": true
+    },
+    {
+      "name": "Com Ga Ba Buoi",
+      "kind": "restaurant",
+      "area": "near the Japanese Covered Bridge, Hoi An Ancient Town",
+      "why": "This family has been shredding free range chicken over turmeric rice since the founder started decades ago, and her son now runs the bright yellow storefront near the Japanese bridge. Go at an off hour if you can, since the tight seating fills up fast at the times everyone else is trying to eat.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed through Rusty Compass and Tripadvisor reviews describing the founding family history and the yellow storefront near the Japanese bridge.",
+      "opener": false
+    },
+    {
+      "name": "Ba Le Well",
+      "kind": "restaurant",
+      "area": "Tran Hung Dao, Hoi An Ancient Town",
+      "why": "Tucked down an alley near the well its name refers to, this is the roll your own spring roll and banh xeo set menu that turns dinner into a hands on activity rather than a plated meal. The portions are generous enough that you may not need the mousse dessert at the end, but take it anyway.",
+      "tag": "EVENING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "cheap",
+      "timeOfDay": "evening",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "evidence": "Confirmed through Rusty Compass review and Tripadvisor listings describing the interactive set menu and alleyway location near the historic well.",
+      "opener": false
+    },
+    {
+      "name": "Hoi An Central Market Food Court",
+      "kind": "market",
+      "area": "Tran Phu and Nguyen Hue intersection, Hoi An Ancient Town",
+      "why": "Low plastic stools and a cluster of stalls inside the main market let you try cao lau, white rose dumplings, and fried wonton side by side without committing to a sit down restaurant for each one. It sits right next to the produce and meat section, so expect a working market atmosphere rather than a curated food hall.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "morning",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed through multiple current Hoi An market guides describing the food court layout and specialty dishes served there.",
+      "opener": false
+    },
+    {
+      "name": "Banh Trang Kep Di Hoa",
+      "kind": "restaurant",
+      "area": "Hai Chau, Da Nang",
+      "why": "Grilled rice paper gets sandwiched here with a whole quail egg filling that is distinct to Da Nang, closer to a savory folded snack than the flatter versions found further south. Students treat it as an after class habit, so go where the local motorbikes are actually parked rather than the more polished stalls aimed at tourists.",
+      "tag": "LATE",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "fragile",
+      "priceBand": "cheap",
+      "timeOfDay": "evening",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed through Wanderlog listing and VnExpress International feature describing the Da Nang style grilled rice paper filling.",
+      "opener": false
+    },
+    {
+      "name": "Marble Mountains",
+      "kind": "sight",
+      "area": "Ngu Hanh Son, Da Nang",
+      "why": "Five stone hills named for the elements hide caves, pagodas, and a lift for anyone who does not want to climb the steps in the coastal heat. The cave with its heaven and hell imagery needs its own separate ticket, so budget time to see more than just the main viewpoint.",
+      "tag": "MORNING",
+      "styles": [
+        "Nature"
+      ],
+      "hobbies": [
+        "hike",
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "morning",
+      "durationHours": 2,
+      "bookAhead": false,
+      "evidence": "Confirmed through current Da Nang tourism guides detailing entrance fees, the elevator option, and the separate cave ticket.",
+      "opener": true
+    },
+    {
+      "name": "My Khe Beach",
+      "kind": "sight",
+      "area": "Vo Nguyen Giap, Son Tra, Da Nang",
+      "why": "This is the long stretch of white sand that gave the city its reputation as a beach destination rather than just a stopover between Hue and Hoi An. Lifeguards patrol during the day, which is not something you can count on at every beach in the country.",
+      "tag": "FREE",
+      "styles": [
+        "Nature",
+        "With kids"
+      ],
+      "hobbies": [
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "free",
+      "timeOfDay": "morning",
+      "durationHours": 2,
+      "bookAhead": false,
+      "evidence": "Confirmed through Tripadvisor and multiple current travel guides describing the beach length, lifeguard presence, and free access.",
+      "opener": true
+    },
+    {
+      "name": "Ba Na Hills and Golden Bridge",
+      "kind": "sight",
+      "area": "Hoa Vang, Da Nang",
+      "why": "Two giant stone hands appear to hold up a footbridge above the clouds here, and the ride up on one of the world's longest cable car systems is arguably as much the attraction as the bridge itself. This is a big commercial complex built for crowds, so treat it as a full day theme park outing rather than a quiet nature walk.",
+      "tag": "BOOK AHEAD",
+      "styles": [
+        "Nature",
+        "With kids"
+      ],
+      "hobbies": [
+        "photo"
+      ],
+      "durability": "stable",
+      "priceBand": "splurge",
+      "timeOfDay": "morning",
+      "durationHours": 5,
+      "bookAhead": true,
+      "evidence": "Confirmed through Tripadvisor, Viator, and Getyourguide listings describing current ticket pricing and the cable car and bridge operations.",
+      "opener": false
+    },
+    {
+      "name": "Son Tra Peninsula (Monkey Mountain)",
+      "kind": "park",
+      "area": "Son Tra Peninsula, Da Nang",
+      "why": "The red shanked douc langur, one of the more endangered primates anywhere, still lives wild in the forest that covers this peninsula, alongside a giant seated Buddha statue and a scattering of pagodas. Renting a motorbike to loop the roads yourself beats a rushed group tour, since half the appeal is stopping wherever a viewpoint opens up.",
+      "tag": "MORNING",
+      "styles": [
+        "Nature",
+        "With kids"
+      ],
+      "hobbies": [
+        "hike",
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "free",
+      "timeOfDay": "morning",
+      "durationHours": 3,
+      "bookAhead": false,
+      "evidence": "Confirmed through Vinpearl and Vietnam Airlines travel guides describing the wildlife, Lady Buddha statue, and peninsula geography.",
+      "opener": false
+    },
+    {
+      "name": "Hai Van Pass",
+      "kind": "viewpoint",
+      "area": "Hai Van Pass, between Da Nang and Hue",
+      "why": "Old French and American bunkers still sit at the summit of this coastal pass, a road regularly ranked among the most scenic drives anywhere. Renting a motorbike gives you the freedom to stop at every lookout, which is really the point of coming up here rather than the summit gate itself.",
+      "tag": "DAY TRIP",
+      "styles": [
+        "Nature"
+      ],
+      "hobbies": [
+        "hike",
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "morning",
+      "durationHours": 3,
+      "bookAhead": false,
+      "evidence": "Confirmed through Origin Vietnam and Vietnamnomad travel guides describing the pass elevation, historic gate, and bunker ruins.",
+      "opener": false
+    },
+    {
+      "name": "Cu Lao Cham (Cham Islands)",
+      "kind": "day-trip",
+      "area": "Cu Lao Cham, Hoi An",
+      "why": "A short ferry from the coast near Hoi An gets you to a cluster of islands protected as a biosphere reserve, with coral reefs shallow enough for a first time snorkeler and a fishing village that still runs on its own schedule. Rougher seas in the wetter months can cancel the crossing altogether, so this is very much a fair weather trip rather than a guaranteed one.",
+      "tag": "DAY TRIP",
+      "styles": [
+        "Nature"
+      ],
+      "hobbies": [
+        "hike",
+        "photo"
+      ],
+      "durability": "stable",
+      "priceBand": "mid",
+      "timeOfDay": "morning",
+      "durationHours": 6,
+      "bookAhead": true,
+      "evidence": "Confirmed through Cu Lao Cham Tour ferry guides and the Vietnam National Parks page describing current boat operators and seasonal cancellations.",
+      "opener": false
+    },
+    {
+      "name": "My Son Sanctuary",
+      "kind": "day-trip",
+      "area": "My Son Sanctuary, Da Nang",
+      "why": "Brick towers built by the ancient Champa kingdom sit half swallowed by jungle here, with damage from past conflict still visible on some of the structures. An electric cart now covers the walk from the entrance to the temple clusters, which helps in the heat but still leaves plenty of ruins to wander between on foot.",
+      "tag": "DAY TRIP",
+      "styles": [
+        "Nature"
+      ],
+      "hobbies": [
+        "hike",
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "morning",
+      "durationHours": 3,
+      "bookAhead": false,
+      "evidence": "Confirmed through current My Son Sanctuary ticket guides describing entrance fees, electric cart transfer, and opening hours.",
+      "opener": false
+    },
+    {
+      "name": "Non Nuoc Beach",
+      "kind": "sight",
+      "area": "Ngu Hanh Son, Da Nang",
+      "why": "This stretch runs right along the base of the Marble Mountains, so you get the odd combination of limestone peaks rising directly behind the sand. It is quieter than the beaches closer to the city center, which makes it the better pick if crowds are what you are trying to avoid.",
+      "tag": "FREE",
+      "styles": [
+        "Nature"
+      ],
+      "hobbies": [
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "free",
+      "timeOfDay": "morning",
+      "durationHours": 2,
+      "bookAhead": false,
+      "evidence": "Confirmed through Vinpearl and Origin Vietnam travel guides describing the beach location beside the Marble Mountains and its quieter character.",
+      "opener": false
+    },
+    {
+      "name": "Museum of Cham Sculpture",
+      "kind": "museum",
+      "area": "Bach Dang and Trung Nu Vuong corner, Hai Chau",
+      "why": "French colonial archaeologists started this collection generations ago, and it is still the largest gathering of Champa stone carving anywhere, housed in a building that blends Cham style with a Gothic frame. Give yourself real time with the sandstone deities rather than treating it as a quick stop before lunch.",
+      "tag": "RAINY DAY",
+      "styles": [
+        "Museums"
+      ],
+      "hobbies": [
+        "museums",
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "evidence": "Confirmed through Tripadvisor, Atlas Obscura, and museum history sources describing the founding period and current admission fee.",
+      "opener": true
+    },
+    {
+      "name": "Hoi An Ancient Town",
+      "kind": "neighbourhood",
+      "area": "Hoi An Ancient Town",
+      "why": "Wooden shophouses, a covered bridge, and lantern lit streets have earned this whole old town its heritage listing, and wandering without a fixed plan is honestly the best way to see it. Come back after dark, since the character of the streets changes completely once the lanterns take over from daylight.",
+      "tag": "MORNING",
+      "styles": [
+        "Museums",
+        "With kids"
+      ],
+      "hobbies": [
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "morning",
+      "durationHours": 3,
+      "bookAhead": false,
+      "evidence": "Confirmed through the UNESCO World Heritage Centre listing and current heritage status following the recent administrative merger into Da Nang.",
+      "opener": true
+    },
+    {
+      "name": "Nhat Hien Lantern Workshop",
+      "kind": "experience",
+      "area": "Hoi An Ancient Town",
+      "why": "A local lantern maker runs hands on classes here covering both stages of the craft, bending the bamboo frame and stretching the fabric over it, rather than just letting you decorate a premade shell. It is a small family run operation, so treat it as a personal workshop experience rather than a polished tourist attraction.",
+      "tag": "BOOK AHEAD",
+      "styles": [
+        "With kids"
+      ],
+      "hobbies": [
+        "photo"
+      ],
+      "durability": "fragile",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 1.5,
+      "bookAhead": true,
+      "evidence": "Confirmed through the Tripadvisor listing for Nhat Hien Lantern Workshop describing the frame and fabric lantern making class.",
+      "opener": false
+    },
+    {
+      "name": "Tam Thanh Mural Village",
+      "kind": "neighbourhood",
+      "area": "Tam Thanh, Da Nang",
+      "why": "Korean and Vietnamese artists turned the walls of an ordinary fishing village into an open air gallery, and everyday village life has just kept going on underneath the paintings. Some of the murals have faded with the sea air over the years, so do not expect every wall to look as crisp as the photos online.",
+      "tag": "DAY TRIP",
+      "styles": [
+        "With kids"
+      ],
+      "hobbies": [
+        "photo"
+      ],
+      "durability": "stable",
+      "priceBand": "free",
+      "timeOfDay": "morning",
+      "durationHours": 2,
+      "bookAhead": false,
+      "evidence": "Confirmed through VinWonders and Sailingstone Travel guides describing the mural project origin and ongoing weathering of the artwork.",
+      "opener": false
+    },
+    {
+      "name": "Da Nang Cathedral (Pink Church)",
+      "kind": "sight",
+      "area": "Tran Phu, Hai Chau",
+      "why": "Locals apparently call this the rooster church for the weathervane on top, a more affectionate nickname than the pink church label visitors default to. It is still an active parish, so treat it as a place of worship you are visiting rather than a pure photo backdrop.",
+      "tag": "MORNING",
+      "styles": [],
+      "hobbies": [
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "free",
+      "timeOfDay": "morning",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed through Atlas Obscura and Vinpearl guides describing the construction period, architecture, and local Rooster Church nickname.",
+      "opener": false
+    },
+    {
+      "name": "Bach Dang Riverside Walking Street",
+      "kind": "neighbourhood",
+      "area": "Bach Dang, Hai Chau, Da Nang",
+      "why": "Food trucks, container style kiosks, and a stage or two line this stretch of riverfront that only turns pedestrian in the afternoon and evening. It runs the length between the two main bridges, so pick a direction and just walk rather than trying to see the whole thing at once.",
+      "tag": "EVENING",
+      "styles": [
+        "Nightlife",
+        "With kids"
+      ],
+      "hobbies": [
+        "food",
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "free",
+      "timeOfDay": "evening",
+      "durationHours": 2,
+      "bookAhead": false,
+      "evidence": "Confirmed through Vinpearl and Nhan Dan coverage describing the walking street hours, vendor setup, and riverside route.",
+      "opener": true
+    },
+    {
+      "name": "Dragon Bridge Night Show",
+      "kind": "sight",
+      "area": "Han River, between Bach Dang and Son Tra",
+      "why": "The bridge shaped like a dragon puts on a short fire and water display over the river on select nights, and you can watch it for free from either bank without booking anything. Check the schedule before you plan your evening around it, since the display does not run every single night.",
+      "tag": "EVENING",
+      "styles": [
+        "Nightlife",
+        "With kids"
+      ],
+      "hobbies": [
+        "photo"
+      ],
+      "durability": "stable",
+      "priceBand": "free",
+      "timeOfDay": "evening",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed through Danang Fantasticity and multiple current travel guides describing the weekend fire and water show format and free access.",
+      "opener": false
+    },
+    {
+      "name": "An Thuong Nightlife Street",
+      "kind": "neighbourhood",
+      "area": "An Thuong, Ngu Hanh Son, Da Nang",
+      "why": "This small grid of streets a short walk from the beach has become the default nightlife zone for foreign residents and travelers, with converted townhouse bars that roll their fronts fully open to the street. It is compact enough to wander end to end on foot, so bar hop rather than committing to just one spot.",
+      "tag": "LATE",
+      "styles": [
+        "Nightlife"
+      ],
+      "hobbies": [
+        "wine",
+        "music"
+      ],
+      "durability": "stable",
+      "priceBand": "cheap",
+      "timeOfDay": "late",
+      "durationHours": 3,
+      "bookAhead": false,
+      "evidence": "Confirmed through Based Da Nang and Discreet Gentleman guides describing the An Thuong street grid, bar density, and typical drink pricing.",
+      "opener": false
+    },
+    {
+      "name": "Hoi An Riverside Lantern Boats",
+      "kind": "experience",
+      "area": "Hoai River, Hoi An Ancient Town",
+      "why": "A rower guides a small wooden boat along the river past houses lit by lantern glow, and you release a floating flower lantern of your own somewhere along the route. Boats gather thickest near the bridge linking the old town to An Hoi island, so head there rather than the quieter stretches if you want the fullest lantern effect.",
+      "tag": "EVENING",
+      "styles": [
+        "Nightlife",
+        "With kids"
+      ],
+      "hobbies": [
+        "photo"
+      ],
+      "durability": "stable",
+      "priceBand": "cheap",
+      "timeOfDay": "evening",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed through Getyourguide and VinWonders listings describing the boat route, operating hours, and lantern release activity.",
+      "opener": false
+    },
+    {
+      "name": "Bamboo 2 Bar",
+      "kind": "bar",
+      "area": "Bach Dang, Hai Chau, Da Nang",
+      "why": "This riverfront corner bar has been the first stop for new foreign arrivals for so long that it functions more like an institution than a bar, with international sport on the televisions and cheap cold beer as the whole draw. It is a people watching spot as much as a drinking one, so grab an outside table if the weather allows it.",
+      "tag": "LATE",
+      "styles": [
+        "Nightlife"
+      ],
+      "hobbies": [
+        "wine"
+      ],
+      "durability": "stable",
+      "priceBand": "cheap",
+      "timeOfDay": "late",
+      "durationHours": 2,
+      "bookAhead": false,
+      "evidence": "Confirmed through Nightlife Vietnam and Based Da Nang guides describing the bar's founding period and reputation as the longest running expat bar.",
+      "opener": false
+    },
+    {
+      "name": "Hoi An Tailor Street",
+      "kind": "shop",
+      "area": "Le Loi and Nguyen Thai Hoc streets, Hoi An Ancient Town",
+      "why": "Generations of merchant trade turned this pair of streets into a dense cluster of tailor shops that can turn around a custom shirt or dress in a single day. With so many storefronts competing for the same tourist foot traffic, ask around and compare rather than walking into the first shop you see.",
+      "tag": "BOOK AHEAD",
+      "styles": [],
+      "hobbies": [
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": true,
+      "evidence": "Confirmed through VinWonders and Culture Trip guides describing the tailor shop density along Le Loi and Nguyen Thai Hoc and the rapid turnaround service.",
+      "opener": false
+    },
+    {
+      "name": "Red Bridge Cooking School",
+      "kind": "experience",
+      "area": "Cam Thanh, Hoi An",
+      "why": "The day starts at the central market picking ingredients with the chef before a boat ride down the river to the riverside campus, which is a more structured format than the average half day class in town. Expert reviewers have rated it consistently well for years, which is a rarer thing among cooking schools built for tourists.",
+      "tag": "BOOK AHEAD",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "mid",
+      "timeOfDay": "morning",
+      "durationHours": 4,
+      "bookAhead": true,
+      "evidence": "Confirmed through Tripadvisor and Tripexpert aggregated expert reviews describing the market to boat to kitchen class structure.",
+      "opener": false
+    },
+    {
+      "name": "Tra Que Vegetable Village",
+      "kind": "experience",
+      "area": "Tra Que, Cam Ha, Hoi An",
+      "why": "Farmers here have grown greens on this river island without chemical fertilizer across generations, relying instead on river moss, and visitors can rent a hoe and try the actual planting and watering work themselves. It was recognized as a top tourism village internationally, so do not expect to have the fields to yourself.",
+      "tag": "MORNING",
+      "styles": [
+        "Nature",
+        "With kids"
+      ],
+      "hobbies": [
+        "photo",
+        "hike"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "morning",
+      "durationHours": 2,
+      "bookAhead": false,
+      "evidence": "Confirmed through VinWonders and Oxalis Adventure guides describing the organic farming method and the international tourism village recognition.",
+      "opener": false
+    },
+    {
+      "name": "Cam Thanh Coconut Basket Boat Ride",
+      "kind": "experience",
+      "area": "Cam Thanh, Hoi An",
+      "why": "Round woven boats spin through a nipa palm forest here while a rower puts on a bit of theater by whipping the boat into a controlled spin, which is more performance than transport. It gets compared to the Mekong Delta, though the coconut forest setting and the basket boats themselves are a distinctly Hoi An version of that idea.",
+      "tag": "DAY TRIP",
+      "styles": [
+        "Nature",
+        "With kids"
+      ],
+      "hobbies": [
+        "photo"
+      ],
+      "durability": "stable",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "evidence": "Confirmed through Klook and Oxalis Adventure listings describing the coconut forest basket boat activity and typical tour pricing.",
+      "opener": false
+    },
+    {
+      "name": "Hoi An Night Market",
+      "kind": "market",
+      "area": "Nguyen Hoang, An Hoi Island, Hoi An",
+      "why": "A narrow pedestrian street on the island side of the river fills with lantern stalls, snack vendors, and trinket sellers once the sun goes down, and bargaining is expected rather than optional. It gets crowded and a little chaotic during the busiest hour, so go early in the evening if you want to actually browse rather than just shuffle through.",
+      "tag": "EVENING",
+      "styles": [
+        "Food first",
+        "With kids"
+      ],
+      "hobbies": [
+        "food",
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "evening",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "evidence": "Confirmed through Tripadvisor and Vinpearl guides describing the Nguyen Hoang street location, vendor count, and nightly operating hours.",
+      "opener": false
+    },
+    {
+      "name": "White Rose Restaurant",
+      "kind": "restaurant",
+      "area": "Hai Ba Trung, Hoi An Ancient Town",
+      "why": "This is the shop widely credited as the origin of Hoi An's white rose dumpling, still run by the same family that says the recipe began with a grandfather generations back. Order the classic plate rather than anything modernized, since the delicate rice flour wrapper and shrimp filling are the whole point.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed through Danang Fantasticity, VinWonders, and Culture Pham Travel guides describing the family run White Rose Dumpling House on Hai Ba Trung and its three generation history.",
+      "opener": false
+    },
+    {
+      "name": "Trung Bac",
+      "kind": "restaurant",
+      "area": "Tran Phu, Hoi An Ancient Town",
+      "why": "Cao lau here comes with a slice of old Hoi An built in, since the dining room occupies a genuinely aged shophouse on Tran Phu rather than a recreation of one. Come for the noodles but stay long enough to notice the yellow walls and wooden tables that make this feel more like a heritage stop than a quick lunch.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed through Mia.vn, Foody.vn, and Hidden Hoian coverage describing the hundred year old building and cao lau specialty on Tran Phu street.",
+      "opener": false
+    },
+    {
+      "name": "Mi Quang 1A",
+      "kind": "restaurant",
+      "area": "Hai Phong, Hai Chau, Da Nang",
+      "why": "A no frills corner shop near Han Market has built a Michelin nod on nothing more than turmeric noodles, pork or shrimp, and a scattering of peanuts, which is the appeal in a city with dozens of mi quang addresses. Locals and reviewers describe it as the kind of place that stays busy through the whole lunch stretch rather than only at peak hour.",
+      "tag": "MORNING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "cheap",
+      "timeOfDay": "morning",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed through the Michelin Guide Vietnam Selected listing plus Trip.com and Tripadvisor reviews describing the Hai Phong street shop and its turmeric noodle specialty.",
+      "opener": false
+    },
+    {
+      "name": "Bun Cha Ca Ba Phien",
+      "kind": "restaurant",
+      "area": "Le Hong Phong, Hai Chau, Da Nang",
+      "why": "This fish cake noodle counter on a busy Hai Chau street has built its reputation on a broth thickened with pumpkin, pineapple, and dried bamboo shoot rather than the plainer versions found elsewhere. It has been considered an icon of the dish in this city for a long stretch of years, so expect a lived in dining room rather than a polished one.",
+      "tag": "MORNING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "morning",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed through Tripadvisor reviews and Da Nang food tour guides describing more than thirty years of operation on Le Hong Phong street in Hai Chau.",
+      "opener": false
+    },
+    {
+      "name": "Am Thuc Tran",
+      "kind": "restaurant",
+      "area": "Nguyen Van Linh, Hai Chau, Da Nang",
+      "why": "The signature pork rice paper roll here comes with a crisp skin layer on both ends, which is the detail regulars point to when comparing it against other banh trang cuon thit heo addresses around the city. It has grown into a multi floor operation built for big groups, so go in expecting a busy commercial dining room rather than an intimate one.",
+      "tag": "EVENING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "mid",
+      "timeOfDay": "evening",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "evidence": "Confirmed through Tripadvisor, Foody, and restaurant guide sites describing the two branch operation and its signature two skin layer pork rice paper roll.",
+      "opener": false
+    },
+    {
+      "name": "My Hanh Seafood",
+      "kind": "restaurant",
+      "area": "Vo Nguyen Giap, Son Tra, Da Nang",
+      "why": "This beachfront address has been serving Da Nang seafood since long before the strip became as built up as it is today, which is part of why it still carries a Michelin plate mention. It leans into a grilled and simply cooked style rather than the pick your own tank format some newer beach restaurants use.",
+      "tag": "EVENING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "evening",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "evidence": "Confirmed through Michelin Guide Plate recognition for recent years and travel site listings describing the nineteen ninety one founding on Vo Nguyen Giap street.",
+      "opener": false
+    },
+    {
+      "name": "Long Coffee",
+      "kind": "cafe",
+      "area": "Le Loi and Quang Trung corner, Hai Chau, Da Nang",
+      "why": "A corner cafe with wooden stools and no pretension has been Da Nang's default coffee stop for more than four decades, and it kept its doors open through the recent loss of the founder who built the brand. Order the classic drip coffee rather than anything trendier, since that is what generations of regulars keep coming back for.",
+      "tag": "MORNING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "morning",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed through Tuoi Tre news coverage this week and Tripadvisor reviews describing the decades old cafe at the Le Loi and Quang Trung corner.",
+      "opener": false
+    },
+    {
+      "name": "Cao Lau Ba Be",
+      "kind": "restaurant",
+      "area": "Hoi An Central Market, Hoi An Ancient Town",
+      "why": "Tucked into a corner of the market rather than out on the main tourist streets, this stall has been turning out cao lau from the same family recipe for decades, made with the specific well water locals insist gives the noodles their texture. Skip the sit down restaurants nearby if you want the more workaday version regulars actually eat.",
+      "tag": "MORNING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "morning",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed through Hoi An food guide coverage describing the market stall's decades old cao lau recipe and its use of water from the historic Ba Le well.",
+      "opener": false
+    },
+    {
+      "name": "Hoi An Lantern Festival",
+      "kind": "experience",
+      "area": "Hoi An Ancient Town",
+      "why": "Once a month, timed to the fullest moon on the lunar calendar, Hoi An turns off its street lighting and lets silk lanterns and floating candle boats carry the old town instead. It runs on a lunar schedule rather than a fixed date, so treat it as something to check locally before building an evening plan around it.",
+      "tag": "EVENING",
+      "styles": [
+        "Nightlife",
+        "With kids"
+      ],
+      "hobbies": [
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "free",
+      "timeOfDay": "evening",
+      "durationHours": 2,
+      "bookAhead": false,
+      "evidence": "Confirmed through multiple current Hoi An tourism guides describing the monthly lunar timed lights out tradition and lantern lit old town atmosphere.",
+      "opener": false
+    }
+  ],
+  "coverage": {
+    "byStyle": {
+      "Food first": 28,
+      "Nature": 10,
+      "Museums": 2,
+      "Nightlife": 6,
+      "With kids": 13,
+      "no style chip": 2
+    },
+    "byPriceBand": {
+      "cheap": 32,
+      "mid": 8,
+      "splurge": 2,
+      "free": 8
+    },
+    "byDurability": {
+      "institution": 32,
+      "stable": 14,
+      "fragile": 4
+    },
+    "byKind": {
+      "restaurant": 19,
+      "market": 4,
+      "cafe": 2,
+      "neighbourhood": 5,
+      "experience": 7,
+      "sight": 6,
+      "park": 1,
+      "viewpoint": 1,
+      "day-trip": 2,
+      "museum": 1,
+      "bar": 1,
+      "shop": 1
+    },
+    "byTimeOfDay": {
+      "afternoon": 12,
+      "morning": 23,
+      "evening": 13,
+      "late": 2
+    },
+    "byTag": {
+      "CHEAP": 9,
+      "MORNING": 13,
+      "EVENING": 11,
+      "BOOK AHEAD": 5,
+      "DAY TRIP": 6,
+      "LATE": 3,
+      "FREE": 2,
+      "RAINY DAY": 1
+    },
+    "openers": 6,
+    "bookAhead": 6,
+    "total": 50
+  },
+  "thin": [
+    "Nightlife beyond the An Thuong strip and Bach Dang riverside is thin; genuinely long running, verifiable clubs proved hard to pin down beyond one bar, so this file leans on streets and free public shows rather than a deep club list.",
+    "Culture is light on indoor rainy day options outside the Cham Sculpture Museum since Da Nang itself has few other major museums; most culture entries lean on Hoi An instead.",
+    "This is a small combined city file by design. A July 2026 food expansion pass added nine new food and drink entries plus one recurring seasonal event after adversarial verification, but honestly lands well short of the forty entry stretch goal for new material alone, because Da Nang and Hoi An's food scene, once the dishes already covered (mi quang, bun cha ca, banh xeo, banh mi, bun mam, cao lau, white rose, seafood, che, banh trang) are accounted for, simply does not have forty more distinct, verifiable, durable food institutions left to add without padding or inventing. Several additional candidates (a second banh xeo institution outside Hoi An town, more named bun mam restaurants beyond the existing street, a specific quail egg banh trang stall beyond the one already listed) were searched and dropped rather than included on thin evidence."
+  ],
+  "dropped_note": "Dropped Com Ga A.Hai and Bun Mam Ba Thuyen as already flagged too thin to verify, and merged the separately researched Cham Islands day trip and Cu Lao Cham marine reserve candidates into one entry rather than listing the same destination twice. In the July 2026 food expansion pass, also dropped Banh Xeo Ong Hai in Cam Chau (could not confirm current existence or address beyond a name), Bun Mam Ba and Granny My's Bun Mam (named candidates with no verifiable operating history or durability signal beyond a single low-detail blog mention), and Banh Trang Cuon Thit Heo Ba Mua (conflicting addresses across sources with no way to confirm which, if either, is current)."
+}

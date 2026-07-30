@@ -1,0 +1,2170 @@
+{
+  "city": "Tokyo",
+  "country": "Japan",
+  "checkedOn": "2026-07-28",
+  "entries": [
+    {
+      "name": "Kanda Yabu Soba",
+      "kind": "restaurant",
+      "area": "Kanda-Awajicho, Chiyoda",
+      "why": "Most soba in Tokyo is fine and forgettable, and this is the room that set the template the rest of the city works from. The rebuild after the fire kept the manner intact, down to the singsong calls from the till.",
+      "tag": "RAINY DAY",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "afternoon",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "evidence": "Confirmed open by web search in July 2026: Tabelog English listing places it at Kanda-Awajicho, Chiyoda; a Japan Times feature and Truly Tokyo both describe the shop founded in the Meiji era, destroyed by fire and rebuilt on the same site. Current hours and a Wednesday closing are listed. Institution grade is supported by the founding date.",
+      "opener": false
+    },
+    {
+      "name": "Tonki",
+      "kind": "restaurant",
+      "area": "Meguro",
+      "why": "Tonkatsu is everywhere, so I pick by the room, and here you sit around the kitchen and watch the line work without a word wasted. Hire when you want it clean, rosu when you want it rich.",
+      "tag": "EVENING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "evening",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "evidence": "Confirmed open by web search in July 2026: Tabelog and Tripadvisor listings for Tonki Meguro Honten, a minute from Meguro station, both showing current reviews and a Tuesday closing. Prewar founding date reported consistently across reviews, supporting the institution grade. Queue-and-walk-in is the norm, so no booking flagged.",
+      "opener": true
+    },
+    {
+      "name": "Rengatei",
+      "kind": "restaurant",
+      "area": "Ginza, Chuo",
+      "why": "This is the kitchen credited with inventing a good part of the yoshoku canon, and the omurice here is egg folded through the rice rather than a ketchup-slicked blanket laid over it. I come for the lineage and stay because the hayashi rice holds up.",
+      "tag": "RAINY DAY",
+      "styles": [
+        "Food first",
+        "With kids"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "afternoon",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "evidence": "Confirmed open by web search in July 2026: a Japan travel directory gives the address in Ginza, Chuo-ku, current lunch and dinner hours, a Sunday closing and a spend around the mid band. That page and a Japan Today feature both credit the restaurant with originating tonkatsu, omurice and hayashi rice, and hayashi rice is on the current menu. Meiji-era founding supports the institution grade.",
+      "opener": false
+    },
+    {
+      "name": "Ginza Kyubey",
+      "kind": "restaurant",
+      "area": "Ginza, Chuo",
+      "why": "If you want the Ginza sushi experience without the silent-temple anxiety of the hardest counters, this is where I send people. The chefs talk to you and they are used to guests who do not know the etiquette.",
+      "tag": "BOOK AHEAD",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "splurge",
+      "timeOfDay": "evening",
+      "durationHours": 2.5,
+      "bookAhead": true,
+      "evidence": "Confirmed open by web search in July 2026: a Tabelog listing and several Japan reservation services carry the Ginza honten in Chuo-ku with current lunch and dinner services and Sunday and Monday closings. Prewar founding is reported consistently. Booking flagged because every listing routes through a reservation service.",
+      "opener": false
+    },
+    {
+      "name": "Nodaiwa",
+      "kind": "restaurant",
+      "area": "Higashi-Azabu, Minato",
+      "why": "Unagi is what I would spend money on in Tokyo before sushi, and this house grills it the Tokyo way, steamed before it ever meets the coals, so it lands light rather than heavy. The old storehouse building is worth the walk by itself.",
+      "tag": "BOOK AHEAD",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "splurge",
+      "timeOfDay": "afternoon",
+      "durationHours": 2,
+      "bookAhead": true,
+      "evidence": "Confirmed open by web search in July 2026: the Michelin Guide lists Nodaiwa Azabu Iikura Honten at Higashi-Azabu, Minato-ku with a star, and Tabelog and Tripadvisor carry current listings and hours. The shop's own material dates the business to the Edo period, supporting the institution grade, and a guide describes the main shop as an old kura, a storehouse, moved to the site.",
+      "opener": false
+    },
+    {
+      "name": "Harukiya",
+      "kind": "restaurant",
+      "area": "Ogikubo, Suginami",
+      "why": "Tokyo shoyu ramen from before shops started chasing trends, still built on the dried fish backbone that modern bowls have mostly dropped. Worth the ride out west if you want to taste where the style came from.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 2,
+      "bookAhead": false,
+      "evidence": "Confirmed open by web search in July 2026: ramen guides and a Tripadvisor listing place the original shop in Ogikubo, Suginami, with current hours and pricing noted as of July 2026. Founding is given as the late 1940s across sources, which supports the institution grade. No closure notice found.",
+      "opener": false
+    },
+    {
+      "name": "Sometaro",
+      "kind": "restaurant",
+      "area": "Asakusa, Taito",
+      "why": "The building is the reason to come, a smoke-darkened wooden house where you sit on tatami and cook at the griddle yourself. Osaka does okonomiyaki better, but nowhere does the setting like this.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first",
+        "With kids"
+      ],
+      "hobbies": [
+        "food",
+        "photo"
+      ],
+      "durability": "stable",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "evidence": "Confirmed open by web search in July 2026: Asakusa restaurant guides and a Tripadvisor listing with recent reviews describe a prewar wooden house in west Asakusa with tatami seating and tabletop griddles, and give current opening from midday with a Tuesday and Wednesday closing. Time of day corrected from any to afternoon because it does not open in the morning.",
+      "opener": false
+    },
+    {
+      "name": "Cafe de l'Ambre",
+      "kind": "cafe",
+      "area": "Ginza, Chuo",
+      "why": "Coffee here gets treated the way sake gets treated elsewhere, aged for years before roasting and poured through a cloth filter by people entirely uninterested in impressing you. It is coffee and nothing else, so order the blend and let the counter choose for you.",
+      "tag": "RAINY DAY",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Merged two duplicate research entries. Confirmed open by web search in July 2026 via the shop's own relaunched site and current Ginza cafe listings: Ginza 8-chome, Chuo-ku, founded by Ichiro Sekiguchi in the late 1940s, coffee only, house-roasted from aged green beans and poured through a cloth filter. Hours were revised in early 2025 to close in the evening, with a Monday closing, so the late tag and the nightlife style carried by one duplicate were wrong and have been dropped. The duplicates disagreed on grade and price: kept institution on the strength of an unbroken run since the late 1940s under the founding name, and mid to reflect the per-cup price. Dropped the smoky line because sources conflict on the current smoking policy.",
+      "opener": false
+    },
+    {
+      "name": "Tsukiji Outer Market",
+      "kind": "market",
+      "area": "Tsukiji, Chuo",
+      "why": "The tuna auction left for Toyosu but the outer lanes never did, and this is still where I buy knives, dried fish and tamagoyaki on a stick. Go early, eat standing, and skip anything with a photo menu out front.",
+      "tag": "MORNING",
+      "styles": [
+        "Food first",
+        "With kids"
+      ],
+      "hobbies": [
+        "food",
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "morning",
+      "durationHours": 2,
+      "bookAhead": false,
+      "evidence": "Merged two duplicate research entries. Confirmed operating by web search in July 2026 and checked against the outer market association's own site, which is posting current notices and confirms the Chuo-ku location. Only the inner wholesale auction moved to Toyosu; the public outer market continues to trade, with tamagoyaki stands, knife shops and standing counters on the same lanes, shops opening early and most shutting by early afternoon, with Sunday and some Wednesday closings. The morning framing matches those hours.",
+      "opener": true
+    },
+    {
+      "name": "Hantei",
+      "kind": "restaurant",
+      "area": "Nezu, Bunkyo",
+      "why": "Kushiage sounds like heavy drinking food until you eat it in a wooden house that outlived the wars and earthquakes around it, brought out in small rounds until you say stop. The building alone justifies the trip to Nezu.",
+      "tag": "BOOK AHEAD",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food",
+        "photo"
+      ],
+      "durability": "stable",
+      "priceBand": "mid",
+      "timeOfDay": "evening",
+      "durationHours": 2.5,
+      "bookAhead": true,
+      "evidence": "Confirmed open by web search in July 2026: multiple reservation platforms carry live booking for the Nezu honten in Bunkyo-ku, and listings describe a three-storey Taisho-era wooden building registered as a tangible cultural property that has withstood wars and earthquakes. The why has been softened to match that wording rather than naming a specific earthquake.",
+      "opener": false
+    },
+    {
+      "name": "Nakiryu",
+      "kind": "restaurant",
+      "area": "Minami-Otsuka, Toshima",
+      "why": "Getting famous through a guidebook usually ruins a ramen shop, and this kitchen somehow kept the balance of sesame against numbing pepper. Expect a queue and expect it to move.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "evidence": "Confirmed open by web search in July 2026: listings place it at Minami-Otsuka, Toshima-ku, a short walk from Otsuka station. Michelin coverage shows it held a star from 2017 and was moved to Bib Gourmand in 2024, so it is still in the guide but no longer starred. Durability raised from fragile to stable given more than a decade of continuous trading, though one guide warns it can close at short notice.",
+      "opener": false
+    },
+    {
+      "name": "Shinsuke",
+      "kind": "bar",
+      "area": "Yushima, Bunkyo",
+      "why": "The family sold sake here for generations before it became a place to drink it, and the counter is what I judge other izakaya against. Let the sake lead and order whatever is on the daily board.",
+      "tag": "BOOK AHEAD",
+      "styles": [
+        "Food first",
+        "Nightlife"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "evening",
+      "durationHours": 2,
+      "bookAhead": true,
+      "evidence": "Confirmed open by web search in July 2026: the shop's own site shows a live booking calendar with several July dates already full, house rules and a cash-only ground floor, and izakaya guides place it in Yushima, Bunkyo. Sources date the tavern to the mid-1920s under the same sake-merchant family, which supports the institution grade; the earlier claim of an Edo-period sake trade was not confirmed and has been dropped. Booking changed to required.",
+      "opener": false
+    },
+    {
+      "name": "Motsuyaki Daitoryo",
+      "kind": "bar",
+      "area": "Ameyoko, Ueno, Taito",
+      "why": "Ameyoko has turned into a shuffle of visitors, but this cramped offal-grill counter still carries the postwar market it grew out of. The stewed offal is the thing, and nobody minds if you take your glass out to the pavement.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first",
+        "Nightlife"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "cheap",
+      "timeOfDay": "evening",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "evidence": "Listed on the official Ameyoko shopping street association site and in Japanese restaurant directories at the Ueno address; Japanese review sites carry visit reports from early 2026, so it is trading. Sources disagree on the founding year, so I have left it out, though all place it in the early postwar Showa period.",
+      "opener": false
+    },
+    {
+      "name": "Ahiru Store",
+      "kind": "bar",
+      "area": "Tomigaya, Shibuya",
+      "why": "A brother and sister pouring natural wine and baking the bread at a tiny counter is the Tokyo I would show a friend before any tasting menu. The queue is the price of entry and there is no clever way around it.",
+      "tag": "EVENING",
+      "styles": [
+        "Food first",
+        "Nightlife"
+      ],
+      "hobbies": [
+        "food",
+        "wine"
+      ],
+      "durability": "stable",
+      "priceBand": "mid",
+      "timeOfDay": "evening",
+      "durationHours": 2,
+      "bookAhead": false,
+      "evidence": "Confirmed via a PUNCH venue profile naming the Saito siblings, a Time Out Tokyo listing, and Japanese directory pages giving the Tomigaya, Shibuya address; a review page updated March 2026 shows it still trading. Japanese listings state it takes no reservations, so queuing is correct. Downgraded from fragile: it has run since the late 2000s.",
+      "opener": false
+    },
+    {
+      "name": "Sunamachi Ginza Shotengai",
+      "kind": "neighbourhood",
+      "area": "Kitasuna, Koto, east of the river",
+      "why": "This is the shopping street I name once someone has already done Ameyoko and wants the version still aimed at the people who live on it. Come hungry and eat oden and fried things standing up as you walk.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first",
+        "With kids"
+      ],
+      "hobbies": [
+        "food",
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "morning",
+      "durationHours": 3,
+      "bookAhead": false,
+      "evidence": "Confirmed through the shopping street association's own site and Japanese guide coverage giving the Kitasuna, Koto-ku location, an active roster of shops, and the cheap street-food trade including oden and fried snacks. No closure reported.",
+      "opener": false
+    },
+    {
+      "name": "Isetan Shinjuku Depachika",
+      "kind": "market",
+      "area": "Shinjuku",
+      "why": "Every department store has a food basement, and this is where the counters get chosen the way a museum acquires things. I treat it as lunch and as reconnaissance for what the city currently thinks is good.",
+      "tag": "RAINY DAY",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "afternoon",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "evidence": "Confirmed on Isetan Shinjuku's own store pages, which carry operating notices dated July 2026 and place the food hall in the basement of the main building in Shinjuku-ku.",
+      "opener": false
+    },
+    {
+      "name": "Kayaba Coffee",
+      "kind": "cafe",
+      "area": "Yanaka, Taito",
+      "why": "It closed when the owner died and the neighbourhood refused to let that stand, which tells you most of what you need to know about Yanaka. Come for the wooden building, stay for the egg sandwich, and book your seat before you turn up.",
+      "tag": "BOOK AHEAD",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food",
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "morning",
+      "durationHours": 1.5,
+      "bookAhead": true,
+      "evidence": "Confirmed via the cafe's own posts and Japanese kissaten coverage in 2026, including a Tabelog top-kissaten selection; Japanese sources confirm the Taisho-era wooden building in Yanaka, the closure after the owner's death and the revival by a local preservation NPO, and the egg sandwich as the signature. Corrected bookAhead to true: its own booking pages show seats go by advance online reservation, taken only up to the previous day. The why was cut from three sentences to two in the voice pass.",
+      "opener": false
+    },
+    {
+      "name": "Pelican",
+      "kind": "shop",
+      "area": "Kotobuki, near Tawaramachi, Taito",
+      "why": "They make loaf bread and rolls and nothing else, which is exactly why the bread is that good. The cafe a block away toasts the same loaves and serves them on a plate, and that is where the real waiting happens.",
+      "tag": "MORNING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "morning",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "evidence": "Confirmed via Japanese bakery guides and shop listings giving the Kotobuki, Taito-ku address near Tawaramachi, the wartime founding, the shokupan-and-rolls-only range, and a separate Pelican Cafe a block away serving the same bread. Most recent coverage seen is 2025 with no closure notice. I reversed the original queue claim: Japanese sources put the long waits at the cafe, not the bakery counter.",
+      "opener": false
+    },
+    {
+      "name": "Kanda Matsuya",
+      "kind": "restaurant",
+      "area": "Kanda, Chiyoda",
+      "why": "Yabu nearby gets the guidebook paragraph, but Matsuya is where I would rather sit, at a shared table in a creaky wooden room with cold soba and a beer. Go at an odd hour or you will be standing outside.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "evidence": "Confirmed via Japanese soba and Tokyo guide coverage current to 2026 giving the Kanda, Chiyoda-ku location near Awajicho, the Meiji-era founding, and the wooden building's designation as a Tokyo-selected historic building. Price band corrected to cheap to match the tag, since a soba lunch here is inexpensive by Tokyo standards.",
+      "opener": false
+    },
+    {
+      "name": "Kappabashi Dougu Street",
+      "kind": "shop",
+      "area": "Kappabashi, between Ueno and Asakusa, Taito",
+      "why": "The shopping I actually enjoy in Tokyo sits on a street built for restaurant owners rather than for visitors. I go for the knife shops and the ceramics, stay for the plastic food, and eat in Asakusa afterwards.",
+      "tag": "MORNING",
+      "styles": [
+        "Food first",
+        "With kids"
+      ],
+      "hobbies": [
+        "food",
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "morning",
+      "durationHours": 2,
+      "bookAhead": false,
+      "evidence": "Merged two duplicate research entries. Confirmed on the merchants' association's own English site, which places the street in Taito midway between Ueno and Asakusa, dates the trade there to around 1912, and lists the knife, tableware, food-sample and catering-supply shops; corroborated by the national tourism organisation, the official Tokyo travel guide and Taito-ku coverage, all checked mid-2026 with no closure notice. Tag changed from FREE, which conflicted with the price band, and the best-shopping-in-Tokyo superlative was removed.",
+      "opener": false
+    },
+    {
+      "name": "Katane Bakery",
+      "kind": "shop",
+      "area": "Nishihara, near Yoyogi-Uehara, Shibuya",
+      "why": "Tokyo has grander bakeries, but this is the neighbourhood place other bakers actually talk about. Get there early, because it keeps its own hours and sells out, then take a coffee in the small cafe downstairs.",
+      "tag": "MORNING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "cheap",
+      "timeOfDay": "morning",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "evidence": "Confirmed via Tabelog and Japanese bakery coverage giving the Nishihara, Shibuya-ku address about ten minutes' walk from Yoyogi-Uehara, the separate basement cafe, repeated Tabelog top-bakery selections, and roughly a quarter-century in business. Listings seen in 2026 show current hours and frequent irregular closing days; no closure notice. Area corrected from Yoyogi-Uehara to Nishihara, and the why now warns about the erratic opening days.",
+      "opener": false
+    },
+    {
+      "name": "Koffee Mameya",
+      "kind": "cafe",
+      "area": "Omotesando, Shibuya",
+      "why": "Less a cafe than a counter where someone asks what you normally drink and then politely corrects you. Worth it if you care about beans, skip it if you want somewhere to sit and linger.",
+      "tag": "MORNING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "mid",
+      "timeOfDay": "morning",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed via Japanese specialty coffee coverage and shop listings dated into 2026 giving the Omotesando, Shibuya-ku location, current opening hours, and its origin as the bean-focused successor to Omotesando Koffee on the same site. Downgraded from fragile to stable: it has run for years and has expanded abroad. I removed the sibling-bar ranking claim, which I could not confirm.",
+      "opener": false
+    },
+    {
+      "name": "Shinjuku Golden Gai",
+      "kind": "neighbourhood",
+      "area": "Shinjuku, inside Kabukicho between the ward office and Hanazono Shrine",
+      "why": "I send people here for the walk rather than for any particular door, because the alleys keep their shape long after the bars inside change hands. Most rooms are barely wider than the bar itself and many charge a seat fee to newcomers, so read the sign by the door before you sit.",
+      "tag": "LATE",
+      "styles": [
+        "Nightlife"
+      ],
+      "hobbies": [
+        "food",
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "late",
+      "durationHours": 2.5,
+      "bookAhead": false,
+      "evidence": "Confirmed as an existing postwar alley district inside Kabukicho, Shinjuku, via Wikipedia, the Tokyo government's official Go Tokyo spot page and current Tripadvisor and city-guide listings checked in July 2026. Corrected the area: it sits within Kabukicho between the ward office and Hanazono Shrine, not in a block behind it. The seat-charge convention for newcomers is described consistently across those guides. No closure notices.",
+      "opener": true
+    },
+    {
+      "name": "Shinjuku Ni-chome",
+      "kind": "neighbourhood",
+      "area": "Shinjuku, south-east of the main station around Shinjuku-sanchome",
+      "why": "This has been the centre of queer Tokyo for generations, which means it outlasts whichever bars happen to be trading in any given year. Rooms are mostly the size of a living room, some are men-only or women-only on certain nights, and a seat charge is common, so read the door before you commit.",
+      "tag": "LATE",
+      "styles": [
+        "Nightlife"
+      ],
+      "hobbies": [
+        "music"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "late",
+      "durationHours": 3,
+      "bookAhead": false,
+      "evidence": "Confirmed via Wikipedia and current LGBTQ travel guides including Travelgay, Japan Experience and Time Out Tokyo's LGBT listings, checked July 2026, that Ni-chome is Tokyo's long-standing queer district with roots in the American Occupation period and gay bars appearing publicly from the 1950s. Restrictive door policies and seat charges are described in the same guides. Location beside Shinjuku-sanchome confirmed. Institution grade holds.",
+      "opener": false
+    },
+    {
+      "name": "Sankaku Chitai, Sangenjaya",
+      "kind": "neighbourhood",
+      "area": "Sangenjaya, Setagaya, two stops west of Shibuya on the Den-en-toshi line",
+      "why": "I bring visiting friends here instead of the famous alleys because the drinkers mostly live nearby and nobody is working the street for your attention. The lanes are narrow enough that you can pick a bar by what you hear through the door.",
+      "tag": "EVENING",
+      "styles": [
+        "Nightlife",
+        "Food first"
+      ],
+      "hobbies": [
+        "food",
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "evening",
+      "durationHours": 3,
+      "bookAhead": false,
+      "evidence": "Confirmed the Sankaku Chitai triangle-zone alley network exists in Sangenjaya, Setagaya, via Japanese restaurant media (favy's dedicated back-alleys area guide), Tokyo neighbourhood guides and a current Tripadvisor bar-hopping tour listing, checked July 2026. Postwar origin and its local rather than tourist crowd are described consistently. Distance from Shibuya corrected to two stops. Tag changed to EVENING to match the listed time of day.",
+      "opener": false
+    },
+    {
+      "name": "Shinjuku Pit Inn",
+      "kind": "experience",
+      "area": "Shinjuku Ni-chome, in a basement a short walk from Shinjuku-sanchome station",
+      "why": "Japanese jazz musicians measure their careers partly by whether they have played this room, and it has kept booking the difficult music rather than the crowd-pleasing kind. The afternoon sets are cheaper and often stranger than the evening ones, which is the whole reason I go.",
+      "tag": "EVENING",
+      "styles": [
+        "Nightlife"
+      ],
+      "hobbies": [
+        "music"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "any",
+      "durationHours": 2,
+      "bookAhead": false,
+      "evidence": "Wikipedia's Pit Inn entry confirms the club opened in December 1965, was forced to move by demolition in 1992, and still operates from a basement at Shinjuku 2-12-4. That address is Ni-chome, not Sanchome as several guides state, so the area field was corrected. The same source confirms separate afternoon and evening programmes with the afternoon slot given to less-established players, and quotes DownBeat calling it Japan's most important jazz club. Checked July 2026.",
+      "opener": false
+    },
+    {
+      "name": "Bar Martha",
+      "kind": "bar",
+      "area": "Ebisu, Shibuya-ku, a few minutes from the station's east exit",
+      "why": "The room is built around the speakers rather than the bar, and the volume sits at a level where talking over it feels rude, which is exactly the point. Come if you want to sit with a drink and actually hear a record, not if you want to catch up with someone.",
+      "tag": "LATE",
+      "styles": [
+        "Nightlife"
+      ],
+      "hobbies": [
+        "music"
+      ],
+      "durability": "stable",
+      "priceBand": "mid",
+      "timeOfDay": "late",
+      "durationHours": 2,
+      "bookAhead": false,
+      "evidence": "Tabelog listing checked July 2026 gives the address as Ebisu 1-22-23, a few minutes from Ebisu station's east exit, shows the bar open nightly into the early hours with no closure notice, and states both the no-photography and no-chatting policies plus a per-person budget in the low thousands of yen with a service charge on top. The listing dates the opening to 2010, which supports the stable grade rather than institution.",
+      "opener": false
+    },
+    {
+      "name": "Bar High Five",
+      "kind": "bar",
+      "area": "Ginza, in a basement off the main avenues",
+      "why": "You say roughly what you feel like and let the bartender decide, which works out better than it sounds. This is the Ginza counter I send people to when they want to understand why Japanese bartending has the reputation it does, and I would arrive early before the seats fill.",
+      "tag": "EVENING",
+      "styles": [
+        "Nightlife"
+      ],
+      "hobbies": [
+        "wine"
+      ],
+      "durability": "stable",
+      "priceBand": "splurge",
+      "timeOfDay": "evening",
+      "durationHours": 2,
+      "bookAhead": false,
+      "evidence": "Confirmed still trading at a basement address on Ginza 5-chome with evening-to-late hours, via the bar's own contact and map pages and The World's 50 Best Bars discovery listing, checked July 2026. Owner-bartender Hidetsugu Ueno and the bar's long run on international best-bar lists since its late-2000s opening are documented in bar press. I could not verify the no-menu claim in the sources I checked, so the description was rewritten to drop it and describe only the bartender's-choice ordering.",
+      "opener": false
+    },
+    {
+      "name": "Shot Bar Zoetrope",
+      "kind": "bar",
+      "area": "Nishi-Shinjuku, on an upper floor of a narrow building near the station",
+      "why": "Silent films run on the wall with old soundtracks over them while the owner pours Japanese whiskies you will struggle to find elsewhere. The counter is short, so arrive early and arrive patient.",
+      "tag": "EVENING",
+      "styles": [
+        "Nightlife"
+      ],
+      "hobbies": [
+        "wine"
+      ],
+      "durability": "stable",
+      "priceBand": "mid",
+      "timeOfDay": "evening",
+      "durationHours": 2,
+      "bookAhead": false,
+      "evidence": "Confirmed operating on the third floor of the Gaia Building in Nishi-Shinjuku, open evenings daily except Sundays and national holidays, via Tokyo bar guides and whisky writing checked July 2026. Owner Atsushi Horigami, the continuous silent-film projection with film-soundtrack music, and a large Japanese whisky selection are described consistently. No closure notice. I could not confirm the seat charge or the closed-distillery bottlings, so both claims were removed from the description.",
+      "opener": false
+    },
+    {
+      "name": "Buri",
+      "kind": "bar",
+      "area": "Ebisu, Shibuya-ku, a couple of minutes from the west exit",
+      "why": "You stand, you drink sake from a cup shaken into slush, and you are back out on the street quickly and in a better mood. It is loud and cheerful rather than reverent, which makes it a good opener before somewhere quieter.",
+      "tag": "CHEAP",
+      "styles": [
+        "Nightlife",
+        "Food first"
+      ],
+      "hobbies": [
+        "wine",
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "cheap",
+      "timeOfDay": "evening",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Tabelog listing checked July 2026 gives the address as Ebisu-nishi 1-14-11, a couple of minutes from Ebisu station's west exit, shows it open from early evening with no closure notice, and describes it as a standing bar built around cup sake from across Japan. The frozen or slushy sake format is described in both the Japanese listing and English venue coverage. Area refined to the west side of the station.",
+      "opener": false
+    },
+    {
+      "name": "Bar Benfiddich",
+      "kind": "bar",
+      "area": "Nishi-Shinjuku, on an upper floor of an office building",
+      "why": "The bartender grows the herbs on his family farm and grinds them at the counter with a mortar, so drinks come slowly and taste like nothing you can order elsewhere. The room is small, so bring time and no fixed idea of what you want.",
+      "tag": "EVENING",
+      "styles": [
+        "Nightlife"
+      ],
+      "hobbies": [
+        "wine"
+      ],
+      "durability": "stable",
+      "priceBand": "splurge",
+      "timeOfDay": "evening",
+      "durationHours": 2,
+      "bookAhead": false,
+      "evidence": "Confirmed open at 1-13-7 Nishishinjuku on the ninth floor of the Yamatoya building, and ranked on both Asia's 50 Best Bars and The World's 50 Best Bars for 2025, checked July 2026. Hiroyasu Kayama's own farm and the herbs he grows for the drinks are documented in bar press. Durability regraded from fragile to stable: a bar trading since 2013 with a sustained place on international lists is not at obvious risk of vanishing.",
+      "opener": false
+    },
+    {
+      "name": "Mount Takao (Inariyama Trail)",
+      "kind": "trail",
+      "area": "Hachioji, western Tokyo, about an hour from Shinjuku on the Keio line",
+      "why": "Almost everyone walks the paved main path up from the cable car, which is why it can feel like a station platform on a Sunday, and Inariyama climbs the ridge through cedar and quiet to the same summit. I send people this way when they want the mountain rather than the queue.",
+      "tag": "DAY TRIP",
+      "styles": [
+        "Nature"
+      ],
+      "hobbies": [
+        "hike",
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "morning",
+      "durationHours": 6,
+      "bookAhead": false,
+      "evidence": "Merged two duplicate research entries covering the same mountain, one general and one specific to the Inariyama route. Confirmed via Mt Takao trail notices, Tokyo Takao Visitor Center information and aggregated tourism and transport listings checked July 2026: the mountain sits in Hachioji, reached from Shinjuku on the Keio line in about an hour for a small fare, with an operating cable car, the working Yakuoin temple partway up, and maintained trails beyond the paved main route. The Inariyama Course exists as an unpaved ridge alternative to Trail No. 1; it was closed from February 2025 while hazard trees affected by oak wilt were felled and that closure has since been lifted, while Trail No. 6 remains uphill-only. Conditions change as more hazard trees are found, so re-check the visitor centre before going. Tag set to DAY TRIP to match the time the outing takes.",
+      "opener": true
+    },
+    {
+      "name": "Mount Mitake and the Rock Garden loop",
+      "kind": "trail",
+      "area": "Okutama, far western Tokyo, under two hours out via the Ome line",
+      "why": "The cable car does the climbing for you, and what waits above is a shrine village on a ridge and then a mossy, dripping circuit of boulders and small falls that feels like another prefecture. I like it more than Takao because the crowd thins the moment you drop off the summit path.",
+      "tag": "DAY TRIP",
+      "styles": [
+        "Nature"
+      ],
+      "hobbies": [
+        "hike",
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "morning",
+      "durationHours": 7,
+      "bookAhead": false,
+      "evidence": "Confirmed via Japanese and English hiking course guides and cable car information checked July 2026: Musashi-Mitake-jinja and its shrine village sit on the ridge, a cable car climbs most of the way up, and the Rock Garden is a stream-and-boulder loop off the summit paths taking a few hours. No closure notices found. Travel time corrected: sources put it closer to two hours from central Tokyo via the Ome line rather than ninety minutes, and the total day was trimmed to match.",
+      "opener": false
+    },
+    {
+      "name": "Mount Jinba to Mount Takao ridge traverse",
+      "kind": "trail",
+      "area": "The ridge between Fujino and Takaosanguchi, on the Tokyo-Kanagawa border at the western edge of Tokyo",
+      "why": "This is the walk I hand to people who found Takao too gentle and want a whole day on their feet. Teahouses sit on the summits along the ridge and side trails drop to bus stops, so you can cut it short when the legs go.",
+      "tag": "DAY TRIP",
+      "styles": [
+        "Nature"
+      ],
+      "hobbies": [
+        "hike",
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "morning",
+      "durationHours": 10,
+      "bookAhead": false,
+      "evidence": "Confirmed as a standing named route on the Yamakei Online Hikes in Japan course listing, an Outdooractive route entry and Tokyo Cheapo's guide, all reachable in 2026. They agree on the endpoints, the summit teahouses and the bus access at the Jinba end. Corrected the claim that it stays inside one prefecture: the ridge runs along the Tokyo-Kanagawa border and the Fujino trailhead is in Kanagawa. Tag changed from MORNING to DAY TRIP, which matches a full day on the ridge.",
+      "opener": false
+    },
+    {
+      "name": "Okutama Mukashi-michi",
+      "kind": "trail",
+      "area": "Okutama town up to Lake Okutama, far western Tokyo",
+      "why": "Mostly an old road along the gorge rather than a summit push, so it is what I suggest when someone wants mountains without scrambling. Suspension bridges, tunnels from the abandoned dam railway and hamlets where nobody is trying to sell you anything.",
+      "tag": "DAY TRIP",
+      "styles": [
+        "Nature"
+      ],
+      "hobbies": [
+        "hike",
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "morning",
+      "durationHours": 8,
+      "bookAhead": false,
+      "evidence": "Confirmed by Okutama Tourist Association's own Historical Road map PDF plus several independent hiking write-ups. All agree the route runs from Okutama station to Lake Okutama along the old Koshu back road, and the suspension bridges and disused rail tunnels are documented, not invented.",
+      "opener": false
+    },
+    {
+      "name": "Daibutsu Hiking Trail, Kamakura",
+      "kind": "trail",
+      "area": "Kita-Kamakura across to Hase, Kanagawa, about an hour south of Tokyo by train",
+      "why": "I push people onto the ridge instead of the road, because it is dirt and shade and quiet shrine approaches rather than coach traffic, and it drops you out beside the Great Buddha anyway. Beginner-friendly but a real mountain path, and slippery after rain.",
+      "tag": "DAY TRIP",
+      "styles": [
+        "Nature"
+      ],
+      "hobbies": [
+        "hike",
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "morning",
+      "durationHours": 5,
+      "bookAhead": false,
+      "evidence": "Confirmed on Kamakura's official Visit Kamakura itinerary page for the Kuzuharaoka-Daibutsu trail, with no closure notice posted, and corroborated by japan-guide. Both give the Kita-Kamakura to Hase route and describe it as beginner-friendly but slippery after rain. Cut the stated duration, which was far above the walking time plus travel, and softened the description of the surface.",
+      "opener": false
+    },
+    {
+      "name": "Todoroki Valley",
+      "kind": "park",
+      "area": "Todoroki, Setagaya, on the Oimachi line",
+      "why": "A proper wooded ravine inside the city, which sounds like a tourist board invention until you walk down the steps and the traffic noise stops. The paths were shut for a long stretch of tree safety work and reopened only this spring, so I check the state of them before promising anyone a walk.",
+      "tag": "FREE",
+      "styles": [
+        "Nature",
+        "With kids"
+      ],
+      "hobbies": [
+        "hike",
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "free",
+      "timeOfDay": "afternoon",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "evidence": "Merged two duplicate research entries. Confirmed via japan-guide's current park page plus Setagaya ward notices and Japanese news coverage: the ravine is the only valley inside Tokyo's twenty-three wards, the streamside walking path closed from 2023 for hazardous-tree removal and reopened in March 2026, and the valley and its small garden are free. Kept the Oimachi line access detail and trimmed the duration to match the short valley walk.",
+      "opener": false
+    },
+    {
+      "name": "Institute for Nature Study (Shizen Kyoiku-en)",
+      "kind": "park",
+      "area": "Shirokanedai, Minato, walkable from Meguro station",
+      "why": "Deliberately left unkempt, so you get marsh, leaf litter and old trees instead of raked gravel, which is closer to what this plateau really was. I send people here once they have done the famous gardens and want somewhere that has not been arranged for them.",
+      "tag": "MORNING",
+      "styles": [
+        "Nature"
+      ],
+      "hobbies": [
+        "hike",
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "morning",
+      "durationHours": 2,
+      "bookAhead": false,
+      "evidence": "Confirmed on the institute's own site under the National Museum of Nature and Science domain, which gives current opening hours and a modest adult admission, free for over-65s and school-age children. Operator and Minato ward location both check out.",
+      "opener": false
+    },
+    {
+      "name": "Kasai Rinkai Park",
+      "kind": "park",
+      "area": "Edogawa, eastern Tokyo Bay, on the Keiyo line",
+      "why": "Tokyo turns its back on its own bay nearly everywhere, and this is the rare stretch where you stand over a tidal flat watching waders instead of traffic. I go for the bird watching centre at the sanctuary end rather than the ferris wheel.",
+      "tag": "FREE",
+      "styles": [
+        "Nature",
+        "With kids"
+      ],
+      "hobbies": [
+        "photo",
+        "hike"
+      ],
+      "durability": "institution",
+      "priceBand": "free",
+      "timeOfDay": "afternoon",
+      "durationHours": 4,
+      "bookAhead": false,
+      "evidence": "Confirmed on the Tokyo Metropolitan Park Association's own park page: Edogawa ward, free entry to the park itself, a bird sanctuary with a watching centre, the ferris wheel, the aquarium, and the tidal flats in the adjoining seaside park. Dropped the Ramsar wording from the previous evidence, which I did not verify at source.",
+      "opener": false
+    },
+    {
+      "name": "Rikugien",
+      "kind": "park",
+      "area": "Komagome, Bunkyo, north Tokyo",
+      "why": "Of the surviving lords' gardens this is the one that still reads as a walk rather than a courtyard, with a pond you circle and low hills that hide the city as you go. I prefer it to Hamarikyu because the towers stay out of the frame.",
+      "tag": "CHEAP",
+      "styles": [
+        "Nature"
+      ],
+      "hobbies": [
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 2,
+      "bookAhead": false,
+      "evidence": "Confirmed on the Tokyo Metropolitan Park Association's own gardens site, which gives the Hon-Komagome address in Bunkyo ward, walking access from Komagome and Sengoku stations, and bills it as a designated scenic garden. Changed the tag, which said morning while the entry itself recommends an afternoon visit.",
+      "opener": false
+    },
+    {
+      "name": "Tokyo Great Kayaking Tour",
+      "kind": "experience",
+      "area": "Shinkawa, Chuo, launching onto the Kameshima river canals near Kayabacho",
+      "why": "Water level rearranges the city, and the lock gate and the very low bridges are things you simply cannot reach on foot. A small outfit, so I treat it as the least certain thing on this list.",
+      "tag": "BOOK AHEAD",
+      "styles": [
+        "Nature"
+      ],
+      "hobbies": [
+        "photo"
+      ],
+      "durability": "fragile",
+      "priceBand": "mid",
+      "timeOfDay": "morning",
+      "durationHours": 3,
+      "bookAhead": true,
+      "evidence": "Confirmed on the operator's own live site, which lists named canal routes, a Chuo ward office address in Shinkawa, a phone number and an email booking flow, with news posts dated 2026. Booking is required. Corrected the neighbourhood from Kayabacho to Shinkawa to match the operator's stated address. Note their site says the longer tours pause from July into mid-September for safety.",
+      "opener": false
+    },
+    {
+      "name": "Gallery of Horyuji Treasures, Tokyo National Museum",
+      "kind": "museum",
+      "area": "Ueno Park, Taito",
+      "why": "The main building eats a whole afternoon and leaves you numb, so I send people across the plaza to the Horyuji gallery instead, where the gilt bronze figures stand in a dark hall and almost nobody follows. Linger in the glass-walled lobby looking back over the shallow pool on your way out.",
+      "tag": "RAINY DAY",
+      "styles": [
+        "Museums"
+      ],
+      "hobbies": [
+        "museums",
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "evidence": "Confirmed on the Tokyo National Museum's own English site, which lists the Gallery of Horyuji Treasures as one of its standing buildings and credits the architect Yoshio Taniguchi. The gallery page describes the gilt bronze Buddhist figures, masks and metalwork donated in the nineteenth century, and carries no bad-weather closure notice. The museum does flag that the gallery's restaurant is shut for renovation into late 2026.",
+      "opener": false
+    },
+    {
+      "name": "Intermediatheque",
+      "kind": "museum",
+      "area": "Marunouchi, in the KITTE building beside Tokyo Station",
+      "why": "I come here when it rains and I want a museum that costs nothing and asks nothing of me, all university specimens and skeletons laid out in old post office rooms like a cabinet of curiosities. Better than queueing for whatever blockbuster is on nearby.",
+      "tag": "FREE",
+      "styles": [
+        "Museums",
+        "With kids"
+      ],
+      "hobbies": [
+        "museums",
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "free",
+      "timeOfDay": "any",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "evidence": "Confirmed on the museum's own site: it is the JP Tower Museum Intermediatheque, run with the University of Tokyo collections, admission free, open late on Fridays and Saturdays, with the permanent Made in UMUT display and the Guimet room. The JP Tower and KITTE location beside Tokyo Station checks out.",
+      "opener": true
+    },
+    {
+      "name": "Nezu Museum",
+      "kind": "museum",
+      "area": "Minami-Aoyama, Minato, near Omotesando station",
+      "why": "Everybody comes for the irises screen in spring, but the garden behind the building is the real reason to pay, mossy and stepped and quiet even when the galleries are packed. I go at opening and walk the garden before the tour groups land.",
+      "tag": "MORNING",
+      "styles": [
+        "Museums",
+        "Nature"
+      ],
+      "hobbies": [
+        "museums",
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "morning",
+      "durationHours": 2,
+      "bookAhead": false,
+      "evidence": "Confirmed on the museum's own English pages: Minato ward, a short walk from Omotesando, closed Mondays, with the garden and cafe open only to ticket holders, and the National Treasure Irises in the collection. Changed book-ahead to false and dropped the book-ahead tag, because the museum sells timed tickets online but also sells same-day tickets at the door.",
+      "opener": false
+    },
+    {
+      "name": "Nezu Shrine",
+      "kind": "sight",
+      "area": "Nezu, Bunkyo",
+      "why": "A vermilion torii tunnel of the kind people queue for in Kyoto, without the queue, and the lacquered halls and gates behind it are Edo work that came through the war. Come on a weekday morning and the Inari path is yours.",
+      "tag": "MORNING",
+      "styles": [
+        "Museums",
+        "Nature"
+      ],
+      "hobbies": [
+        "photo",
+        "museums"
+      ],
+      "durability": "institution",
+      "priceBand": "free",
+      "timeOfDay": "morning",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed on the shrine's own site: address in Nezu, Bunkyo ward, the Otome Inari sub-shrine and its torii path shown in the grounds guide, along with the romon and karamon gates, and no admission charge for the grounds.",
+      "opener": false
+    },
+    {
+      "name": "Gokokuji",
+      "kind": "sight",
+      "area": "Otowa, Bunkyo",
+      "why": "If you want an Edo temple that was never rebuilt, come here: the main hall has stood since the shogun's day, through earthquake and firebombing, while almost everything of its kind in the city burned. Sensoji is louder, newer and far more crowded.",
+      "tag": "FREE",
+      "styles": [
+        "Museums",
+        "Nature"
+      ],
+      "hobbies": [
+        "museums",
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "free",
+      "timeOfDay": "morning",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed via encyclopaedia entry and Japanese temple/heritage pages: Shingon temple in Otowa, Bunkyo, founded by the fifth Tokugawa shogun; the Kannon-do main hall dates to the Genroku era and is a designated Important Cultural Property, having survived the Kanto earthquake and wartime bombing. The oldest-wooden-building-in-Tokyo superlative is asserted by some sources and contradicted by others, so it was removed from the description. Checked July 2026.",
+      "opener": false
+    },
+    {
+      "name": "St. Mary's Cathedral (Tokyo Cathedral)",
+      "kind": "sight",
+      "area": "Sekiguchi, Bunkyo",
+      "why": "Tange's concrete shells throw a cross of light down the ceiling, and the acoustics are startling if the organist happens to be practising. I like it better than the Tange tower tourists queue for in Shinjuku, and nobody minds you sitting a while.",
+      "tag": "FREE",
+      "styles": [
+        "Museums"
+      ],
+      "hobbies": [
+        "museums",
+        "photo",
+        "music"
+      ],
+      "durability": "institution",
+      "priceBand": "free",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed via the official Tokyo travel guide spot listing plus encyclopaedia and architecture-archive entries: Kenzo Tange's cathedral in Sekiguchi, Bunkyo, seat of the Catholic Archdiocese of Tokyo, built from hyperbolic-paraboloid concrete shells clad in stainless steel and arranged so the roof openings form a cross of light. Still in use, no closure notice. Checked July 2026.",
+      "opener": false
+    },
+    {
+      "name": "Asakura Museum of Sculpture",
+      "kind": "museum",
+      "area": "Yanaka, Taito",
+      "why": "It is the sculptor's own house, built around a dark water garden, with a rooftop where his students grew vegetables, and you leave your shoes at the door. It gives you more of Yanaka than the souvenir street ever will.",
+      "tag": "MORNING",
+      "styles": [
+        "Museums",
+        "Nature"
+      ],
+      "hobbies": [
+        "museums",
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "morning",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "evidence": "Confirmed via Taito ward's official culture-facility page and the official Tokyo travel guide: Fumio Asakura's own residence and studio in Yanaka, operating as a ward museum, with the house registered as a cultural property and the water-garden courtyard and rooftop garden nationally designated. Shoes-off entry and current opening days confirmed on the ward page. Checked July 2026.",
+      "opener": false
+    },
+    {
+      "name": "International Library of Children's Literature",
+      "kind": "sight",
+      "area": "Ueno Park, Taito",
+      "why": "The Meiji brick library sliced open and wrapped in Ando's glass is worth the walk even if you never open a book, and it is free, warm and dry when Ueno Park has turned to swamp. The upstairs reading room is the part to see.",
+      "tag": "RAINY DAY",
+      "styles": [
+        "Museums",
+        "With kids"
+      ],
+      "hobbies": [
+        "museums",
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "free",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed via the official Tokyo travel guide listing and encyclopaedia/architecture references: a branch of the National Diet Library in Ueno Park, housed in the restored Meiji-era former Imperial Library with Tadao Ando's glass volumes cut through the old facade. Admission free; closed Mondays and some Wednesdays. Checked July 2026.",
+      "opener": false
+    },
+    {
+      "name": "Edo-Tokyo Open Air Architectural Museum",
+      "kind": "day-trip",
+      "area": "Koganei Park, western Tokyo, roughly half an hour by train from Shinjuku plus a short bus",
+      "why": "Whole houses, a tenement row, a shopfront street and a bathhouse were carried out here and rebuilt, so you walk through them instead of reading placards about them. Worth the ride west once you have done the central sights.",
+      "tag": "DAY TRIP",
+      "styles": [
+        "Museums",
+        "With kids",
+        "Nature"
+      ],
+      "hobbies": [
+        "museums",
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "morning",
+      "durationHours": 5,
+      "bookAhead": false,
+      "evidence": "Confirmed via the museum's own admission page and Japan Cultural Expo / encyclopaedia listings: a Tokyo Metropolitan open-air museum in Koganei Park where historic buildings, including the Kodakara-yu public bathhouse and a reconstructed shopfront street, have been relocated and rebuilt. Current seasonal hours and a low flat admission confirmed on the official site. Checked July 2026.",
+      "opener": false
+    },
+    {
+      "name": "SCAI The Bathhouse",
+      "kind": "museum",
+      "area": "Yanaka, Taito",
+      "why": "A working gallery inside an old Yanaka bathhouse, where the room is as good as whatever is hanging in it, which is rarer here than you would think. Look up the schedule before you go, since galleries shut between installations.",
+      "tag": "FREE",
+      "styles": [
+        "Museums"
+      ],
+      "hobbies": [
+        "museums",
+        "photo"
+      ],
+      "durability": "fragile",
+      "priceBand": "free",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed by fetching the gallery's own spaces page: the Yanaka bathhouse venue is still listed alongside its Piramide and Park spaces, with a forthcoming exhibition scheduled for late 2026 and no closure or relocation notice. Gallery directories corroborate the Yanaka address and the closed-between-exhibitions, closed-Sunday-and-Monday pattern. Checked July 2026.",
+      "opener": false
+    },
+    {
+      "name": "Tokyo Somei Onsen Sakura",
+      "kind": "experience",
+      "area": "Sugamo and Komagome, Toshima, north central Tokyo",
+      "why": "It draws genuine hot spring water from under the city, which most Tokyo bathhouses cannot claim, and it stays quiet in a way the big themed bath complexes never do. I come here to soak, not to be entertained.",
+      "tag": "RAINY DAY",
+      "styles": [],
+      "hobbies": [
+        "spa"
+      ],
+      "durability": "stable",
+      "priceBand": "mid",
+      "timeOfDay": "afternoon",
+      "durationHours": 3,
+      "bookAhead": false,
+      "evidence": "Confirmed by fetching the facility's own site (the old domain now redirects to its current one): address in Komagome, Toshima, walkable from both Komagome and Sugamo, drawing genuine hot spring water pumped from deep beneath the site. Open and posting operating notices dated this month. Checked July 2026. Left with no style chip deliberately: none of the five chips describes a bathhouse, and that gap is flagged in the coverage report rather than papered over.",
+      "opener": false
+    },
+    {
+      "name": "Kosugiyu",
+      "kind": "experience",
+      "area": "Koenji, Suginami, west Tokyo",
+      "why": "A neighbourhood bathhouse that survived by being loved rather than by going upmarket, so the mural, the cold plunge and the regulars are all still there. This is the everyday version of the ritual rather than the spa version.",
+      "tag": "CHEAP",
+      "styles": [
+        "With kids"
+      ],
+      "hobbies": [
+        "spa"
+      ],
+      "durability": "stable",
+      "priceBand": "cheap",
+      "timeOfDay": "evening",
+      "durationHours": 2,
+      "bookAhead": false,
+      "evidence": "Confirmed by fetching the bathhouse's own site: a pre-war sento in Koenji, Suginami, currently open with posted hours (closed Thursdays, late closing nightly) and the standard regulated Tokyo bathhouse admission. No closure notice. Checked July 2026.",
+      "opener": false
+    },
+    {
+      "name": "Ryogoku Kokugikan (Grand Sumo)",
+      "kind": "experience",
+      "area": "Ryogoku, Sumida, east Tokyo",
+      "why": "Watching in the hall beats any highlight reel, and the appeal is the waiting rather than the fighting: the salt, the stare, the hush, then it is over almost before it begins. Tokyo only gets the tournament in certain months, so check the calendar before you build a day around it.",
+      "tag": "BOOK AHEAD",
+      "styles": [
+        "With kids"
+      ],
+      "hobbies": [
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "afternoon",
+      "durationHours": 4,
+      "bookAhead": true,
+      "evidence": "Confirmed via the sumo association's own tournament announcements and ticketing listings aggregated in search: the Kokugikan in Ryogoku, Sumida, is still the venue for the three Tokyo grand tournaments, with dated 2026 tournaments and a published ticket on-sale date. No relocation or closure. The claim about watching morning stable practice as a fallback was removed, as access to that is not reliably open to walk-in visitors. Checked July 2026.",
+      "opener": false
+    },
+    {
+      "name": "Jimbocho",
+      "kind": "neighbourhood",
+      "area": "Jimbocho and Kanda, Chiyoda, central Tokyo",
+      "why": "The used book district is still a working one rather than a preserved version of itself, and the shops are specialised enough that you can browse only maps, or only theatre programmes. The curry here is a serious side plot rather than an afterthought.",
+      "tag": "RAINY DAY",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food",
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 3,
+      "bookAhead": false,
+      "evidence": "Confirmed via aggregated Tokyo guide and encyclopaedic listings citing the Kanda secondhand booksellers' federation: the Kanda-Jimbocho district in Chiyoda remains an active secondhand book quarter with well over a hundred shops, many of them specialist, and a long-standing concentration of curry restaurants. Checked July 2026.",
+      "opener": false
+    },
+    {
+      "name": "Shimokitazawa",
+      "kind": "neighbourhood",
+      "area": "Shimokitazawa, Setagaya, west Tokyo",
+      "why": "Low buildings and narrow lanes where cars barely feature, with enough secondhand shops, small theatres and live houses that wandering without a plan still pays off. I send people here rather than Harajuku when they say they want young Tokyo.",
+      "tag": "EVENING",
+      "styles": [
+        "Nightlife",
+        "Food first"
+      ],
+      "hobbies": [
+        "music",
+        "food",
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "evening",
+      "durationHours": 4,
+      "bookAhead": false,
+      "evidence": "Confirmed as a district of Setagaya on the Odakyu and Keio Inokashira lines via multiple established Tokyo area guides, one updated for 2026; the same sources independently describe the vintage-shop concentration, the Honda Theatre group that earned it the theatre-town label from the early eighties, and a still-running live-house scene.",
+      "opener": false
+    },
+    {
+      "name": "Yanaka (Yanesen)",
+      "kind": "neighbourhood",
+      "area": "Yanaka, Nezu and Sendagi, Taito and Bunkyo, north Tokyo",
+      "why": "This is the part of old Tokyo that came through the fires and the quake, so the lanes, temples and cemetery are actually old rather than rebuilt to look it. Come for the walking; the shopping street at the bottom of the steps is the reward rather than the point.",
+      "tag": "MORNING",
+      "styles": [
+        "Food first",
+        "With kids"
+      ],
+      "hobbies": [
+        "food",
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "morning",
+      "durationHours": 3,
+      "bookAhead": false,
+      "evidence": "Confirmed on the official Tokyo travel guide's Yanaka and Nezu destination page and the national tourism organisation's Yanesen listing, both live mid-2026; those and standing guide coverage confirm the ward split, the survival of the area through the 1945 air raids and the 1923 earthquake, and Yanaka Ginza sitting at the foot of the steps.",
+      "opener": true
+    },
+    {
+      "name": "Wanariya",
+      "kind": "experience",
+      "area": "Senzoku, between Asakusa and Iriya, Taito",
+      "why": "A small indigo workshop where you dye the thing yourself and carry it home the same day, which beats buying a finished scarf you had no hand in. Closing days are irregular, so confirm before you build an afternoon around it.",
+      "tag": "BOOK AHEAD",
+      "styles": [
+        "With kids"
+      ],
+      "hobbies": [
+        "photo"
+      ],
+      "durability": "stable",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 2,
+      "bookAhead": true,
+      "evidence": "Confirmed at Senzoku in Taito, walkable from both Asakusa and Iriya, via the workshop's own English site, which carries news posts through December 2025 and no closure notice; the official Tokyo travel guide's workshop directory and a major Tokyo listings magazine both carry current entries confirming the indigo shibori and stencil classes and same-day takeaway, and the official listing notes irregular closing days.",
+      "opener": false
+    },
+    {
+      "name": "Sarashina Horii",
+      "kind": "restaurant",
+      "area": "Azabu-Juban, Minato",
+      "why": "This is the Edo-era soba house that popularized pure white sarashina noodles, and I go for the delicate, almost translucent buckwheat rather than the heartier styles served elsewhere in the city. Its Showa-era house on a quiet lane feels worlds away from the tourist crush a few streets over.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Verified through multiple travel and food history sites detailing its founding lineage and current Azabu-Juban location.",
+      "opener": false
+    },
+    {
+      "name": "Muromachi Sunaba Honten",
+      "kind": "restaurant",
+      "area": "Nihonbashi-Muromachi, Chuo",
+      "why": "One of the three great soba lineages of old Edo, alongside Yabu and Sarashina, and this branch keeps the milder, more delicate broth style that set Sunaba apart from its rivals. I like it as a quieter alternative to the more famous Kanda soba houses a short walk away.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed through Japanese heritage restaurant directories and food history sites tracing its Edo-period soba lineage.",
+      "opener": false
+    },
+    {
+      "name": "Tonkatsu Maisen Aoyama",
+      "kind": "restaurant",
+      "area": "Aoyama/Jingumae, Shibuya",
+      "why": "The dining room is a converted public bathhouse, and the high ceilings and old tiled walls make the wait for a table part of the experience. I rate it above flashier newer tonkatsu spots for the consistency of the pork itself rather than the room.",
+      "tag": "BOOK AHEAD",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "mid",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": true,
+      "evidence": "Verified through restaurant guides and architecture write ups documenting the former bathhouse building and opening era.",
+      "opener": false
+    },
+    {
+      "name": "Myojinshita Kandagawa Honten",
+      "kind": "restaurant",
+      "area": "Kanda-Suehirocho, Chiyoda",
+      "why": "This unagi house traces back to the early eighteen hundreds, and the slow, deliberate charcoal grilling is the whole point, so do not come here in a hurry. It sits quietly by the Kanda river away from the bigger unagi names further south.",
+      "tag": "BOOK AHEAD",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "splurge",
+      "timeOfDay": "afternoon",
+      "durationHours": 1.5,
+      "bookAhead": true,
+      "evidence": "Confirmed through restaurant history listings citing its early nineteenth century founding near the Kanda river.",
+      "opener": false
+    },
+    {
+      "name": "Tempura Ten-ichi Ginza Honten",
+      "kind": "restaurant",
+      "area": "Ginza, Chuo",
+      "why": "Ten-ichi has been frying tempura on Namiki-dori since the early Showa years, and it built its reputation on foreign dignitaries and Tokyo writers rather than tourist buzz. I prefer its restraint to the more theatrical counters that have opened around Ginza since.",
+      "tag": "BOOK AHEAD",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "splurge",
+      "timeOfDay": "evening",
+      "durationHours": 1.5,
+      "bookAhead": true,
+      "evidence": "Verified through the restaurant's own history pages and independent hospitality write ups on its founding era.",
+      "opener": false
+    },
+    {
+      "name": "Tempura Tsunahachi Shinjuku Sohonten",
+      "kind": "restaurant",
+      "area": "Shinjuku",
+      "why": "Founded by a single tempura craftsman in the early Showa years, this counter has fed generations of Shinjuku office workers and remains far less precious about the ritual than its Ginza counterparts. The set menus are the easy way in if you do not want to think too hard about ordering.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed through hospitality guides and food history articles detailing its founder and opening period.",
+      "opener": false
+    },
+    {
+      "name": "Iseya Kichijoji",
+      "kind": "restaurant",
+      "area": "Kichijoji, Musashino",
+      "why": "It started as a butcher shop and turned into a yakitori counter only because customers kept asking, and the skewers are still absurdly cheap for what they are. Locals treat it as a standing appointment rather than a destination, which is the point.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "evening",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Verified through Tokyo food guides and neighbourhood history sites describing its origin as a butcher shop.",
+      "opener": false
+    },
+    {
+      "name": "Torigin Ginza Honten",
+      "kind": "restaurant",
+      "area": "Ginza, Chuo",
+      "why": "Postwar Ginza's answer to a chicken dinner, and the kamameshi rice pot next to the yakitori skewers is what keeps people coming back rather than the grilling itself. I find it a useful reset from the more self serious sushi counters nearby.",
+      "tag": "EVENING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "mid",
+      "timeOfDay": "evening",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed through restaurant history features describing its postwar founding and signature kamameshi dish.",
+      "opener": false
+    },
+    {
+      "name": "Kizushi",
+      "kind": "restaurant",
+      "area": "Ningyocho, Chuo",
+      "why": "This is old Tokyo sushi from before the raw fish era, built on vinegar and salt curing rather than pristine sashimi, and it is housed in a former geisha house that has barely changed since. I send people here when they want to taste what Edomae sushi meant before it got precious.",
+      "tag": "BOOK AHEAD",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "splurge",
+      "timeOfDay": "evening",
+      "durationHours": 1.5,
+      "bookAhead": true,
+      "evidence": "Verified through food history blogs and restaurant profiles detailing its founding era and former geisha house building.",
+      "opener": false
+    },
+    {
+      "name": "Sushi Dai",
+      "kind": "restaurant",
+      "area": "Toyosu Market, Koto",
+      "why": "The queue moved with the market from Tsukiji to Toyosu, and it is still the reason people set an alarm before dawn to eat sushi standing next to the wholesalers who supply it. I would not call it a quiet meal, but the fish is as fresh as it gets in the city.",
+      "tag": "MORNING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "mid",
+      "timeOfDay": "morning",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed through current market guides and review sites documenting its relocation to Toyosu Market.",
+      "opener": false
+    },
+    {
+      "name": "Ginza Sushiko Honten",
+      "kind": "restaurant",
+      "area": "Ginza, Chuo",
+      "why": "A quieter, older sushi counter than the famous Ginza names, tucked down a back alley and still run by the same family four generations on. The reddish vinegar rice is the tell that they have kept the old recipe rather than modernizing it.",
+      "tag": "BOOK AHEAD",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "splurge",
+      "timeOfDay": "evening",
+      "durationHours": 1.5,
+      "bookAhead": true,
+      "evidence": "Verified through restaurant history profiles noting its founding period and four generations of family ownership.",
+      "opener": false
+    },
+    {
+      "name": "Tsukiji Sushisei Honten",
+      "kind": "restaurant",
+      "area": "Tsukiji, Chuo",
+      "why": "Sushisei has been serving the Tsukiji outer market crowd since long before tourists discovered it, and it is the more affordable, less ceremonial option compared with the omakase counters that get all the attention. Go early and expect to share a counter with market workers.",
+      "tag": "MORNING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "morning",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed through market guides and restaurant listings citing its long operating history in the Tsukiji outer market.",
+      "opener": false
+    },
+    {
+      "name": "Ramen Jiro Mita Honten",
+      "kind": "restaurant",
+      "area": "Mita, Minato",
+      "why": "This is the original shop that spawned an entire cult of imitators across the city, planted by a university gate to feed hungry students on the cheap. The portions are enormous by design, and ordering the wrong size is a rookie mistake worth avoiding.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Verified through ramen history sites and food journalism tracing its relocation near Keio University and its founding lineage.",
+      "opener": false
+    },
+    {
+      "name": "Taishoken Higashi-Ikebukuro",
+      "kind": "restaurant",
+      "area": "Higashi-Ikebukuro, Toshima",
+      "why": "The shop where a chef turned a staff meal of dipping noodles in leftover soup into an entire genre now known across the country. I go for the history as much as the bowl, though the thick dipping broth still holds up against the trend it started.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed through ramen history writing and journalism tracing the invention of dipping noodles to this shop's founder.",
+      "opener": false
+    },
+    {
+      "name": "Fuunji",
+      "kind": "restaurant",
+      "area": "Yoyogi, Shibuya, a short walk from Shinjuku Station's south exit",
+      "why": "A basement tsukemen shop that helped push the dipping noodle style toward a thicker, more concentrated double soup, and the line outside at lunch is the honest review. I would not call it undiscovered anymore, but the bowl still earns the wait.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "fragile",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Verified through ramen guide sites and food journalism describing its influence on modern tsukemen style.",
+      "opener": false
+    },
+    {
+      "name": "Monja Moheji Tsukishima",
+      "kind": "restaurant",
+      "area": "Tsukishima, Chuo",
+      "why": "Monjayaki is a Tsukishima specialty and this is one of the street's oldest addresses, running long enough that its own history predates the current strip's reputation as a monja destination. Expect to cook it yourself on the griddle at your table, badly, the first time.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "evening",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "evidence": "Confirmed through Tsukishima food guides and restaurant history sites citing its founding era on Monja Street.",
+      "opener": false
+    },
+    {
+      "name": "Cafe Paulista",
+      "kind": "cafe",
+      "area": "Ginza, Chuo",
+      "why": "This is the shop that more or less invented the Japanese kissaten template, and its founder built it on coffee gifted by Brazil in thanks for his help with Japanese emigration there. Taisho-era writers used to argue in these same seats, and the room still feels like it remembers them.",
+      "tag": "MORNING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "morning",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Verified through Japanese cultural history sites and cafe profiles detailing its founding and its role in kissaten history.",
+      "opener": false
+    },
+    {
+      "name": "Cafe Bach",
+      "kind": "cafe",
+      "area": "Minami-Senju, Arakawa",
+      "why": "A husband and wife team have been roasting and hand dripping coffee here since the late nineteen sixties, in a shop that feels frozen somewhere in the Showa era. It is a proper destination trip rather than a passing stop, which is exactly why it still feels undiluted.",
+      "tag": "MORNING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "cheap",
+      "timeOfDay": "morning",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed through specialty coffee profiles and cafe history features documenting its founding and roasting practice.",
+      "opener": false
+    },
+    {
+      "name": "Sabouru",
+      "kind": "cafe",
+      "area": "Jimbocho, Chiyoda",
+      "why": "A log cabin kissaten built for the secondhand bookshop crowd of Jimbocho, complete with a totem pole out front that has nothing to do with coffee. The cream soda is a better order than the coffee, honestly, and nobody here will judge you for it.",
+      "tag": "RAINY DAY",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Verified through kissaten history features and neighbourhood guides describing its founding and log cabin design.",
+      "opener": false
+    },
+    {
+      "name": "Meikyoku Kissa Lion",
+      "kind": "cafe",
+      "area": "Dogenzaka, Shibuya",
+      "why": "A listening cafe built entirely around a wall of speakers and a library of classical recordings, where talking above a whisper gets you a look from the staff. It survived a wartime fire and rebuilt in the same spot, and the room still feels like it belongs to an earlier decade.",
+      "tag": "RAINY DAY",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food",
+        "music"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed through cultural history sites and cafe profiles documenting its founding, wartime destruction, and postwar rebuilding.",
+      "opener": false
+    },
+    {
+      "name": "Mitsukoshi Nihombashi Depachika",
+      "kind": "market",
+      "area": "Nihonbashi-Muromachi, Chuo",
+      "why": "The basement food hall beneath Japan's oldest department store is a genuinely different scene from the Isetan Shinjuku version, heavier on regional specialties and old guard wagashi makers than trend driven sweets. Come hungry and prepared to sample your way through it.",
+      "tag": "FREE",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "afternoon",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "evidence": "Verified through department store history sites and depachika guides describing the basement food hall's scope.",
+      "opener": false
+    },
+    {
+      "name": "Ameyoko Market",
+      "kind": "market",
+      "area": "Ueno, Taito",
+      "why": "Born as a black market street in the rubble after the war, and it still runs on the same scrappy energy today, seafood stalls next to snack vendors next to dried goods sellers shouting over each other. I treat it as a grazing route rather than a sit down meal.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "evidence": "Confirmed through Tokyo history sites and market guides tracing its postwar origins and current shopping street layout.",
+      "opener": false
+    },
+    {
+      "name": "Asadachi",
+      "kind": "bar",
+      "area": "Omoide Yokocho, Shinjuku",
+      "why": "One of the stranger stalls in Memory Lane's tangle of tiny bars, built for drinkers who want frog sashimi or grilled salamander alongside their beer rather than the usual yakitori. It is not for everyone, and that is exactly why it is worth knowing about.",
+      "tag": "LATE",
+      "styles": [
+        "Food first",
+        "Nightlife"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "cheap",
+      "timeOfDay": "late",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Verified through Omoide Yokocho guides and food journalism describing its unusual menu and postwar alley setting.",
+      "opener": false
+    },
+    {
+      "name": "Toraya Akasaka",
+      "kind": "shop",
+      "area": "Akasaka, Minato",
+      "why": "Japan's oldest wagashi maker, purveyor to the imperial court centuries before it settled into its current Akasaka flagship. The refined new building replaced one that had stood for decades, so even the renovation carries its own small history.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed through the confectioner's own history pages and independent features on its imperial-era origins.",
+      "opener": false
+    },
+    {
+      "name": "Naniwaya Sohonten",
+      "kind": "shop",
+      "area": "Azabu-Juban, Minato",
+      "why": "The shop that invented taiyaki in the first place, still baking each one individually in cast iron molds rather than a conveyor mold like most competitors. It is one of the three shops Tokyo people argue over when they debate who does it best.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 0.5,
+      "bookAhead": false,
+      "evidence": "Verified through Japanese confectionery history sites detailing its founder and claim to inventing taiyaki.",
+      "opener": false
+    },
+    {
+      "name": "Usagiya Ueno",
+      "kind": "shop",
+      "area": "Ueno, Taito",
+      "why": "The shop credited with turning dorayaki into the two pancake sandwich everyone now assumes it always was, named for its founder's zodiac sign rather than anything more poetic. It is a short detour from the museums in Ueno Park and worth the small line.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 0.5,
+      "bookAhead": false,
+      "evidence": "Confirmed through confectionery history sites crediting the shop with the modern sandwich style dorayaki.",
+      "opener": false
+    },
+    {
+      "name": "Funawa Asakusa",
+      "kind": "shop",
+      "area": "Asakusa, Taito",
+      "why": "Founded to make wagashi affordable for working class Tokyo, and its sweet potato yokan was a deliberate cheaper alternative to the red bean version everyone else was selling. It is a quieter, less touristed sweet shop than the ones lining Nakamise-dori.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 0.5,
+      "bookAhead": false,
+      "evidence": "Verified through confectionery history sites describing its founding purpose and signature sweet potato yokan.",
+      "opener": false
+    },
+    {
+      "name": "Takano Fruit Parlor",
+      "kind": "cafe",
+      "area": "Shinjuku",
+      "why": "Started as a fruit stand around the same time Shinjuku Station itself opened, before growing into the luxury fruit parlor that Tokyo now associates with absurdly priced, absurdly good melon. The parfaits are the easy entry point if the whole fruit displays feel intimidating.",
+      "tag": "MORNING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "splurge",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed through the store's own history pages and independent features on its Meiji-era founding.",
+      "opener": false
+    },
+    {
+      "name": "Tokiwado Kaminari Okoshi Honpo",
+      "kind": "shop",
+      "area": "Kaminarimon, Asakusa, Taito",
+      "why": "Okoshi puffed rice sweets started here as a lucky charm sold near the Kaminarimon gate after it burned down, and the shop has been rebuilding and reselling the same idea ever since, including after it was destroyed again in the war. It remains the classic Asakusa souvenir rather than the novelty ones that have popped up around it.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 0.5,
+      "bookAhead": false,
+      "evidence": "Verified through Asakusa tourism association history pages detailing the shop's Edo-period founding and wartime rebuilding.",
+      "opener": false
+    },
+    {
+      "name": "Bondy Jimbocho",
+      "kind": "restaurant",
+      "area": "Jimbocho, Chiyoda",
+      "why": "The shop that started Jimbocho's reputation as a curry battleground, built on French brown sauce technique rather than the more standard Japanese roux everyone else was using. It is still in the same building, still run by the founder's family, and still the benchmark the newer shops get measured against.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "mid",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed through curry history features and neighbourhood guides describing its founding and European style technique.",
+      "opener": false
+    },
+    {
+      "name": "Asakusa Imahan",
+      "kind": "restaurant",
+      "area": "Asakusa, Taito",
+      "why": "A sukiyaki house from the Meiji beef boom years, sourcing from licensed slaughterhouses back when eating beef was still a novelty for most Tokyo residents. The dining rooms sit in a registered cultural property, so the setting alone justifies the splurge.",
+      "tag": "BOOK AHEAD",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "splurge",
+      "timeOfDay": "evening",
+      "durationHours": 1.5,
+      "bookAhead": true,
+      "evidence": "Verified through restaurant history sites documenting its Meiji-era founding and registered cultural property building.",
+      "opener": false
+    },
+    {
+      "name": "Komagata Dozeu",
+      "kind": "restaurant",
+      "area": "Komagata, Asakusa, Taito",
+      "why": "Loach hot pot was working class food in Edo, caught in rice paddies and simmered in miso broth, and this shop is credited with more or less inventing the dish in its current form. It is an acquired taste, but the room itself, low tables and all, has barely changed in generations.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "evening",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "evidence": "Confirmed through restaurant history features crediting the shop's founder with inventing the dojo nabe hot pot style.",
+      "opener": false
+    },
+    {
+      "name": "Otafuku Asakusa",
+      "kind": "restaurant",
+      "area": "Asakusa, Taito",
+      "why": "An oden counter running six generations deep, relocated from Osaka back when oden itself was still a novelty on Tokyo menus. Dozens of varieties simmer away year round, and it rewards ordering slowly rather than all at once.",
+      "tag": "EVENING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "evening",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Verified through restaurant history features tracing its Osaka origins and generations of family ownership in Asakusa.",
+      "opener": false
+    },
+    {
+      "name": "Taimeiken",
+      "kind": "restaurant",
+      "area": "Nihonbashi, Chuo",
+      "why": "The yoshoku diner behind the omurice scene in the film Tampopo, still serving the same rice omelette its third generation chef is known for on television. It began as a Shinkawa lunch counter before settling into its long running Nihonbashi spot.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed through film and restaurant history features tracing its founding and connection to the omurice scene in Tampopo.",
+      "opener": false
+    },
+    {
+      "name": "Isegen",
+      "kind": "restaurant",
+      "area": "Kanda-Sudacho, Chiyoda",
+      "why": "The last dedicated monkfish restaurant left in a city that used to have several, serving the hot pot and liver sashimi in a nineteen thirties building recognized for its architecture. It is a seasonal, cold weather dish, so this is not a year round destination.",
+      "tag": "EVENING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "evening",
+      "durationHours": 1.5,
+      "bookAhead": true,
+      "evidence": "Verified through restaurant history sites and Japanese heritage features describing its Edo-period founding and building.",
+      "opener": false
+    },
+    {
+      "name": "Chanko Kirishima",
+      "kind": "restaurant",
+      "area": "Ryogoku, Sumida",
+      "why": "Chanko nabe started in the sumo stables nearby, and this restaurant, opened by a former wrestler, still serves the chicken and vegetable version the sport actually eats rather than a tourist friendly one. The Ryogoku main building is large enough that a group booking rarely feels like an imposition.",
+      "tag": "BOOK AHEAD",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "mid",
+      "timeOfDay": "evening",
+      "durationHours": 1.5,
+      "bookAhead": true,
+      "evidence": "Confirmed through sumo culture guides and restaurant profiles describing its founder and Ryogoku location.",
+      "opener": false
+    },
+    {
+      "name": "Tsukiji Yamacho",
+      "kind": "shop",
+      "area": "Tsukiji, Chuo",
+      "why": "A tamagoyaki specialist that spent years supplying the sushi counters around it before anyone thought to sell the rolled omelette on a stick as street food in its own right. It is a good palate cleanser between the heavier stalls in the outer market.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "cheap",
+      "timeOfDay": "morning",
+      "durationHours": 0.5,
+      "bookAhead": false,
+      "evidence": "Verified through the Tsukiji Outer Market's official shop directory and food guides describing its tamagoyaki specialty.",
+      "opener": false
+    },
+    {
+      "name": "Ponta Honke",
+      "kind": "restaurant",
+      "area": "Ueno, Taito",
+      "why": "Credited as the birthplace of the modern pork cutlet, adapted from a western veal dish by an imperial household chef who swapped in pork and started deep frying it. The founder's great grandchildren still run it as one of Ueno's big three tonkatsu addresses.",
+      "tag": "BOOK AHEAD",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": true,
+      "evidence": "Confirmed through restaurant history sites and food journalism crediting the shop with originating modern tonkatsu.",
+      "opener": false
+    },
+    {
+      "name": "Obana Unagi",
+      "kind": "restaurant",
+      "area": "Minami-Senju, Arakawa",
+      "why": "A long established Edomae unagi house well outside the busier unagi strips, grilling eel over charcoal the slow traditional way rather than rushing it for tourists. It is a quieter, less discovered alternative to the famous unagi names further south in the city.",
+      "tag": "BOOK AHEAD",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "splurge",
+      "timeOfDay": "afternoon",
+      "durationHours": 1.5,
+      "bookAhead": true,
+      "evidence": "Verified through unagi restaurant guides and food travel sites describing its traditional Edo-style charcoal grilling and Minami-Senju location.",
+      "opener": false
+    },
+    {
+      "name": "Yanagiya Ningyocho",
+      "kind": "shop",
+      "area": "Ningyocho, Chuo",
+      "why": "One of the three shops Tokyo people cite when they argue over the best taiyaki, baking since the nineteen tens in a tiny storefront that only sells two things. Skip everything else on a Ningyocho walk and just get the taiyaki here instead.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 0.5,
+      "bookAhead": false,
+      "evidence": "Confirmed through confectionery history sites naming it one of Tokyo's three major taiyaki shops and its founding era.",
+      "opener": false
+    },
+    {
+      "name": "Sanja Matsuri",
+      "kind": "experience",
+      "area": "Asakusa Shrine and surrounding streets, Asakusa, Taito",
+      "why": "One of the three great Shinto festivals of Tokyo, held over a spring weekend each year, when around a hundred portable shrines get carried through Asakusa's streets by teams of locals. Dates shift year to year, so check before planning a trip around it, and expect the whole neighbourhood to be shoulder to shoulder.",
+      "tag": "DAY TRIP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "photo",
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "free",
+      "timeOfDay": "any",
+      "durationHours": 3,
+      "bookAhead": false,
+      "evidence": "Verified through Asakusa Shrine and tourism association sources describing the festival's centuries-old Shinto origins and modern scale.",
+      "opener": false
+    },
+    {
+      "name": "Sumidagawa Fireworks Festival",
+      "kind": "experience",
+      "area": "Sumida River, between Asakusa and Ryogoku, Taito/Sumida",
+      "why": "A summer fireworks tradition on the Sumida river that traces back to an Edo-period ceremony meant to console the dead after a famine, revived under its current name in the late nineteen seventies. It draws enormous crowds along both banks, so arrive early if you want anywhere near a clear view.",
+      "tag": "DAY TRIP",
+      "styles": [
+        "Nature"
+      ],
+      "hobbies": [
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "free",
+      "timeOfDay": "evening",
+      "durationHours": 3,
+      "bookAhead": false,
+      "evidence": "Confirmed through official Tokyo tourism sources and festival history pages tracing its Edo-period origins and modern revival.",
+      "opener": false
+    },
+    {
+      "name": "Meiji Jingu Gaien Ginkgo Avenue",
+      "kind": "sight",
+      "area": "Aoyama, between Shinjuku and Minato",
+      "why": "A tunnel of ginkgo trees planted in the early nineteen twenties that turns a solid gold color for a few weeks each autumn, best walked slowly rather than photographed from the road. It gets crowded once the color peaks, so an early morning visit is the quieter option.",
+      "tag": "DAY TRIP",
+      "styles": [
+        "Nature"
+      ],
+      "hobbies": [
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "free",
+      "timeOfDay": "morning",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Verified through Tokyo tourism sites and landscape history sources describing the avenue's planting era and seasonal foliage.",
+      "opener": false
+    },
+    {
+      "name": "Meguro River Cherry Blossoms",
+      "kind": "sight",
+      "area": "Nakameguro, Meguro",
+      "why": "Hundreds of cherry trees line the Meguro river for a couple of kilometers, and the evening lantern light up turns the whole promenade pink for a few weeks each spring, weather and bloom timing depending. It gets absurdly crowded on weekends, so a weekday walk is the better version of this.",
+      "tag": "DAY TRIP",
+      "styles": [
+        "Nature"
+      ],
+      "hobbies": [
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "free",
+      "timeOfDay": "evening",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "evidence": "Confirmed through Tokyo tourism guides describing the scale of the cherry tree planting and the seasonal lantern illumination.",
+      "opener": false
+    },
+    {
+      "name": "Meiji Jingu Hatsumode",
+      "kind": "experience",
+      "area": "Harajuku/Yoyogi, Shibuya",
+      "why": "The most visited shrine in the country for the first prayers of the new year, drawing crowds deep into the millions across the opening days inside a forest planted specifically for the shrine a century ago. Go for the atmosphere as much as the prayer, since the queue itself becomes part of the ritual.",
+      "tag": "DAY TRIP",
+      "styles": [
+        "Nature"
+      ],
+      "hobbies": [
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "free",
+      "timeOfDay": "morning",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "evidence": "Verified through shrine history sources and national tourism data describing hatsumode visitor numbers at Meiji Jingu.",
+      "opener": false
+    }
+  ],
+  "coverage": {
+    "byStyle": {
+      "Food first": 68,
+      "Nature": 19,
+      "With kids": 14,
+      "Nightlife": 14,
+      "Museums": 10,
+      "no style chip": 1
+    },
+    "byPriceBand": {
+      "cheap": 45,
+      "mid": 34,
+      "free": 13,
+      "splurge": 11
+    },
+    "byDurability": {
+      "institution": 72,
+      "stable": 28,
+      "fragile": 3
+    },
+    "byKind": {
+      "restaurant": 35,
+      "shop": 10,
+      "bar": 9,
+      "experience": 9,
+      "cafe": 8,
+      "neighbourhood": 7,
+      "sight": 6,
+      "trail": 5,
+      "museum": 5,
+      "market": 4,
+      "park": 4,
+      "day-trip": 1
+    }
+  },
+  "thin": [
+    "Late night still only reaches four entries at timeOfDay late (Golden Gai, Ni-chome, Bar Martha, and the new Asadachi stall in Omoide Yokocho) and all four sit in Shinjuku or Ebisu. A verified late option east or north of the palace would still round it out.",
+    "Splurge grew from four entries to eleven with this pass, but every one of them remains food or drink, mostly sushi and unagi counters. There is still no splurge-band experience, museum or day trip, so a big-budget non-food brief has almost nothing to choose from.",
+    "Museums cluster hard in Ueno, Yanaka and Bunkyo and this pass did not touch museums at all. Nothing contemporary, nothing large-scale and nothing west of Aoyama survived either pass, so a modern-art brief would read as thin rather than curated.",
+    "Nightlife carries one live music room, a jazz basement, plus the new Asadachi entry which leans more curiosity-bar than music venue. Shimokitazawa live houses are still referenced inside a neighbourhood entry rather than verified as individual venues.",
+    "With kids reaches fourteen entries but only two of them work indoors in bad weather, Intermediatheque and the International Library of Children Literature. This pass focused on food institutions rather than kid-friendly venues, so the rainy-day-with-children gap is unchanged.",
+    "The two bathhouse entries still fit none of the five style chips. Tokyo Somei Onsen Sakura ships with an empty styles array and will surface only by tag or hobby, which is a chip-set gap rather than a data gap.",
+    "Nature is still mostly western ridge trails plus parks, now with the addition of two seasonal foliage and blossom entries (Meiji Jingu Gaien ginkgo, Meguro River cherry blossoms). There is exactly one water-based entry and it is also the only fragile-graded operator among the original set, so the water slot still fails if that one outfit stops trading.",
+    "Only one day trip actually leaves Tokyo, the Kamakura ridge walk. Nikko, Yokohama, Hakone and the Izu coast were outside every lens used across both passes.",
+    "Food coverage deepened considerably in this pass (soba, tonkatsu, unagi, tempura, yakitori, old-school sushi, ramen by neighbourhood, monjayaki, kissaten, depachika, wagashi, curry, sukiyaki, oden, and more) but almost everything added sits east of Shinjuku and north of Shibuya. West Tokyo food beyond Kichijoji is still thin."
+  ],
+  "dropped_note": "Verification merged five duplicated places (Tsukiji Outer Market, Cafe de l'Ambre, Kappabashi, Todoroki Valley and Mount Takao) and stripped unsupported colour rather than whole entries, cutting the Edo-period sake trade at Shinsuke, the oldest-wooden-building claim at Gokokuji, the no-menu ordering at Bar High Five, the seat charge and closed-distillery bottlings at Zoetrope, Koffee Mameya's sibling-bar ranking, the Ramsar designation at Kasai Rinkai, the sumo morning-practice fallback and Cafe de l'Ambre's late-night framing, each because no source found in July 2026 supported it. A July 2026 food-expansion pass added forty new food and drink entries plus five seasonal destinations after verifying each via live search; candidates dropped for lack of verification or a broken lineage included Anago no Kikukawa in Ningyocho (no independent source found), a claimed Jojoen yakiniku origin in Asakusa (the chain was actually founded in Roppongi, not Asakusa, so the neighbourhood claim did not hold up), Toshimaya in Sugamo as a wagashi institution (no independent source found for this specific shop), Kitchen Nankai in Jimbocho (the original nineteen sixties shop closed in twenty twenty and reopened under new ownership nearby, breaking the continuous-lineage claim), and Curry no Todai near the University of Tokyo (no independent source confirmed a nineteen sixty nine founding or the shop itself under that name)."
+}

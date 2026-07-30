@@ -1,0 +1,1679 @@
+{
+  "city": "Honolulu",
+  "country": "United States",
+  "checkedOn": "2026-07-29",
+  "entries": [
+    {
+      "name": "Helena's Hawaiian Food",
+      "kind": "restaurant",
+      "area": "Kalihi, on North School Street",
+      "why": "This is the Kalihi counter that put Hawaiian regional cooking on the national map and it still runs on the same family recipes. Order the pipikaula short ribs and the laulau and eat at the same plastic tables as the regulars.",
+      "tag": "EVENING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "evening",
+      "durationHours": 1,
+      "bookAhead": false,
+      "opener": true,
+      "evidence": "Confirmed via current business listings and press coverage showing the North School Street location still serving its original menu with unchanged hours."
+    },
+    {
+      "name": "Leonard's Bakery",
+      "kind": "cafe",
+      "area": "Kapahulu",
+      "why": "Skip the mall food court malasadas and come to the source, still run by the family that opened it. Get them warm off the fryer rather than boxed, since that is the whole point.",
+      "tag": "MORNING",
+      "styles": [
+        "Food first",
+        "With kids"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "morning",
+      "durationHours": 1,
+      "bookAhead": false,
+      "opener": true,
+      "evidence": "Confirmed via the bakery's own site and current review aggregators showing daily operation at the same Kapahulu Avenue address under the founding family."
+    },
+    {
+      "name": "Liliha Bakery",
+      "kind": "cafe",
+      "area": "Kuakini Street, near Liliha",
+      "why": "The name still says Liliha even though the bakery moved off Liliha Street itself to Kuakini Street some years back, so trust the current address over the name. Go for the coco puffs and stay for the diner counter that runs long into the night.",
+      "tag": "LATE",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "late",
+      "durationHours": 1,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed via current listings and the business's own locations page giving the North Kuakini Street address as the original flagship store."
+    },
+    {
+      "name": "Diamond Head State Monument",
+      "kind": "trail",
+      "area": "Diamond Head, east of Waikiki",
+      "why": "Residents can still turn up and walk in, but everyone else now needs a timed entry booked through the state parks system in advance, so check that before you plan a sunrise climb. The switchback trail inside the old crater to the rim lookout is worth the paperwork.",
+      "tag": "BOOK AHEAD",
+      "styles": [
+        "Nature"
+      ],
+      "hobbies": [
+        "hike",
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "morning",
+      "durationHours": 2,
+      "bookAhead": true,
+      "opener": true,
+      "evidence": "Confirmed via the state parks reservation portal and current visitor guides describing the resident versus non-resident entry system and booking window."
+    },
+    {
+      "name": "Manoa Falls Trail",
+      "kind": "trail",
+      "area": "Manoa Valley",
+      "why": "This is the rainforest hike everyone in guidebooks points to, muddy roots and all, and it earns the reputation with a proper jungle canopy the whole way. It closes for short maintenance stretches now and then, so it is worth a quick status check rather than assuming it is always running on its regular hours.",
+      "tag": "MORNING",
+      "styles": [
+        "Nature"
+      ],
+      "hobbies": [
+        "hike",
+        "photo"
+      ],
+      "durability": "stable",
+      "priceBand": "free",
+      "timeOfDay": "morning",
+      "durationHours": 2,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed via state land agency notices about recent temporary maintenance closures and current trail guides describing regular reopened hours."
+    },
+    {
+      "name": "Lanikai Pillbox Trail",
+      "kind": "trail",
+      "area": "Ka'iwa Ridge, above Lanikai",
+      "why": "The short scramble up to the old pillboxes above Lanikai and Kailua remains the sunrise hike locals actually do themselves rather than send tourists to. Street parking nearby has tightened up a lot recently and the trail closes periodically for pest treatment, so build in a backup plan for getting to the trailhead.",
+      "tag": "MORNING",
+      "styles": [
+        "Nature"
+      ],
+      "hobbies": [
+        "hike",
+        "photo"
+      ],
+      "durability": "stable",
+      "priceBand": "free",
+      "timeOfDay": "morning",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed via recent local news coverage of new permanent parking restrictions on the neighborhood streets and scheduled trail closures for invasive ant treatment."
+    },
+    {
+      "name": "Makapuu Point Lighthouse Trail",
+      "kind": "trail",
+      "area": "Waimanalo/Makapuu, southeast Oahu",
+      "why": "A paved old service road climbs to a lighthouse view over the blue water below, and it stays one of the most forgiving hikes on the island for anyone who wants a payoff without technical terrain. Go early, since the exposed asphalt gets brutal once the sun is fully up.",
+      "tag": "MORNING",
+      "styles": [
+        "Nature",
+        "With kids"
+      ],
+      "hobbies": [
+        "hike",
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "free",
+      "timeOfDay": "morning",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed via state parks division listings and recent maintenance notices showing the trail remains open with only brief morning closures for upkeep."
+    },
+    {
+      "name": "Kailua Beach",
+      "kind": "park",
+      "area": "Kailua, windward side",
+      "why": "This is the beach locals actually swim at on weekends, soft sand and calm water with none of the drama of the south shore breaks. Come for the whole afternoon rather than a drive by photo stop.",
+      "tag": "FREE",
+      "styles": [
+        "Nature",
+        "With kids"
+      ],
+      "hobbies": [
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "free",
+      "timeOfDay": "afternoon",
+      "durationHours": 3,
+      "bookAhead": false,
+      "opener": true,
+      "evidence": "Confirmed via county parks listings and current visitor guides describing lifeguard hours, facilities and unrestricted public access."
+    },
+    {
+      "name": "Hanauma Bay Nature Preserve",
+      "kind": "park",
+      "area": "Hawaii Kai, southeast Oahu",
+      "why": "The reef inside this old volcanic bay is protected enough that you actually see fish rather than sand, but getting in now means booking a timed entry and sitting through a short conservation video before they let you near the water. Go on a day it is open, since the preserve is closed entirely a couple of days each week to let the reef rest.",
+      "tag": "BOOK AHEAD",
+      "styles": [
+        "Nature"
+      ],
+      "hobbies": [
+        "hike",
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "morning",
+      "durationHours": 3,
+      "bookAhead": true,
+      "opener": true,
+      "evidence": "Confirmed via the preserve's own reservation site and current visitor guides describing entry windows, closed days and the mandatory orientation video."
+    },
+    {
+      "name": "Waimea Valley",
+      "kind": "park",
+      "area": "North Shore, Haleiwa",
+      "why": "A working botanical garden and waterfall walk sits at the back of an old Hawaiian valley, run as a cultural and conservation nonprofit rather than a theme park. Give the whole afternoon to it since the North Shore drive alone eats up real time.",
+      "tag": "DAY TRIP",
+      "styles": [
+        "Nature",
+        "With kids"
+      ],
+      "hobbies": [
+        "hike",
+        "photo"
+      ],
+      "durability": "stable",
+      "priceBand": "mid",
+      "timeOfDay": "afternoon",
+      "durationHours": 3,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed via the nonprofit's own visitor information and current listings, though reported daily closing times vary slightly between sources and are worth checking same day."
+    },
+    {
+      "name": "Kaena Point Trail",
+      "kind": "trail",
+      "area": "Northwestern tip of Oahu, Mokuleia side",
+      "why": "The walk out along the coast to the wild, undeveloped point at the very end of the island remains open from the quieter Mokuleia side, past a bird reserve fence built to keep predators out. The shorter approach from the other side has had storm damage closures, so check current conditions before picking your route.",
+      "tag": "DAY TRIP",
+      "styles": [
+        "Nature"
+      ],
+      "hobbies": [
+        "hike",
+        "photo"
+      ],
+      "durability": "stable",
+      "priceBand": "free",
+      "timeOfDay": "morning",
+      "durationHours": 3,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed via state land agency closure notices for the southern Keawaula approach and current hiking guides describing continued access from the northern reserve side."
+    },
+    {
+      "name": "Sandy Beach",
+      "kind": "park",
+      "area": "East Honolulu, near Hanauma Bay",
+      "why": "Locals bodysurf this shore break rather than the gentler beaches, and it earns its nickname for how hard the waves slam the sand. Watch from the grass first if you are not confident in rough water, since this is not a beginner spot.",
+      "tag": "FREE",
+      "styles": [
+        "Nature"
+      ],
+      "hobbies": [
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "free",
+      "timeOfDay": "afternoon",
+      "durationHours": 2,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed via lifeguard and surf report services and current visitor guides describing ongoing public access and its reputation for dangerous shore break."
+    },
+    {
+      "name": "Nuuanu Pali Lookout",
+      "kind": "viewpoint",
+      "area": "Nuuanu, windward-facing overlook",
+      "why": "Wind funnels through this gap in the mountains hard enough to nearly knock you over, which is half the reason people come. The windward coast view behind it is the other half, and both are free once you are through the gate.",
+      "tag": "FREE",
+      "styles": [
+        "Nature"
+      ],
+      "hobbies": [
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "free",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed via state parks listings giving current daily hours and continued open public access to the wayside lookout."
+    },
+    {
+      "name": "Tantalus and Round Top Drive",
+      "kind": "viewpoint",
+      "area": "Makiki Heights, above downtown Honolulu",
+      "why": "This narrow forest road loops above the city and gives up a full view from the mountains to the harbor without a hike required. Time it for late afternoon so the light is doing its work by the time you reach the overlook.",
+      "tag": "EVENING",
+      "styles": [
+        "Nature"
+      ],
+      "hobbies": [
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "free",
+      "timeOfDay": "evening",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed via state parks listings and current visitor guides describing the historic scenic drive as open daily with normal seasonal hours."
+    },
+    {
+      "name": "Ka Iwi Coast",
+      "kind": "park",
+      "area": "Southeast Oahu shoreline, near Makapuu",
+      "why": "This stretch of undeveloped coastline stayed wild because a community fight decades ago kept it out of the hands of resort developers, and it now sits under formal state protection. Walk it slowly for the tide pools and the sense of how the whole south shore once looked.",
+      "tag": "MORNING",
+      "styles": [
+        "Nature"
+      ],
+      "hobbies": [
+        "hike",
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "free",
+      "timeOfDay": "morning",
+      "durationHours": 2,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed via the state parks division's current listing of the shoreline as a formally designated state scenic park with free public access."
+    },
+    {
+      "name": "Foster Botanical Garden",
+      "kind": "park",
+      "area": "Downtown Honolulu, Vineyard Boulevard",
+      "why": "Giant old trees planted well over a century ago tower over a compact city garden a few minutes from the office towers downtown, which makes it an easy detour rather than a special trip. Duck in here on a wet day since the canopy takes the edge off the rain.",
+      "tag": "RAINY DAY",
+      "styles": [
+        "Nature",
+        "With kids"
+      ],
+      "hobbies": [
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed via city parks and recreation listings and current visitor sites showing daily operating hours unchanged for the downtown garden."
+    },
+    {
+      "name": "Aloha Stadium Swap Meet",
+      "kind": "market",
+      "area": "Halawa, stadium parking lot near Pearl Harbor",
+      "why": "The old stadium grounds are mid redevelopment, but the swap meet itself just relocated to a new outdoor site in the same parking lot rather than shutting down, and it still runs its regular weekend schedule. Expect an interim setup rather than the sprawling layout of years past, since this is meant to hold for a while until the bigger site plan finishes.",
+      "tag": "CHEAP",
+      "styles": [],
+      "hobbies": [
+        "photo"
+      ],
+      "durability": "stable",
+      "priceBand": "cheap",
+      "timeOfDay": "morning",
+      "durationHours": 2,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed via the stadium's own state government site and recent local news coverage describing the swap meet's relocation to an interim parking lot site."
+    },
+    {
+      "name": "Ono Seafood",
+      "kind": "restaurant",
+      "area": "Kapahulu",
+      "why": "A three generation family counter has quietly been cutting fish for poke here for decades, no seating and no fuss, and it is the bowl regulars measure other poke against. Get there before the lunch rush thins out the best cuts.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed via recent local press marking the shop's multi decade anniversary and current listings showing continued family operation at the Kapahulu Avenue counter."
+    },
+    {
+      "name": "Rainbow Drive-In",
+      "kind": "restaurant",
+      "area": "Kapahulu",
+      "why": "Construction crews and tourists line up at the same window here for a plate lunch that has not changed its formula of two scoops rice and macaroni salad since the founders opened it. Eat in the car at the picnic tables like it is meant to be done.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed via the diner's own site and current review platforms showing daily operation at the original Kanaina Avenue drive in location."
+    },
+    {
+      "name": "Oahu Market",
+      "kind": "market",
+      "area": "Chinatown, King Street",
+      "why": "This open air market has been selling fresh fish, produce and roast meat to home cooks since before statehood, and it still runs as a working market rather than a photo op. Come for the raw ingredients for your own poke rather than a prepared meal.",
+      "tag": "MORNING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "morning",
+      "durationHours": 1,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed via current business listings and neighborhood guides describing the market's long operating history and continued daily vendor activity."
+    },
+    {
+      "name": "Waiola Shave Ice",
+      "kind": "cafe",
+      "area": "Kapahulu and Moiliili",
+      "why": "This local shop has been shaving ice since the nineteen seventies and edges out the more famous North Shore option on pure longevity, even if the other spot gets the tour bus crowds. Order it with the sweet azuki bean scoop hidden at the bottom rather than skipping it.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first",
+        "With kids"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed via current listings for both Honolulu locations and independent food write ups comparing its founding decade against its North Shore rival."
+    },
+    {
+      "name": "Palace Saimin",
+      "kind": "restaurant",
+      "area": "Kalihi, near King Street",
+      "why": "A family has kept this saimin counter running for well over half a century in a small plantation era building, broth simmering the same way through it all. Go for a late breakfast rather than dinner, since the hours run early to mid afternoon most days.",
+      "tag": "EVENING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed via current listings and local heritage food coverage describing the family owned noodle shop's decades long continuous operation."
+    },
+    {
+      "name": "Royal Kitchen",
+      "kind": "restaurant",
+      "area": "Chinatown, Beretania Street",
+      "why": "This Chinatown bakery was one of the first in the city to bake its manapua instead of steaming them, and it still turns out that crackly crust alongside the more traditional versions. Grab a few flavors to go and eat them walking through the neighborhood market stalls nearby.",
+      "tag": "MORNING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "morning",
+      "durationHours": 1,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed via current listings and neighborhood food guides describing the bakery's decades of continuous operation in the Chinatown Cultural Plaza."
+    },
+    {
+      "name": "KCC Farmers Market",
+      "kind": "market",
+      "area": "Kapiolani Community College, Diamond Head",
+      "why": "This is the farmers market local chefs actually shop at on Saturday mornings, dozens of small growers and food stalls set up in the community college parking lot below the crater. Arrive early since the good produce and the parking both disappear fast.",
+      "tag": "MORNING",
+      "styles": [
+        "Food first",
+        "With kids"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "morning",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed via the Hawaii Farm Bureau's own market listing and current visitor guides describing the long running Saturday morning schedule and vendor count."
+    },
+    {
+      "name": "Bishop Museum",
+      "kind": "museum",
+      "area": "Kalihi",
+      "why": "This is the state's real natural and cultural history collection, built around Hawaiian royal family holdings rather than assembled for tourists after the fact. Set aside a full visit rather than a quick pass through, since the campus covers far more ground than the main hall alone.",
+      "tag": "RAINY DAY",
+      "styles": [
+        "Museums",
+        "With kids"
+      ],
+      "hobbies": [
+        "museums",
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "afternoon",
+      "durationHours": 3,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed via the museum's own visitor site and current listings showing unchanged daily operating hours and continued full campus access."
+    },
+    {
+      "name": "Iolani Palace",
+      "kind": "museum",
+      "area": "Downtown Honolulu",
+      "why": "The only royal palace on American soil still stands here, and touring the restored rooms is the clearest way to understand the kingdom that came before statehood. Tickets are sold online only now with no walk up option, so book before you show up at the gate.",
+      "tag": "BOOK AHEAD",
+      "styles": [
+        "Museums"
+      ],
+      "hobbies": [
+        "museums",
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "morning",
+      "durationHours": 2,
+      "bookAhead": true,
+      "opener": false,
+      "evidence": "Confirmed via the palace's own ticketing site and current visitor guides describing the online only reservation policy with no same day walk ups."
+    },
+    {
+      "name": "Pearl Harbor and the USS Arizona Memorial",
+      "kind": "sight",
+      "area": "Pearl Harbor, near Aiea",
+      "why": "The short boat ride out to the memorial over the sunken hull is free, but the boat program itself is reservation only through the federal recreation booking system and the popular morning slots go fast. Book the moment the window opens rather than assuming you can walk in same day.",
+      "tag": "BOOK AHEAD",
+      "styles": [
+        "Museums"
+      ],
+      "hobbies": [
+        "museums",
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "free",
+      "timeOfDay": "morning",
+      "durationHours": 3,
+      "bookAhead": true,
+      "opener": true,
+      "evidence": "Confirmed via the federal recreation booking site and current visitor guides describing the release schedule and reservation requirement for the memorial boat program."
+    },
+    {
+      "name": "Honolulu Museum of Art",
+      "kind": "museum",
+      "area": "Makiki, Beretania Street",
+      "why": "This is the serious art museum in the city, built around a collector's private holdings and now spanning everything from Asian ceramics to contemporary work around quiet courtyard gardens. The late evening hours on select nights make it an easy after dinner stop.",
+      "tag": "RAINY DAY",
+      "styles": [
+        "Museums"
+      ],
+      "hobbies": [
+        "museums",
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "afternoon",
+      "durationHours": 2,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed via the museum's own visitor information and current listings showing unchanged weekly operating schedule including extended evening hours."
+    },
+    {
+      "name": "Chinatown Honolulu",
+      "kind": "neighbourhood",
+      "area": "Downtown Honolulu, along Hotel and King Streets",
+      "why": "This is the working Chinatown behind the postcard version, herbalists and wet markets next to newer galleries and bars in the same old storefronts. Wander it on foot in daylight for the markets, then let it turn into a different neighborhood after dark.",
+      "tag": "MORNING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food",
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "morning",
+      "durationHours": 2,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed via current neighborhood guides and business listings describing the district's continued mix of historic markets, restaurants and galleries."
+    },
+    {
+      "name": "Kawaiahao Church",
+      "kind": "sight",
+      "area": "Downtown Honolulu",
+      "why": "Built from coral blocks by early missionaries and still an active congregation, this remains the closest thing Hawaii has to a mother church and it hosted royal weddings and funerals in its time. Grounds and services are free to visit, though a proper guided tour of the sanctuary costs extra.",
+      "tag": "FREE",
+      "styles": [
+        "Museums"
+      ],
+      "hobbies": [
+        "museums",
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "free",
+      "timeOfDay": "morning",
+      "durationHours": 1,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed via the church's own site and current listings describing its status as an active congregation offering both services and paid guided tours."
+    },
+    {
+      "name": "Blue Note Hawaii",
+      "kind": "bar",
+      "area": "Waikiki, inside the Outrigger Waikiki Beach Resort",
+      "why": "This outpost of the famous jazz club brand books a real touring lineup rather than a hotel lounge act, and it is one of the only rooms in the city where you can count on serious live music most nights of the week. Shows sell out on the bigger names, so grab tickets before you land.",
+      "tag": "BOOK AHEAD",
+      "styles": [
+        "Nightlife"
+      ],
+      "hobbies": [
+        "music"
+      ],
+      "durability": "stable",
+      "priceBand": "splurge",
+      "timeOfDay": "evening",
+      "durationHours": 2,
+      "bookAhead": true,
+      "opener": false,
+      "evidence": "Confirmed via the venue's own event calendar and current ticketing sites showing an ongoing regular schedule of touring artists."
+    },
+    {
+      "name": "The Manifest",
+      "kind": "bar",
+      "area": "Chinatown, Hotel Street",
+      "why": "This Chinatown spot runs as a daytime coffee counter and turns into a cocktail bar and small club once the sun goes down, which has kept it relevant through the neighborhood's various nightlife swings. Come for the pau hana crowd rather than expecting a full dance floor early on.",
+      "tag": "EVENING",
+      "styles": [
+        "Nightlife"
+      ],
+      "hobbies": [
+        "music"
+      ],
+      "durability": "stable",
+      "priceBand": "mid",
+      "timeOfDay": "evening",
+      "durationHours": 2,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed via current business listings and local nightlife coverage showing the venue's continued dual cafe and bar operation on Hotel Street."
+    },
+    {
+      "name": "Waikiki Beach Services",
+      "kind": "experience",
+      "area": "Waikiki Beach",
+      "why": "This is the original beachboy outfit on the sand, teaching visitors to surf and to ride an outrigger canoe the way it has been done here since the era of Duke Kahanamoku's own students. Book a lesson with one of the older watermen rather than the newest hire if you can.",
+      "tag": "MORNING",
+      "styles": [
+        "Nature"
+      ],
+      "hobbies": [
+        "hike"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "morning",
+      "durationHours": 1.5,
+      "bookAhead": true,
+      "opener": false,
+      "evidence": "Confirmed via the operator's own history page and independent travel press describing its continuous operation on the same stretch of beach for decades."
+    },
+    {
+      "name": "Germaine's Luau",
+      "kind": "experience",
+      "area": "Kapolei, leeward coast",
+      "why": "This backyard style luau has run on the same stretch of west side beach for half a century, closer to a family gathering than a resort production, and some of the dancers grew up watching their own mothers perform here. Take the bus out from town rather than driving after the show and the drinks.",
+      "tag": "BOOK AHEAD",
+      "styles": [
+        "With kids"
+      ],
+      "hobbies": [
+        "music",
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "splurge",
+      "timeOfDay": "evening",
+      "durationHours": 3,
+      "bookAhead": true,
+      "opener": false,
+      "evidence": "Confirmed via the operator's own site marking its anniversary at the same beachfront property and current reviews describing continued operation."
+    },
+    {
+      "name": "Bishop Museum Planetarium",
+      "kind": "experience",
+      "area": "Kalihi, inside Bishop Museum",
+      "why": "The planetarium here leans into Hawaiian wayfinding and star navigation rather than generic space shows, which fits the museum around it better than a bought in program would. Pair it with the main galleries so the museum admission covers both in one visit.",
+      "tag": "RAINY DAY",
+      "styles": [
+        "Museums",
+        "With kids"
+      ],
+      "hobbies": [
+        "museums"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed via the museum's own planetarium program page listing current show titles and a regular daily schedule."
+    },
+    {
+      "name": "Wild Side Specialty Tours",
+      "kind": "experience",
+      "area": "Waianae Boat Harbor, leeward coast",
+      "why": "A marine biologist founded this small boat operation to swim clients with wild spinner dolphins and turtles rather than run a generic snorkel cruise, and it still donates a share of every trip to dolphin research. Book ahead, since boats are small and trips fill around the animals rather than a fixed schedule.",
+      "tag": "BOOK AHEAD",
+      "styles": [
+        "Nature"
+      ],
+      "hobbies": [
+        "hike",
+        "photo"
+      ],
+      "durability": "stable",
+      "priceBand": "splurge",
+      "timeOfDay": "morning",
+      "durationHours": 3,
+      "bookAhead": true,
+      "opener": false,
+      "evidence": "Confirmed via the operator's own site and current review platforms describing its founding by wildlife biologists and ongoing dolphin conservation contributions."
+    },
+    {
+      "name": "Kualoa Ranch",
+      "kind": "day-trip",
+      "area": "Kaaawa Valley, windward side",
+      "why": "A working cattle ranch that has stood in this valley since the eighteen hundreds now doubles as the backdrop for half the jungle movies shot in Hawaii, and the tours actually take you to the film sites rather than just claiming proximity. Pick one or two activities rather than trying to do the whole property in a single visit.",
+      "tag": "DAY TRIP",
+      "styles": [
+        "With kids"
+      ],
+      "hobbies": [
+        "photo",
+        "hike"
+      ],
+      "durability": "institution",
+      "priceBand": "splurge",
+      "timeOfDay": "afternoon",
+      "durationHours": 3,
+      "bookAhead": true,
+      "opener": false,
+      "evidence": "Confirmed via the ranch's own tour booking site and current visitor guides describing its long history as a working ranch and film location."
+    },
+    {
+      "name": "Polynesian Cultural Center",
+      "kind": "day-trip",
+      "area": "Laie, North Shore",
+      "why": "Run in partnership with the local university, this park recreates villages from across the Pacific with performers who are often students from those same island nations, which gives it a different feel than a purely commercial luau. Give it the whole day, since the drive out and the evening show both eat into the schedule.",
+      "tag": "DAY TRIP",
+      "styles": [
+        "With kids"
+      ],
+      "hobbies": [
+        "music",
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "splurge",
+      "timeOfDay": "afternoon",
+      "durationHours": 5,
+      "bookAhead": true,
+      "opener": false,
+      "evidence": "Confirmed via the center's own visitor site and current listings describing its decades long continuous operation and current weekly schedule."
+    },
+    {
+      "name": "Highway Inn",
+      "kind": "restaurant",
+      "area": "Kakaako, Ala Moana Boulevard",
+      "why": "This is the modern outpost of a Hawaiian plate lunch counter that traces back to a nineteen forty seven Waipahu diner, so the laulau and kalua pig recipes carry real lineage rather than a manufactured backstory. Sit at the counter for the poi mochi rather than just grabbing a to go box.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed via current business listings and the restaurant's own site describing continued operation across both Kakaako and Waipahu locations."
+    },
+    {
+      "name": "Ted's Bakery",
+      "kind": "cafe",
+      "area": "North Shore, near Sunset Beach",
+      "why": "The chocolate haupia pie here is the reason surfers detour off the highway, a coconut custard and chocolate layer treat that started as a plate lunch bakery side project. Grab a slice to go since the picnic tables outside fill up fast between surf sessions.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed via the bakery's own site and current review platforms showing daily operation at the same North Shore highway location."
+    },
+    {
+      "name": "Giovanni's Shrimp Truck",
+      "kind": "restaurant",
+      "area": "Kahuku, North Shore",
+      "why": "Cash only and parked on the same stretch of highway for years, this shrimp truck is the one every North Shore list points to before the newer copycats parked nearby. Order the scampi plate and eat it at the picnic tables rather than in the car.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed via current business listings and food press describing continued daily operation and the cash only policy at the Kahuku truck."
+    },
+    {
+      "name": "Matsumoto Shave Ice",
+      "kind": "cafe",
+      "area": "Haleiwa, North Shore",
+      "why": "This is the shave ice shop that put Haleiwa on the tourist map, running out of the same plantation era general store building since the middle of last century. Expect a line that wraps around the parking lot most afternoons and get there early if you want to skip it.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first",
+        "With kids"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed via the shop's own site and current listings citing continuous operation since nineteen fifty one at the same Haleiwa storefront."
+    },
+    {
+      "name": "Roy's Hawaii Kai",
+      "kind": "restaurant",
+      "area": "Hawaii Kai",
+      "why": "This is the original dining room where the whole Hawaii regional cuisine movement effectively started, still turning out the same fusion of European technique and island ingredients that made the chef's name. Book a window table for the marina view and come hungry for the misoyaki butterfish.",
+      "tag": "BOOK AHEAD",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "splurge",
+      "timeOfDay": "evening",
+      "durationHours": 2,
+      "bookAhead": true,
+      "opener": false,
+      "evidence": "Confirmed via current reservation platforms and press coverage marking the restaurant's multi decade run at its original Hawaii Kai address."
+    },
+    {
+      "name": "Side Street Inn",
+      "kind": "restaurant",
+      "area": "Ala Moana, Hopaka Street",
+      "why": "Chefs from around the island finish their own shifts and come here to eat, which tells you more about the pork chops and fried rice than any review could. Go late in the evening when the kitchen crowd actually shows up.",
+      "tag": "EVENING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "mid",
+      "timeOfDay": "evening",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed via current business listings and reservation platforms showing continued dine in and takeout service at the Hopaka Street address."
+    },
+    {
+      "name": "Young's Fish Market",
+      "kind": "restaurant",
+      "area": "Kalihi",
+      "why": "This is where longtime residents still buy their poi and lomi salmon rather than the grocery store version, a counter that has been mixing poi the traditional way for generations. Come before the weekday closing time, since the hours run out well before dinner.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "morning",
+      "durationHours": 1,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed via current business listings and the market's own site describing continued operation since nineteen fifty one at its Kalihi location."
+    },
+    {
+      "name": "Tanioka's Seafoods & Catering",
+      "kind": "restaurant",
+      "area": "Waipahu",
+      "why": "This is the poke counter that people in town actually drive out to the ewa side for, a case of fresh cut fish that changes with the boat rather than a fixed menu. Go on a weekday morning rather than the weekend, since it keeps shorter hours than most poke spots.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "cheap",
+      "timeOfDay": "morning",
+      "durationHours": 1,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed via current business listings and recent customer reviews showing continued operation and daily poke selection at the Waipahu counter."
+    },
+    {
+      "name": "Mitsu-Ken",
+      "kind": "restaurant",
+      "area": "Kalihi",
+      "why": "The garlic chicken plate here has been a Kalihi breakfast and lunch fixture for decades, heavy on the fried garlic rather than sauce, and locals build errands around its short window of hours. Go early since the counter closes well before most people think about dinner.",
+      "tag": "MORNING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "morning",
+      "durationHours": 1,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed via local press describing over three decades of continuous operation and current listings showing the counter still serving its garlic chicken plates."
+    },
+    {
+      "name": "Alicia's Market",
+      "kind": "restaurant",
+      "area": "Kalihi, Mokauea Street",
+      "why": "A fire forced this Kalihi lunch counter to rebuild smaller, but it reopened in its original spot rather than disappearing, still turning out the same roast meat and poke plates neighborhood workers grew up on. Go for lunch only, since it closes well before the dinner rush even starts.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed via recent local news coverage of the market's fire recovery and reopening at its original Mokauea Street counter."
+    },
+    {
+      "name": "L&L Drive-Inn",
+      "kind": "restaurant",
+      "area": "Kalihi, on Liliha Street",
+      "why": "Every L&L Hawaiian Barbecue from here to the mainland traces back to this single drive in counter, bought and renamed by two local partners back in the nineteen seventies before it ever became a chain. The naming quirk mirrors Liliha Bakery down the road, since the shop sits on Liliha Street but the surrounding neighborhood reads as Kalihi on a map.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed via company history pages and press coverage identifying this Kalihi address as the original nineteen seventy six drive in that became the L and L chain."
+    },
+    {
+      "name": "Legend Seafood Restaurant",
+      "kind": "restaurant",
+      "area": "Chinatown, Beretania Street",
+      "why": "This is the Chinatown room that still rolls a proper dim sum cart at lunch rather than ordering off a laminated sheet, running out of the Cultural Plaza since it opened decades ago. Come between mid morning and early afternoon, since that is the only window the carts actually circulate.",
+      "tag": "MORNING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "morning",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed via current business listings and the restaurant's own site citing continuous operation since nineteen ninety at the Chinatown Cultural Plaza."
+    },
+    {
+      "name": "Pho To Chau",
+      "kind": "restaurant",
+      "area": "Chinatown, River Street",
+      "why": "This counter was among the very first places in the state to serve pho, well before the dish spread across every strip mall, and it still runs the same short hours it always has. Go before early afternoon, since the kitchen closes long before dinner.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "morning",
+      "durationHours": 1,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed via current business listings and food press describing its status among the earliest Vietnamese restaurants in the islands with unchanged hours."
+    },
+    {
+      "name": "Maguro Brothers Hawaii",
+      "kind": "market",
+      "area": "Chinatown, Maunakea Street",
+      "why": "A pair of brothers built a following selling sashimi grade poke out of the middle of a produce market rather than opening a standalone shop, and the crowd still lines up around the stall for it. Go in the late morning, since the good cuts run out well before the market itself closes.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "cheap",
+      "timeOfDay": "morning",
+      "durationHours": 1,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed via current business listings and reviews describing ongoing daily poke service at the Maunakea Street market stall."
+    },
+    {
+      "name": "Musubi Cafe Iyasume",
+      "kind": "cafe",
+      "area": "Waikiki",
+      "why": "This is the counter that turned a rice ball wrapped in seaweed into a legitimate Waikiki destination, with a case of spam and teriyaki versions rotating out all day rather than a single default. Grab a few to eat on the beach instead of paying resort prices for breakfast.",
+      "tag": "MORNING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "cheap",
+      "timeOfDay": "morning",
+      "durationHours": 1,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed via current business listings and recent customer reviews showing continued daily operation at the Waikiki storefront."
+    },
+    {
+      "name": "Shiro's Saimin Haven",
+      "kind": "restaurant",
+      "area": "Aiea",
+      "why": "This old school diner keeps the saimin tradition going on the ewa side of town, broth simmered the same way through a full change of ownership over the years. Order the wonton mix rather than the plain bowl, since that is what regulars actually get.",
+      "tag": "EVENING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "cheap",
+      "timeOfDay": "evening",
+      "durationHours": 1,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed via current business listings and local food writeups describing the diner's continued daily operation in Aiea."
+    },
+    {
+      "name": "Ba-Le Sandwich Shop",
+      "kind": "cafe",
+      "area": "Kalihi, Kamehameha Shopping Center",
+      "why": "A local baker who could not find a proper crusty baguette in town decided to learn to make his own, and that stubbornness turned into the banh mi chain half the island now takes for granted. Get the classic pork over anything fusion, since that is the one built on the original recipe.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed via local press describing the shop's founding in the nineteen eighties and current listings showing several locations still operating across Honolulu."
+    },
+    {
+      "name": "Diamond Head Market & Grill",
+      "kind": "restaurant",
+      "area": "Near Diamond Head, Monsarrat Avenue",
+      "why": "Half bakery counter and half plate lunch grill, this spot lets you order a slab of kalbi and a slice of the same day baked cake in the same line. Eat it on the curb outside rather than waiting for a table, since there is no real dining room.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed via current business listings and the restaurant's own site showing continued daily hours at the Monsarrat Avenue location."
+    },
+    {
+      "name": "Zippy's",
+      "kind": "restaurant",
+      "area": "McCully, original King Street location",
+      "why": "This is the local diner chain that started with one King Street counter and grew into the closest thing Oahu has to a shared comfort food, chili and saimin included. Come to the original rather than a newer branch if the history matters to you more than the parking.",
+      "tag": "LATE",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "late",
+      "durationHours": 1,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed via the chain's own history page and press coverage marking six decades of continuous operation from the original McCully location."
+    },
+    {
+      "name": "Tamura's Fine Wine & Liquors",
+      "kind": "market",
+      "area": "Kaimuki, Waialae Avenue",
+      "why": "A liquor store with a serious poke case sounds like a joke until you taste it, and this Kaimuki counter has built a real following on fish cut fresh daily rather than sitting in a deli tray. Grab a pack on your way to the beach rather than treating it as a sit down meal.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed via current business listings and reviews describing the daily poke bar service at the Waialae Avenue store."
+    },
+    {
+      "name": "Andy's Sandwiches & Smoothies",
+      "kind": "cafe",
+      "area": "Manoa",
+      "why": "Time genuinely seems to have stopped at this Manoa counter, the same simple sandwich and smoothie menu running for longer than most nearby restaurants have existed. Go on a weekday morning, since it closes by mid afternoon and skips weekends entirely.",
+      "tag": "MORNING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "cheap",
+      "timeOfDay": "morning",
+      "durationHours": 1,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed via current business listings and local press describing the shop's long unchanged run in Manoa with weekday only hours."
+    },
+    {
+      "name": "Bogart's Cafe",
+      "kind": "cafe",
+      "area": "Kaimuki, Monsarrat Avenue",
+      "why": "Surfers and Diamond Head hikers refuel here before the neighborhood even properly wakes up, acai bowls and egg plates served out of a small storefront rather than a big dining room. Expect a wait on weekend mornings and plan around it.",
+      "tag": "MORNING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "cheap",
+      "timeOfDay": "morning",
+      "durationHours": 1,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed via current business listings and recent reviews showing continued daily breakfast and lunch service on Monsarrat Avenue."
+    },
+    {
+      "name": "Da Ono Hawaiian Foods",
+      "kind": "restaurant",
+      "area": "Kapahulu",
+      "why": "This Kapahulu counter has kept turning out laulau and squid luau under a slightly updated name, still doing the slow cooked Hawaiian plate rather than chasing a fusion trend. Go on the earlier side, since some weekdays run a shorter window than the rest.",
+      "tag": "EVENING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed via current business listings showing continued operation under its updated name at the same Kapahulu Avenue address."
+    },
+    {
+      "name": "Agnes' Portuguese Bake Shop",
+      "kind": "cafe",
+      "area": "Kailua",
+      "why": "The original bake shop closed years ago, but someone who grew up in Kailua bought the recipes and brought the malasadas back as a truck parked just down the street from where the storefront used to be. Treat this as a revival rather than the decades old original, since it is a newer operation working from an old recipe.",
+      "tag": "MORNING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "fragile",
+      "priceBand": "cheap",
+      "timeOfDay": "morning",
+      "durationHours": 1,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed via recent local press describing the truck's relaunch of the original recipe near the former Kailua storefront."
+    },
+    {
+      "name": "Maunakea Marketplace",
+      "kind": "market",
+      "area": "Chinatown, Maunakea Street",
+      "why": "This enclosed food court is where Chinatown workers actually eat lunch, a cluster of small Chinese, Thai and Filipino counters rather than a single sit down restaurant. Wander the stalls before committing, since the best plates are not always at the busiest looking counter.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "cheap",
+      "timeOfDay": "morning",
+      "durationHours": 1,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed via current business listings and visitor guides describing the marketplace's continued daily food court operation."
+    },
+    {
+      "name": "Fook Yuen Seafood Restaurant",
+      "kind": "restaurant",
+      "area": "Near Ala Moana, Kapiolani Boulevard",
+      "why": "This is the Cantonese seafood room locals go to for affordable lobster and a proper whole fish rather than a Chinatown tourist stop. Come with a group, since the menu rewards ordering enough to share across several plates.",
+      "tag": "EVENING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "mid",
+      "timeOfDay": "evening",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed via current business listings and reviews describing the restaurant's continued lunch and dinner service on Kapiolani Boulevard."
+    },
+    {
+      "name": "Off The Hook Poke Market",
+      "kind": "restaurant",
+      "area": "Manoa",
+      "why": "This Manoa counter treats poke as the whole point rather than a side dish, with a rotating list of preparations that goes well beyond the standard shoyu bowl. Go on the earlier side, since the shop closes by early evening most days.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed via current business listings and reviews showing continued daily operation at the Manoa storefront."
+    },
+    {
+      "name": "Boots & Kimo's Homestyle Kitchen",
+      "kind": "restaurant",
+      "area": "Kailua",
+      "why": "The banana macadamia nut pancakes drowning in a warm coconut sauce are the reason this Kailua breakfast spot ended up on national television, and the line still forms before the doors open some mornings. Go on a weekday, since it keeps limited days and closes early even when open.",
+      "tag": "MORNING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "mid",
+      "timeOfDay": "morning",
+      "durationHours": 1,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed via current business listings and television and travel press describing continued weekly breakfast service in Kailua."
+    },
+    {
+      "name": "Sing Cheong Yuan Bakery",
+      "kind": "cafe",
+      "area": "Chinatown, Maunakea Street",
+      "why": "This is the Chinatown bakery that keeps turning out almond cookies and char siu pastries as a family business now handing off to a second generation rather than closing when the founders stepped back. Grab a box to go rather than expecting seating, since it runs as a counter operation.",
+      "tag": "MORNING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "cheap",
+      "timeOfDay": "morning",
+      "durationHours": 1,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed via local press describing the bakery's generational handoff and current listings showing continued daily operation on Maunakea Street."
+    },
+    {
+      "name": "Nico's Pier 38",
+      "kind": "restaurant",
+      "area": "Iwilei, near the harbor",
+      "why": "This harborside counter built its name on serving fish straight from the nearby auction rather than trucking it in, plate lunches downstairs and a sit down dining room above. Go for an early lunch to catch the freshest catch of the day before it runs out.",
+      "tag": "MORNING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "mid",
+      "timeOfDay": "morning",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed via current business listings and the restaurant's own site showing continued operation since its early two thousands opening."
+    },
+    {
+      "name": "Marukai Wholesale Mart",
+      "kind": "market",
+      "area": "Kalihi, Kamehameha Highway",
+      "why": "This Japanese supermarket runs a bento and poke counter alongside its wholesale aisles, the kind of place locals swing through for a quick lunch rather than a grocery run. Grab a poke bowl on the way out rather than treating it as a destination meal.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed via current business listings and reviews describing the market's continued daily bento and poke counter service."
+    },
+    {
+      "name": "Duc's Bistro",
+      "kind": "restaurant",
+      "area": "Chinatown, Maunakea Street",
+      "why": "A husband and wife have run this French Vietnamese dining room in the middle of Chinatown for well over three decades, linen tablecloths and all, which stands out against the neighborhood's usual counter service. Book ahead on weekends, since the small room fills up around the gallery walk crowd.",
+      "tag": "BOOK AHEAD",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "evening",
+      "durationHours": 2,
+      "bookAhead": true,
+      "opener": false,
+      "evidence": "Confirmed via current business listings and press describing the restaurant's multi decade run under the same family on Maunakea Street."
+    },
+    {
+      "name": "Kakaako Farmers Market",
+      "kind": "market",
+      "area": "Kakaako, Ala Moana Boulevard",
+      "why": "This Saturday morning market fills the Ward area with island grown produce and food stalls, a newer and more urban counterpart to the older Kapiolani Community College market across town. Come early for the food stalls, since the produce vendors sell out before the crowd thins.",
+      "tag": "MORNING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "cheap",
+      "timeOfDay": "morning",
+      "durationHours": 1,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed via current market listings and visitor guides describing the ongoing weekly Saturday schedule at the Ala Moana Boulevard site."
+    },
+    {
+      "name": "Genki Sushi",
+      "kind": "restaurant",
+      "area": "Multiple Oahu locations, from Kapahulu to Kailua",
+      "why": "This is the conveyor belt sushi chain that got islanders used to grabbing plates off a moving belt decades before it felt like a novelty anywhere else, and it has held onto its local following the whole time. Go with a group and let everyone pick off the belt rather than ordering a fixed set.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first",
+        "With kids"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed via the chain's own history page and current listings showing continued operation across multiple Oahu locations since the nineteen nineties."
+    },
+    {
+      "name": "Cinnamon's Restaurant",
+      "kind": "cafe",
+      "area": "Kailua",
+      "why": "The guava chiffon pancakes here are the reason this Kailua breakfast spot has kept a line out the door for longer than most restaurants survive, pink batter and all. Arrive before early afternoon if you actually want a table on a weekend.",
+      "tag": "MORNING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "morning",
+      "durationHours": 1,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed via current business listings and press marking the restaurant's multi decade anniversary at its Kailua location."
+    },
+    {
+      "name": "Anna Miller's",
+      "kind": "restaurant",
+      "area": "Aiea, Pearlridge Center",
+      "why": "This is the only remaining location of a mainland pie chain anywhere in the country, running as a round the clock diner in a Pearlridge shopping center long after the brand disappeared everywhere else. Go at an odd hour on purpose, since that is when the pie case and the diner counter feel most like themselves.",
+      "tag": "LATE",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "cheap",
+      "timeOfDay": "late",
+      "durationHours": 1,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed via current business listings and press noting this Aiea location as the last remaining restaurant under the brand nationwide."
+    },
+    {
+      "name": "Duke's Waikiki",
+      "kind": "restaurant",
+      "area": "Waikiki, Outrigger Waikiki Beach Resort",
+      "why": "Built on the old Outrigger Canoe Club grounds and named for the swimmer who put Hawaii surfing on the world stage, this beachfront room has held its spot for well over three decades of Waikiki sunsets. Come for early evening happy hour on the sand side rather than fighting the dinner rush inside.",
+      "tag": "EVENING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "evening",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed via current business listings and the restaurant's own site marking its opening on the historic Outrigger Canoe Club site."
+    },
+    {
+      "name": "House Without a Key",
+      "kind": "bar",
+      "area": "Waikiki, Halekulani Hotel",
+      "why": "This is the open air sunset spot that has been pairing a mai tai with live Hawaiian music and hula since long before every hotel bar tried to copy the formula. Get there before the sun actually sets, since the good table by the rail fills up fast.",
+      "tag": "EVENING",
+      "styles": [
+        "Food first",
+        "Nightlife"
+      ],
+      "hobbies": [
+        "food",
+        "music"
+      ],
+      "durability": "institution",
+      "priceBand": "splurge",
+      "timeOfDay": "evening",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed via the hotel's own site and current press describing the venue's continued nightly hula and live music program."
+    },
+    {
+      "name": "Chinatown Honolulu Chinese New Year Festival",
+      "kind": "experience",
+      "area": "Chinatown, Hotel Street and Chinatown Cultural Plaza",
+      "why": "For longer than most people can remember, lion dance troupes have moved shop to shop through Chinatown around the lunar new year, blessing storefronts while a street festival and parade fill Hotel Street around them. Treat this as a seasonal swing through the neighborhood rather than a single bookable show, since the exact weekend shifts with the lunar calendar every year.",
+      "tag": "FREE",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food",
+        "music",
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "free",
+      "timeOfDay": "afternoon",
+      "durationHours": 2,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed via recent local news coverage describing the long running annual Chinatown lunar new year festival, parade and lion dance blessings."
+    },
+    {
+      "name": "Mango Season on Oahu",
+      "kind": "experience",
+      "area": "Island wide, especially backyard trees in neighborhoods like Niu Valley",
+      "why": "For a stretch of the warmer months, mango trees across the island's older neighborhoods drop more fruit than any one household can use, and the old local habit of knocking on a stranger's door to ask for a few is still very much alive. Treat this as a season to watch for roadside stands and full trees rather than a single place to visit.",
+      "tag": "FREE",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "free",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed via current Hawaii food press describing the seasonal timing and local tradition of neighborhood mango sharing on Oahu."
+    },
+    {
+      "name": "North Shore Winter Big Wave Surf Season",
+      "kind": "viewpoint",
+      "area": "North Shore, Pipeline and Sunset Beach",
+      "why": "Through the cooler months, swells stack up along this stretch of coast and turn a normally swimmable shoreline into a lineup of professional surfers riding waves that can tower over a house. Watch from the beach or the shoulder of the highway rather than the water, since this reef break is not forgiving to spectators who wade in.",
+      "tag": "FREE",
+      "styles": [
+        "Nature"
+      ],
+      "hobbies": [
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "free",
+      "timeOfDay": "afternoon",
+      "durationHours": 2,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed via current surf forecasting sites and press describing the recurring winter swell season and its scale along this stretch of coastline."
+    }
+  ],
+  "coverage": {
+    "byStyle": {
+      "Food first": 51,
+      "With kids": 14,
+      "Nature": 16,
+      "no style chip": 1,
+      "Museums": 6,
+      "Nightlife": 3
+    },
+    "byPriceBand": {
+      "cheap": 44,
+      "free": 14,
+      "mid": 14,
+      "splurge": 7
+    },
+    "byDurability": {
+      "institution": 48,
+      "stable": 30,
+      "fragile": 1
+    },
+    "byKind": {
+      "restaurant": 28,
+      "cafe": 12,
+      "trail": 5,
+      "park": 6,
+      "viewpoint": 3,
+      "market": 8,
+      "museum": 3,
+      "sight": 2,
+      "neighbourhood": 1,
+      "bar": 3,
+      "experience": 6,
+      "day-trip": 2
+    },
+    "byTimeOfDay": {
+      "evening": 12,
+      "morning": 34,
+      "late": 3,
+      "afternoon": 30
+    },
+    "byTag": {
+      "EVENING": 10,
+      "MORNING": 21,
+      "LATE": 3,
+      "BOOK AHEAD": 9,
+      "FREE": 7,
+      "DAY TRIP": 4,
+      "RAINY DAY": 4,
+      "CHEAP": 21
+    },
+    "openers": 6,
+    "bookAhead": 12,
+    "total": 79
+  },
+  "thin": [
+    "Nightlife is thin at two entries plus one sunset hula bar; Honolulu genuinely does not have much durable live music or bar culture outside Waikiki hotel venues, so this was left honest rather than padded.",
+    "This expansion pass added thirty eight new food and drink entries plus three seasonal signature picks (a Chinatown lunar new year festival, mango season, and the North Shore winter big wave season), all individually verified through live web search rather than recalled from memory.",
+    "Several strong candidates were researched and rejected as closed rather than force fit into the count, so the total landed at what could be honestly verified rather than a round target number.",
+    "Total count now sits closer to the range typical of bigger cities in this project, though it started from a genuinely thin base as previously noted for Oahu."
+  ],
+  "dropped_note": "Dropped Maunawili Falls (original trailhead closed since twenty twenty one with no reopening date, only a longer alternate route exists), Haiku Stairs (still closed and under active litigation over removal, illegal to hike), Anna O'Briens (changed ownership and rebranded only weeks before this research, too fresh to grade as durable), Snorkel Bob's (gear rental shop rather than a guided experience, redundant with Wild Side Specialty Tours), and Lyon Arboretum (weekday only hours plus intermittent construction closures made Foster Botanical Garden the more durable pick for a botanical garden entry). This expansion pass also researched and dropped: Char Hung Sut, Libby Manapua Shop, Champion Malasadas, Ethel's Grill, Kaka'ako Kitchen, Chef Mavro or M by Jeremy Shigekane, Little Village Noodle House, Boulevard or Dillingham Saimin, Uncle Clay's House of Pure Aloha, Poke Stop, the original Alan Wong's on King Street, and 12th Avenue Grill, all confirmed permanently closed via search; The Pig and The Lady was dropped for having just relocated out of Chinatown to a new address too recently to grade as durable; the Vans Triple Crown of Surfing brand was not named directly since that specific branded contest series stopped running some years back, so the North Shore winter swell entry instead describes the underlying seasonal wave phenomenon rather than a named competition."
+}

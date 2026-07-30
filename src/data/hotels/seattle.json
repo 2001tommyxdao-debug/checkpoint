@@ -1,0 +1,48 @@
+{
+  "city": "Seattle",
+  "checkedOn": "2026-07-29",
+  "hotels": [
+    {
+      "name": "Hostel Fish Seattle",
+      "area": "Pioneer Square",
+      "priceBand": "budget",
+      "why": "Lively hostel with private-room options in the historic district.",
+      "bookAhead": false
+    },
+    {
+      "name": "The Belltown Inn",
+      "area": "Belltown",
+      "priceBand": "budget",
+      "why": "Studio-style value rooms close to Belltown's restaurants and nightlife.",
+      "bookAhead": false
+    },
+    {
+      "name": "Hotel Max",
+      "area": "Downtown",
+      "priceBand": "mid",
+      "why": "Cozy, art-filled rooms with a funky design edge downtown.",
+      "bookAhead": false
+    },
+    {
+      "name": "Mediterranean Inn",
+      "area": "Lower Queen Anne",
+      "priceBand": "mid",
+      "why": "Well-rated value pick a short walk from the Space Needle.",
+      "bookAhead": false
+    },
+    {
+      "name": "Fairmont Olympic Hotel",
+      "area": "Downtown",
+      "priceBand": "luxury",
+      "why": "Grand 1924 landmark with old-world lobby and afternoon tea.",
+      "bookAhead": false
+    },
+    {
+      "name": "Four Seasons Hotel Seattle",
+      "area": "Downtown waterfront",
+      "priceBand": "luxury",
+      "why": "Prime location minutes from Pike Place Market with excellent service.",
+      "bookAhead": true
+    }
+  ]
+}

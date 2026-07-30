@@ -1,0 +1,107 @@
+{
+  "park": "Acadia National Park",
+  "states": [
+    "Maine"
+  ],
+  "checkedOn": "2026-07-29",
+  "overview": "Acadia is a compact, granite-and-ocean park on Mount Desert Island where you can hike an exposed cliff trail, drive to the highest point on the U.S. Atlantic coast, and eat popovers at a pond-side lawn all in the same day. First-timers should know two things going in: driving to the Cadillac Mountain summit requires a separate advance vehicle reservation, and several of the park's cliff and ladder trails carry real fall-exposure risk and seasonal wildlife closures, so trip planning here is more logistics-heavy than a typical easy park visit.",
+  "importantToKnow": [
+    "Driving to the Cadillac Mountain summit, including for sunrise, requires an advance vehicle reservation booked through Recreation.gov for the May 20-October 25, 2026 season; sunrise reservations carry a 90-minute entry window and sell out fast, while hiking or biking to the summit needs no reservation at all.",
+    "As of this writing, Jordan Cliffs Trail, Precipice Trail, Penobscot East Trail, and Valley Cove Trail are closed indefinitely (since March 1, 2026) to protect nesting peregrine falcons; these closures typically aren't lifted until mid-August, so check the NPS current-conditions page before planning around any cliffside trail.",
+    "Acadia's granite 'ladder trails' such as Beehive Loop, and Precipice Trail when it's open, involve iron rungs, rebar handholds, and narrow exposed ledges with genuine fall risk; they are not for hikers uncomfortable with heights or exposure, and the granite gets dangerously slick when wet.",
+    "The fare-free Island Explorer shuttle runs seasonally only: limited spring routes start May 20, 2026, full multi-route service runs roughly late June through mid-October, and the fall schedule kicks in mid-August; outside that window you need your own car or bike to get around.",
+    "Fall foliage typically peaks from late September through mid-October, and this stretch is widely considered the best time to hike Acadia thanks to cooler temperatures and noticeably thinner crowds than the July-August peak season."
+  ],
+  "hikes": [
+    {
+      "name": "Ocean Path",
+      "trailhead": "Sand Beach",
+      "distanceMiles": 4.4,
+      "type": "point-to-point",
+      "difficulty": "easy",
+      "elevationGainFeet": 350,
+      "estimatedTimeHours": 2,
+      "why": "This is the easiest way to string together Acadia's signature coastline in one outing, linking Sand Beach, Thunder Hole, and Otter Cliffs on a wide, mostly flat gravel path rather than requiring a car-hop between separate pullouts.",
+      "importantToKnow": "The trail has four Island Explorer bus stops, so you can hike one direction and shuttle back; there's little shade, so sun exposure on a clear day is significant.",
+      "evidence": "NPS official trail description cross-checked against AllTrails aggregate distance and elevation data."
+    },
+    {
+      "name": "Jordan Pond Path",
+      "trailhead": "Jordan Pond North Lot (Park Loop Road)",
+      "distanceMiles": 3.3,
+      "type": "loop",
+      "difficulty": "easy",
+      "elevationGainFeet": 100,
+      "estimatedTimeHours": 2,
+      "why": "A full lap of Jordan Pond delivers the park's most photographed mountain reflection view (the Bubbles across the water) without a real elevation gain, and ends within walking distance of the Jordan Pond House lawn.",
+      "importantToKnow": "NPS itself notes the western half is noticeably rockier and slower going than the boardwalked eastern half, so budget extra time if you're doing the full loop rather than an out-and-back on the east side.",
+      "evidence": "NPS official trail page cross-checked against AllTrails and secondary trail-guide distance and elevation figures."
+    },
+    {
+      "name": "Great Head Trail",
+      "trailhead": "Sand Beach (east end)",
+      "distanceMiles": 1.6,
+      "type": "loop",
+      "difficulty": "moderate",
+      "elevationGainFeet": 300,
+      "estimatedTimeHours": 1,
+      "why": "This short loop around the granite peninsula east of Sand Beach gets you cliff-top ocean views and a good look back at Sand Beach and the Beehive without the crowds or exposure of the bigger name hikes nearby.",
+      "importantToKnow": "There are several unmarked side paths and social trails near the old tower ruins that can cause wrong turns; some rock scrambling is required near the cliff edges.",
+      "evidence": "Multiple hiking-guide and AllTrails sources cross-checked for distance and elevation, since NPS's own page does not publish a formal elevation figure."
+    },
+    {
+      "name": "Gorham Mountain Trail",
+      "trailhead": "Gorham Mountain parking lot (Park Loop Road)",
+      "distanceMiles": 1.6,
+      "type": "out-and-back",
+      "difficulty": "moderate",
+      "elevationGainFeet": 429,
+      "estimatedTimeHours": 1.5,
+      "why": "Gorham gives you an open-granite summit with sweeping views over Sand Beach, Otter Cliffs, and the Beehive for a fraction of the exposure and crowding of the ladder trails, making it a good step up from the coastal walks.",
+      "importantToKnow": "The optional Cadillac Cliffs detour partway up adds a short scramble through a rock overhang; skip it if you want a straightforward hike, since the official rung-free summit route is a separate option along the same trail.",
+      "evidence": "NPS official trail page distance figure cross-checked against AllTrails elevation data for the summit-and-back route."
+    },
+    {
+      "name": "South Bubble (Bubble Rock)",
+      "trailhead": "Bubble Rock / Bubbles Divide parking area (Park Loop Road)",
+      "distanceMiles": 1.2,
+      "type": "out-and-back",
+      "difficulty": "moderate",
+      "elevationGainFeet": 295,
+      "estimatedTimeHours": 1,
+      "why": "A short, steep climb rewards you with Acadia's most iconic oddity, a glacial boulder balanced on the edge of a cliff over Jordan Pond, plus views of Penobscot and Pemetic without committing to a full mountain traverse.",
+      "importantToKnow": "The small trailhead parking lot fills early on summer and fall weekends; the final approach to Bubble Rock itself is exposed rock near a real drop, so keep kids and pets close.",
+      "evidence": "AllTrails aggregate data cross-checked against multiple independent Acadia hiking-guide write-ups for distance and elevation."
+    },
+    {
+      "name": "Beehive Loop",
+      "trailhead": "Beehive Trailhead (Bowl Trail, across Park Loop Road from Sand Beach)",
+      "distanceMiles": 1.4,
+      "type": "loop",
+      "difficulty": "strenuous",
+      "elevationGainFeet": 450,
+      "estimatedTimeHours": 1.5,
+      "why": "This is Acadia's classic short, technical ladder climb: iron rungs and narrow ledges bolted into an exposed granite face get you a summit view in well under a mile, at a fraction of the length of Precipice.",
+      "importantToKnow": "This is genuinely not a casual hike: it involves climbing iron rungs up exposed cliff faces with steep drop-offs and no railings, is dangerous when the granite is wet, and should be hiked counterclockwise (up the rungs, not down them); as of this writing it is open, but Acadia's cliff trails are subject to seasonal peregrine falcon closures (roughly March-August), so recheck current status before you go.",
+      "evidence": "NPS official trail description cross-checked against AllTrails aggregate distance/elevation and current NPS conditions page for closure status."
+    },
+    {
+      "name": "Cadillac South Ridge Trail",
+      "trailhead": "Route 3, across from Blackwoods Campground",
+      "distanceMiles": 7,
+      "type": "out-and-back",
+      "difficulty": "strenuous",
+      "elevationGainFeet": 1350,
+      "estimatedTimeHours": 3,
+      "why": "This is the long, non-technical way up Cadillac Mountain for hikers who'd rather earn the summit on foot than deal with the vehicle reservation system, passing through forest and by a small glacial pond before breaking onto open granite.",
+      "importantToKnow": "It's the longest single-summit trail in the park, so carry more water than you think you need; the summit itself is still served by the reservation-gated road, so expect a paved parking lot and day visitors at the top even after a quiet forest approach.",
+      "evidence": "Multiple hiking-guide sources cross-checked against AllTrails for distance and elevation gain, with the trailhead location confirmed independently."
+    }
+  ],
+  "thin": [
+    "NPS's own trail pages rarely publish a formal elevation-gain figure or difficulty rating (Jordan Pond Path, Beehive Loop, Gorham Mountain, Great Head); those numbers here come from cross-checked secondary sources (AllTrails plus independent hiking guides) rather than an agency-published stat, and could shift by 10-20% between sources.",
+    "The Cadillac Summit Road reservation window (May 20-October 25, 2026) and Island Explorer shuttle season dates are this year's published schedule and typically shift by a week or two each year, so treat the specific dates as indicative rather than permanent.",
+    "Precipice Trail's reopening date was not verifiable at the time of writing; the closure is posted as 'until further notice' rather than a fixed date."
+  ],
+  "dropped_note": "Precipice Trail (and, for the same reason, Jordan Cliffs, Penobscot East, and Valley Cove trails) were dropped even though Precipice is one of Acadia's signature ladder hikes, because NPS's current-conditions page and multiple 2026 news sources confirm they've been closed since March 1, 2026 for active peregrine falcon nesting with no confirmed reopening date as of this checkedOn date."
+}

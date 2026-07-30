@@ -1,0 +1,107 @@
+{
+  "park": "Big Bend National Park",
+  "states": [
+    "Texas"
+  ],
+  "checkedOn": "2026-07-29",
+  "overview": "Big Bend sits on a giant bend of the Rio Grande along the Texas-Mexico border, combining Chihuahuan Desert lowlands with the surprisingly cool, forested Chisos Mountains inside one park boundary. First-timers should know it is one of the most remote parks in the lower 48 (plan on a long drive and limited services) and that a single day here can span two very different climates depending on elevation.",
+  "importantToKnow": [
+    "This is one of the most remote national parks in the lower 48: Marathon is about 70 miles from park headquarters, Alpine is roughly 100 miles away, and the nearest major airports (Midland/Odessa and El Paso) are 235 and 330 miles out, so arrive with a full tank, extra water, and any supplies you need.",
+    "Cell service is limited to nonexistent across most of the park (it's especially unreliable between Alpine and Terlingua), there is no public transportation in or to the park, and the NPS warns GPS apps can route drivers onto incorrect or dangerous roads, so carry a paper map.",
+    "The Chisos Basin sits around 5,400 feet elevation and runs about 10-15degF cooler than the desert floor near Rio Grande Village (roughly 1,850 feet), so the mountain and desert hikes below are genuinely different hiking conditions on the same day.",
+    "Summer lowland temperatures routinely exceed 100degF (up to the 100-107degF range at Rio Grande Village), which is dangerous for desert-floor hikes roughly May through September; the Chisos high country stays 10-20degF cooler and is the more tolerable summer option.",
+    "Fall through spring (roughly November-April) is the best window for the desert and river hikes; if you're visiting in summer, plan lowland hikes for early morning only or shift to the Chisos Mountains trails instead.",
+    "As of late July 2026, the road between Cottonwood and Santa Elena Canyon is closed until further notice due to storm damage, and several backcountry dirt roads (River Road, Old Ore Road, Glenn Springs Road, Black Gap Road) are also closed - check current NPS alerts before you go."
+  ],
+  "hikes": [
+    {
+      "name": "Window Trail",
+      "trailhead": "Chisos Basin Trailhead",
+      "distanceMiles": 5.6,
+      "type": "out-and-back",
+      "difficulty": "moderate",
+      "elevationGainFeet": 1000,
+      "estimatedTimeHours": 3,
+      "why": "The single most popular hike in the Chisos for good reason: an easy downhill walk through Oak Creek Canyon to a narrow pour-off framing the desert below, with a real climb back out that separates it from the flatter alternatives.",
+      "importantToKnow": "Starts in the cool Chisos Basin (roughly 10-15degF below the desert floor); the last stretch is polished slickrock that gets slippery when wet, and the return climb is the hard part.",
+      "evidence": "NPS official mountain hikes trail page and the NPS Window Trail place page, cross-checked against AllTrails aggregate data."
+    },
+    {
+      "name": "Lost Mine Trail",
+      "trailhead": "Lost Mine Trailhead, Basin Road mile 5.1",
+      "distanceMiles": 4.8,
+      "type": "out-and-back",
+      "difficulty": "moderate",
+      "elevationGainFeet": 1140,
+      "estimatedTimeHours": 3,
+      "why": "Big Bend's classic high-country viewpoint hike, climbing steadily to a ridge with views of Pine Canyon and the Sierra del Carmen in Mexico without requiring a full-day commitment like South Rim or Emory Peak.",
+      "importantToKnow": "Parking at the trailhead is limited and fills early in the morning; the second half of the climb has switchbacks and is noticeably steeper than the first mile.",
+      "evidence": "NPS official mountain hikes trail page for distance and difficulty, cross-checked against AllTrails aggregate data for elevation gain and timing."
+    },
+    {
+      "name": "Chisos Basin Loop Trail",
+      "trailhead": "Chisos Basin Trailhead (near the campground)",
+      "distanceMiles": 2,
+      "type": "loop",
+      "difficulty": "easy",
+      "elevationGainFeet": 300,
+      "estimatedTimeHours": 1,
+      "why": "A short, gentle loop through pine, oak, and juniper with views of the Window and surrounding peaks - a good option for acclimatizing to the Basin's elevation before attempting a longer Chisos hike.",
+      "importantToKnow": "Hiked at over a mile of elevation, so it's cooler than any desert hike on this list even though the mileage is short; NPS recommends walking it counterclockwise.",
+      "evidence": "NPS official mountain hikes trail page cross-checked against AllTrails aggregate data (which lists it as a beginner-friendly 1.9-mile loop)."
+    },
+    {
+      "name": "Chimneys Trail",
+      "trailhead": "Chimneys Trailhead, Ross Maxwell Scenic Drive (about 12 miles from the drive's north end)",
+      "distanceMiles": 4.8,
+      "type": "out-and-back",
+      "difficulty": "moderate",
+      "elevationGainFeet": 400,
+      "estimatedTimeHours": 3,
+      "why": "A genuine desert-floor hike (as opposed to the mountain trails above) across open Chihuahuan Desert scrub to a set of volcanic rock formations with historic pictographs, giving the entry real lowland representation.",
+      "importantToKnow": "Fully exposed with no shade or reliable water for the entire route, so this is a fall-through-spring or early-morning hike, not a summer midday one; trailhead is a paved pullout reached via the paved Ross Maxwell Scenic Drive.",
+      "evidence": "NPS official trailhead page cross-checked against AllTrails aggregate data and additional trail-guide sources for distance, elevation, and timing."
+    },
+    {
+      "name": "Hot Springs Historic Trail",
+      "trailhead": "Hot Springs Trailhead, end of Hot Springs Road (about 2 miles off the main road near Rio Grande Village)",
+      "distanceMiles": 1,
+      "type": "loop",
+      "difficulty": "easy",
+      "elevationGainFeet": 200,
+      "estimatedTimeHours": 0.5,
+      "why": "A short, low-effort desert-floor loop past the historic Langford bathhouse ruins and ancient pictographs, ending at the actual hot spring on the Rio Grande - a very different experience from the mountain hikes above.",
+      "importantToKnow": "Access road is unpaved and high-clearance is recommended for the trailhead lot; low-clearance vehicles, trailers, and RVs should park farther up the road, adding about a mile of walking round trip.",
+      "evidence": "NPS official trailhead page (1.0-mile loop, 200 feet gain) cross-checked against AllTrails aggregate data, which lists a slightly longer variant of the same loop."
+    },
+    {
+      "name": "South Rim Trail",
+      "trailhead": "Chisos Basin Trailhead (via Laguna Meadow or Pinnacles route)",
+      "distanceMiles": 12.5,
+      "type": "loop",
+      "difficulty": "strenuous",
+      "elevationGainFeet": 2000,
+      "estimatedTimeHours": 7,
+      "why": "Widely considered the best single-day view in the park, dropping straight off a 2,000-foot escarpment onto the desert far below - the full-day counterweight to the shorter Chisos hikes on this list.",
+      "importantToKnow": "This is a genuine all-day undertaking with real elevation change; start early, carry several liters of water, and expect a cooler high-elevation environment for most of the route even on a hot desert day.",
+      "evidence": "NPS official mountain hikes trail page cross-checked against AllTrails aggregate data (distance and elevation-gain figures vary somewhat between the two, reflecting different route/loop variations)."
+    },
+    {
+      "name": "Emory Peak Trail",
+      "trailhead": "Chisos Basin Trailhead (via Pinnacles Trail)",
+      "distanceMiles": 10.5,
+      "type": "out-and-back",
+      "difficulty": "strenuous",
+      "elevationGainFeet": 2500,
+      "estimatedTimeHours": 6,
+      "why": "The hike to the highest point in Big Bend (7,825 feet) and the only way to stand above the entire Chisos range and desert basin at once, distinct from the South Rim's canyon-rim views.",
+      "importantToKnow": "The final approach to the summit is a roughly 25-foot rock scramble that isn't for anyone uncomfortable with exposure; temperatures at the top are well below the desert floor, so bring a layer.",
+      "evidence": "NPS official mountain hikes trail page (10 miles round trip) cross-checked against AllTrails aggregate data (10.4 miles, ~2,400-2,500 feet gain)."
+    }
+  ],
+  "thin": [
+    "Elevation-gain figures for South Rim and Emory Peak vary noticeably between NPS (2,000 ft and ~1,000-2,000 ft respectively, depending on route) and AllTrails (2,411 ft and ~2,440-2,522 ft) because both hikes combine connector trails (Pinnacles, Laguna Meadow, Boot Canyon) that different sources measure from different start points; figures above are reasonable midpoints, not exact.",
+    "Hot Springs Historic Trail distance is reported as 1.0 mile by the NPS official trailhead page and roughly 1.2 miles by AllTrails, likely reflecting slightly different loop variations at the same site."
+  ],
+  "dropped_note": "Santa Elena Canyon Trail - the park's other signature river hike - was dropped: as of the NPS alerts page (updated July 27, 2026) and Big Bend Natural History Association daily reports through late July 2026, the road between Cottonwood and Santa Elena Canyon is closed until further notice due to thunderstorm damage, so the trailhead is not currently reachable by car, on top of its usual variable Terlingua Creek crossing."
+}

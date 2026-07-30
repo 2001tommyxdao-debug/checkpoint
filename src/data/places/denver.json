@@ -1,0 +1,1938 @@
+{
+  "city": "Denver",
+  "country": "United States",
+  "checkedOn": "2026-07-29",
+  "entries": [
+    {
+      "name": "Sam's No. 3",
+      "kind": "restaurant",
+      "area": "Downtown Denver",
+      "why": "This is where Denver goes for green chile, a family run diner still keeping the original recipe honest across generations. Skip the newer chile spots around town and get the pork version that built the name.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "any",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed through Denver food journalism and the restaurant's own account of its family history.",
+      "opener": false
+    },
+    {
+      "name": "Buckhorn Exchange",
+      "kind": "restaurant",
+      "area": "West Denver, near Santa Fe Drive",
+      "why": "This is the oldest continuously operating restaurant in the city, a taxidermy filled Old West room that has outlasted every trend to hit Denver dining. Go for the game meats rather than the steak everyone expects.",
+      "tag": "BOOK AHEAD",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "splurge",
+      "timeOfDay": "evening",
+      "durationHours": 2,
+      "bookAhead": true,
+      "evidence": "Verified via the restaurant's own history page alongside independent travel and heritage writeups.",
+      "opener": false
+    },
+    {
+      "name": "Wynkoop Brewing Company",
+      "kind": "restaurant",
+      "area": "LoDo (Lower Downtown)",
+      "why": "This is the brewpub that kicked off Colorado's craft beer scene, still pouring inside a converted warehouse in LoDo. Choose this over the newer taprooms if you want the sense of drinking in the actual birthplace of it all.",
+      "tag": "RAINY DAY",
+      "styles": [
+        "Food first",
+        "Nightlife"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "evening",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "evidence": "Confirmed through brewery history sources and current listings showing ongoing downtown operation.",
+      "opener": false
+    },
+    {
+      "name": "Pete's Kitchen",
+      "kind": "restaurant",
+      "area": "Colfax Avenue, Capitol Hill",
+      "why": "This is the diner Denver turns to after midnight, a Greek owned greasy spoon on Colfax that has fed the late night crowd for decades. Order the breakfast burrito that put the place on the map rather than anything fancier.",
+      "tag": "LATE",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "late",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Verified through local food journalism covering the diner's ownership history and current hours.",
+      "opener": false
+    },
+    {
+      "name": "Cherry Cricket",
+      "kind": "restaurant",
+      "area": "Cherry Creek North",
+      "why": "This is the burger bar that put the green chile cheeseburger on the map, a no frills spot that has resisted the glossy makeover happening around it in Cherry Creek. Order the burger with the roasted chile slab rather than anything trying to be clever.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "any",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed via recent regional news coverage marking the restaurant's long running anniversary.",
+      "opener": false
+    },
+    {
+      "name": "El Taco de Mexico",
+      "kind": "restaurant",
+      "area": "Art District on Santa Fe",
+      "why": "This started as a trailer on Santa Fe Drive and earned national recognition for doing simple Mexican food honestly for decades. Go for the burritos that built its reputation rather than anything newer on the menu.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "any",
+      "durationHours": 0.75,
+      "bookAhead": false,
+      "evidence": "Verified through a James Beard Foundation recognition and current listings confirming it remains open.",
+      "opener": false
+    },
+    {
+      "name": "Little Man Ice Cream",
+      "kind": "cafe",
+      "area": "Highland (LoHi)",
+      "why": "This giant milk can shaped ice cream stand helped define the Highland neighbourhood as it gentrified around it. Come for the classic scoops rather than the seasonal flavours if you want the original experience.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first",
+        "With kids"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 0.5,
+      "bookAhead": false,
+      "evidence": "Confirmed through neighbourhood history writeups and current business listings for the location.",
+      "opener": false
+    },
+    {
+      "name": "Queen of Sheba",
+      "kind": "restaurant",
+      "area": "East Colfax, near Park Hill",
+      "why": "This tiny strip mall Ethiopian restaurant has quietly outlasted flashier competitors on East Colfax for decades. Expect a slow made to order meal rather than a quick bite, and treat that as part of the charm.",
+      "tag": "EVENING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "mid",
+      "timeOfDay": "evening",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "evidence": "Verified through independent restaurant reviews and current listings confirming ongoing operating hours.",
+      "opener": false
+    },
+    {
+      "name": "New Saigon Bakery and Deli",
+      "kind": "cafe",
+      "area": "Little Saigon, Federal Boulevard",
+      "why": "This family run banh mi counter on Federal Boulevard grew out of the same family's original Vietnamese restaurant next door. Come for the sandwiches made with their own bread rather than expecting a sit down meal.",
+      "tag": "MORNING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "cheap",
+      "timeOfDay": "morning",
+      "durationHours": 0.5,
+      "bookAhead": false,
+      "evidence": "Confirmed through local food journalism covering Little Saigon and current listings for the bakery.",
+      "opener": false
+    },
+    {
+      "name": "Denver Biscuit Company",
+      "kind": "restaurant",
+      "area": "South Broadway (Baker)",
+      "why": "This biscuit sandwich spot started as a food truck and grew into a South Broadway fixture attached to a bar. Order the fried chicken biscuit rather than anything trying to be lighter.",
+      "tag": "MORNING",
+      "styles": [
+        "Food first",
+        "With kids"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "cheap",
+      "timeOfDay": "morning",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Verified through local restaurant history coverage and current listings for the Broadway location.",
+      "opener": false
+    },
+    {
+      "name": "Denver Union Station",
+      "kind": "market",
+      "area": "LoDo (Lower Downtown)",
+      "why": "This restored train hall turned food hall is worth visiting for the building as much as the vendors inside it. Wander the counters for a casual bite rather than committing to one sit down restaurant.",
+      "tag": "RAINY DAY",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "mid",
+      "timeOfDay": "any",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "evidence": "Confirmed through the venue's own vendor directory and current listings for its restaurants and bars.",
+      "opener": true
+    },
+    {
+      "name": "City O City",
+      "kind": "restaurant",
+      "area": "Capitol Hill",
+      "why": "This Capitol Hill vegetarian and vegan spot has outlasted the trend cycle by keeping the menu broad enough for omnivores too. Come for brunch or a very late night bite rather than a formal dinner.",
+      "tag": "LATE",
+      "styles": [
+        "Food first",
+        "With kids"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "mid",
+      "timeOfDay": "late",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "evidence": "Verified through local restaurant coverage discussing its long ownership history and current hours.",
+      "opener": false
+    },
+    {
+      "name": "Red Rocks Park and Amphitheatre",
+      "kind": "park",
+      "area": "Morrison, foothills west of Denver",
+      "why": "This is both a network of red rock hiking trails and one of the best known concert venues in the country, so treat it as two different visits rather than one. Go for a morning hike when there is no show, and treat the amphitheatre itself as a sight even without a ticket.",
+      "tag": "FREE",
+      "styles": [
+        "Nature"
+      ],
+      "hobbies": [
+        "hike",
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "free",
+      "timeOfDay": "any",
+      "durationHours": 2,
+      "bookAhead": false,
+      "evidence": "Confirmed through the park's own trail information and independent hiking and venue coverage.",
+      "opener": true
+    },
+    {
+      "name": "Rocky Mountain National Park",
+      "kind": "day-trip",
+      "area": "Estes Park, day trip from Denver",
+      "why": "This is a full day trip into real alpine terrain, close enough to Denver to manage without staying overnight. The park now runs a timed entry system during the busy season, so check the reservation rules before you drive up.",
+      "tag": "BOOK AHEAD",
+      "styles": [
+        "Nature"
+      ],
+      "hobbies": [
+        "hike",
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "morning",
+      "durationHours": 6,
+      "bookAhead": true,
+      "evidence": "Verified directly through the National Park Service's own announcement of its seasonal entry system.",
+      "opener": true
+    },
+    {
+      "name": "Boulder Flatirons and trails",
+      "kind": "trail",
+      "area": "Boulder, day trip from Denver",
+      "why": "These tilted rock slabs give Boulder its skyline and are reachable from Denver in well under an hour outside rush hour. Start from the historic park at the base rather than trying to find a random trailhead.",
+      "tag": "DAY TRIP",
+      "styles": [
+        "Nature"
+      ],
+      "hobbies": [
+        "hike",
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "free",
+      "timeOfDay": "morning",
+      "durationHours": 4,
+      "bookAhead": false,
+      "evidence": "Confirmed through hiking guides and drive time sources covering the route from Denver to Boulder.",
+      "opener": false
+    },
+    {
+      "name": "Golden and the foothills",
+      "kind": "day-trip",
+      "area": "Golden, day trip from Denver",
+      "why": "This is the closest real foothills escape from Denver, close enough that it barely counts as a day trip at all. Hike one of the table top mountains for skyline views rather than just visiting the town itself.",
+      "tag": "DAY TRIP",
+      "styles": [
+        "Nature"
+      ],
+      "hobbies": [
+        "hike",
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "free",
+      "timeOfDay": "any",
+      "durationHours": 4,
+      "bookAhead": false,
+      "evidence": "Verified through local day trip guides confirming the short drive time from downtown Denver.",
+      "opener": false
+    },
+    {
+      "name": "Colorado Springs and Garden of the Gods",
+      "kind": "day-trip",
+      "area": "Colorado Springs, day trip from Denver",
+      "why": "This is a genuine day trip rather than a quick detour, so budget real time for the drive down and back on the interstate. The red rock formations themselves are free to visit, which makes the distance easier to justify.",
+      "tag": "DAY TRIP",
+      "styles": [
+        "Nature"
+      ],
+      "hobbies": [
+        "hike",
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "free",
+      "timeOfDay": "morning",
+      "durationHours": 6,
+      "bookAhead": false,
+      "evidence": "Confirmed through official park visitor information and independent travel guides on drive time from Denver.",
+      "opener": false
+    },
+    {
+      "name": "Cherry Creek Trail",
+      "kind": "trail",
+      "area": "From Confluence Park to the southeastern suburbs",
+      "why": "This paved route follows an old Native trail from the confluence downtown out through the southeastern suburbs. Use it for a bike ride or a long walk rather than treating it as a single destination.",
+      "tag": "FREE",
+      "styles": [
+        "Nature"
+      ],
+      "hobbies": [
+        "hike"
+      ],
+      "durability": "institution",
+      "priceBand": "free",
+      "timeOfDay": "any",
+      "durationHours": 2,
+      "bookAhead": false,
+      "evidence": "Verified through trail organization sources describing its route, length, and historical background.",
+      "opener": false
+    },
+    {
+      "name": "Washington Park",
+      "kind": "park",
+      "area": "Wash Park neighbourhood",
+      "why": "This is one of Denver's oldest and most complete city parks, built around two lakes on land inspired by grand European park design. Come for a lap around the water rather than trying to see everything at once.",
+      "tag": "FREE",
+      "styles": [
+        "Nature",
+        "With kids"
+      ],
+      "hobbies": [
+        "hike",
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "free",
+      "timeOfDay": "any",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "evidence": "Confirmed through neighbourhood history sources and its listing on the National Register of Historic Places.",
+      "opener": false
+    },
+    {
+      "name": "Confluence Park",
+      "kind": "park",
+      "area": "LoDo, where Cherry Creek meets the South Platte",
+      "why": "This is the exact spot where gold was found and Denver itself began, now a public park where two waterways meet downtown. Come for the history and the river access rather than expecting a quiet nature escape.",
+      "tag": "FREE",
+      "styles": [
+        "Nature",
+        "With kids"
+      ],
+      "hobbies": [
+        "hike",
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "free",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Verified through historical encyclopedia sources describing the site's founding role and recent renovation.",
+      "opener": false
+    },
+    {
+      "name": "Mount Blue Sky (Mount Evans)",
+      "kind": "day-trip",
+      "area": "Mount Evans Wilderness, day trip from Denver",
+      "why": "This is one of the easiest fourteeners to reach from Denver when the summit road is open, though the road has closed for extended stretches in recent years for repairs. Check current road status before planning a visit rather than assuming it is open.",
+      "tag": "DAY TRIP",
+      "styles": [
+        "Nature"
+      ],
+      "hobbies": [
+        "hike",
+        "photo"
+      ],
+      "durability": "fragile",
+      "priceBand": "cheap",
+      "timeOfDay": "morning",
+      "durationHours": 5,
+      "bookAhead": false,
+      "evidence": "Confirmed through forest service and local news coverage of the road's recent closures and reopening plans.",
+      "opener": false
+    },
+    {
+      "name": "Chautauqua Park",
+      "kind": "park",
+      "area": "Boulder, at the base of the Flatirons",
+      "why": "This is a working historic community at the base of the Flatirons, not just a trailhead, and it has operated continuously since it opened. Come for a hike followed by a meal on the dining hall porch rather than just parking and leaving.",
+      "tag": "DAY TRIP",
+      "styles": [
+        "Nature"
+      ],
+      "hobbies": [
+        "hike",
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "free",
+      "timeOfDay": "any",
+      "durationHours": 2,
+      "bookAhead": false,
+      "evidence": "Verified through its National Historic Landmark designation and the Chautauqua's own operating history.",
+      "opener": false
+    },
+    {
+      "name": "Denver Art Museum",
+      "kind": "museum",
+      "area": "Golden Triangle / Civic Center",
+      "why": "This is one of the largest art museums between Chicago and the coast, with a strong Indigenous and Latin American collection that sets it apart from a generic survey museum. Go for those galleries rather than rushing through everything.",
+      "tag": "RAINY DAY",
+      "styles": [
+        "Museums"
+      ],
+      "hobbies": [
+        "museums",
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "afternoon",
+      "durationHours": 2.5,
+      "bookAhead": false,
+      "evidence": "Confirmed through the museum's own history page and independent arts and culture coverage.",
+      "opener": true
+    },
+    {
+      "name": "Denver Museum of Nature and Science",
+      "kind": "museum",
+      "area": "City Park",
+      "why": "This grew out of one collector's obsessive assembly of Colorado wildlife specimens and has been expanding in the same park for over a century. Go for the natural history halls rather than treating it purely as a kids outing.",
+      "tag": "RAINY DAY",
+      "styles": [
+        "Museums",
+        "With kids"
+      ],
+      "hobbies": [
+        "museums"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "afternoon",
+      "durationHours": 3,
+      "bookAhead": false,
+      "evidence": "Verified through the museum's official history and independent encyclopedia sources on its founding.",
+      "opener": false
+    },
+    {
+      "name": "History Colorado Center",
+      "kind": "museum",
+      "area": "Golden Triangle",
+      "why": "This is the state's own history museum, rebuilt in a newer building but tracing back to a historical society founded in the nineteenth century. Go for the Colorado specific stories rather than expecting a national history museum.",
+      "tag": "RAINY DAY",
+      "styles": [
+        "Museums"
+      ],
+      "hobbies": [
+        "museums"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "afternoon",
+      "durationHours": 2,
+      "bookAhead": false,
+      "evidence": "Confirmed through the museum's own institutional history and independent architecture coverage.",
+      "opener": false
+    },
+    {
+      "name": "Molly Brown House Museum",
+      "kind": "museum",
+      "area": "Capitol Hill",
+      "why": "This is the actual home of the Titanic survivor known for her philanthropy, saved from demolition and restored rather than rebuilt. Go for the house itself and its original details rather than expecting a large collection.",
+      "tag": "BOOK AHEAD",
+      "styles": [
+        "Museums"
+      ],
+      "hobbies": [
+        "museums"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": true,
+      "evidence": "Verified through historic preservation sources and the museum's own account of the house's ownership.",
+      "opener": false
+    },
+    {
+      "name": "Clyfford Still Museum",
+      "kind": "museum",
+      "area": "Golden Triangle, next to the Denver Art Museum",
+      "why": "This exists purely because the artist's estate required a city to build a museum dedicated to nothing but his work, and Denver won that arrangement. Go here if you want a deep look at one artist rather than a broad survey.",
+      "tag": "RAINY DAY",
+      "styles": [
+        "Museums"
+      ],
+      "hobbies": [
+        "museums",
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "afternoon",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "evidence": "Confirmed through the museum's own account of the will conditions and its founding negotiations.",
+      "opener": false
+    },
+    {
+      "name": "Larimer Square",
+      "kind": "neighbourhood",
+      "area": "LoDo, north end of downtown",
+      "why": "This is Denver's oldest commercial block and its first protected historic district, saved from demolition by a single determined preservationist. Walk it for the architecture rather than treating it only as a dining strip.",
+      "tag": "EVENING",
+      "styles": [
+        "Museums",
+        "Food first"
+      ],
+      "hobbies": [
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "free",
+      "timeOfDay": "evening",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "evidence": "Verified through historic district records and independent coverage of its preservation history.",
+      "opener": false
+    },
+    {
+      "name": "Ogden Theatre",
+      "kind": "sight",
+      "area": "Colfax Avenue, Capitol Hill",
+      "why": "This opened as a vaudeville and organ recital hall, closed and nearly faced demolition, then reopened as one of the city's main concert venues. Go for a show here over a newer venue if you want the older room.",
+      "tag": "EVENING",
+      "styles": [
+        "Nightlife",
+        "Museums"
+      ],
+      "hobbies": [
+        "music"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "evening",
+      "durationHours": 3,
+      "bookAhead": false,
+      "evidence": "Confirmed through the theatre's own historical record and its National Register of Historic Places listing.",
+      "opener": false
+    },
+    {
+      "name": "Bluebird Theater",
+      "kind": "sight",
+      "area": "Colfax Avenue, Uptown",
+      "why": "This started life as a silent movie house and only became a music venue decades later, which explains why the room still feels like a theatre rather than a converted warehouse. Go for a smaller touring act rather than a headline arena show.",
+      "tag": "EVENING",
+      "styles": [
+        "Nightlife",
+        "Museums"
+      ],
+      "hobbies": [
+        "music"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "evening",
+      "durationHours": 3,
+      "bookAhead": false,
+      "evidence": "Verified through the venue's history coverage and its National Register of Historic Places listing.",
+      "opener": false
+    },
+    {
+      "name": "Five Points and Welton Street",
+      "kind": "neighbourhood",
+      "area": "Five Points, Welton Street corridor",
+      "why": "This neighbourhood was once known as the Harlem of the West, packed with jazz clubs that hosted touring legends through the middle of the last century. Walk Welton Street for that history rather than expecting the old clubs themselves to still be running.",
+      "tag": "MORNING",
+      "styles": [
+        "Museums",
+        "Nightlife"
+      ],
+      "hobbies": [
+        "music",
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "free",
+      "timeOfDay": "afternoon",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "evidence": "Confirmed through local history archives and news coverage documenting the district's jazz era heritage.",
+      "opener": false
+    },
+    {
+      "name": "My Brother's Bar",
+      "kind": "bar",
+      "area": "Confluence area, edge of LoDo",
+      "why": "This is the oldest bar in the city, a former workers tavern that quietly became a haunt for Beat generation writers passing through town. Go for the burger and the history rather than expecting any sign announcing what it is.",
+      "tag": "CHEAP",
+      "styles": [
+        "Nightlife"
+      ],
+      "hobbies": [],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "evening",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "evidence": "Verified through regional news coverage marking the bar's long running anniversary and literary ties.",
+      "opener": true
+    },
+    {
+      "name": "Cruise Room",
+      "kind": "bar",
+      "area": "LoDo, inside the Oxford Hotel",
+      "why": "This opened the day after Prohibition ended and still keeps its original wine bottle shaped Art Deco room inside one of the city's oldest hotels. Go for a classic cocktail rather than anything trendy on the menu.",
+      "tag": "EVENING",
+      "styles": [
+        "Nightlife"
+      ],
+      "hobbies": [
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "evening",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "evidence": "Confirmed through hotel history sources and independent coverage of the bar's Prohibition era opening.",
+      "opener": false
+    },
+    {
+      "name": "Skylark Lounge",
+      "kind": "bar",
+      "area": "Baker neighbourhood, South Broadway",
+      "why": "This started as a bar for wartime factory workers and later became a South Broadway music venue after changing hands more than once. Go downstairs for the horseshoe bar or upstairs for a show depending on the night.",
+      "tag": "LATE",
+      "styles": [
+        "Nightlife"
+      ],
+      "hobbies": [
+        "music"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "evening",
+      "durationHours": 2,
+      "bookAhead": false,
+      "evidence": "Verified through music journalism covering the venue's ownership history and move to its current address.",
+      "opener": false
+    },
+    {
+      "name": "Dazzle",
+      "kind": "bar",
+      "area": "Downtown, Denver Performing Arts Complex",
+      "why": "This has moved buildings more than once but has kept Denver's jazz scene alive continuously since it opened, longer than almost any other club in the city. Book ahead for a table near the stage rather than showing up and hoping.",
+      "tag": "BOOK AHEAD",
+      "styles": [
+        "Nightlife"
+      ],
+      "hobbies": [
+        "music"
+      ],
+      "durability": "stable",
+      "priceBand": "mid",
+      "timeOfDay": "evening",
+      "durationHours": 2.5,
+      "bookAhead": true,
+      "evidence": "Confirmed through local arts coverage tracing the club's relocations and continuous operating history.",
+      "opener": false
+    },
+    {
+      "name": "Larimer Lounge",
+      "kind": "bar",
+      "area": "RiNo Art District",
+      "why": "This was the first venue offering live music in what became the RiNo Art District, before the galleries and breweries arrived. Go for an up and coming touring act rather than expecting a big production.",
+      "tag": "LATE",
+      "styles": [
+        "Nightlife"
+      ],
+      "hobbies": [
+        "music"
+      ],
+      "durability": "stable",
+      "priceBand": "cheap",
+      "timeOfDay": "late",
+      "durationHours": 2.5,
+      "bookAhead": false,
+      "evidence": "Verified through venue history sources describing its founding and role in the neighbourhood's music scene.",
+      "opener": false
+    },
+    {
+      "name": "Meadowlark",
+      "kind": "bar",
+      "area": "RiNo Art District",
+      "why": "This basement bar on Larimer Street has kept its dive bar roots even as glass towers went up around it in RiNo. Go downstairs for a small show rather than expecting a polished room.",
+      "tag": "LATE",
+      "styles": [
+        "Nightlife"
+      ],
+      "hobbies": [
+        "music"
+      ],
+      "durability": "stable",
+      "priceBand": "cheap",
+      "timeOfDay": "late",
+      "durationHours": 2,
+      "bookAhead": false,
+      "evidence": "Confirmed through local news coverage marking the venue's long running anniversary in the neighbourhood.",
+      "opener": false
+    },
+    {
+      "name": "Dairy Block",
+      "kind": "neighbourhood",
+      "area": "LoDo, downtown alley block",
+      "why": "This alley sits on the site of an old dairy company and has been turned into a compact strip of bars and shops behind a downtown hotel. Wander it for a bar crawl in one block rather than treating it as a single stop.",
+      "tag": "EVENING",
+      "styles": [
+        "Nightlife"
+      ],
+      "hobbies": [
+        "photo"
+      ],
+      "durability": "fragile",
+      "priceBand": "mid",
+      "timeOfDay": "evening",
+      "durationHours": 2,
+      "bookAhead": false,
+      "evidence": "Verified through the development's own history materials and independent coverage of the redevelopment.",
+      "opener": false
+    },
+    {
+      "name": "LoDo",
+      "kind": "neighbourhood",
+      "area": "Lower Downtown",
+      "why": "This is the old rail and warehouse district that was Denver's skid row before a ballpark and a wave of renovation turned it into the city's main nightlife strip. Wander between bars here rather than picking just one destination.",
+      "tag": "EVENING",
+      "styles": [
+        "Nightlife"
+      ],
+      "hobbies": [],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "evening",
+      "durationHours": 2,
+      "bookAhead": false,
+      "evidence": "Confirmed through historic district records and independent coverage of the neighbourhood's revival.",
+      "opener": false
+    },
+    {
+      "name": "Comedy Works",
+      "kind": "experience",
+      "area": "Larimer Square, LoDo",
+      "why": "This was the first club in the city to run professional comedy on a full time basis, tucked into a basement in Larimer Square. Book ahead since bigger names still headline here rather than only smaller circuit acts.",
+      "tag": "BOOK AHEAD",
+      "styles": [
+        "Nightlife"
+      ],
+      "hobbies": [],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "evening",
+      "durationHours": 2,
+      "bookAhead": true,
+      "evidence": "Verified through venue history coverage describing its founding and long list of notable performers.",
+      "opener": false
+    },
+    {
+      "name": "Coors Brewery Tour",
+      "kind": "experience",
+      "area": "Golden, day trip from Denver",
+      "why": "This is a working brewery tour in the town where the company started, covering the same malting and brewing process rather than a stripped down version. Book ahead since weekend slots sell out well before you arrive.",
+      "tag": "BOOK AHEAD",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 1.5,
+      "bookAhead": true,
+      "evidence": "Confirmed through the brewery's own tour information and independent travel coverage of current pricing.",
+      "opener": false
+    },
+    {
+      "name": "Meow Wolf Denver",
+      "kind": "experience",
+      "area": "Sun Valley, near Empower Field",
+      "why": "This multi story immersive art installation is built inside a converted building and feels closer to a walkthrough puzzle than a normal gallery. Book tickets ahead since it is still young enough that specific installations could change.",
+      "tag": "BOOK AHEAD",
+      "styles": [
+        "Museums",
+        "With kids"
+      ],
+      "hobbies": [
+        "museums",
+        "photo"
+      ],
+      "durability": "fragile",
+      "priceBand": "splurge",
+      "timeOfDay": "afternoon",
+      "durationHours": 2.5,
+      "bookAhead": true,
+      "evidence": "Verified through the venue's own visitor information and independent coverage of its opening and exhibits.",
+      "opener": false
+    },
+    {
+      "name": "REI Denver Flagship",
+      "kind": "shop",
+      "area": "Confluence Park area, edge of LoDo",
+      "why": "This outdoor gear shop sits inside a converted early industrial power plant that once ran the city's streetcars, restored rather than rebuilt from scratch. Come to see the building and try the indoor climbing wall rather than just to shop.",
+      "tag": "RAINY DAY",
+      "styles": [
+        "Nature"
+      ],
+      "hobbies": [
+        "hike"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed through architectural preservation sources and the building's own renovation history.",
+      "opener": false
+    },
+    {
+      "name": "Life Cycle Balloon Adventures",
+      "kind": "experience",
+      "area": "Front Range, flights near Denver and Boulder",
+      "why": "This is the oldest hot air balloon operator flying over the Front Range, running since long before ballooning became a common tourist activity here. Book well ahead since flights depend on calm early morning weather.",
+      "tag": "BOOK AHEAD",
+      "styles": [
+        "Nature"
+      ],
+      "hobbies": [
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "splurge",
+      "timeOfDay": "morning",
+      "durationHours": 3,
+      "bookAhead": true,
+      "evidence": "Verified through the company's own operating history and independent coverage of Colorado ballooning.",
+      "opener": false
+    },
+    {
+      "name": "Casa Bonita",
+      "kind": "experience",
+      "area": "Lakewood, just west of Denver",
+      "why": "This cliff diving, puppet show, pink palace of a restaurant closed for years before reopening under new ownership with a completely overhauled kitchen. Book ahead since reservations are required and demand has stayed high since the reopening.",
+      "tag": "BOOK AHEAD",
+      "styles": [
+        "With kids",
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "fragile",
+      "priceBand": "splurge",
+      "timeOfDay": "evening",
+      "durationHours": 2.5,
+      "bookAhead": true,
+      "evidence": "Confirmed through recent news coverage of the reopening, ownership change, and reservation system.",
+      "opener": true
+    },
+    {
+      "name": "Denver Zoo",
+      "kind": "sight",
+      "area": "City Park",
+      "why": "This started with a single orphaned bear cub gifted to the city and grew into one of the oldest zoos in the region inside the same park. Go for the historic Bear Mountain exhibit rather than only the newer additions.",
+      "tag": "MORNING",
+      "styles": [
+        "With kids"
+      ],
+      "hobbies": [
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "morning",
+      "durationHours": 3,
+      "bookAhead": false,
+      "evidence": "Verified through the zoo's own institutional history and independent encyclopedia sources on its founding.",
+      "opener": false
+    },
+    {
+      "name": "Denver Botanic Gardens",
+      "kind": "park",
+      "area": "York Street, near Cheesman Park",
+      "why": "This moved from its original City Park location to a dedicated site built over an old cemetery, then added a tropical conservatory decades later. Come for the conservatory on a cold day rather than only the outdoor gardens.",
+      "tag": "MORNING",
+      "styles": [
+        "Nature",
+        "With kids"
+      ],
+      "hobbies": [
+        "photo",
+        "hike"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "afternoon",
+      "durationHours": 2,
+      "bookAhead": false,
+      "evidence": "Confirmed through the gardens' own institutional history and independent landscape preservation sources.",
+      "opener": false
+    },
+    {
+      "name": "Denver Mint",
+      "kind": "experience",
+      "area": "Civic Center, downtown",
+      "why": "This is a working federal mint rather than a museum display, so the tour actually walks you past real production rather than a recreation. Book ahead since reservations are required and same day tickets are not available.",
+      "tag": "BOOK AHEAD",
+      "styles": [
+        "Museums"
+      ],
+      "hobbies": [
+        "museums"
+      ],
+      "durability": "institution",
+      "priceBand": "free",
+      "timeOfDay": "morning",
+      "durationHours": 1,
+      "bookAhead": true,
+      "evidence": "Verified directly through the United States Mint's own tour reservation information for Denver.",
+      "opener": false
+    },
+    {
+      "name": "The Original Chubby's",
+      "kind": "restaurant",
+      "area": "Northwest Denver, West Thirty Eighth Avenue",
+      "why": "This green chile drive in has been run by the same family since a grandmother bought the corner lot decades ago, and her grandson keeps her fiery gravy style chile going today. Order it smothered over anything on the menu rather than the cleaner chile served elsewhere in town.",
+      "tag": "LATE",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "any",
+      "durationHours": 0.75,
+      "bookAhead": false,
+      "evidence": "Verified through Denver food journalism confirming continuous family ownership and the restaurant's current late night hours.",
+      "opener": false
+    },
+    {
+      "name": "Bonnie Brae Ice Cream",
+      "kind": "cafe",
+      "area": "Bonnie Brae neighbourhood",
+      "why": "This is the oldest ice cream parlour under continuous ownership in the city, still hand making small batches the way the founding couples learned decades ago. Go for a classic scoop in the original neighbourhood storefront rather than a newer chain nearby.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first",
+        "With kids"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 0.5,
+      "bookAhead": false,
+      "evidence": "Confirmed through neighbourhood news coverage of the shop's anniversary and its own ownership history page.",
+      "opener": false
+    },
+    {
+      "name": "The Fort Restaurant",
+      "kind": "restaurant",
+      "area": "Morrison, foothills west of Denver",
+      "why": "This adobe style restaurant was built to recreate an old Santa Fe Trail trading post and has served game meats from the same regional pioneer menu since it opened. Come for the buffalo and elk rather than treating it as just another steakhouse.",
+      "tag": "BOOK AHEAD",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "splurge",
+      "timeOfDay": "evening",
+      "durationHours": 2,
+      "bookAhead": true,
+      "evidence": "Verified through the restaurant's own founding history and independent travel and dining coverage.",
+      "opener": false
+    },
+    {
+      "name": "Bastien's Restaurant",
+      "kind": "restaurant",
+      "area": "City Park neighbourhood, Colfax Avenue",
+      "why": "This midcentury steakhouse still sits under its own towering neon sign and has stayed in the same family since it was rebuilt from scratch decades ago. Order the sugar crusted steak that built its name rather than anything more modern on the menu.",
+      "tag": "EVENING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "evening",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "evidence": "Confirmed through historic preservation records and current restaurant listings for the Colfax Avenue address.",
+      "opener": false
+    },
+    {
+      "name": "Las Delicias",
+      "kind": "restaurant",
+      "area": "Uptown, with additional Denver metro locations",
+      "why": "This family recipe Mexican kitchen started as a small storefront favoured by nearby hospital workers and grew into a small local group without losing the homemade green chile that built it. Choose the original Uptown room over the newer locations if you want the feel of where it began.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "any",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Verified through the restaurant's own family history and current listings for its Uptown location.",
+      "opener": false
+    },
+    {
+      "name": "Cherry Creek Fresh Market",
+      "kind": "market",
+      "area": "Cherry Creek",
+      "why": "This is the largest and longest running farmers market in the city, built by a pair of longtime growers who spent years selling their own produce before starting it. Come for the market itself rather than expecting the surrounding shopping centre to open early.",
+      "tag": "MORNING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "morning",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "evidence": "Confirmed through the market operator's own history page and current seasonal listings for the Cherry Creek location.",
+      "opener": false
+    },
+    {
+      "name": "Liks Ice Cream",
+      "kind": "cafe",
+      "area": "Capitol Hill, near the Botanic Gardens",
+      "why": "This has scooped small batch ice cream out of the same Capitol Hill storefront for decades and built a following well beyond the neighbourhood. Grab a cone here on the walk from the Botanic Gardens rather than waiting until you find something closer to downtown.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first",
+        "With kids"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 0.5,
+      "bookAhead": false,
+      "evidence": "Verified through independent restaurant guides confirming the shop's long operating history and current hours.",
+      "opener": false
+    },
+    {
+      "name": "WaterCourse Foods",
+      "kind": "restaurant",
+      "area": "Capitol Hill",
+      "why": "This started as a small vegetarian cafe and became a full plant based kitchen without losing the community feel that made it a gathering spot for Denver vegetarians. Go for a full meal here rather than treating it as a side option to a meat centred menu.",
+      "tag": "RAINY DAY",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "mid",
+      "timeOfDay": "any",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed through the restaurant's own history and independent coverage of its shift to a fully plant based menu.",
+      "opener": false
+    },
+    {
+      "name": "Snooze An A.M. Eatery",
+      "kind": "restaurant",
+      "area": "Five Points, near Ballpark",
+      "why": "This is the original outpost of a breakfast concept that started with two brothers in a small Denver storefront before it spread across the country. Come to this first location for the sense of where the whole brand began rather than a newer branch closer to home.",
+      "tag": "MORNING",
+      "styles": [
+        "Food first",
+        "With kids"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "mid",
+      "timeOfDay": "morning",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Verified through local business coverage of the original location's founding and its recent renovation.",
+      "opener": false
+    },
+    {
+      "name": "Steuben's Uptown",
+      "kind": "restaurant",
+      "area": "Uptown",
+      "why": "This retro diner sits inside a restored old car garage and pairs a green chile cheeseburger with an East Coast lobster roll on the same menu. Come for that unlikely combination rather than picking just one regional comfort food elsewhere.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "mid",
+      "timeOfDay": "any",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed through local restaurant coverage of the diner's founding, building history, and current menu.",
+      "opener": false
+    },
+    {
+      "name": "Devil's Food Bakery and Cookery",
+      "kind": "cafe",
+      "area": "Old South Gaylord Street, near Washington Park",
+      "why": "This bakery grew a supper menu alongside its pastry case and eventually split into two separate storefronts on the same old streetcar block. Come early for the eggs benedict that earned it local awards rather than only stopping for coffee.",
+      "tag": "MORNING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "mid",
+      "timeOfDay": "morning",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Verified through local dining coverage describing the bakery's founding and its split into two locations.",
+      "opener": false
+    },
+    {
+      "name": "New York Deli News",
+      "kind": "restaurant",
+      "area": "Hampden, southeast Denver",
+      "why": "This is a long running Jewish deli doing matzo ball soup and overstuffed corned beef sandwiches in a part of the city away from the trendier dining strips. Come for the classic deli plate rather than expecting a fashionable room.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "cheap",
+      "timeOfDay": "any",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed through current business listings and independent coverage of Denver's Jewish deli scene.",
+      "opener": false
+    },
+    {
+      "name": "Gaetano's",
+      "kind": "restaurant",
+      "area": "Highland, Tejon Street",
+      "why": "This is the old guard Italian kitchen left standing in a neighbourhood that once called itself Little Italy and has lost most of its other founding restaurants. Order the red sauce classics rather than anything trying to chase current trends.",
+      "tag": "EVENING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "evening",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "evidence": "Verified through current restaurant listings and independent coverage describing its decades in the neighbourhood.",
+      "opener": false
+    },
+    {
+      "name": "Denver Beer Co",
+      "kind": "bar",
+      "area": "LoHi, Platte Street",
+      "why": "This started in a pair of home garages before moving into an old auto body shop and building one of the busiest beer gardens in the city. Come for the patio on a warm evening rather than expecting a quiet taproom.",
+      "tag": "EVENING",
+      "styles": [
+        "Food first",
+        "Nightlife"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "mid",
+      "timeOfDay": "evening",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "evidence": "Confirmed through the brewery's own founding story and current listings for its Platte Street taproom.",
+      "opener": false
+    },
+    {
+      "name": "The Ethiopian Restaurant",
+      "kind": "restaurant",
+      "area": "East Colfax",
+      "why": "This was the first Ethiopian restaurant in the state, opened by a couple who pictured it as a small gathering spot for the tiny local community around them. Order the combination platter and share it the way the room was built for rather than ordering individual plates.",
+      "tag": "EVENING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "evening",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "evidence": "Verified through local food journalism describing the restaurant's founding as the state's first Ethiopian kitchen.",
+      "opener": false
+    },
+    {
+      "name": "Abyssinia Ethiopian Restaurant and Bar",
+      "kind": "restaurant",
+      "area": "East Colfax",
+      "why": "This family run kitchen has kept the same ownership going for decades on a stretch of Colfax that has seen plenty of other restaurants come and go. Come with a group so you can share more of the stews rather than ordering just one dish.",
+      "tag": "EVENING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "evening",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "evidence": "Confirmed through current business listings showing decades of continuous family ownership on East Colfax.",
+      "opener": false
+    },
+    {
+      "name": "Tacos Jalisco",
+      "kind": "restaurant",
+      "area": "Northwest Denver, West Thirty Eighth Avenue",
+      "why": "This strip mall taqueria has held its corner for decades while condo buildings rose around it on every side. Order the seafood dishes alongside the usual burritos rather than treating it as just another taco counter.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "any",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Verified through local restaurant coverage describing the taqueria's long tenure and its current hours.",
+      "opener": false
+    },
+    {
+      "name": "El Five",
+      "kind": "restaurant",
+      "area": "LoHi, above Avanti Food and Beverage",
+      "why": "This rooftop dining room sits above a shipping container food hall and looks out over the whole downtown skyline while serving small plates across the Mediterranean and Middle East. Book ahead for a window table at sunset rather than walking in and hoping.",
+      "tag": "BOOK AHEAD",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "fragile",
+      "priceBand": "splurge",
+      "timeOfDay": "evening",
+      "durationHours": 1.5,
+      "bookAhead": true,
+      "evidence": "Confirmed through current reservation listings and independent coverage of the restaurant's rooftop concept.",
+      "opener": false
+    },
+    {
+      "name": "Mercantile Dining and Provision",
+      "kind": "restaurant",
+      "area": "LoDo, inside Union Station",
+      "why": "This is the sit down anchor restaurant inside the old train hall, run by a James Beard winning chef who also keeps his own farm outside the city. Come here for a proper seated meal rather than only grazing the food hall counters around it.",
+      "tag": "EVENING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "mid",
+      "timeOfDay": "evening",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "evidence": "Verified through the chef's own restaurant history and current listings for its Union Station location.",
+      "opener": false
+    },
+    {
+      "name": "Roaming Buffalo Bar-B-Que",
+      "kind": "restaurant",
+      "area": "South Denver, near Wash Park",
+      "why": "This backyard style barbecue joint smokes bison ribs and lamb shoulder alongside the usual brisket, leaning into ingredients that are more Colorado than Texas. Come hungry since portions run large and the smoker sells out some days before closing.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "mid",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed through current restaurant listings and independent barbecue coverage of its Colorado inspired menu.",
+      "opener": false
+    },
+    {
+      "name": "Rosenberg's Bagels and Delicatessen",
+      "kind": "cafe",
+      "area": "Five Points",
+      "why": "This bagel shop was built by an East Coast transplant who missed real bagels enough to learn how to make his own and name the shop after his mother. Come early since the bagels sell out and the line moves fast on weekend mornings.",
+      "tag": "MORNING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "cheap",
+      "timeOfDay": "morning",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Verified through the shop's own founding story and current listings for its Five Points location.",
+      "opener": false
+    },
+    {
+      "name": "Blue Bonnet Restaurant",
+      "kind": "restaurant",
+      "area": "South Broadway, near Baker",
+      "why": "This corner cafe has passed through a few owners and a change of cuisine since streetcars stopped outside it, and it still runs as a family restaurant with a second generation on staff. Order the smothered burrito rather than anything lighter on the menu.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "any",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed through local food journalism marking the restaurant's long running anniversary and Legacy Business status.",
+      "opener": false
+    },
+    {
+      "name": "Hop Alley",
+      "kind": "restaurant",
+      "area": "RiNo Art District",
+      "why": "This wood fired kitchen takes its name from Denver's old Chinatown and cooks a modern take on regional Chinese food inside a former soy sauce factory. Come for the wine list alongside the food since it has earned as much attention as the kitchen.",
+      "tag": "EVENING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "mid",
+      "timeOfDay": "evening",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "evidence": "Verified through James Beard Foundation recognition and current restaurant listings for its RiNo location.",
+      "opener": false
+    },
+    {
+      "name": "Root Down",
+      "kind": "restaurant",
+      "area": "LoHi",
+      "why": "This was one of the first restaurants to define the LoHi dining scene, built inside an old gas station using bowling lane wood and repurposed gym flooring. Come for the global small plates rather than expecting a single regional cuisine.",
+      "tag": "EVENING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "mid",
+      "timeOfDay": "evening",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "evidence": "Confirmed through local dining coverage of the restaurant's founding and its continued operation under the same group.",
+      "opener": false
+    },
+    {
+      "name": "Sushi Den",
+      "kind": "restaurant",
+      "area": "Platt Park, Old South Pearl Street",
+      "why": "This sushi counter flies fish in daily and has trained many of the city's other sushi chefs since two brothers opened it on a quiet stretch of Pearl Street decades ago. Come for the daily fish list rather than sticking to a printed menu.",
+      "tag": "BOOK AHEAD",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "splurge",
+      "timeOfDay": "evening",
+      "durationHours": 1.5,
+      "bookAhead": true,
+      "evidence": "Verified through the restaurant's own founding history and independent coverage of its decades in the neighbourhood.",
+      "opener": false
+    },
+    {
+      "name": "Rioja",
+      "kind": "restaurant",
+      "area": "Larimer Square, LoDo",
+      "why": "This was the first restaurant from a chef who later became the first in the city to win a national Best Chef award, and it still anchors the same corner of Larimer Square. Come for the handmade pasta rather than anything trying to be trendier.",
+      "tag": "EVENING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "splurge",
+      "timeOfDay": "evening",
+      "durationHours": 2,
+      "bookAhead": false,
+      "evidence": "Confirmed through local dining coverage of the restaurant's anniversary and its founding chef's national recognition.",
+      "opener": false
+    },
+    {
+      "name": "Lucile's Creole Cafe",
+      "kind": "restaurant",
+      "area": "Speer neighbourhood, near downtown",
+      "why": "This Creole breakfast room has run in the same part of Denver for about two decades, doing a New Orleans style menu that stands apart from the usual diner options nearby. Come for the Cajun breakfast rather than the more familiar egg plates elsewhere.",
+      "tag": "MORNING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "mid",
+      "timeOfDay": "morning",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Verified through current restaurant listings and the chain's own history of its Denver location.",
+      "opener": false
+    },
+    {
+      "name": "The Bagel Deli and Restaurant",
+      "kind": "restaurant",
+      "area": "Hampden, southeast Denver",
+      "why": "This deli was opened by holocaust survivors and has stayed in the same family for three generations, still slicing corned beef the same way behind the counter. Come for the bagel plate rather than the sit down dinner menu.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "any",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed through the deli's own family history and its recognition on national food television coverage.",
+      "opener": false
+    },
+    {
+      "name": "Duo Restaurant",
+      "kind": "restaurant",
+      "area": "Highland",
+      "why": "This was one of the earliest farm to table restaurants in the city and has kept that focus even after passing from its founding owners to a new chef. Come for a quiet dinner rather than the louder patio scene nearby.",
+      "tag": "EVENING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "mid",
+      "timeOfDay": "evening",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "evidence": "Verified through local dining coverage of the restaurant's founding and its recent change in kitchen leadership.",
+      "opener": false
+    },
+    {
+      "name": "Sexy Pizza",
+      "kind": "restaurant",
+      "area": "Platt Park, South Pearl Street",
+      "why": "This slice shop grew out of a group of friends who first organised together around local cannabis policy before turning that same community energy into a pizza chain. Grab a late night slice here rather than a chain delivery order.",
+      "tag": "LATE",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "cheap",
+      "timeOfDay": "late",
+      "durationHours": 0.5,
+      "bookAhead": false,
+      "evidence": "Confirmed through the company's own founding story and current listings for its Denver locations.",
+      "opener": false
+    },
+    {
+      "name": "Osteria Marco",
+      "kind": "restaurant",
+      "area": "Larimer Square, LoDo",
+      "why": "This is the more playful Italian sibling to a chef's fine dining flagship, sharing the same artisan cured meats in a looser Larimer Square room. Come for the charcuterie board rather than expecting a formal tasting menu.",
+      "tag": "EVENING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "mid",
+      "timeOfDay": "evening",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "evidence": "Verified through the restaurant group's own history and current listings for its Larimer Square location.",
+      "opener": false
+    },
+    {
+      "name": "Tocabe: An American Indian Eatery",
+      "kind": "restaurant",
+      "area": "Berkeley neighbourhood",
+      "why": "This is the only Native American owned restaurant of its kind in the city, built on Osage family recipes turned into a fast casual bowl format. Come for the bison and fry bread rather than expecting a typical American menu.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "mid",
+      "timeOfDay": "any",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed through the restaurant's own founding story and independent coverage of its Native American ownership.",
+      "opener": false
+    },
+    {
+      "name": "Savory Spice Shop",
+      "kind": "shop",
+      "area": "Lower Highland, Platte Street",
+      "why": "This spice shop opened as one small storefront before growing into a small national chain, and the original Platte Street location still stocks the full house blend lineup. Come to build a spice kit here rather than buying small jars at a grocery store.",
+      "tag": "RAINY DAY",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "mid",
+      "timeOfDay": "afternoon",
+      "durationHours": 0.5,
+      "bookAhead": false,
+      "evidence": "Verified through the company's own founding history and current listings for its original Denver location.",
+      "opener": false
+    },
+    {
+      "name": "St Kilian's Cheese Shop",
+      "kind": "shop",
+      "area": "Highland, Lowell Boulevard",
+      "why": "This European style cheese counter has changed hands once since it opened and still runs as a genuine neighbourhood specialty shop rather than a tourist stop. Come to build a cheese board here rather than relying on a grocery store deli counter.",
+      "tag": "RAINY DAY",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "mid",
+      "timeOfDay": "afternoon",
+      "durationHours": 0.5,
+      "bookAhead": false,
+      "evidence": "Confirmed through the shop's own history and current business listings for its Highland location.",
+      "opener": false
+    },
+    {
+      "name": "Tamayo",
+      "kind": "restaurant",
+      "area": "Larimer Square, LoDo",
+      "why": "This was among the first upscale Mexican restaurants in the city, opened by a New York chef who was invited in specifically to anchor the historic block. Come for the modern plates rather than expecting the cheaper Mexican food found elsewhere downtown.",
+      "tag": "EVENING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "splurge",
+      "timeOfDay": "evening",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "evidence": "Verified through local dining coverage of the restaurant's opening and its recent redesign under the same ownership.",
+      "opener": false
+    },
+    {
+      "name": "Omonoia Bakery",
+      "kind": "cafe",
+      "area": "East Colfax, near East High School",
+      "why": "This Greek bakery has run quietly near the high school for years, with the current baker having trained directly under the original owner. Come for the baklava and honey cake rather than a more generic pastry case.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 0.5,
+      "bookAhead": false,
+      "evidence": "Confirmed through current business listings and independent coverage describing its Greek ownership history.",
+      "opener": false
+    },
+    {
+      "name": "Duffeyroll Cafe",
+      "kind": "cafe",
+      "area": "Platt Park, South Pearl Street",
+      "why": "This cinnamon roll bakery started as a pair of pushcarts downtown before growing into a small group of neighbourhood cafes across the city. Come for the roll still warm rather than a packaged pastry elsewhere.",
+      "tag": "MORNING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "morning",
+      "durationHours": 0.5,
+      "bookAhead": false,
+      "evidence": "Verified through the bakery's own founding story and current listings for its neighbourhood locations.",
+      "opener": false
+    },
+    {
+      "name": "South Pearl Street Farmers Market",
+      "kind": "market",
+      "area": "Platt Park, South Pearl Street",
+      "why": "This Sunday market has run on the same blocks for decades and gives the whole Wash Park area its main weekly gathering point. Come for the produce and prepared food stalls rather than expecting the shops on the street to be open too.",
+      "tag": "MORNING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "morning",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed through the market's own history and current seasonal schedule for its South Pearl Street location.",
+      "opener": false
+    },
+    {
+      "name": "Now Pho",
+      "kind": "restaurant",
+      "area": "Federal Boulevard, Little Saigon",
+      "why": "This late running noodle counter has picked up local best of awards several years running on a street with plenty of older competition. Come after a night out for a bowl of pho rather than the usual late night fast food.",
+      "tag": "LATE",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "fragile",
+      "priceBand": "cheap",
+      "timeOfDay": "late",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Verified through current restaurant listings and recent local award recognition for its Federal Boulevard location.",
+      "opener": false
+    },
+    {
+      "name": "Charlie Brown's Bar and Grill",
+      "kind": "bar",
+      "area": "Capitol Hill",
+      "why": "This piano bar has poured drinks inside the same old hotel since the end of Prohibition and once drew in the Beat generation writers passing through town. Come for a late set at the piano rather than treating it as just another happy hour stop.",
+      "tag": "LATE",
+      "styles": [
+        "Nightlife",
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "late",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "evidence": "Confirmed through historic coverage of the bar's Prohibition era opening and its continued live music programming.",
+      "opener": false
+    },
+    {
+      "name": "National Western Stock Show",
+      "kind": "experience",
+      "area": "National Western Complex, north Denver",
+      "why": "This winter stock show and rodeo has run every year since the early twentieth century and reliably brings a cold snap with it when the cattle parade down the street downtown. Plan around the crowds and the weather rather than expecting a quick visit.",
+      "tag": "BOOK AHEAD",
+      "styles": [
+        "Food first",
+        "With kids"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "any",
+      "durationHours": 3,
+      "bookAhead": true,
+      "evidence": "Confirmed through the show's own history materials and independent news coverage of its long running winter schedule.",
+      "opener": false
+    },
+    {
+      "name": "Denver Christkindl Market",
+      "kind": "market",
+      "area": "Auraria Campus, downtown Denver",
+      "why": "This German style holiday market has run every winter since the late nineties and even stayed open through the pandemic when other Christmas markets around the world closed. Come for mulled wine and roasted nuts rather than expecting a quiet stroll during peak evening hours.",
+      "tag": "EVENING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "evening",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "evidence": "Verified through the market organiser's own history page and independent news coverage of its pandemic era operations.",
+      "opener": false
+    },
+    {
+      "name": "Great American Beer Festival",
+      "kind": "experience",
+      "area": "Denver, exact venue changes by year",
+      "why": "This is the largest ticketed beer festival in the country, running every autumn since the early nineteen eighties and moving between downtown venues over the years. Book tickets the moment they go on sale rather than waiting until closer to the date.",
+      "tag": "BOOK AHEAD",
+      "styles": [
+        "Food first",
+        "Nightlife"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "evening",
+      "durationHours": 3,
+      "bookAhead": true,
+      "evidence": "Confirmed through the festival organiser's own history and recent news coverage of its venue change.",
+      "opener": false
+    },
+    {
+      "name": "Denver Cherry Blossom Festival",
+      "kind": "experience",
+      "area": "Sakura Square, downtown Denver",
+      "why": "This Japanese American heritage festival has run every early summer since the nineteen seventies and doubles as the main annual fundraiser for the temple and foundation that organise it. Come for the food stalls and taiko drumming rather than expecting a quiet garden visit.",
+      "tag": "MORNING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food",
+        "music"
+      ],
+      "durability": "stable",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 2,
+      "bookAhead": false,
+      "evidence": "Verified through the festival organisation's own history page and independent event coverage of its annual schedule.",
+      "opener": false
+    }
+  ],
+  "coverage": {
+    "byStyle": {
+      "Food first": 59,
+      "Nightlife": 16,
+      "With kids": 14,
+      "Nature": 13,
+      "Museums": 11,
+      "no style chip": 0
+    },
+    "byPriceBand": {
+      "cheap": 30,
+      "splurge": 9,
+      "mid": 42,
+      "free": 11
+    },
+    "byDurability": {
+      "institution": 55,
+      "stable": 31,
+      "fragile": 6
+    },
+    "byKind": {
+      "restaurant": 37,
+      "cafe": 8,
+      "market": 4,
+      "park": 5,
+      "day-trip": 4,
+      "trail": 2,
+      "museum": 5,
+      "neighbourhood": 4,
+      "sight": 3,
+      "bar": 8,
+      "experience": 9,
+      "shop": 3
+    },
+    "byTimeOfDay": {
+      "any": 19,
+      "evening": 31,
+      "late": 7,
+      "afternoon": 19,
+      "morning": 16
+    },
+    "byTag": {
+      "CHEAP": 16,
+      "BOOK AHEAD": 15,
+      "RAINY DAY": 10,
+      "LATE": 9,
+      "EVENING": 20,
+      "MORNING": 13,
+      "FREE": 4,
+      "DAY TRIP": 5
+    },
+    "openers": 6,
+    "bookAhead": 15,
+    "total": 92
+  },
+  "thin": [
+    "Nightlife brewery taproom with genuine multi-decade history is still thin: Falling Rock Tap House and Great Divide Brewing's Denver taprooms both closed in the last few years and were not re-added, and this pass's best beyond-Wynkoop candidates (Breckenridge Brewery's original Denver brewpub, Tivoli Brewing) both turned out to be closed on verification, so Denver Beer Co is included as a solid but younger stable alternative rather than a true multi-decade one.",
+    "A currently operating Five Points jazz club could not be verified (the historic Rossonian sits unresolved), so that entry covers the neighbourhood's heritage rather than a specific still open venue.",
+    "A durable, long-open Vietnamese restaurant on Federal Boulevard could not be confirmed: both T-Wa Inn and New Saigon Restaurant (the two oldest candidates) have closed, so Now Pho is included as a currently open, award recognised pick but graded fragile given its shorter track record rather than claimed as an institution."
+  ],
+  "dropped_note": "Dropped El Noa Noa, New Saigon Restaurant, Pho 79, El Chapultepec, Falling Rock Tap House, and Great Divide Brewing's Denver taprooms because they are confirmed closed or in conflicting-status limbo, and dropped Rheinlander Bakery and Voodoo Doughnut for being outside Denver proper or not genuinely a Denver institution. In this expansion pass, also dropped on adversarial verification: Jack-n-Grill (original Federal Boulevard location closed in 2018), Rosa Linda's Mexican Cafe (closed after thirty years), Benny's Restaurant y Tequila Bar (never reopened after the pandemic), Tom's Diner (closed, later reopened as Tom's Starlight, which also closed), Patsy's Inn Italian Restaurant (closed in 2016), Breckenridge Brewery's original Denver brewpub (closed in 2018 and became a Cherry Cricket location), Tivoli Brewing Company (left its historic Auraria home for good), Fruition Restaurant (closed after eighteen years), Vesta (closed permanently in the pandemic), Cafe Brazil (closed after thirty plus years), Le Central (closed in 2015), White Fence Farm (closed in 2018), Racines (closed permanently in the pandemic), Biju's Little Curry Shop (closed in the pandemic), Parisi Italian Market and Deli (excluded because a May 2026 electrical fire left its reopening status unclear at verification time), and the Denver County Fair (excluded because its own organisers list the event as suspended indefinitely). Research for this pass stopped once each research thread reached a clear verified answer to conserve the shared web search budget, so a few plausible-sounding candidates (other Vietnamese restaurants on Federal Boulevard, a second craft brewery beyond Denver Beer Co) were left unverified rather than guessed at."
+}

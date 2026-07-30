@@ -1,0 +1,95 @@
+{
+  "park": "Canyonlands National Park",
+  "states": [
+    "Utah"
+  ],
+  "checkedOn": "2026-07-29",
+  "overview": "Canyonlands is Utah's largest national park, split by the Green and Colorado Rivers into three separate districts - Island in the Sky, The Needles, and The Maze - with no road connecting them directly, so most first-time visitors realistically pick one district per trip. Island in the Sky, the mesa-top district closest to Moab, is by far the most accessible for a single day of sightseeing, while The Needles requires significant extra driving and The Maze is genuine remote backcountry. Trails here are short on mileage but run across exposed slickrock with almost no shade and no reliable water, so trip planning revolves around timing and hydration more than distance.",
+  "importantToKnow": [
+    "The park has three districts - Island in the Sky, The Needles, and The Maze - divided by the Green and Colorado Rivers with no direct road connecting them; driving from Island in the Sky to The Needles takes about 2 hours, and reaching The Maze requires a long, circuitous route on rough gravel roads that can become impassable when wet.",
+    "There is almost no reliable water in the backcountry; NPS advises hikers to carry all the water they will need for the day, with only the Island in the Sky and Needles visitor centers offering seasonal water fill-ups (none at The Maze).",
+    "Summer daytime highs regularly exceed 100F with essentially no shade on the exposed slickrock and canyon-rim trails, so even the short hikes like Mesa Arch and the overlooks are best done at sunrise or evening in summer.",
+    "Spring (April-May) and fall (mid-September through October) are the most comfortable and generally recommended times to visit, with daytime highs around 60-80F, especially for longer hikes into The Needles.",
+    "As of this write-up, Grand View Point Overlook and Trail are closed to all access from 6am Monday through 4pm Thursday each week from July 27 through October 1, 2026, for a parking-lot construction project; the area reopens Thursday afternoons through the weekend.",
+    "The Needles District was closed for several weeks in summer 2026 due to the Babylon Fire and reopened to the public on July 18, 2026; some backcountry roads were still affected by rehabilitation work as of late July, so current conditions should be confirmed with the Needles Visitor Center before a trip."
+  ],
+  "hikes": [
+    {
+      "name": "Mesa Arch",
+      "trailhead": "Mesa Arch Trailhead",
+      "distanceMiles": 0.6,
+      "type": "loop",
+      "difficulty": "easy",
+      "elevationGainFeet": 56,
+      "estimatedTimeHours": 0.5,
+      "why": "This short loop to a sandstone arch perched on a cliff edge, framing a view of the La Sal Mountains, is the single most iconic short walk in the park and the one most first-time visitors are picturing when they think of Canyonlands. It delivers an outsized view for very little physical effort compared to the longer overlook trails.",
+      "importantToKnow": "Extremely popular at sunrise (arrive early or expect a crowd at the arch itself); no shade and no water at the trailhead, so bring your own.",
+      "evidence": "NPS official trail page cross-checked against AllTrails aggregate data, with distance and elevation gain matching within a few feet."
+    },
+    {
+      "name": "Grand View Point Trail",
+      "trailhead": "Grand View Point Trailhead",
+      "distanceMiles": 1.8,
+      "type": "out-and-back",
+      "difficulty": "easy",
+      "elevationGainFeet": 73,
+      "estimatedTimeHours": 1.5,
+      "why": "This rim-hugging walk to the southern tip of the mesa gives one of the widest panoramic views in the park over the White Rim and the confluence country below, and it's flatter and less crowded than Mesa Arch. It's the pick over the roadside overlook alone for anyone willing to walk a little further for a bigger view.",
+      "importantToKnow": "Closed to all access Monday 6am through Thursday 4pm from July 27 through October 1, 2026 for a construction project (open Thursday afternoon through the weekend); no shade on the exposed rim, so bring all your own water.",
+      "evidence": "NPS official trail page cross-checked against AllTrails and other trail-aggregator listings for distance and route type."
+    },
+    {
+      "name": "White Rim Overlook Trail",
+      "trailhead": "White Rim Overlook Trailhead",
+      "distanceMiles": 1.8,
+      "type": "out-and-back",
+      "difficulty": "easy",
+      "elevationGainFeet": 159,
+      "estimatedTimeHours": 1.5,
+      "why": "A quieter alternative to Grand View Point with comparable views of Monument Basin and the Colorado River, this is a good backup or add-on when Grand View Point's weekday closures are in effect. Best hiked late afternoon for the light on the canyon.",
+      "importantToKnow": "Trailhead parking is very limited; no shade and no water source, so carry everything you need.",
+      "evidence": "NPS official trail page cross-checked against AllTrails aggregate data, which matched the distance exactly and the elevation figure within a few feet."
+    },
+    {
+      "name": "Upheaval Dome Overlook",
+      "trailhead": "Upheaval Dome Trailhead",
+      "distanceMiles": 0.6,
+      "type": "out-and-back",
+      "difficulty": "moderate",
+      "elevationGainFeet": 115,
+      "estimatedTimeHours": 1,
+      "why": "A short, steep climb to a rim view straight down into the park's strange crater-like geologic feature, whose origin (ancient meteor impact versus collapsed salt dome) is still debated. It's a good complement to the flatter overlook trails since it's the one Island in the Sky short hike with real elevation change and a genuinely different kind of view.",
+      "importantToKnow": "Trail surface is rough and uneven with rock steps in places; no shade. A second, harder overlook option continues further for those who want more.",
+      "evidence": "NPS official trail page for the first-overlook segment, cross-checked against AllTrails aggregate data reporting closely matching distance and elevation gain."
+    },
+    {
+      "name": "Whale Rock",
+      "trailhead": "Whale Rock Trailhead",
+      "distanceMiles": 0.8,
+      "type": "out-and-back",
+      "difficulty": "moderate",
+      "elevationGainFeet": 141,
+      "estimatedTimeHours": 1,
+      "why": "A fun scramble up the back of a sandstone dome near Upheaval Dome, this trail offers a more physical, hands-on alternative to the flat rim walks, good for visitors who want a bit of a workout without committing to a full-day hike.",
+      "importantToKnow": "Exposed slickrock scrambling with some rock cairned sections; no shade, and dogs are not permitted on this trail.",
+      "evidence": "NPS official trail page cross-checked against AllTrails aggregate data, with elevation gain matching within a few feet."
+    },
+    {
+      "name": "Chesler Park Viewpoint",
+      "trailhead": "Elephant Hill Trailhead",
+      "distanceMiles": 5.8,
+      "type": "out-and-back",
+      "difficulty": "strenuous",
+      "elevationGainFeet": 533,
+      "estimatedTimeHours": 3.5,
+      "why": "This is the best single day hike in The Needles district for a visitor who has already made the extra multi-hour drive from Island in the Sky, reaching the pass overlooking Chesler Park's sandstone spires without committing to the much longer full loop with the Joint Trail and Druid Arch.",
+      "importantToKnow": "The Needles District had a multi-week closure in summer 2026 due to the Babylon Fire and the Elephant Hill access road only reopened in late July 2026; confirm current road and trail status with the Needles Visitor Center before driving out. Rough, rocky terrain with slickrock scrambling, no shade, and no water source.",
+      "evidence": "NPS official trail page cross-checked against multiple independent trip-report write-ups describing the same trailhead-to-viewpoint segment distances."
+    }
+  ],
+  "thin": [
+    "No Maze district hikes are included; that district is remote, permit-heavy 4WD backcountry unsuitable for the typical-visitor framing of this file.",
+    "Elevation-gain figures for Grand View Point vary noticeably across sources (roughly 70-220 feet depending on how the trail's ups and downs are measured); this file uses the NPS official trail page's figure of 73 feet."
+  ],
+  "dropped_note": "Dropped the full Chesler Park Loop (with the Joint Trail and Druid Arch spur) because sources disagreed too widely on distance (10.5 to 22.2 miles depending on variant) to confidently verify, and used the shorter, NPS-defined Chesler Park Viewpoint trail instead."
+}

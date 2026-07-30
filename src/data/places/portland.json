@@ -1,0 +1,1241 @@
+{
+  "city": "Portland",
+  "country": "United States",
+  "checkedOn": "2026-07-29",
+  "entries": [
+    {
+      "name": "Cartopia",
+      "kind": "market",
+      "area": "SE Hawthorne Boulevard (Buckman)",
+      "why": "This cluster of carts on Southeast Hawthorne has been Portland's late night food cart anchor for years, with a covered yard, fire pits, and a rotating lineup of vendors that keeps regulars coming back. Order from whichever line looks shortest and settle in at a picnic table rather than treating it as a quick stop.",
+      "tag": "LATE",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "late",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "evidence": "Verified current operating status and pod history through Portland food and travel press coverage.",
+      "opener": true
+    },
+    {
+      "name": "Blue Star Donuts",
+      "kind": "cafe",
+      "area": "SE Division Street and multiple locations",
+      "why": "This is the grownup answer to Portland's doughnut scene, made from a brioche dough finished with unusual glazes rather than the standard raised ring. Go for whichever seasonal flavor is posted that day instead of asking staff to guess your taste.",
+      "tag": "MORNING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "cheap",
+      "timeOfDay": "morning",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed current locations and operations through review aggregators and the company's own ordering site.",
+      "opener": false
+    },
+    {
+      "name": "Stumptown Coffee Roasters",
+      "kind": "cafe",
+      "area": "SE Division Street (original location) and downtown",
+      "why": "This is the roaster that helped invent the whole idea of direct trade coffee out of a former beauty parlor on Division Street, long before that language became a marketing cliche. The espresso blend named for the shop itself is still the fair way to judge whether the hype holds up.",
+      "tag": "MORNING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "morning",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed through company history pages and independent coffee industry retrospectives on its founding.",
+      "opener": false
+    },
+    {
+      "name": "Lucky Labrador Brewing",
+      "kind": "bar",
+      "area": "SE Hawthorne Boulevard (Buckman)",
+      "why": "This brewpub has poured the same easygoing mainstays on Hawthorne for decades without chasing every passing trend, which is rarer in Portland brewing than it should be. Bring the dog, since the patio has always been built around them.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "evening",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "evidence": "Confirmed continuous operation and founding decade through the brewery's own history page and beer trade press.",
+      "opener": false
+    },
+    {
+      "name": "Nong's Khao Man Gai",
+      "kind": "restaurant",
+      "area": "SE Ankeny Street and downtown",
+      "why": "What began as a single cart selling one dish has grown into a small restaurant group without ever complicating the menu, which is still built around poached chicken, rice cooked in broth, and a sauce the owner still will not fully explain. Eat it plain the first time before adding anything extra.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed origin story and current locations through local food press and the restaurant's own site.",
+      "opener": false
+    },
+    {
+      "name": "Ha VL",
+      "kind": "restaurant",
+      "area": "Jade District, SE 82nd Avenue",
+      "why": "This is the soup counter locals point to first, with a handwritten rotation of two or three specials chalked up each morning rather than a fixed menu. Arrive early since the best known soups sell out well before closing.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "morning",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed through James Beard recognition coverage and current local restaurant ranking lists.",
+      "opener": false
+    },
+    {
+      "name": "Mother's Bistro & Bar",
+      "kind": "restaurant",
+      "area": "Downtown",
+      "why": "This downtown comfort food room built its name on the idea that someone's mother somewhere makes the best version of any classic dish, and rotates an actual guest recipe onto the menu each month. Come hungry for biscuits and pot roast rather than anything experimental.",
+      "tag": "MORNING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "morning",
+      "durationHours": 1.5,
+      "bookAhead": true,
+      "evidence": "Confirmed through the restaurant's own history page and continued local press coverage of its programming.",
+      "opener": false
+    },
+    {
+      "name": "Portland Farmers Market at PSU",
+      "kind": "market",
+      "area": "South Park Blocks, Portland State University",
+      "why": "This Saturday market anchors the university's park blocks with a genuinely large vendor lineup rather than the token handful some cities call a farmers market. Go early for the produce and stay for the prepared food carts if the weather cooperates.",
+      "tag": "MORNING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "morning",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "evidence": "Confirmed current schedule and vendor scale through the market's own organization and city park records.",
+      "opener": false
+    },
+    {
+      "name": "Ken's Artisan Bakery",
+      "kind": "cafe",
+      "area": "NW 21st Avenue",
+      "why": "The founder who built this bakery's reputation on slow fermented bread has since retired, and the staff who worked alongside him for years now run the ovens themselves. Come for a loaf to take home rather than just a pastry to eat on the sidewalk.",
+      "tag": "MORNING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "morning",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed current ownership transition and continued operation through local food press retrospectives.",
+      "opener": false
+    },
+    {
+      "name": "Reel M Inn",
+      "kind": "bar",
+      "area": "Hosford-Abernethy, SE Division Street",
+      "why": "This is a proper dive with a jukebox and low light, kept honest by fried chicken and potato jojos that take real time to come out of the kitchen. Settle in with a beer while you wait rather than expecting fast service.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "cheap",
+      "timeOfDay": "evening",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "evidence": "Confirmed reopening and continued operation through local news coverage of its pandemic era closure and return.",
+      "opener": false
+    },
+    {
+      "name": "RingSide Steakhouse",
+      "kind": "restaurant",
+      "area": "Nob Hill, West Burnside Street",
+      "why": "Three generations of the same family have kept this steakhouse's onion rings and prime rib on the menu through a pandemic and a kitchen fire that closed the place for months. Book a table for the classic version of a Portland special occasion rather than a trendier newcomer.",
+      "tag": "BOOK AHEAD",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "splurge",
+      "timeOfDay": "evening",
+      "durationHours": 2,
+      "bookAhead": true,
+      "evidence": "Confirmed reopening after fire damage through multiple local news outlets covering its return to service.",
+      "opener": false
+    },
+    {
+      "name": "Apizza Scholls",
+      "kind": "restaurant",
+      "area": "Sunnyside, SE Hawthorne Boulevard",
+      "why": "This is the pizzeria that made New Haven style thin crust a Portland argument, built by a couple who started with a wood fired bakery before ever selling a slice. Split a large pie since portions run big and the wait for a table often does too.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "mid",
+      "timeOfDay": "evening",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "evidence": "Confirmed continued operation and reputation through current restaurant ranking lists and local press.",
+      "opener": false
+    },
+    {
+      "name": "Afuri Ramen",
+      "kind": "restaurant",
+      "area": "SE Buckman and multiple locations",
+      "why": "This Tokyo born ramen line brought a lighter yuzu spiked broth to a city that mostly wanted heavier tonkotsu, and it stuck. Order the citrus forward original before trying the hazelnut version built just for Oregon.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "mid",
+      "timeOfDay": "evening",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed multiple current locations and menu details through the restaurant's own site and food press.",
+      "opener": false
+    },
+    {
+      "name": "Cart Blocks",
+      "kind": "market",
+      "area": "Ankeny Square, Old Town",
+      "why": "This downtown pod rebuilt the community of carts that got displaced when a hotel took over their old block, and many of the vendors here are immigrant owned family businesses rather than novelty concepts. Wander the whole block before committing to one line.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "fragile",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed current vendors and relocation history through city transportation coverage and local press.",
+      "opener": false
+    },
+    {
+      "name": "Voodoo Doughnut",
+      "kind": "cafe",
+      "area": "Old Town Chinatown",
+      "why": "This is the doughnut shop every visitor already knows about, which is exactly why the line outside can outlast the payoff inside. Treat it as a photo stop and a novelty flavor rather than the best doughnut in a city that has quieter, better ones.",
+      "tag": "LATE",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "cheap",
+      "timeOfDay": "late",
+      "durationHours": 0.5,
+      "bookAhead": false,
+      "evidence": "Confirmed current operating hours and continued popularity through review platforms and local press.",
+      "opener": true
+    },
+    {
+      "name": "St. Honoré Boulangerie",
+      "kind": "cafe",
+      "area": "NW Thurman Street and multiple locations",
+      "why": "This French bakery was built by a chef who trained under classic Normandy technique and later earned his country's top craft honor, and the bread program still shows it. Pair a baguette with something from the pastry case rather than choosing just one or the other.",
+      "tag": "MORNING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "morning",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed founder background and current multiple locations through the bakery's own site and local coverage.",
+      "opener": false
+    },
+    {
+      "name": "Forest Park's Wildwood Trail",
+      "kind": "trail",
+      "area": "Northwest Portland",
+      "why": "This is one of the largest forested city parks in the country, and the Wildwood Trail lets you walk deep into it without ever really leaving town. Pick a short stretch near a numbered trailhead rather than trying to attempt the whole route in one visit.",
+      "tag": "FREE",
+      "styles": [
+        "Nature"
+      ],
+      "hobbies": [
+        "hike"
+      ],
+      "durability": "institution",
+      "priceBand": "free",
+      "timeOfDay": "morning",
+      "durationHours": 2,
+      "bookAhead": false,
+      "evidence": "Confirmed trail length, access points, and current conditions through the city park system and trail groups.",
+      "opener": true
+    },
+    {
+      "name": "International Rose Test Garden",
+      "kind": "sight",
+      "area": "Washington Park",
+      "why": "This is the oldest continuously run public rose testing ground in the country, where new varieties get planted alongside proven ones every year. Visit when the roses are actually blooming rather than checking this off as a quick drive by stop.",
+      "tag": "FREE",
+      "styles": [
+        "Nature"
+      ],
+      "hobbies": [
+        "hike",
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "free",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed founding era and continued testing program through the city parks department and garden sources.",
+      "opener": false
+    },
+    {
+      "name": "Portland Japanese Garden",
+      "kind": "sight",
+      "area": "Washington Park",
+      "why": "This garden is often called one of the most authentic Japanese gardens outside Japan itself, spread across several distinct spaces rather than one uniform layout. Budget more time than you think, since the upper cultural village and lower garden both reward slow walking.",
+      "tag": "RAINY DAY",
+      "styles": [
+        "Nature"
+      ],
+      "hobbies": [
+        "hike",
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "afternoon",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "evidence": "Confirmed current hours, admission, and visitor numbers through the garden's official site and travel press.",
+      "opener": true
+    },
+    {
+      "name": "Multnomah Falls and the Columbia River Gorge",
+      "kind": "day-trip",
+      "area": "Columbia River Gorge, east of Troutdale",
+      "why": "This waterfall now requires a timed entry permit for the parking lot during the busy season, a change worth checking before you drive out expecting to just show up. Pair it with other stops along the gorge rather than treating the falls as the whole trip.",
+      "tag": "DAY TRIP",
+      "styles": [
+        "Nature"
+      ],
+      "hobbies": [
+        "hike",
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "morning",
+      "durationHours": 4,
+      "bookAhead": true,
+      "evidence": "Confirmed current seasonal permit requirements through the state transportation department and forest service.",
+      "opener": false
+    },
+    {
+      "name": "Mount Hood and Timberline Lodge",
+      "kind": "day-trip",
+      "area": "Government Camp, Mount Hood",
+      "why": "This lodge sits high enough on the mountain that snow lingers long after Portland has moved into spring, and the building itself is worth the drive even if you never put on skis. Combine it with an easy lake hike nearby rather than rushing straight back down.",
+      "tag": "DAY TRIP",
+      "styles": [
+        "Nature"
+      ],
+      "hobbies": [
+        "hike",
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "morning",
+      "durationHours": 4,
+      "bookAhead": false,
+      "evidence": "Confirmed driving time, lodge access, and nearby hikes through current regional travel guides.",
+      "opener": false
+    },
+    {
+      "name": "Sauvie Island",
+      "kind": "day-trip",
+      "area": "Northwest of Portland, Columbia River",
+      "why": "This island mixes wildlife refuge with working farms, so the same short drive out of town gets you berry picking, a petting zoo, or a quiet beach depending on which road you take. A parking permit now covers the beaches on busy weekends, so plan for that ahead of time.",
+      "tag": "DAY TRIP",
+      "styles": [
+        "Nature",
+        "With kids"
+      ],
+      "hobbies": [
+        "hike"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "morning",
+      "durationHours": 3,
+      "bookAhead": false,
+      "evidence": "Confirmed current farm operations and beach permit requirements through the island community association.",
+      "opener": false
+    },
+    {
+      "name": "Tom McCall Waterfront Park",
+      "kind": "park",
+      "area": "Downtown, along the Willamette River",
+      "why": "This riverfront park exists because the city tore out a freeway to make room for it, which still feels like an unusually generous decision decades later. Walk it end to end at sunset rather than just cutting across on your way somewhere else.",
+      "tag": "FREE",
+      "styles": [
+        "Nature"
+      ],
+      "hobbies": [
+        "hike"
+      ],
+      "durability": "institution",
+      "priceBand": "free",
+      "timeOfDay": "evening",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed park history and current use through the city parks department and planning archives.",
+      "opener": false
+    },
+    {
+      "name": "Powell Butte Nature Park",
+      "kind": "park",
+      "area": "Outer Southeast Portland",
+      "why": "This extinct cinder cone gives you a genuine summit view of several Cascade peaks without leaving city limits, reached by trails that stay mellow enough for almost anyone. Bring a bike if you want to cover more ground than the summit loop alone.",
+      "tag": "FREE",
+      "styles": [
+        "Nature"
+      ],
+      "hobbies": [
+        "hike"
+      ],
+      "durability": "institution",
+      "priceBand": "free",
+      "timeOfDay": "afternoon",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "evidence": "Confirmed trail network and summit views through the city parks department and trail mapping sources.",
+      "opener": false
+    },
+    {
+      "name": "Mount Tabor Park",
+      "kind": "park",
+      "area": "Southeast Portland",
+      "why": "This is an actual extinct volcano sitting in the middle of a residential neighbourhood, which is a strange enough fact that the park leans into it with a display explaining the geology. Bring a picnic and treat the summit loop as the destination rather than a means to somewhere else.",
+      "tag": "FREE",
+      "styles": [
+        "Nature",
+        "With kids"
+      ],
+      "hobbies": [
+        "hike"
+      ],
+      "durability": "institution",
+      "priceBand": "free",
+      "timeOfDay": "afternoon",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "evidence": "Confirmed volcanic status and park designation through the city parks department and encyclopedia sources.",
+      "opener": false
+    },
+    {
+      "name": "Hoyt Arboretum",
+      "kind": "park",
+      "area": "Washington Park",
+      "why": "This living tree museum packs an enormous range of species into a compact ridge top, with a redwood grove that feels out of place and wonderful this far north. Pick up a trail map at the visitor center rather than wandering in blind, since the paths braid together quickly.",
+      "tag": "FREE",
+      "styles": [
+        "Nature"
+      ],
+      "hobbies": [
+        "hike"
+      ],
+      "durability": "institution",
+      "priceBand": "free",
+      "timeOfDay": "morning",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "evidence": "Confirmed species count and trail mileage through the arboretum's own visitor materials.",
+      "opener": false
+    },
+    {
+      "name": "Oaks Bottom Wildlife Refuge",
+      "kind": "trail",
+      "area": "Sellwood-Moreland",
+      "why": "This was the city's first official wildlife refuge, and the loop trail still delivers real sightings of herons and hawks along a river you might not expect to find birds on. Bring binoculars if you have them, since the wetland side rewards patience.",
+      "tag": "FREE",
+      "styles": [
+        "Nature"
+      ],
+      "hobbies": [
+        "hike",
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "free",
+      "timeOfDay": "morning",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed refuge designation and current wildlife activity through the city parks department and hiking guides.",
+      "opener": false
+    },
+    {
+      "name": "Council Crest Park",
+      "kind": "viewpoint",
+      "area": "Southwest Portland",
+      "why": "This is the highest point in the city, and on a clear day you can pick out several volcanoes at once from what used to be the site of an amusement park. Go right before sunset for the best light on the mountains.",
+      "tag": "FREE",
+      "styles": [
+        "Nature"
+      ],
+      "hobbies": [
+        "hike",
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "free",
+      "timeOfDay": "evening",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed elevation and current viewpoint access through the city parks department and local hiking references.",
+      "opener": false
+    },
+    {
+      "name": "Portland Art Museum",
+      "kind": "museum",
+      "area": "Downtown, South Park Blocks",
+      "why": "This museum just finished a major expansion that reworked how the permanent collection is displayed, so even people who visited years ago will find it rearranged. Give yourself real time for the Northwest and Native art wings rather than rushing through for the touring show alone.",
+      "tag": "RAINY DAY",
+      "styles": [
+        "Museums"
+      ],
+      "hobbies": [
+        "museums"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "afternoon",
+      "durationHours": 2,
+      "bookAhead": false,
+      "evidence": "Confirmed recent expansion and current gallery layout through the museum's own materials and press coverage.",
+      "opener": false
+    },
+    {
+      "name": "Oregon Historical Society Museum",
+      "kind": "museum",
+      "area": "Downtown, South Park Blocks",
+      "why": "This is where you go to see the actual coin flip that decided the city's name, alongside three floors of exhibits on how Oregon became what it is. County residents get in free, which is a nice detail if you happen to qualify.",
+      "tag": "RAINY DAY",
+      "styles": [
+        "Museums"
+      ],
+      "hobbies": [
+        "museums"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "afternoon",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "evidence": "Confirmed current exhibits and admission policy through the historical society's own visitor information.",
+      "opener": false
+    },
+    {
+      "name": "Pittock Mansion",
+      "kind": "sight",
+      "area": "Northwest Hills",
+      "why": "This French chateau style mansion tells the story of the newspaper family that helped build modern Portland out of a pioneer town, and the grounds offer one of the better skyline views in the city. Walk up from the Wildwood Trail if you want to earn the view rather than just parking at the door.",
+      "tag": "RAINY DAY",
+      "styles": [
+        "Museums"
+      ],
+      "hobbies": [
+        "museums",
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "afternoon",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "evidence": "Confirmed current tour options and mansion history through the property's own visitor materials.",
+      "opener": false
+    },
+    {
+      "name": "Powell's City of Books",
+      "kind": "shop",
+      "area": "Pearl District, West Burnside Street",
+      "why": "This is the largest independent bookstore in the country, occupying an entire city block with color coded rooms that make it easy to disappear for hours without meaning to. Grab a paper map at the entrance rather than trusting your phone to keep you oriented inside.",
+      "tag": "RAINY DAY",
+      "styles": [
+        "Museums"
+      ],
+      "hobbies": [
+        "museums"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "afternoon",
+      "durationHours": 2,
+      "bookAhead": false,
+      "evidence": "Confirmed current scale, hours, and operations through the bookstore's own site and travel press.",
+      "opener": true
+    },
+    {
+      "name": "The Grotto",
+      "kind": "sight",
+      "area": "Northeast Portland",
+      "why": "This Catholic sanctuary carves a cave shrine into a cliff base and then lets you ride up to a clifftop garden with a genuinely wide river valley view, open to visitors of any faith or none. Go for the quiet trails as much as the religious history if that is not your interest.",
+      "tag": "FREE",
+      "styles": [
+        "Museums",
+        "Nature"
+      ],
+      "hobbies": [
+        "museums",
+        "hike"
+      ],
+      "durability": "institution",
+      "priceBand": "free",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed current visitor access and site history through the sanctuary's own materials and regional press.",
+      "opener": false
+    },
+    {
+      "name": "Lan Su Chinese Garden",
+      "kind": "sight",
+      "area": "Old Town Chinatown",
+      "why": "This walled garden was built by artisans brought over from Portland's sister city in China, and it recreates a Ming dynasty style space down to the imported rock. Time your visit around the teahouse if you want to sit with the koi pond rather than just walk past it.",
+      "tag": "RAINY DAY",
+      "styles": [
+        "Museums",
+        "Nature"
+      ],
+      "hobbies": [
+        "museums",
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed construction history and current operations through the garden's own site and city records.",
+      "opener": false
+    },
+    {
+      "name": "Hollywood Theatre",
+      "kind": "experience",
+      "area": "Hollywood District, NE Sandy Boulevard",
+      "why": "This nonprofit movie palace has been showing films in the same building for roughly a century, and it now mixes first run movies with the kind of repertory programming that keeps film lovers loyal. Check the calendar before you go, since the lineup changes constantly and the odd nights are often the best ones.",
+      "tag": "EVENING",
+      "styles": [
+        "Museums"
+      ],
+      "hobbies": [
+        "museums"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "evening",
+      "durationHours": 2,
+      "bookAhead": false,
+      "evidence": "Confirmed continuous operation and nonprofit programming through the theater's own history page and film press.",
+      "opener": false
+    },
+    {
+      "name": "McMenamins Kennedy School",
+      "kind": "experience",
+      "area": "Concordia, Northeast Portland",
+      "why": "This old elementary school was converted into a hotel and pub complex without erasing what it used to be, so you can order a beer in the old cafeteria or catch a movie in a classroom turned theater. Wander the halls to look at the classroom sized bars before settling into just one of them.",
+      "tag": "RAINY DAY",
+      "styles": [
+        "Museums",
+        "With kids"
+      ],
+      "hobbies": [
+        "museums"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "evening",
+      "durationHours": 2,
+      "bookAhead": false,
+      "evidence": "Confirmed renovation history and current amenities through the operator's own site and regional press.",
+      "opener": false
+    },
+    {
+      "name": "OMSI",
+      "kind": "museum",
+      "area": "SE Water Avenue",
+      "why": "This science museum has anchored the eastside riverfront for generations, with a retired Navy submarine you can actually tour docked right outside. Budget the whole afternoon if you are bringing kids, since between the exhibit halls and the planetarium it is easy to lose track of time.",
+      "tag": "RAINY DAY",
+      "styles": [
+        "Museums",
+        "With kids"
+      ],
+      "hobbies": [
+        "museums"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "afternoon",
+      "durationHours": 2.5,
+      "bookAhead": false,
+      "evidence": "Confirmed current exhibits and submarine tours through the museum's own site and visitor reviews.",
+      "opener": false
+    },
+    {
+      "name": "Portland Saturday Market",
+      "kind": "market",
+      "area": "Old Town, Waterfront Park and Ankeny Plaza",
+      "why": "This is billed as the largest continuously running outdoor arts and crafts market in the country, and it still feels handmade rather than corporate after all these years. Go for the odd one of a kind items rather than expecting anything resembling a mall.",
+      "tag": "MORNING",
+      "styles": [
+        "Museums"
+      ],
+      "hobbies": [
+        "museums"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "morning",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "evidence": "Confirmed continuous operation and market scale through the market's own organization and city tourism materials.",
+      "opener": false
+    },
+    {
+      "name": "Oregon Zoo",
+      "kind": "sight",
+      "area": "Washington Park",
+      "why": "This is the oldest zoo west of the Mississippi, and recent renovations have reworked large stretches of it for the animals rather than just the visitors. Take the light rail up rather than fighting for parking on a busy weekend.",
+      "tag": "RAINY DAY",
+      "styles": [
+        "With kids"
+      ],
+      "hobbies": [
+        "museums"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "afternoon",
+      "durationHours": 2.5,
+      "bookAhead": true,
+      "evidence": "Confirmed founding era and recent renovations through the zoo's operating agency and local press.",
+      "opener": false
+    },
+    {
+      "name": "World Famous Kenton Club",
+      "kind": "bar",
+      "area": "Kenton, North Portland",
+      "why": "This dive earned its world famous nickname from an old movie shoot and never let go of the bragging rights, filling its walls with memorabilia from that era ever since. Come for a cheap show on a weeknight rather than expecting anything polished.",
+      "tag": "LATE",
+      "styles": [
+        "Nightlife"
+      ],
+      "hobbies": [
+        "music"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "late",
+      "durationHours": 2,
+      "bookAhead": false,
+      "evidence": "Confirmed history and current ownership through local alt weekly coverage and the venue's own materials.",
+      "opener": false
+    },
+    {
+      "name": "Hopworks Urban Brewery",
+      "kind": "bar",
+      "area": "SE Powell Boulevard",
+      "why": "This brewery built its identity around bike racks and solar panels as much as its beer list, and the flagship pub on Powell remains the place to see that philosophy in person. Grab a table on the patio if you arrived by bike, since that is very much the point.",
+      "tag": "CHEAP",
+      "styles": [
+        "Nightlife"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "cheap",
+      "timeOfDay": "evening",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "evidence": "Confirmed current flagship location and operations through the brewery's own site and business press.",
+      "opener": false
+    },
+    {
+      "name": "Doug Fir Lounge",
+      "kind": "bar",
+      "area": "Buckman, East Burnside Street",
+      "why": "This club sits underneath a mid century modern diner attached to a hotel, and its basement stage has hosted touring bands almost every night for two decades running. Check the calendar ahead of time, since the room is small enough that popular shows sell out.",
+      "tag": "LATE",
+      "styles": [
+        "Nightlife"
+      ],
+      "hobbies": [
+        "music"
+      ],
+      "durability": "stable",
+      "priceBand": "mid",
+      "timeOfDay": "late",
+      "durationHours": 2,
+      "bookAhead": true,
+      "evidence": "Confirmed continuous booking history through the venue's own site and Portland music press coverage.",
+      "opener": false
+    },
+    {
+      "name": "Multnomah Whiskey Library",
+      "kind": "bar",
+      "area": "Downtown, SW Alder Street",
+      "why": "This members oriented bar stocks more whiskey than most cities have in total, arranged on rolling ladder shelves like an actual library. Ask about a same day pass if you want in without waiting on the sidewalk line.",
+      "tag": "BOOK AHEAD",
+      "styles": [
+        "Nightlife"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "splurge",
+      "timeOfDay": "evening",
+      "durationHours": 2,
+      "bookAhead": true,
+      "evidence": "Confirmed spirits collection size and access policy through the bar's own site and cocktail industry press.",
+      "opener": false
+    },
+    {
+      "name": "Alberta Arts District",
+      "kind": "neighbourhood",
+      "area": "NE Alberta Street",
+      "why": "This strip mixes galleries, bars, and firepit patios into a stretch that still feels more indie than polished, especially compared to how much of the rest of the city has changed. Time a visit around the monthly art walk if you want the neighbourhood at its liveliest.",
+      "tag": "EVENING",
+      "styles": [
+        "Nightlife"
+      ],
+      "hobbies": [
+        "music"
+      ],
+      "durability": "stable",
+      "priceBand": "mid",
+      "timeOfDay": "evening",
+      "durationHours": 2,
+      "bookAhead": false,
+      "evidence": "Confirmed current business mix and monthly event through neighbourhood association materials and press.",
+      "opener": false
+    },
+    {
+      "name": "Horse Brass Pub",
+      "kind": "bar",
+      "area": "Belmont, Southeast Portland",
+      "why": "This is the pub that is credited with starting Portland's whole beer culture, and it still looks and feels like an actual English pub down to the dartboard and the flag on the wall. Order the fish and chips alongside whatever cask ale is running that week.",
+      "tag": "CHEAP",
+      "styles": [
+        "Nightlife"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "evening",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "evidence": "Confirmed founding decade and continued operation through local beer history coverage and press archives.",
+      "opener": false
+    },
+    {
+      "name": "Mississippi Studios",
+      "kind": "bar",
+      "area": "Boise neighbourhood, North Mississippi Avenue",
+      "why": "This venue is owned and run by musicians rather than a promoter chain, and it still books the kind of mid sized touring act that larger rooms would drown out. Grab a spot in the balcony seating if you want to actually sit down for the show.",
+      "tag": "LATE",
+      "styles": [
+        "Nightlife"
+      ],
+      "hobbies": [
+        "music"
+      ],
+      "durability": "stable",
+      "priceBand": "mid",
+      "timeOfDay": "late",
+      "durationHours": 2,
+      "bookAhead": true,
+      "evidence": "Confirmed ownership structure and booking history through the venue's own site and music press coverage.",
+      "opener": false
+    },
+    {
+      "name": "Kelly's Olympian",
+      "kind": "bar",
+      "area": "Downtown, SW Washington Street",
+      "why": "This is one of the oldest continuously operated bars in the city, decorated with a genuine collection of antique motorcycles rather than reproduction memorabilia. Come for live music on the right night rather than treating it as just a place to pass through.",
+      "tag": "LATE",
+      "styles": [
+        "Nightlife"
+      ],
+      "hobbies": [
+        "music"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "late",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "evidence": "Confirmed founding era and continuous operation through local bar history coverage and press archives.",
+      "opener": false
+    },
+    {
+      "name": "Teardrop Lounge",
+      "kind": "bar",
+      "area": "Pearl District",
+      "why": "This lounge helped kick off the city's cocktail revival, built around a circular island bar and a genuine respect for the classics alongside more inventive combinations. Sit at the bar itself rather than a table if you want to watch the process.",
+      "tag": "EVENING",
+      "styles": [
+        "Nightlife"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "mid",
+      "timeOfDay": "evening",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "evidence": "Confirmed founding era and continued recognition through cocktail industry press and current best of lists.",
+      "opener": false
+    },
+    {
+      "name": "Holocene",
+      "kind": "bar",
+      "area": "Central Eastside, SE Morrison Street",
+      "why": "This club occupies a converted auto parts warehouse and has spent two decades booking everything from touring electronic acts to genuinely strange multimedia nights. Check what is on before committing, since the crowd and the vibe shift completely depending on the lineup.",
+      "tag": "LATE",
+      "styles": [
+        "Nightlife"
+      ],
+      "hobbies": [
+        "music"
+      ],
+      "durability": "stable",
+      "priceBand": "mid",
+      "timeOfDay": "late",
+      "durationHours": 2,
+      "bookAhead": false,
+      "evidence": "Confirmed venue history and current event scheduling through the venue's own site and event listings.",
+      "opener": false
+    },
+    {
+      "name": "McMenamins Crystal Ballroom",
+      "kind": "sight",
+      "area": "West Burnside Street, downtown",
+      "why": "This ballroom's mechanical dance floor still bounces the way it did when it opened generations ago, and it remains the only one of its kind left running in the country. Wear shoes you can actually dance in, since the floor rewards it more than you would expect.",
+      "tag": "EVENING",
+      "styles": [
+        "Nightlife",
+        "Museums"
+      ],
+      "hobbies": [
+        "music"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "evening",
+      "durationHours": 2,
+      "bookAhead": true,
+      "evidence": "Confirmed floating floor mechanism and venue history through the operator's own materials and press.",
+      "opener": true
+    },
+    {
+      "name": "Biketown",
+      "kind": "experience",
+      "area": "Citywide",
+      "why": "This city run bike share system covers a genuinely wide swath of Portland with sturdy electric bikes rather than the flimsy versions some cities settle for. Download the app before you arrive rather than trying to figure it out at a dock on the street.",
+      "tag": "CHEAP",
+      "styles": [
+        "Nature"
+      ],
+      "hobbies": [
+        "hike"
+      ],
+      "durability": "stable",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "evidence": "Confirmed current fleet size and coverage area through the transportation bureau's own program data.",
+      "opener": false
+    },
+    {
+      "name": "Springwater Corridor Trail",
+      "kind": "trail",
+      "area": "Southeast Portland to Gresham and Boring",
+      "why": "This former rail line now gives cyclists and walkers a long, mostly flat, car free route out of the city and past a wildlife refuge along the way. Pick a shorter out and back section rather than attempting the entire corridor in one go.",
+      "tag": "FREE",
+      "styles": [
+        "Nature"
+      ],
+      "hobbies": [
+        "hike"
+      ],
+      "durability": "institution",
+      "priceBand": "free",
+      "timeOfDay": "morning",
+      "durationHours": 2,
+      "bookAhead": false,
+      "evidence": "Confirmed trail length and route through regional trail organizations and mapping sources.",
+      "opener": false
+    },
+    {
+      "name": "Portland Rose Festival",
+      "kind": "experience",
+      "area": "Citywide, centered on the downtown waterfront",
+      "why": "This civic festival has anchored the city's early summer calendar for over a century, built around parades, a carnival, and a general sense that the whole city shows up. Check which weekend the parades fall on before planning around it, since the schedule shifts year to year.",
+      "tag": "CHEAP",
+      "styles": [
+        "With kids"
+      ],
+      "hobbies": [
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 3,
+      "bookAhead": false,
+      "evidence": "Confirmed current festival dates and programming through the festival foundation and local news coverage.",
+      "opener": false
+    },
+    {
+      "name": "House of Vintage",
+      "kind": "shop",
+      "area": "SE Hawthorne Boulevard",
+      "why": "This is the biggest of the vintage dealers stacked along Hawthorne, with dozens of individual sellers packed into one warehouse sized space rather than a single curated rack. Arrive early on a weekend if you want first pick before the crowds thin things out.",
+      "tag": "CHEAP",
+      "styles": [],
+      "hobbies": [
+        "photo"
+      ],
+      "durability": "stable",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed vendor count and floor space through current business listings and neighbourhood shopping guides.",
+      "opener": false
+    },
+    {
+      "name": "Portland Aerial Tram",
+      "kind": "experience",
+      "area": "South Waterfront to Marquam Hill",
+      "why": "This tram was built to connect a hospital campus to the waterfront below, but it doubles as one of the quickest ways to get an aerial view of the city and the mountains beyond. Ride it round trip for the view alone rather than needing an actual reason to be up on the hill.",
+      "tag": "CHEAP",
+      "styles": [
+        "Nature"
+      ],
+      "hobbies": [
+        "photo"
+      ],
+      "durability": "stable",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 0.5,
+      "bookAhead": false,
+      "evidence": "Confirmed current route, fare, and operating hours through the transportation bureau's own schedule.",
+      "opener": false
+    },
+    {
+      "name": "Portland Shanghai Tunnels Tour",
+      "kind": "experience",
+      "area": "Old Town Chinatown",
+      "why": "This walking tour ducks below a pizzeria into a network of underground passages tied to some of the city's more dubious historical legends, more folklore than proven fact. Go for the atmosphere and the beer tasting at the end rather than expecting a rigorously footnoted history lesson.",
+      "tag": "BOOK AHEAD",
+      "styles": [
+        "Museums"
+      ],
+      "hobbies": [
+        "museums"
+      ],
+      "durability": "stable",
+      "priceBand": "mid",
+      "timeOfDay": "evening",
+      "durationHours": 1.5,
+      "bookAhead": true,
+      "evidence": "Confirmed current tour operations and format through the tour operator's own site and travel press.",
+      "opener": false
+    },
+    {
+      "name": "Providence Park Match Day",
+      "kind": "experience",
+      "area": "Goose Hollow",
+      "why": "This is widely considered the best supporter atmosphere in American soccer, with a section of fans who sing and pound drums from kickoff to final whistle without pause. Sit anywhere near the north end if you want to actually feel the noise rather than just watch it from a distance.",
+      "tag": "BOOK AHEAD",
+      "styles": [
+        "With kids"
+      ],
+      "hobbies": [
+        "music"
+      ],
+      "durability": "stable",
+      "priceBand": "mid",
+      "timeOfDay": "evening",
+      "durationHours": 2.5,
+      "bookAhead": true,
+      "evidence": "Confirmed supporter culture and current match atmosphere through sports league coverage and stadium reviews.",
+      "opener": false
+    },
+    {
+      "name": "Pedal & Coast Bike Tours",
+      "kind": "experience",
+      "area": "Downtown, tours citywide",
+      "why": "This tour operator picked up the slack after one of the city's longtime bike tour companies closed, running guided rides through neighbourhoods, breweries, and food carts at an easy pace. Book the brewery route if you want a sampler of Portland beer without driving between stops yourself.",
+      "tag": "BOOK AHEAD",
+      "styles": [
+        "Nature"
+      ],
+      "hobbies": [
+        "hike"
+      ],
+      "durability": "fragile",
+      "priceBand": "mid",
+      "timeOfDay": "afternoon",
+      "durationHours": 3,
+      "bookAhead": true,
+      "evidence": "Confirmed current tour offerings and booking availability through the operator's own site listings.",
+      "opener": false
+    }
+  ],
+  "coverage": {
+    "byStyle": {
+      "Food first": 16,
+      "Nature": 18,
+      "Museums": 12,
+      "Nightlife": 11,
+      "With kids": 7,
+      "no style chip": 1
+    },
+    "byPriceBand": {
+      "free": 10,
+      "cheap": 24,
+      "mid": 22,
+      "splurge": 2
+    },
+    "byDurability": {
+      "institution": 38,
+      "stable": 18,
+      "fragile": 2
+    },
+    "byKind": {
+      "market": 4,
+      "cafe": 5,
+      "bar": 11,
+      "restaurant": 6,
+      "trail": 3,
+      "sight": 7,
+      "day-trip": 3,
+      "park": 4,
+      "viewpoint": 1,
+      "museum": 3,
+      "shop": 2,
+      "experience": 8,
+      "neighbourhood": 1
+    },
+    "byTimeOfDay": {
+      "late": 7,
+      "morning": 15,
+      "evening": 17,
+      "afternoon": 19
+    },
+    "byTag": {
+      "LATE": 7,
+      "MORNING": 7,
+      "CHEAP": 13,
+      "BOOK AHEAD": 5,
+      "FREE": 10,
+      "RAINY DAY": 9,
+      "DAY TRIP": 3,
+      "EVENING": 4
+    },
+    "openers": 6,
+    "bookAhead": 11,
+    "total": 58
+  },
+  "thin": [
+    "Experiences lens landed at eight entries rather than the target twelve: three planned candidates (Pedal Bike Tours' original operator, Westward Whiskey distillery tours, Ecliptic Brewing) turned out closed or too uncertain to verify cleanly, and the search budget ran out before fully rounding out replacements.",
+    "Nightlife brewery taproom coverage is thinner than planned because several well known Portland breweries and beer bars (BridgePort, Widmer's pub, Hair of the Dog, Cascade Brewing Barrel House, Bailey's Taproom) have all closed in the past few years; Lucky Labrador and Hopworks were the survivors verified as still operating."
+  ],
+  "dropped_note": "Dropped BridgePort Brewing, Widmer Brothers' pub, Hair of the Dog, Cascade Brewing Barrel House, Bailey's Taproom, and Ecliptic Brewing as permanently or apparently closed; dropped Pearl Bakery (closed), the original Alder Street food cart pod (displaced by hotel construction), Portland Mercado (fire damaged and not yet reopened as of this writing), Westward Whiskey tours (mid bankruptcy restructuring with unclear tour access), and the original Pedal Bike Tours (closed) in favor of verified open replacements."
+}

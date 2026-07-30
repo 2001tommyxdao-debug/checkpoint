@@ -1,0 +1,48 @@
+{
+  "city": "Las Vegas",
+  "checkedOn": "2026-07-29",
+  "hotels": [
+    {
+      "name": "Four Seasons Hotel Las Vegas",
+      "area": "South Strip (atop Mandalay Bay)",
+      "priceBand": "luxury",
+      "why": "Named the #1 hotel in Vegas for 2026; a quiet non-casino tower away from the noise.",
+      "bookAhead": false
+    },
+    {
+      "name": "Wynn Las Vegas",
+      "area": "North Strip",
+      "priceBand": "luxury",
+      "why": "Forbes Five-Star atrium aesthetic and one of the Strip's most polished resorts.",
+      "bookAhead": false
+    },
+    {
+      "name": "The Cosmopolitan of Las Vegas",
+      "area": "Center Strip",
+      "priceBand": "mid",
+      "why": "Chic, modern rooms with terraces overlooking the Strip and strong nightlife access.",
+      "bookAhead": false
+    },
+    {
+      "name": "Paris Las Vegas",
+      "area": "Center Strip",
+      "priceBand": "mid",
+      "why": "Eiffel Tower replica and a central Strip location at a fair rate.",
+      "bookAhead": false
+    },
+    {
+      "name": "New York-New York Hotel & Casino",
+      "area": "South-Center Strip",
+      "priceBand": "budget",
+      "why": "Best value deal on the Strip, with a rollercoaster wrapped around the building.",
+      "bookAhead": false
+    },
+    {
+      "name": "Excalibur Hotel & Casino",
+      "area": "South Strip",
+      "priceBand": "budget",
+      "why": "Classic budget entry point right on the Strip near Luxor.",
+      "bookAhead": false
+    }
+  ]
+}

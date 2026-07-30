@@ -1,0 +1,1975 @@
+{
+  "city": "San Francisco",
+  "country": "United States",
+  "checkedOn": "2026-07-29",
+  "entries": [
+    {
+      "name": "Swan Oyster Depot",
+      "kind": "restaurant",
+      "area": "Polk Gulch",
+      "why": "There is no reservation line to call, just a counter and a wait, and that has been true for longer than most restaurants in this city have existed. Go for the crab and the chowder rather than anything fancier the menu tries to talk you into.",
+      "tag": "MORNING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "splurge",
+      "timeOfDay": "morning",
+      "durationHours": 1,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed current hours and operating status through the restaurant listing and multiple recent review platforms."
+    },
+    {
+      "name": "Tadich Grill",
+      "kind": "restaurant",
+      "area": "Financial District",
+      "why": "This is the older, calmer choice over the newer seafood houses that borrow its look. Sit at the counter if you can and order whatever is grilled that day rather than anything from the specials card.",
+      "tag": "EVENING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "evening",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed current hours and continuous operation through the restaurant own site and independent restaurant guides."
+    },
+    {
+      "name": "House of Prime Rib",
+      "kind": "restaurant",
+      "area": "Polk Gulch",
+      "why": "The cart still gets wheeled to your table here, which is the whole reason to pick this over a modern steakhouse. Book further out than feels reasonable, since the room fills long before the doors open.",
+      "tag": "BOOK AHEAD",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "splurge",
+      "timeOfDay": "evening",
+      "durationHours": 2,
+      "bookAhead": true,
+      "opener": false,
+      "evidence": "Confirmed current hours and recent hospitality award recognition through the restaurant site and press coverage."
+    },
+    {
+      "name": "Zuni Cafe",
+      "kind": "restaurant",
+      "area": "Hayes Valley",
+      "why": "The brick oven chicken is the reason people cross town for this one, and it rewards the wait better than the flashier tasting menus nearby. Sit at the copper bar if a table is not ready and order oysters while you watch the room.",
+      "tag": "EVENING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "splurge",
+      "timeOfDay": "evening",
+      "durationHours": 1.5,
+      "bookAhead": true,
+      "opener": false,
+      "evidence": "Confirmed current hours and published holiday closures through the restaurant site and a current Michelin guide listing."
+    },
+    {
+      "name": "La Taqueria",
+      "kind": "restaurant",
+      "area": "Mission District",
+      "why": "No rice in the burrito is the whole argument, and it is why locals send visitors here instead of the louder spot down the block. Order at the counter, grab a stool, and skip anything that is not a carnitas or al pastor burrito.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "opener": true,
+      "evidence": "Confirmed current hours and ownership through a James Beard recognition and current restaurant directory listings."
+    },
+    {
+      "name": "Sam Wo",
+      "kind": "restaurant",
+      "area": "Chinatown",
+      "why": "This one is worth knowing the real story before you go, since it shut its doors for a stretch and only came back under a new group of investors with the old chef training the new staff. Treat it as a promising revival rather than an unbroken century of the same kitchen.",
+      "tag": "LATE",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "cheap",
+      "timeOfDay": "late",
+      "durationHours": 1,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed the closure and reopening under new ownership through local news coverage from the reopening announcement."
+    },
+    {
+      "name": "El Farolito",
+      "kind": "restaurant",
+      "area": "Mission District",
+      "why": "Late kitchens are rare in this city and this is the one people actually trust after midnight. Stick to the mission burrito with al pastor and skip the seating, since this is built for standing at the counter.",
+      "tag": "LATE",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "cheap",
+      "timeOfDay": "late",
+      "durationHours": 0.75,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed current hours across multiple Mission locations through recent restaurant review platform listings."
+    },
+    {
+      "name": "Original Joe's",
+      "kind": "restaurant",
+      "area": "North Beach",
+      "why": "Red leather booths and a kitchen you can watch from the counter make this the steadier choice over the newer Italian rooms nearby. Order something off the grill and let the bartender pick the cocktail.",
+      "tag": "EVENING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "evening",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed current hours and long operating history through the restaurant site and independent restaurant listings."
+    },
+    {
+      "name": "Boudin Bakery",
+      "kind": "cafe",
+      "area": "Fisherman's Wharf",
+      "why": "The sourdough starter here claims to trace back to the Gold Rush, though the business itself changed hands and came back into the founding family later, so treat the story as mostly true rather than perfectly unbroken. Grab a bowl of chowder in a bread bowl and eat it outside away from the tourist crush.",
+      "tag": "MORNING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "cheap",
+      "timeOfDay": "morning",
+      "durationHours": 0.75,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed current family ownership and operating history through company profile and business registry sources."
+    },
+    {
+      "name": "Ferry Building Marketplace",
+      "kind": "market",
+      "area": "Embarcadero",
+      "why": "This is the calmer way to sample the city food scene in one building instead of chasing individual stalls across town. Come on a farmers market morning if you can, since the stalls outside double the reason to visit.",
+      "tag": "MORNING",
+      "styles": [
+        "Food first",
+        "With kids"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "morning",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "opener": true,
+      "evidence": "Confirmed current hours for the marketplace and the farmers market through the venue own visitor information page."
+    },
+    {
+      "name": "Turtle Tower",
+      "kind": "restaurant",
+      "area": "Tenderloin",
+      "why": "The broth here is clear and northern style, which is the reason regulars pick this over the richer bowls elsewhere in the neighbourhood. Order the chicken pho plain first and add herbs slowly instead of dumping the plate in at once.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 0.75,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed as a long running Tenderloin institution through independent restaurant guide coverage and current listings."
+    },
+    {
+      "name": "Hang Ah Tea Room",
+      "kind": "restaurant",
+      "area": "Chinatown",
+      "why": "This claims to be the first dim sum room in the country, tucked down an alley rather than on the main strip where the tour groups gather. Owners have changed over the decades, so come for the low key alley charm rather than expecting a single unbroken family history.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed current operation and ownership history through a recent San Francisco dim sum roundup from a local outlet."
+    },
+    {
+      "name": "Old Ship Saloon",
+      "kind": "bar",
+      "area": "Jackson Square",
+      "why": "The building itself began life as a Gold Rush shipwreck hauled ashore and turned into a bar, which beats any origin story the newer cocktail rooms downtown can offer. Order a Pisco Punch and let the bartender explain the wreck underneath your feet.",
+      "tag": "EVENING",
+      "styles": [
+        "Nightlife"
+      ],
+      "hobbies": [],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "evening",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed current hours and continuous operation through a recent newspaper feature on the bar staff."
+    },
+    {
+      "name": "Elixir",
+      "kind": "bar",
+      "area": "Mission District",
+      "why": "A saloon has poured drinks on this Mission corner since the eighteen hundreds, though the current whiskey minded operation only took the Elixir name in this century, so credit the address more than an unbroken business line. The whiskey list is deep enough to spend an evening working through on its own.",
+      "tag": "EVENING",
+      "styles": [
+        "Nightlife"
+      ],
+      "hobbies": [],
+      "durability": "stable",
+      "priceBand": "mid",
+      "timeOfDay": "evening",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed current hours and the site history through the bar own site and an independent bar crawl guide."
+    },
+    {
+      "name": "The Saloon",
+      "kind": "bar",
+      "area": "North Beach",
+      "why": "Live blues fills this room every night of the week, which is a rarer promise than most venues in North Beach still keep. Bring cash, expect a drink minimum, and do not expect the stained glass or the wooden bar to have changed much.",
+      "tag": "LATE",
+      "styles": [
+        "Nightlife"
+      ],
+      "hobbies": [
+        "music"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "late",
+      "durationHours": 2,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed current hours and nightly live music schedule through a music venue listing and current review platforms."
+    },
+    {
+      "name": "Northstar Cafe",
+      "kind": "bar",
+      "area": "North Beach",
+      "why": "This is a neighbourhood bar in the truest sense, the kind of place where the bartenders know regulars by name rather than chasing a theme. Come for a Bills game or a quiet weekday pint rather than anything more curated.",
+      "tag": "EVENING",
+      "styles": [
+        "Nightlife"
+      ],
+      "hobbies": [],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "evening",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed current hours and long ownership history through current review platform listings and venue pages."
+    },
+    {
+      "name": "Shotwell's",
+      "kind": "bar",
+      "area": "Mission District",
+      "why": "This corner has poured drinks since it was a grocery saloon, though the bar as it runs today is a newer chapter rather than one continuous business. Cash only, beer and wine only, and a pool table that never seems to be free for long.",
+      "tag": "EVENING",
+      "styles": [
+        "Nightlife"
+      ],
+      "hobbies": [],
+      "durability": "stable",
+      "priceBand": "cheap",
+      "timeOfDay": "evening",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed current operation and cash only policy through recent review platform listings and a dining guide entry."
+    },
+    {
+      "name": "Little Shamrock",
+      "kind": "bar",
+      "area": "Inner Sunset",
+      "why": "This claims to be the second oldest bar in the city, and the couches and board games inside make it feel more like a friend's living room than a proper Irish pub. Bring cash, since the machine on the wall is the only backup.",
+      "tag": "CHEAP",
+      "styles": [
+        "Nightlife"
+      ],
+      "hobbies": [],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "evening",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed current hours and founding history through current review platform listings and an encyclopedia entry."
+    },
+    {
+      "name": "Bus Stop",
+      "kind": "bar",
+      "area": "Cow Hollow",
+      "why": "This is the Cow Hollow sports bar that has outlasted the fancier cocktail rooms that opened and closed around it. A recent kitchen and restroom refresh has not touched the low key sports bar feel that keeps regulars coming back.",
+      "tag": "MORNING",
+      "styles": [
+        "Nightlife"
+      ],
+      "hobbies": [],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "morning",
+      "durationHours": 2,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed current hours and an anniversary block party through local news coverage of the neighbourhood bar."
+    },
+    {
+      "name": "The Homestead",
+      "kind": "bar",
+      "area": "Mission District",
+      "why": "The decor leans into an old Victorian bedroom look, which sets it apart from the plainer Mission dives around it. It is a good spot for a quieter conversation before the later bars in the neighbourhood pick up.",
+      "tag": "EVENING",
+      "styles": [
+        "Nightlife"
+      ],
+      "hobbies": [],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "evening",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed current hours and long operating history through current review platform listings and venue directories."
+    },
+    {
+      "name": "Cafe Du Nord",
+      "kind": "bar",
+      "area": "Castro",
+      "why": "This basement room has hosted touring bands for a long stretch, though it did go dark for a period before reopening under the Swedish American Hall upstairs, so plan around a ticketed show rather than a walk in visit. Check the calendar before heading over, since the lineup changes the whole reason to go.",
+      "tag": "BOOK AHEAD",
+      "styles": [
+        "Nightlife"
+      ],
+      "hobbies": [
+        "music"
+      ],
+      "durability": "stable",
+      "priceBand": "mid",
+      "timeOfDay": "evening",
+      "durationHours": 2,
+      "bookAhead": true,
+      "opener": false,
+      "evidence": "Confirmed current concert schedule and venue status through multiple ticketing platform listings for this year."
+    },
+    {
+      "name": "Comstock Saloon",
+      "kind": "bar",
+      "area": "North Beach",
+      "why": "This one closed for a spell before a careful restoration brought the old fixtures back, so treat the current room as a faithful revival rather than a place that never stopped pouring drinks. Nightly live jazz and a free Friday lunch are the reasons regulars keep returning.",
+      "tag": "EVENING",
+      "styles": [
+        "Nightlife"
+      ],
+      "hobbies": [
+        "music"
+      ],
+      "durability": "stable",
+      "priceBand": "mid",
+      "timeOfDay": "evening",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed current hours and the restoration history through the venue own site and a local city guide feature."
+    },
+    {
+      "name": "Hotel Utah Saloon",
+      "kind": "bar",
+      "area": "SoMa",
+      "why": "One of the longest running open mics in the city still happens here on a weeknight, which says more about its staying power than any renovation could. Come for a touring act on the small stage rather than expecting a quiet drink.",
+      "tag": "LATE",
+      "styles": [
+        "Nightlife"
+      ],
+      "hobbies": [
+        "music"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "late",
+      "durationHours": 2,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed current hours and ongoing weekly programming through the venue calendar and ticketing platform listings."
+    },
+    {
+      "name": "House of Shields",
+      "kind": "bar",
+      "area": "Financial District",
+      "why": "Dark wood and old brass fixtures make this the Financial District bar that actually feels like it has been here longer than the office towers around it. It is a better after work stop than the newer lobby bars nearby.",
+      "tag": "EVENING",
+      "styles": [
+        "Nightlife"
+      ],
+      "hobbies": [],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "evening",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed current hours and long operating history through current review platform listings and a preservation feature."
+    },
+    {
+      "name": "The Fillmore",
+      "kind": "experience",
+      "area": "Fillmore District",
+      "why": "The poster wall inside is worth arriving early for on its own, a record of decades of shows in this exact room. Buy tickets the moment a lineup you care about is announced, since the room is smaller than the acts it books.",
+      "tag": "BOOK AHEAD",
+      "styles": [
+        "Nightlife"
+      ],
+      "hobbies": [
+        "music"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "evening",
+      "durationHours": 2.5,
+      "bookAhead": true,
+      "opener": false,
+      "evidence": "Confirmed an active current concert calendar through multiple ticketing platforms listing shows across this year."
+    },
+    {
+      "name": "Great American Music Hall",
+      "kind": "experience",
+      "area": "Tenderloin",
+      "why": "The ornate balconies and columns here started life as something other than a music hall, and that history makes the room feel grander than the size of the acts booked. Buy ahead for anything popular, since sightlines from the floor depend on arriving early.",
+      "tag": "BOOK AHEAD",
+      "styles": [
+        "Nightlife"
+      ],
+      "hobbies": [
+        "music"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "evening",
+      "durationHours": 2.5,
+      "bookAhead": true,
+      "opener": false,
+      "evidence": "Confirmed an active current concert calendar through multiple ticketing platforms listing shows across this year."
+    },
+    {
+      "name": "Specs' Twelve Adler Museum Cafe",
+      "kind": "bar",
+      "area": "North Beach",
+      "why": "The walls are covered in decades of odd donated artifacts, which gives this more character than the polished cocktail bars a block away. Go late and expect a mixed crowd of regulars, writers, and whoever wandered off the street.",
+      "tag": "LATE",
+      "styles": [
+        "Nightlife"
+      ],
+      "hobbies": [],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "late",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed current hours and long operating history through current review platform listings and neighbourhood coverage."
+    },
+    {
+      "name": "Japanese Tea Garden",
+      "kind": "sight",
+      "area": "Golden Gate Park",
+      "why": "This is the calmer, older garden inside the park, worth timing around a quiet weekday morning rather than a weekend crowd. Walk the arched bridge and sit with tea rather than rushing straight through for photos.",
+      "tag": "MORNING",
+      "styles": [
+        "Nature"
+      ],
+      "hobbies": [
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "morning",
+      "durationHours": 1,
+      "bookAhead": false,
+      "opener": true,
+      "evidence": "Confirmed current admission policy and hours through the gardens own visitor information page for this year."
+    },
+    {
+      "name": "Conservatory of Flowers",
+      "kind": "sight",
+      "area": "Golden Gate Park",
+      "why": "This glass house has stood in the park longer than almost anything else in the city, which makes it a better rainy day plan than any indoor mall. Wander slowly through the tropical rooms rather than treating it as a quick photo stop.",
+      "tag": "RAINY DAY",
+      "styles": [
+        "Nature",
+        "With kids"
+      ],
+      "hobbies": [
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed current hours and accessibility features through the gardens own visitor information page for this year."
+    },
+    {
+      "name": "Lands End Trail",
+      "kind": "trail",
+      "area": "Lands End",
+      "why": "The cliffside views here beat the crowded overlooks near the bridge itself, without the tour bus traffic. Wear layers and watch your footing on the stairs, since the wind off the water changes the trail fast.",
+      "tag": "MORNING",
+      "styles": [
+        "Nature"
+      ],
+      "hobbies": [
+        "hike",
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "free",
+      "timeOfDay": "morning",
+      "durationHours": 2,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed current trail conditions and access through recent hiking platform trail reports and park service pages."
+    },
+    {
+      "name": "Baker Beach",
+      "kind": "sight",
+      "area": "Presidio",
+      "why": "The bridge view from this sand strip is the one people actually mean when they picture the city from the water. Stick to the north end near the parking, since the ramp access on that side has had closures.",
+      "tag": "FREE",
+      "styles": [
+        "Nature"
+      ],
+      "hobbies": [
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "free",
+      "timeOfDay": "afternoon",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed current parking and accessibility status through the national park service own accessibility page."
+    },
+    {
+      "name": "Batteries to Bluffs Trail",
+      "kind": "trail",
+      "area": "Presidio",
+      "why": "Old coastal gun batteries sit right along this path, which gives it more to look at than a plain bluff walk. Combine it with Baker Beach below rather than treating it as a standalone stroll.",
+      "tag": "FREE",
+      "styles": [
+        "Nature"
+      ],
+      "hobbies": [
+        "hike",
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "free",
+      "timeOfDay": "afternoon",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed as a current maintained trail through the national park unit own trail listing page for this year."
+    },
+    {
+      "name": "Twin Peaks",
+      "kind": "viewpoint",
+      "area": "Twin Peaks",
+      "why": "The whole city and both bridges spread out below from up here, which is a wider view than anything downtown offers. Check ahead before driving up, since a promenade project has parts of the summit paths redirected this year.",
+      "tag": "EVENING",
+      "styles": [
+        "Nature"
+      ],
+      "hobbies": [
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "free",
+      "timeOfDay": "evening",
+      "durationHours": 1,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed current construction related access changes through the city recreation department own project update page."
+    },
+    {
+      "name": "Glen Canyon Park",
+      "kind": "park",
+      "area": "Glen Park",
+      "why": "This canyon feels wilder than a city park has any right to, tucked below the surrounding streets rather than sitting flat like most. It is a good quiet alternative when Golden Gate Park feels too busy.",
+      "tag": "FREE",
+      "styles": [
+        "Nature"
+      ],
+      "hobbies": [
+        "hike"
+      ],
+      "durability": "institution",
+      "priceBand": "free",
+      "timeOfDay": "afternoon",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed as a currently open public recreation area through the city recreation department own park listing page."
+    },
+    {
+      "name": "Fort Funston",
+      "kind": "park",
+      "area": "Lake Merced",
+      "why": "Hang gliders launch off the bluffs here on a windy afternoon, which makes it more of a show than a typical beach walk. Stay well back from the cliff edges themselves, since the sand underneath looks sturdier than it is.",
+      "tag": "FREE",
+      "styles": [
+        "Nature",
+        "With kids"
+      ],
+      "hobbies": [
+        "hike",
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "free",
+      "timeOfDay": "afternoon",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed current trail access and safety notices through the national park unit own visitor information page."
+    },
+    {
+      "name": "Mount Sutro Open Space Reserve",
+      "kind": "trail",
+      "area": "Mount Sutro",
+      "why": "A eucalyptus forest planted well over a century ago now hides a full trail network minutes from the medical center towers above it. It feels closer to a redwood hike than anything else this close to downtown.",
+      "tag": "FREE",
+      "styles": [
+        "Nature"
+      ],
+      "hobbies": [
+        "hike"
+      ],
+      "durability": "institution",
+      "priceBand": "free",
+      "timeOfDay": "morning",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed current trail maintenance and access through the reserve managing institution own visitor page."
+    },
+    {
+      "name": "Angel Island",
+      "kind": "day-trip",
+      "area": "San Francisco Bay",
+      "why": "This island has an immigration station history worth learning before the ferry even leaves the dock, which sets it apart from a plain picnic outing. Check the sailing times before you go, since the schedule thins out on weekdays.",
+      "tag": "DAY TRIP",
+      "styles": [
+        "Nature"
+      ],
+      "hobbies": [
+        "hike",
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "morning",
+      "durationHours": 5,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed current ferry schedule and pricing through the ferry operator own current season timetable page."
+    },
+    {
+      "name": "Muir Woods",
+      "kind": "day-trip",
+      "area": "Marin County",
+      "why": "The redwoods here are the closest old growth grove to downtown, though showing up without a plan will not work anymore since parking and the shuttle both need booking well ahead. Reserve before you leave the house rather than counting on a spot at the gate.",
+      "tag": "DAY TRIP",
+      "styles": [
+        "Nature"
+      ],
+      "hobbies": [
+        "hike",
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "morning",
+      "durationHours": 4,
+      "bookAhead": true,
+      "opener": false,
+      "evidence": "Confirmed the current mandatory reservation system through the official park reservation operator own site."
+    },
+    {
+      "name": "de Young Museum",
+      "kind": "museum",
+      "area": "Golden Gate Park",
+      "why": "The tower here gives a free rooftop view of the park that most visitors walk right past on the way to the galleries. Go on the first Tuesday of the month if the timing works, since admission drops for everyone that day.",
+      "tag": "RAINY DAY",
+      "styles": [
+        "Museums"
+      ],
+      "hobbies": [
+        "museums"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "afternoon",
+      "durationHours": 2,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed current hours and admission pricing through the museum own visitor information and press pages."
+    },
+    {
+      "name": "California Academy of Sciences",
+      "kind": "museum",
+      "area": "Golden Gate Park",
+      "why": "An aquarium, planetarium, and rainforest all sit under one living roof here, which is a wider spread than any single museum across the park offers. Budget a full afternoon rather than trying to rush the rainforest dome.",
+      "tag": "RAINY DAY",
+      "styles": [
+        "Museums",
+        "With kids"
+      ],
+      "hobbies": [
+        "museums"
+      ],
+      "durability": "institution",
+      "priceBand": "splurge",
+      "timeOfDay": "afternoon",
+      "durationHours": 3,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed current hours and admission pricing through the museum own hours and admissions page for this year."
+    },
+    {
+      "name": "SFMOMA",
+      "kind": "museum",
+      "area": "SoMa",
+      "why": "The free ground floor galleries here are worth a stop even if you are not paying for the full collection upstairs. Check what is on before you go, since a major gallery reinstallation is reshaping several floors this year.",
+      "tag": "RAINY DAY",
+      "styles": [
+        "Museums"
+      ],
+      "hobbies": [
+        "museums"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "afternoon",
+      "durationHours": 2,
+      "bookAhead": false,
+      "opener": true,
+      "evidence": "Confirmed current hours and ongoing exhibition schedule through the museum own press releases for this year."
+    },
+    {
+      "name": "Asian Art Museum",
+      "kind": "museum",
+      "area": "Civic Center",
+      "why": "The permanent collection here spans a wider stretch of Asian art history than most single museums attempt, and the rotating exhibitions keep pulling in new reasons to return. Pair it with a walk through Civic Center Plaza rather than treating it as an isolated stop.",
+      "tag": "RAINY DAY",
+      "styles": [
+        "Museums"
+      ],
+      "hobbies": [
+        "museums"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "afternoon",
+      "durationHours": 2,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed current hours and upcoming exhibition schedule through the museum own calendar and press pages."
+    },
+    {
+      "name": "Mission Dolores",
+      "kind": "sight",
+      "area": "Mission District",
+      "why": "This is the oldest building standing in the city, and the quiet cemetery beside it tells more local history than any plaque downtown. Go on a weekday morning, since the self guided tour is best without a crowd.",
+      "tag": "MORNING",
+      "styles": [
+        "Museums"
+      ],
+      "hobbies": [
+        "museums",
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "morning",
+      "durationHours": 1,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed current visitor access and admission pricing through recent independent travel guide coverage."
+    },
+    {
+      "name": "Alcatraz",
+      "kind": "sight",
+      "area": "San Francisco Bay",
+      "why": "This is a genuinely bookable ferry and cellhouse tour now, not a walk up outing, and summer dates sell out well before the weekend arrives. Book through the official ferry operator directly rather than a reseller, and expect the audio tour to be the best part.",
+      "tag": "BOOK AHEAD",
+      "styles": [
+        "Museums",
+        "With kids"
+      ],
+      "hobbies": [
+        "museums",
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "splurge",
+      "timeOfDay": "morning",
+      "durationHours": 3,
+      "bookAhead": true,
+      "opener": true,
+      "evidence": "Confirmed the current official ticketing operator and pricing through the concession holder own booking page."
+    },
+    {
+      "name": "Chinatown",
+      "kind": "neighbourhood",
+      "area": "Chinatown",
+      "why": "This is one of the oldest Chinatowns in the country, and wandering the side alleys off the main strip turns up more than the souvenir shops out front suggest. Time a visit around the Lunar New Year parade if the calendar lines up, since the street energy that week is different from any other.",
+      "tag": "FREE",
+      "styles": [
+        "Museums",
+        "With kids"
+      ],
+      "hobbies": [
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "free",
+      "timeOfDay": "afternoon",
+      "durationHours": 2,
+      "bookAhead": false,
+      "opener": true,
+      "evidence": "Confirmed current neighbourhood attractions and event calendar through a recent city tourism board visitor guide."
+    },
+    {
+      "name": "City Lights Bookstore",
+      "kind": "shop",
+      "area": "North Beach",
+      "why": "This is still an independent publisher as much as a bookstore, and the upstairs poetry room is worth the creaky stairs. Browse slowly rather than treating it as a quick souvenir stop, since the staff picks are the real reason to linger.",
+      "tag": "RAINY DAY",
+      "styles": [
+        "Museums"
+      ],
+      "hobbies": [
+        "museums",
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "free",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed current hours and continuous operation through the bookstore own site and current review platforms."
+    },
+    {
+      "name": "Powell-Hyde Cable Car",
+      "kind": "experience",
+      "area": "Nob Hill",
+      "why": "This is a working transit line rather than a museum piece, which is the whole reason to ride it instead of a replica somewhere else. Board near the start of the line rather than in the middle, since the cars fill fast and standing room disappears quickly.",
+      "tag": "MORNING",
+      "styles": [
+        "With kids"
+      ],
+      "hobbies": [
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "morning",
+      "durationHours": 1,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed current operating schedule and maintenance work through the city transit agency own project page."
+    },
+    {
+      "name": "Balmy Alley and Clarion Alley",
+      "kind": "sight",
+      "area": "Mission District",
+      "why": "These two alleys carry decades of mural history, though the walls keep getting painted over by new artists so what you see this month will not be exactly what is there next year. Walk both in daylight rather than just one, since they sit only a few blocks apart.",
+      "tag": "FREE",
+      "styles": [
+        "Museums",
+        "With kids"
+      ],
+      "hobbies": [
+        "photo"
+      ],
+      "durability": "stable",
+      "priceBand": "free",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed current public access and ongoing mural activity through recent independent travel guide coverage."
+    },
+    {
+      "name": "Exploratorium",
+      "kind": "museum",
+      "area": "Embarcadero",
+      "why": "Hundreds of hands on exhibits here reward curious adults just as much as kids, which is rarer than most science museums manage. Try the darkened tactile dome if you can, since it is unlike anything else in the building.",
+      "tag": "RAINY DAY",
+      "styles": [
+        "Museums",
+        "With kids"
+      ],
+      "hobbies": [
+        "museums"
+      ],
+      "durability": "institution",
+      "priceBand": "splurge",
+      "timeOfDay": "afternoon",
+      "durationHours": 2.5,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed current hours and this year event calendar through the museum own visitor information page."
+    },
+    {
+      "name": "Amoeba Music",
+      "kind": "shop",
+      "area": "Haight-Ashbury",
+      "why": "This former bowling alley now holds one of the largest used record stocks left in the country, which is a better way to spend an hour than the souvenir shops nearby. Go for the used bins rather than new releases, since that is where the real finds sit.",
+      "tag": "FREE",
+      "styles": [
+        "Museums"
+      ],
+      "hobbies": [
+        "music",
+        "photo"
+      ],
+      "durability": "stable",
+      "priceBand": "free",
+      "timeOfDay": "afternoon",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed current hours and continuous operation through current review platform listings and store history coverage."
+    },
+    {
+      "name": "Golden Gate Ferry to Sausalito",
+      "kind": "experience",
+      "area": "Embarcadero",
+      "why": "Watching the skyline shrink from the water beats any bridge overlook photo, and the boat ride itself is the actual point rather than just transport. Check the current terminal and gate before you go, since sailings have shifted between operators this year.",
+      "tag": "DAY TRIP",
+      "styles": [
+        "Nature",
+        "With kids"
+      ],
+      "hobbies": [
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "morning",
+      "durationHours": 3,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed current ferry schedule and operator changes through the transit agency own schedule update page."
+    },
+    {
+      "name": "Molinari Delicatessen",
+      "kind": "shop",
+      "area": "North Beach",
+      "why": "I go for cured meats and cheese sliced right at the counter, a deli that has outlasted just about every trend that has passed through Columbus Avenue. It is a sandwich shop first, gift shop second, and the salami hanging from the ceiling is not just for show.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 0.5,
+      "bookAhead": false,
+      "evidence": "Verified current hours and open status through a web search across recent restaurant listing and review sites.",
+      "opener": false
+    },
+    {
+      "name": "Liguria Bakery",
+      "kind": "cafe",
+      "area": "North Beach",
+      "why": "One product, focaccia, made fresh every morning and sold in butcher paper until it runs out, which it usually does well before closing time. There is no seating and no menu to study, just show up early.",
+      "tag": "MORNING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "morning",
+      "durationHours": 0.5,
+      "bookAhead": false,
+      "evidence": "Verified current operating days and open status through a web search of recent local news and review coverage.",
+      "opener": false
+    },
+    {
+      "name": "Golden Boy Pizza",
+      "kind": "restaurant",
+      "area": "North Beach",
+      "why": "Thick Sicilian squares by the slice, built for the walk between bars rather than a sit down meal. This is the late night stop after the North Beach saloons close, not a competitor to the sit down Italian spots nearby.",
+      "tag": "LATE",
+      "styles": [
+        "Food first",
+        "Nightlife"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "late",
+      "durationHours": 0.5,
+      "bookAhead": false,
+      "evidence": "Verified current hours and open status through a web search across recent restaurant listing and review sites.",
+      "opener": false
+    },
+    {
+      "name": "Caffe Trieste",
+      "kind": "cafe",
+      "area": "North Beach",
+      "why": "This is where the beat poets and the opera-loving regulars have overlapped for decades, and the espresso machine has not needed to change to stay relevant. Come for the coffee, stay if the Saturday accordion singalong happens to land on your visit.",
+      "tag": "MORNING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food",
+        "music"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "morning",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Verified current hours and an anniversary milestone through a web search of local news coverage and review sites.",
+      "opener": false
+    },
+    {
+      "name": "Stella Pastry and Cafe",
+      "kind": "cafe",
+      "area": "North Beach",
+      "why": "A family run Italian bakery known for a rum soaked sponge cake nobody outside the city seems to have heard of, which is exactly the appeal. Skip the tourist gelato counters nearby and get a slice here instead.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 0.5,
+      "bookAhead": false,
+      "evidence": "Verified current hours and open status through a web search across recent restaurant listing and review sites.",
+      "opener": false
+    },
+    {
+      "name": "Golden Gate Bakery",
+      "kind": "cafe",
+      "area": "Chinatown",
+      "why": "The egg custard tart here has a line out the door on the days it decides to open, and nobody, including regulars, can predict the schedule with confidence. Bring cash and patience rather than a firm plan.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 0.5,
+      "bookAhead": false,
+      "evidence": "Verified reputation and inconsistent hours through a web search of local news reporting and review sites.",
+      "opener": false
+    },
+    {
+      "name": "Eastern Bakery",
+      "kind": "cafe",
+      "area": "Chinatown",
+      "why": "The oldest Chinese bakery in the city, cash only, and still making its own mooncakes in house rather than importing them like most competitors do now. Go for the coffee crunch cake if you want the thing regulars actually order.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 0.5,
+      "bookAhead": false,
+      "evidence": "Verified current hours and founding history through a web search across recent bakery guides and review sites.",
+      "opener": false
+    },
+    {
+      "name": "Yank Sing",
+      "kind": "restaurant",
+      "area": "Embarcadero",
+      "why": "A third generation family run dim sum room that pushes carts rather than menus at you, which is half the fun and half the risk of over ordering. Go hungry and let the carts decide the meal for you.",
+      "tag": "BOOK AHEAD",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "afternoon",
+      "durationHours": 1.5,
+      "bookAhead": true,
+      "evidence": "Verified current hours and multi generation ownership through a web search of restaurant guides and review sites.",
+      "opener": false
+    },
+    {
+      "name": "City View Restaurant",
+      "kind": "restaurant",
+      "area": "Chinatown",
+      "why": "A banquet hall style dim sum room a block off the main Chinatown corridor, quieter than the tourist heavy spots and easier to actually get a table at on a weekday. The cart service still runs the old fashioned way here.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "mid",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Verified current open status and recent operating hours through a web search of review and dining guide sites.",
+      "opener": false
+    },
+    {
+      "name": "Tommy's Joynt",
+      "kind": "restaurant",
+      "area": "Van Ness",
+      "why": "San Francisco's original hofbrau, a cafeteria line of carved meats and a bar that has barely changed its look in generations. It is loud, cash friendly, and built for a quick plate rather than a lingering dinner.",
+      "tag": "LATE",
+      "styles": [
+        "Food first",
+        "Nightlife"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "late",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Verified current hours and founding era through a web search across restaurant history pages and review sites.",
+      "opener": false
+    },
+    {
+      "name": "Sam's Grill and Seafood Restaurant",
+      "kind": "restaurant",
+      "area": "Financial District",
+      "why": "One of the oldest restaurants in the country, still serving old school seafood in wood paneled booths to a Financial District lunch crowd that has been coming for generations. This is the grown up, buttoned up alternative to Fisherman's Wharf seafood.",
+      "tag": "BOOK AHEAD",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "splurge",
+      "timeOfDay": "afternoon",
+      "durationHours": 1.5,
+      "bookAhead": true,
+      "evidence": "Verified current hours and long operating history through a web search of restaurant history and listing sites.",
+      "opener": false
+    },
+    {
+      "name": "Tony's Pizza Napoletana",
+      "kind": "restaurant",
+      "area": "North Beach",
+      "why": "A pizzeria built around a chef with more world pizza titles than most restaurants have menu items, serving several different regional styles out of a bank of different ovens. Skip the reservation stress and just add your name to the walk in list.",
+      "tag": "EVENING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "mid",
+      "timeOfDay": "evening",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "evidence": "Verified current hours and no reservation policy through a web search across dining guides and review sites.",
+      "opener": false
+    },
+    {
+      "name": "Saigon Sandwich Shop",
+      "kind": "restaurant",
+      "area": "Tenderloin",
+      "why": "A no frills Tenderloin counter that a lot of people consider the best banh mi in the city, and the line moving fast is part of the appeal rather than a flaw. Order, pay cash, and eat it walking if you have to.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "cheap",
+      "timeOfDay": "morning",
+      "durationHours": 0.5,
+      "bookAhead": false,
+      "evidence": "Verified current hours and open status through a web search across recent restaurant listing and review sites.",
+      "opener": false
+    },
+    {
+      "name": "Java Beach Cafe",
+      "kind": "cafe",
+      "area": "Outer Sunset",
+      "why": "A surfer hangout across the street from Ocean Beach, the kind of neighbourhood cafe that has nothing to do with the tourist trail and everything to do with a wetsuit drying on the patio railing. Good coffee, better people watching.",
+      "tag": "MORNING",
+      "styles": [
+        "Food first",
+        "Nature"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "cheap",
+      "timeOfDay": "morning",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Verified current hours and open status through a web search across recent cafe listing and review sites.",
+      "opener": false
+    },
+    {
+      "name": "Burma Superstar",
+      "kind": "restaurant",
+      "area": "Inner Richmond",
+      "why": "This is the restaurant that made Burmese cuisine a mainstream San Francisco thing rather than a niche one, and the tea leaf salad remains the reason people wait for a table. Clement Street has quieter Burmese spots, but this is still the benchmark.",
+      "tag": "EVENING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "evening",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "evidence": "Verified current hours and founding history through a web search of restaurant guides and review sites.",
+      "opener": false
+    },
+    {
+      "name": "Marnee Thai",
+      "kind": "restaurant",
+      "area": "Sunset District",
+      "why": "A family run Thai kitchen certified for its authenticity long before the Sunset had this many Thai options to choose from. The crispy duck dish tends to be the thing regulars steer newcomers toward.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "evening",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Verified current hours and family ownership history through a web search of restaurant listing and review sites.",
+      "opener": false
+    },
+    {
+      "name": "Good Luck Dim Sum",
+      "kind": "restaurant",
+      "area": "Inner Richmond",
+      "why": "A cash only dim sum bakery counter on Clement Street built for takeout rather than a sit down meal, and the turnip cakes go fast. There is no ceremony here, just point at what looks good and pay.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "cheap",
+      "timeOfDay": "morning",
+      "durationHours": 0.5,
+      "bookAhead": false,
+      "evidence": "Verified current hours and open status through a web search across recent restaurant listing and review sites.",
+      "opener": false
+    },
+    {
+      "name": "San Tung",
+      "kind": "restaurant",
+      "area": "Inner Sunset",
+      "why": "A no frills Sunset spot that built a cult following on one dish, dry fried chicken wings, and still makes you write your own name on a whiteboard to hold a spot in line. It has stayed exactly this unpretentious since it opened decades ago.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "evening",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Verified current hours and long operating history through a web search of local food coverage and review sites.",
+      "opener": false
+    },
+    {
+      "name": "House of Nanking",
+      "kind": "restaurant",
+      "area": "Chinatown",
+      "why": "A tiny Chinatown room where the owner has historically just decided what you are eating rather than handing over a menu, which either delights or unsettles first timers. It has held that reputation as a landmark stop for decades now.",
+      "tag": "EVENING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "evening",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Verified current hours and founding history through a web search across restaurant guides and review sites.",
+      "opener": false
+    },
+    {
+      "name": "Kingdom of Dumplings",
+      "kind": "restaurant",
+      "area": "Outer Sunset",
+      "why": "A small, unfussy Parkside spot that locals treat as the neighbourhood answer to a Shanghai dumpling craving, without the downtown prices. The soup dumplings are the reason to go, everything else is just a bonus.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "cheap",
+      "timeOfDay": "evening",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Verified current hours and open status through a web search across recent restaurant listing and review sites.",
+      "opener": false
+    },
+    {
+      "name": "Udon Mugizo",
+      "kind": "restaurant",
+      "area": "Japantown",
+      "why": "A Japan Center noodle counter that makes its udon in house on a machine sitting right at the front of the shop, so you can watch the dough become dinner. A steadier bet in Japantown than some of the older Japanese restaurants nearby that have since closed.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "mid",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Verified current hours and open status through a web search across recent restaurant listing and review sites.",
+      "opener": false
+    },
+    {
+      "name": "Scoma's",
+      "kind": "restaurant",
+      "area": "Fisherman's Wharf",
+      "why": "A Fisherman's Wharf seafood house sitting right over the water on its own pier, known for a cioppino built for someone who does not want to be delicate about a shellfish dinner. It has stayed a cut above the tourist trap seafood nearby for decades.",
+      "tag": "BOOK AHEAD",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "splurge",
+      "timeOfDay": "evening",
+      "durationHours": 1.5,
+      "bookAhead": true,
+      "evidence": "Verified current hours and founding history through a web search across restaurant guides and review sites.",
+      "opener": false
+    },
+    {
+      "name": "Sotto Mare Oysteria and Seafood",
+      "kind": "restaurant",
+      "area": "North Beach",
+      "why": "A cramped, checkered tablecloth seafood room that locals quietly prefer to the bigger name cioppino houses closer to the Wharf. Expect a wait, since there is no way to book around the small dining room.",
+      "tag": "EVENING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "mid",
+      "timeOfDay": "evening",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "evidence": "Verified current hours and open status through a web search across recent restaurant listing and review sites.",
+      "opener": false
+    },
+    {
+      "name": "Sears Fine Food",
+      "kind": "restaurant",
+      "area": "Union Square",
+      "why": "A Union Square breakfast room known for a stack of small Swedish pancakes that regulars order by the plateful rather than the individual cake. It draws a mixed crowd of tourists and longtime locals who have been coming since childhood.",
+      "tag": "MORNING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "mid",
+      "timeOfDay": "morning",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Verified current hours and open status through a web search across recent restaurant listing and review sites.",
+      "opener": false
+    },
+    {
+      "name": "The Old Clam House",
+      "kind": "restaurant",
+      "area": "Bayview",
+      "why": "Said to be the oldest restaurant still operating on its original site in the city, tucked away from the usual tourist path in a quiet corner near the freeway. It changed hands and reopened a few years back, so treat it as a revived classic rather than an unbroken one.",
+      "tag": "EVENING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "mid",
+      "timeOfDay": "evening",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "evidence": "Verified current ownership and open status through a web search of local history and review sites.",
+      "opener": false
+    },
+    {
+      "name": "Schroeder's",
+      "kind": "restaurant",
+      "area": "Financial District",
+      "why": "A Bavarian beer hall in the Financial District with steins on the wall and a menu built for pairing sausage with beer rather than fine dining pretension. Weekday lunch here is a different crowd than the after work bars nearby.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Verified current hours and founding era through a web search across restaurant history and listing sites.",
+      "opener": false
+    },
+    {
+      "name": "Anchor Oyster Bar",
+      "kind": "restaurant",
+      "area": "Castro",
+      "why": "A small counter and a handful of tables run by the same owner for decades, known for cioppino and oysters rather than a big Castro night out scene. It is a quieter, food first stop compared to the bars around it.",
+      "tag": "EVENING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "evening",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Verified current hours and long term ownership through a web search across restaurant guides and review sites.",
+      "opener": false
+    },
+    {
+      "name": "Mel's Drive-In",
+      "kind": "restaurant",
+      "area": "Outer Richmond",
+      "why": "A neon lit, chrome trimmed diner in the American Graffiti mould, open late for the kind of milkshake and burger run that has nothing to do with a fine dining agenda. One of its other locations has closed in the past year, so this one is the safer bet.",
+      "tag": "LATE",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "cheap",
+      "timeOfDay": "late",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Verified current hours and a recent location closure through a web search of local news and review sites.",
+      "opener": false
+    },
+    {
+      "name": "Bob's Donuts and Pastry Shop",
+      "kind": "cafe",
+      "area": "Polk Gulch",
+      "why": "A twenty four hour donut counter on Polk Street that recently moved into a bigger storefront a few doors down without losing the crowd. Come at an odd hour if you want the full novelty of buying a donut at three in the morning.",
+      "tag": "LATE",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "cheap",
+      "timeOfDay": "late",
+      "durationHours": 0.5,
+      "bookAhead": false,
+      "evidence": "Verified current hours and a recent relocation through a web search of local news and review sites.",
+      "opener": false
+    },
+    {
+      "name": "Tartine Bakery",
+      "kind": "cafe",
+      "area": "Mission District",
+      "why": "The bakery that helped set the template for the modern American croissant and country loaf, still drawing a line out the door most mornings. Go early for the bread, since the pastry case thins out fast.",
+      "tag": "MORNING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "cheap",
+      "timeOfDay": "morning",
+      "durationHours": 0.5,
+      "bookAhead": false,
+      "evidence": "Verified current hours and open status through a web search across recent bakery guides and review sites.",
+      "opener": false
+    },
+    {
+      "name": "Bi-Rite Creamery",
+      "kind": "cafe",
+      "area": "Mission District",
+      "why": "A small Mission scoop shop across from Dolores Park with a line that tends to wrap the block on a warm afternoon, built on brown sugar and salted caramel flavours rather than novelty gimmicks. Grab a scoop and take it into the park rather than fighting for a seat inside.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 0.5,
+      "bookAhead": false,
+      "evidence": "Verified current hours and open status through a web search across recent dessert guides and review sites.",
+      "opener": false
+    },
+    {
+      "name": "Mitchell's Ice Cream",
+      "kind": "cafe",
+      "area": "Mission District",
+      "why": "A family run ice cream parlour that has stood on the same corner since the nineteen fifties, known for ube and other Filipino inspired flavours long before those flavours were fashionable elsewhere. It is a destination scoop shop rather than a quick stop on the way somewhere else.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 0.5,
+      "bookAhead": false,
+      "evidence": "Verified current hours and long operating history through a web search across dessert guides and review sites.",
+      "opener": false
+    },
+    {
+      "name": "Humphry Slocombe",
+      "kind": "cafe",
+      "area": "Embarcadero",
+      "why": "An inventive San Francisco ice cream maker known for flavours that read more like a cocktail menu than a dessert case, now operating out of a Ferry Building counter after its original scoop shop closed. Worth a stop if you are already at the Ferry Building for the market.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "fragile",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 0.5,
+      "bookAhead": false,
+      "evidence": "Verified current location and a prior shop closure through a web search of recent review and listing sites.",
+      "opener": false
+    },
+    {
+      "name": "Dandelion Chocolate",
+      "kind": "shop",
+      "area": "Mission District",
+      "why": "A bean to bar chocolate maker running its own factory in the Mission, with tastings and a pastry counter attached rather than just a shelf of bars. It is a slower, more deliberate stop than grabbing chocolate at a grocery checkout.",
+      "tag": "RAINY DAY",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "mid",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Verified current hours and open status through a web search across recent food guides and review sites.",
+      "opener": false
+    },
+    {
+      "name": "Rainbow Grocery Cooperative",
+      "kind": "market",
+      "area": "Mission District",
+      "why": "A worker owned grocery cooperative that has been stocking bulk grains, vegan groceries, and a famously enormous cheese counter since the nineteen seventies. It rewards a slow browse far more than a quick in and out errand.",
+      "tag": "FREE",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Verified current hours and cooperative founding history through a web search of business listing and review sites.",
+      "opener": false
+    },
+    {
+      "name": "Taqueria Cancun",
+      "kind": "restaurant",
+      "area": "Mission District",
+      "why": "A late night Mission taqueria known for a super burrito assembled with the kind of speed and consistency that comes from having done it thousands of times over. It is a different, punchier flavour profile than the more famous taquerias nearby.",
+      "tag": "LATE",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "cheap",
+      "timeOfDay": "late",
+      "durationHours": 0.5,
+      "bookAhead": false,
+      "evidence": "Verified current hours and open status through a web search across recent restaurant listing and review sites.",
+      "opener": false
+    },
+    {
+      "name": "Pancho Villa Taqueria",
+      "kind": "restaurant",
+      "area": "Mission District",
+      "why": "A big, bright Mission taqueria a short walk from Dolores Park, built for a fast line and a heavy burrito rather than table service. A second location elsewhere in the city has closed, so this Sixteenth Street original is the one to trust.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 0.5,
+      "bookAhead": false,
+      "evidence": "Verified current hours and a second location closure through a web search of restaurant listing and review sites.",
+      "opener": false
+    },
+    {
+      "name": "Cioppino's on the Wharf",
+      "kind": "restaurant",
+      "area": "Fisherman's Wharf",
+      "why": "A Fisherman's Wharf seafood and Italian dining room named for the dish it wants you to order, with a quieter dining room than the big name restaurants clustered nearby. A solid backup for cioppino if the more famous wharf houses are booked solid.",
+      "tag": "EVENING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "mid",
+      "timeOfDay": "evening",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "evidence": "Verified current hours and open status through a web search across recent restaurant listing and review sites.",
+      "opener": false
+    },
+    {
+      "name": "La Palma Mexicatessen",
+      "kind": "market",
+      "area": "Mission District",
+      "why": "A Mission tortilla mill and deli counter that has been grinding its own masa since the nineteen fifties, selling tamales and fresh tortillas alongside a small taqueria menu. It rewards regulars who know to ask what came off the press that morning.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 0.5,
+      "bookAhead": false,
+      "evidence": "Verified current hours and founding history through a web search across restaurant guides and review sites.",
+      "opener": false
+    },
+    {
+      "name": "El Tonayense",
+      "kind": "restaurant",
+      "area": "Mission District",
+      "why": "A family run taco truck parked along Harrison Street since the early nineties, still working off the same salsa recipe the founding family brought from Jalisco. It is street food in the most literal sense, so bring cash and eat standing up.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 0.5,
+      "bookAhead": false,
+      "evidence": "Verified current locations and founding history through a web search of food truck guides and review sites.",
+      "opener": false
+    },
+    {
+      "name": "Swensen's",
+      "kind": "cafe",
+      "area": "Russian Hill",
+      "why": "The original scoop shop behind a name that later became a worldwide chain, still parked on the same Russian Hill corner where it started. It closes early most nights, so this is an afternoon stop rather than a late night dessert run.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 0.5,
+      "bookAhead": false,
+      "evidence": "Verified current hours and founding history through a web search across dessert guides and review sites.",
+      "opener": false
+    },
+    {
+      "name": "Dungeness Crab Season at Fisherman's Wharf",
+      "kind": "experience",
+      "area": "Fisherman's Wharf",
+      "why": "Every winter the crab boats come back in and the sidewalk cauldrons along the Wharf start boiling again, a regulated seasonal fishery rather than a year round tourist prop. Timing drifts from year to year depending on the fleet and wildlife rules, so check before planning around it.",
+      "tag": "RAINY DAY",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Verified seasonal timing and regulatory framing through a web search of local news coverage on crab season openings.",
+      "opener": false
+    },
+    {
+      "name": "Chinese New Year Parade",
+      "kind": "experience",
+      "area": "Chinatown",
+      "why": "Said to be the oldest event of its kind outside Asia, a lantern and dragon dance tradition that predates the modern parade format it now takes. It lands on the lunar calendar rather than a fixed date, so check the timing rather than assuming a set weekend.",
+      "tag": "FREE",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food",
+        "music",
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "free",
+      "timeOfDay": "evening",
+      "durationHours": 2,
+      "bookAhead": false,
+      "evidence": "Verified parade history and organising body through a web search of the festival's own history page and news coverage.",
+      "opener": false
+    },
+    {
+      "name": "Northern California Cherry Blossom Festival",
+      "kind": "experience",
+      "area": "Japantown",
+      "why": "A springtime festival timed to the blossoming of the Japantown cherry trees, with a grand parade and food booths that draw a bigger crowd than the neighbourhood sees the rest of the year. It runs across a couple of weekends in spring, so check which weekend before you go.",
+      "tag": "FREE",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food",
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "free",
+      "timeOfDay": "afternoon",
+      "durationHours": 2,
+      "bookAhead": false,
+      "evidence": "Verified festival history and annual timing through a web search of the festival's own site and local event guides.",
+      "opener": false
+    }
+  ],
+  "coverage": {
+    "byStyle": {
+      "Food first": 56,
+      "Nature": 13,
+      "Museums": 11,
+      "Nightlife": 17,
+      "With kids": 10,
+      "no style chip": 0
+    },
+    "byPriceBand": {
+      "free": 13,
+      "cheap": 42,
+      "mid": 32,
+      "splurge": 8
+    },
+    "byDurability": {
+      "institution": 64,
+      "stable": 30,
+      "fragile": 1
+    },
+    "byKind": {
+      "restaurant": 35,
+      "cafe": 13,
+      "market": 3,
+      "bar": 13,
+      "experience": 7,
+      "sight": 6,
+      "trail": 3,
+      "viewpoint": 1,
+      "park": 2,
+      "day-trip": 2,
+      "museum": 5,
+      "neighbourhood": 1,
+      "shop": 4
+    },
+    "byTimeOfDay": {
+      "morning": 20,
+      "afternoon": 37,
+      "evening": 28,
+      "late": 10
+    },
+    "byTag": {
+      "MORNING": 13,
+      "EVENING": 18,
+      "BOOK AHEAD": 8,
+      "CHEAP": 23,
+      "LATE": 10,
+      "RAINY DAY": 9,
+      "FREE": 11,
+      "DAY TRIP": 3
+    },
+    "openers": 6,
+    "bookAhead": 10,
+    "total": 95
+  },
+  "thin": [
+    "No wine or spa hobby tags anywhere in the set, since nothing researched fit those niches honestly for this city",
+    "Fragile stays at a single entry even after this expansion pass, since almost every food candidate researched had a long enough track record to grade stable or institution rather than fragile",
+    "Splurge remains thin relative to cheap and mid, concentrated in a handful of old school seafood and steakhouse style rooms rather than spread across categories"
+  ],
+  "dropped_note": "Dropped Double Play as instructed since it burned down in a fire and never reopened, dropped Bottom of the Hill because current reporting has it closing by the end of this year so it failed the durability bar, and dropped North Beach Restaurant because its recent multi year hiatus made an honest durability grade too shaky to include alongside cleaner North Beach institutions like Original Joe's. This food expansion pass additionally researched and dropped: Mifune and Mifune Don (both Japantown locations confirmed closed, replaced with Udon Mugizo), Ton Kiang (confirmed closed, no reopening found), Alioto's (closed since 2020 and now being demolished for a public plaza, despite being a famous ninety nine year old name), Louis' Restaurant at Lands End (closed permanently in 2020, the National Park Service is seeking a new tenant rather than a reopening), and Casa Sanchez (the original Mission storefront no longer operates as a restaurant, the building is a landmark and the brand now only sells packaged tortilla chips)."
+}

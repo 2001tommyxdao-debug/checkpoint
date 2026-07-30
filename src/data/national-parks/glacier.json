@@ -1,0 +1,119 @@
+{
+  "park": "Glacier National Park",
+  "states": [
+    "Montana"
+  ],
+  "checkedOn": "2026-07-29",
+  "overview": "Glacier is a high-alpine park straddling the Continental Divide, famous for the 50-mile Going-to-the-Sun Road, turquoise glacial lakes, and one of the densest grizzly bear populations in the Lower 48. First-time visitors should know the hiking season at higher elevations is short (often not fully snow-free until mid-to-late July), that road and trail access can change quickly due to weather, flooding, or bear activity, and that this is serious grizzly country requiring real precautions, not just a advisory.",
+  "importantToKnow": [
+    "For the 2026 season, Glacier has suspended the vehicle-reservation/timed-entry system parkwide (a change from the prior five years) — any vehicle with a valid park pass can now drive in at any time, though Logan Pass itself has a new 3-hour parking limit starting July 1, 2026 and a ticketed Logan Pass shuttle has replaced the old Going-to-the-Sun shuttle for hikers.",
+    "Going-to-the-Sun Road has a short, weather-dependent snow-clearing season: the full 50-mile length opened to vehicles on June 22, 2026, and the road typically closes again by early-to-mid October, so it is genuinely not usable for months of the year.",
+    "Roughly 300 grizzly bears live in the park alongside about 600 black bears; carry bear spray you can access instantly, hike in groups, make noise on trail, and expect that some trails close temporarily and without much notice after confirmed bear encounters (this happened on both the Grinnell Glacier and Highline trails within the last two years).",
+    "High-elevation trails (Highline, Grinnell Glacier, Iceberg Lake, Ptarmigan Tunnel, Hidden Lake) typically don't lose their snowpack until mid-to-late July, so mid-July through mid-September is the reliable window for those routes; late June is often still snow-covered up high even though the road is open.",
+    "Late June 2026 flooding temporarily closed the entire Many Glacier valley (roads, trails, lodging); the valley and most lower-elevation trails there reopened by early July, but this is a reminder to check the park's current trail status report before any Many Glacier hike, since conditions there have been unusually changeable this season.",
+    "Best overall season is July through September; September brings thinner crowds, cooler hiking weather, and highly visible bears feeding before hibernation, at the cost of shorter daylight and a higher chance of early snow at altitude."
+  ],
+  "hikes": [
+    {
+      "name": "Trail of the Cedars",
+      "trailhead": "Avalanche Creek (Avalanche Picnic Area, off Going-to-the-Sun Road)",
+      "distanceMiles": 0.9,
+      "type": "loop",
+      "difficulty": "easy",
+      "elevationGainFeet": 60,
+      "estimatedTimeHours": 0.5,
+      "why": "A paved, wheelchair-accessible boardwalk loop through old-growth cedar and hemlock forest, it's the lowest-effort way to see what makes Glacier's west-side forests distinct before or after a longer hike from the same trailhead.",
+      "importantToKnow": "Flat and paved, one of only two fully wheelchair-accessible trails in the park; the park's Avalanche Lake shuttle stop was discontinued for 2026, so plan on parking at the trailhead directly, which fills early on summer mornings.",
+      "evidence": "NPS official park trail pages cross-checked against independent trail-guide sites that report the same 0.9-mile loop distance and minor elevation gain."
+    },
+    {
+      "name": "Running Eagle Falls",
+      "trailhead": "Running Eagle Falls Trailhead, Two Medicine area",
+      "distanceMiles": 0.6,
+      "type": "out-and-back",
+      "difficulty": "easy",
+      "elevationGainFeet": 30,
+      "estimatedTimeHours": 0.5,
+      "why": "A short, mostly paved walk to a two-tiered waterfall that in high water appears to emerge from inside the rock face itself, this is the best payoff-for-effort hike on the quieter, less-crowded Two Medicine side of the park.",
+      "importantToKnow": "Paved and accessible as far as the main viewpoint, though not past the creek; Two Medicine Road stays open through the trailhead during the concession season (late May through early September), but a utility project is affecting other parts of the Two Medicine area in 2026, so check current conditions if continuing past the falls.",
+      "evidence": "NPS trailhead page cross-checked against multiple independent hiking guides that consistently report the same 0.6-mile round trip and roughly 30 feet of gain."
+    },
+    {
+      "name": "St. Mary and Virginia Falls",
+      "trailhead": "St. Mary Falls Trailhead, Going-to-the-Sun Road (Sunrift Gorge/St. Mary side)",
+      "distanceMiles": 3.1,
+      "type": "out-and-back",
+      "difficulty": "moderate",
+      "elevationGainFeet": 469,
+      "estimatedTimeHours": 1.75,
+      "why": "This out-and-back strings together two named waterfalls (and often a partial view of a third, Baring Falls) for modest elevation gain, making it a good middle option between the flat nature trails and the all-day alpine hikes.",
+      "importantToKnow": "Only reachable once Going-to-the-Sun Road is open for the season; carry bear spray, as this forested, water-loud trail is a common spot for surprise wildlife encounters.",
+      "evidence": "NPS official trail information cross-checked against AllTrails aggregate data, which both report the same 3.1-mile distance and roughly 469 feet of elevation gain."
+    },
+    {
+      "name": "Avalanche Lake",
+      "trailhead": "Avalanche Creek",
+      "distanceMiles": 5.9,
+      "type": "out-and-back",
+      "difficulty": "moderate",
+      "elevationGainFeet": 730,
+      "estimatedTimeHours": 3,
+      "why": "One of the most popular hikes in the park for good reason: a forested climb through old growth opens onto a strikingly clear alpine lake ringed by waterfalls, delivering big scenery without the length of the park's strenuous hikes.",
+      "importantToKnow": "Bear spray strongly recommended; only accessible once Going-to-the-Sun Road opens for the season, and the trailhead parking lot fills very early on summer mornings.",
+      "evidence": "NPS official trail page (measured from the Avalanche Picnic Area) cross-checked against AllTrails aggregate data measured from the main parking lot; both sources agree closely once the different starting points are accounted for."
+    },
+    {
+      "name": "Hidden Lake Overlook",
+      "trailhead": "Logan Pass Visitor Center",
+      "distanceMiles": 2.6,
+      "type": "out-and-back",
+      "difficulty": "moderate",
+      "elevationGainFeet": 570,
+      "estimatedTimeHours": 1.75,
+      "why": "This is the single best short hike for alpine payoff in the park: a boardwalk and packed-dirt climb from Logan Pass opens onto a sweeping view of Hidden Lake basin, with mountain goats and bighorn sheep commonly seen right along the trail.",
+      "importantToKnow": "Only accessible once Going-to-the-Sun Road and Logan Pass are open for the season (typically not before late June); the trail continuing past the overlook down to the lake itself is frequently closed for bear activity or the fall fish spawn, so treat the overlook as the realistic turnaround point and check current status before planning to continue further.",
+      "evidence": "NPS official trail page cross-checked against independent trail guides, which report figures for distance (2.6-2.7 miles round trip) and elevation gain (roughly 530-610 feet) that agree within a normal margin."
+    },
+    {
+      "name": "Highline Trail to Granite Park Chalet",
+      "trailhead": "Logan Pass (Highline Trailhead, across Going-to-the-Sun Road from the Visitor Center)",
+      "distanceMiles": 15,
+      "type": "out-and-back",
+      "difficulty": "strenuous",
+      "elevationGainFeet": 2570,
+      "estimatedTimeHours": 7.5,
+      "why": "The Highline is Glacier's signature alpine walk, following a narrow ledge along the Garden Wall with drop-dead views the entire way; going out to Granite Park Chalet and back gives a full day of that scenery without needing a shuttle or car-shuttle logistics.",
+      "importantToKnow": "Bear spray and hiking in a group are strongly advised — a stretch of this trail near Haystack Butte/Granite Park Chalet has been closed after confirmed grizzly encounters in recent seasons; the trail also holds snow into early-mid July most years, so it's only reliably snow-free from mid-July on, and current trail status should be checked before setting out.",
+      "evidence": "Independent trail guides and AllTrails aggregate data for the Logan Pass-to-Granite-Park-Chalet out-and-back route agree closely on distance (roughly 15 miles) and elevation gain (roughly 2,570-2,580 feet)."
+    },
+    {
+      "name": "Iceberg Lake",
+      "trailhead": "Iceberg-Ptarmigan Trailhead, Many Glacier (behind Swiftcurrent Motor Inn)",
+      "distanceMiles": 9.6,
+      "type": "out-and-back",
+      "difficulty": "strenuous",
+      "elevationGainFeet": 1200,
+      "estimatedTimeHours": 6,
+      "why": "The reward here is unusual even by Glacier standards: a turquoise cirque lake that holds floating icebergs well into summer, reached through old-growth forest and wildflower meadow without the technical exposure of some of the park's other big hikes.",
+      "importantToKnow": "Bear spray and group hiking essential — this is core grizzly habitat. The Many Glacier valley had all trails temporarily closed after flooding in late June 2026; the Iceberg-Ptarmigan trailhead has since reopened, but check the park's current trail status before heading out given how changeable conditions have been in this area this season.",
+      "evidence": "NPS official trailhead page cross-checked against AllTrails aggregate data and an independent guidebook site, which converge on roughly 9.6-9.7 miles round trip and a net elevation gain in the 1,200-foot range."
+    },
+    {
+      "name": "Ptarmigan Tunnel",
+      "trailhead": "Iceberg-Ptarmigan Trailhead, Many Glacier (behind Swiftcurrent Motor Inn)",
+      "distanceMiles": 11,
+      "type": "out-and-back",
+      "difficulty": "strenuous",
+      "elevationGainFeet": 2400,
+      "estimatedTimeHours": 6.5,
+      "why": "For hikers who want more vertical than Iceberg Lake from the same trailhead, this route climbs to a hand-built 1930s tunnel blasted through the Ptarmigan Wall, opening onto a dramatic view down into the Belly River valley on the other side.",
+      "importantToKnow": "Bear spray and hiking in a group are essential on this trail; bring a headlamp for the dark tunnel interior, and note it holds snow later into summer than most other trails and can close earlier in fall — this trailhead is in the same Many Glacier valley affected by the 2026 flooding, so confirm current status before the drive out.",
+      "evidence": "Multiple independent trail guides and AllTrails aggregate data agree closely on distance (roughly 10.6-11.4 miles) and elevation gain (roughly 2,300-2,500 feet) for the round trip to the tunnel."
+    }
+  ],
+  "thin": [
+    "Estimated hiking times are drawn mainly from third-party trail guides and AllTrails rather than an official NPS time estimate, since NPS pages usually give distance and elevation but not a time figure.",
+    "Trail conditions in Many Glacier were unusually volatile this season (flood closures in late June 2026 followed by a partial, staged reopening); the access notes here reflect the most recent information found, but conditions there specifically should be double-checked close to any visit."
+  ],
+  "dropped_note": "Dropped Grinnell Glacier Trail: it was confirmed closed after a grizzly bear encounter reported May 28, 2026, and no source found confirmed a reopening as of this check, so current access could not be verified."
+}

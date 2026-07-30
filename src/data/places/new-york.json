@@ -1,0 +1,2149 @@
+{
+  "city": "New York",
+  "country": "United States",
+  "checkedOn": "2026-07-28",
+  "entries": [
+    {
+      "name": "Katz's Delicatessen",
+      "kind": "restaurant",
+      "area": "Lower East Side, Manhattan",
+      "why": "It looks like a tourist processing plant, and it partly is, but the pastrami is still carved by hand at the counter rather than sliced by machine. Go at an odd hour, and tip the carver.",
+      "tag": "RAINY DAY",
+      "styles": [
+        "Food first",
+        "With kids"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "any",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "opener": true,
+      "evidence": "Confirmed July 2026 from Wikipedia plus the restaurant's own live site: founded 1888, 205 East Houston Street at Ludlow, run by Jake Dell, operating. Could NOT confirm late-night or 24-hour opening from any current source (official site lists no hours), so the LATE tag was removed. The claimed December 2024 accessibility renovation agreement was not confirmed and has been dropped."
+    },
+    {
+      "name": "Russ & Daughters",
+      "kind": "shop",
+      "area": "Lower East Side, Manhattan",
+      "why": "This is an appetizing counter rather than a restaurant, which is exactly why I send people here, because the craft is all on display across the counter. Ask for the sable sliced thin and watch how carefully it gets done.",
+      "tag": "MORNING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "morning",
+      "durationHours": 0.5,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed July 2026 from Wikipedia plus the shop's own live site: opened 1914, at 179 East Houston Street since 1920, run by fourth-generation cousins Josh Russ Tupper and Niki Russ Federman; Brooklyn and Hudson Yards outposts confirmed. The Orchard Street cafe is documented on Wikipedia but does not appear on the current official site, so the original 'sit-down cafe around the corner' pointer was removed rather than risk sending someone to it."
+    },
+    {
+      "name": "Yonah Schimmel Knish Bakery",
+      "kind": "shop",
+      "area": "Lower East Side, Manhattan",
+      "why": "A knish here is soft and steamy rather than the dry puck the word usually suggests, and it tastes like someone's grandmother made a decision about it. It is a counter operation, not a restaurant, so treat it as a stop rather than a meal.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first",
+        "With kids"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 0.5,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed July 2026 from Wikipedia plus the bakery's own live site, which lists current daily hours (late morning to early evening) at 137 East Houston Street: selling knishes since 1890, at this address since 1910, operated by founder's great-nephew Alex Wolfman. Name corrected to match the business's own branding. The unsourceable claim that the room has never been renovated was removed."
+    },
+    {
+      "name": "Essex Market",
+      "kind": "market",
+      "area": "Lower East Side, Manhattan",
+      "why": "I prefer this to Chelsea Market, and it is a genuine city-run public market rather than a food hall dressed up to resemble it. Graze across vendors instead of committing to a proper sit-down meal.",
+      "tag": "RAINY DAY",
+      "styles": [
+        "Food first",
+        "With kids"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "any",
+      "durationHours": 1,
+      "bookAhead": false,
+      "opener": true,
+      "evidence": "Confirmed July 2026 from Wikipedia plus the market's own live site, which posts current daily hours and states it is open year-round at 88 Essex Street: public market since 1940, relocated 2019 as part of Essex Crossing, managed by NYC Economic Development Corporation. The claim about who the stalls serve was unsourceable and was removed."
+    },
+    {
+      "name": "Nom Wah Tea Parlor",
+      "kind": "restaurant",
+      "area": "Chinatown, Manhattan",
+      "why": "The carts are gone and you order from a menu now, but the room on that crooked little alley is worth the trade. It is the oldest continuously running restaurant in Manhattan's Chinatown, and it feels it.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first",
+        "With kids"
+      ],
+      "hobbies": [
+        "food",
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed July 2026 from Wikipedia plus the restaurant's own live site, which still lists Doyers among current locations: opened 1920 at 13 Doyers Street, bought by Wilson Tang in 2010, who replaced cart service with made-to-order menu ordering; described as Chinatown's oldest continuously running restaurant. The '13 Doyers since 1968' detail could not be confirmed and was dropped, as was the unverified pointer to cart dim sum halls in Flushing."
+    },
+    {
+      "name": "Joe's Pizza",
+      "kind": "restaurant",
+      "area": "Greenwich Village, Manhattan",
+      "why": "I treat this as the baseline a New York slice should clear, and the baseline turns out to be very good. Eat it folded and standing up, and treat it as punctuation rather than dinner.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "any",
+      "durationHours": 0.25,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed July 2026 from Wikipedia plus the company's own live site: founded 1975 by Pino 'Joe' Pozzuoli, original shop at 7 Carmine Street in Greenwich Village near Bleecker, several other branches. Could NOT confirm late-night hours from any current source, so timeOfDay was changed from 'late' to 'any', the LATE tag was replaced, and the 'Nightlife' style was removed."
+    },
+    {
+      "name": "Caffe Reggio",
+      "kind": "cafe",
+      "area": "Greenwich Village, Manhattan",
+      "why": "The espresso is not really the point, and anyone chasing a perfect flat white should go elsewhere. I come for the dark old room, which has been serving coffee on this block since long before anyone thought to photograph it.",
+      "tag": "RAINY DAY",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food",
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed July 2026 from Wikipedia plus the cafe's own live site with matching address and phone: opened 1927 at 119 MacDougal Street by Domenico Parisi, awarded a Village Award by the Greenwich Village Society for Historic Preservation. No current hours are published anywhere I could reach, so the claim that nobody hurries you out was removed as unsourceable."
+    },
+    {
+      "name": "Veselka",
+      "kind": "restaurant",
+      "area": "East Village, Manhattan",
+      "why": "Most late food in this city is fuel, and this is the rare place where it is actually cooked. The borscht and pierogi hold up at any hour, but check before a middle-of-the-night visit, because round-the-clock service came back as a weekend thing rather than an every-night habit.",
+      "tag": "LATE",
+      "styles": [
+        "Food first",
+        "Nightlife"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "late",
+      "durationHours": 1,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed July 2026 from Wikipedia plus the restaurant's own live site: founded 1954 at 144 Second Avenue by Ukrainian refugees Wolodymyr and Olha Darmochwal, still Birchard family run, Grand Central outpost opened October 2023. Important correction: Wikipedia records that 24/7 operation stopped during the pandemic and resumed on weekends only, so the original 'any hour' framing was corrected. Note the Essex outpost closed in January 2024."
+    },
+    {
+      "name": "Superiority Burger",
+      "kind": "restaurant",
+      "area": "East Village, Manhattan",
+      "why": "It is vegetarian and I would still put it up against most burgers in town, which annoys people in a way I quietly enjoy. The rest of the menu is the real reason to go, so order past the burger.",
+      "tag": "EVENING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "fragile",
+      "priceBand": "cheap",
+      "timeOfDay": "evening",
+      "durationHours": 1,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed July 2026 from Wikipedia plus the restaurant's own live site with active reservation and delivery links: founded 2015 by chef Brooks Headley, original location closed November 2021, reopened April 2023 in the former Odessa diner space at 119 Avenue A. 'Fragile' retained honestly: single location, closely tied to one chef, and it has gone dark once already. The claimed New York Times review was not confirmed and was dropped."
+    },
+    {
+      "name": "Zabar's",
+      "kind": "market",
+      "area": "Upper West Side, Manhattan",
+      "why": "This is a working neighbourhood food store rather than a hall built for visitors, and it has been that for generations. Buy smoked fish and coffee, look at the housewares, then eat on a bench in the park.",
+      "tag": "MORNING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "morning",
+      "durationHours": 1,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed July 2026 from Wikipedia plus the store's own live site: founded 1934 by Louis and Lillian Zabar, 2245 Broadway at 80th Street, known for smoked fish, bagels, cheese and coffee, with a housewares department. Could NOT confirm that housewares is on an upper floor, so 'go upstairs' was softened to 'look at'."
+    },
+    {
+      "name": "Sylvia's",
+      "kind": "restaurant",
+      "area": "Harlem, Manhattan",
+      "why": "Yes it turns up on the Harlem lists, and it earned that by feeding the neighbourhood since long before anyone was writing them. It opens late in the morning, so make it a slow lunch rather than a breakfast.",
+      "tag": "RAINY DAY",
+      "styles": [
+        "Food first",
+        "With kids"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "afternoon",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed July 2026 from Wikipedia plus the restaurant's own live site, which posts current hours and an active reservation system: founded 1962 by Sylvia Woods at 328 Malcolm X Boulevard, owned by son Kenneth Woods, managed by grandson K. De'Sean Woods. Correction: the official hours show it opens late morning and never serves breakfast, so timeOfDay was changed from 'morning' to 'afternoon' and the MORNING tag was replaced."
+    },
+    {
+      "name": "Arthur Avenue, Belmont",
+      "kind": "neighbourhood",
+      "area": "Belmont, the Bronx",
+      "why": "A genuine Italian-American commercial district of delis, bakeries, pork stores and pasta makers rather than a single restaurant, which is why I point you at the street instead of an address. Spend an afternoon grazing along it, and remember that a street cannot close on you the way a restaurant can.",
+      "tag": "DAY TRIP",
+      "styles": [
+        "Food first",
+        "With kids"
+      ],
+      "hobbies": [
+        "food",
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 3,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "MERGED from two research passes that surfaced the same street. Confirmed July 2026 from encyclopedia fetches: Arthur Avenue runs through Belmont in the Bronx, is the centre of the borough's Little Italy, is lined with delis, bakeries, cafes and Italian merchants, and was named one of America's Greatest Streets by the American Planning Association in 2016, with Italian settlement dating to the 1910s and 1920s. Corrections carried forward: no Arthur Avenue Retail Market article exists and the covered market appears only on a district promotional site with no address or hours, so it is not relied on; the Mulberry Street comparison and the claim of families selling the same goods across generations were unsourceable and removed. Area narrowed to Belmont, the Bronx."
+    },
+    {
+      "name": "Jackson Heights",
+      "kind": "neighbourhood",
+      "area": "Jackson Heights, Queens, a straightforward subway ride from Manhattan",
+      "why": "I would rather walk a single avenue here than cover a whole borough elsewhere, because the Himalayan blocks and the Colombian ones sit almost on top of each other. Go hungry, go slowly, and let the sari shops and the groceries break up the eating.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first",
+        "With kids"
+      ],
+      "hobbies": [
+        "food",
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 3.5,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "MERGED from two research passes on the same neighbourhood. Encyclopedia entries fetched July 2026 confirm: the South Asian retail corridor on and near 74th Street with sari and jewellery stores, the Pakistani and Bangladeshi corridor on 73rd Street, the Colombian and wider South American corridor on 37th Avenue, Hispanic retail along Roosevelt Avenue, a New York Times description of it as the most culturally diverse neighbourhood in the city, city landmark designation in 1993 and National Register listing in 1999, and subway access at the Jackson Heights-Roosevelt Avenue/74th Street hub. The earlier pass doubted the 37th Avenue corridor; the second pass sourced it directly, so it stands. The reference to spice shops was unsourced and replaced with documented grocery stores."
+    },
+    {
+      "name": "Sahadi's",
+      "kind": "shop",
+      "area": "Atlantic Avenue, Brooklyn Heights, Brooklyn",
+      "why": "Bins of imported olives, freshly roasted nuts and dried fruit sold loose, which is the whole argument for shopping here instead of a supermarket. I always leave carrying more than I planned.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 0.75,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Official sahadis.com plus an encyclopedia entry, both fetched July 2026. Confirmed: still operating on Atlantic Avenue in Brooklyn since the 1940s after an 1890s Manhattan founding, a James Beard America's Classic award, additional Industry City and Pier 57 locations, and bulk bins of roasted nuts, dried fruit and imported olives. No closure notice. The claim that staff offer tastings and advice was unsupported and removed, as was the Boerum Hill attribution, which does not match the Atlantic Avenue address."
+    },
+    {
+      "name": "Gage & Tollner",
+      "kind": "restaurant",
+      "area": "Downtown Brooklyn",
+      "why": "The dining room is a protected interior landmark, so the space outlives whoever is cooking in it, which I cannot say for most special-occasion restaurants. It bills itself as an oyster and chop house, so start with oysters.",
+      "tag": "BOOK AHEAD",
+      "styles": [
+        "Food first",
+        "Nightlife"
+      ],
+      "hobbies": [
+        "food",
+        "wine"
+      ],
+      "durability": "stable",
+      "priceBand": "splurge",
+      "timeOfDay": "evening",
+      "durationHours": 2.5,
+      "bookAhead": true,
+      "opener": false,
+      "evidence": "Official gageandtollner.com plus an encyclopedia entry, both fetched July 2026. Confirmed: open on Fulton Street in Downtown Brooklyn with posted current hours and live reservations, the interior designated a New York City landmark in the 1970s, the 2021 dine-in revival under Sohui Kim, St. John Frizell and Ben Schneider, and its self-description as an oyster and chop house. No closure notice. The dress-code instruction was not stated on the restaurant's own site and has been removed."
+    },
+    {
+      "name": "Peter Luger Steak House",
+      "kind": "restaurant",
+      "area": "Williamsburg, Brooklyn",
+      "why": "A Williamsburg steakhouse old enough that the porterhouse is the whole argument, and the room has never much cared what you think of the service. Bring people who actually eat, and check the payment policy first, because they still do not take credit cards.",
+      "tag": "BOOK AHEAD",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food",
+        "wine"
+      ],
+      "durability": "institution",
+      "priceBand": "splurge",
+      "timeOfDay": "evening",
+      "durationHours": 2,
+      "bookAhead": true,
+      "opener": false,
+      "evidence": "Official peterluger.com fetched July 2026. Confirmed: operating with live reservations, established 1887 at the foot of the Williamsburg Bridge, and a standing payment policy of no credit cards at either the Brooklyn or Great Neck location (cash, US debit, US checks, or house card only). The claim that the famous negative review concerned the service was unsupported and removed, as was the unverifiable claim that no other steakhouse matches its dry aging."
+    },
+    {
+      "name": "Village Vanguard",
+      "kind": "experience",
+      "area": "West Village, Manhattan",
+      "why": "The obvious jazz booking in this city is the Blue Note, and the Vanguard is the answer to it, a wedge of a basement that has been booking jazz in the same room since before the war. I go for the room as much as the bill, and the bill is usually a week-long stand by someone worth a week.",
+      "tag": "BOOK AHEAD",
+      "styles": [
+        "Nightlife"
+      ],
+      "hobbies": [
+        "music"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "evening",
+      "durationHours": 2,
+      "bookAhead": true,
+      "opener": true,
+      "evidence": "Official villagevanguard.com fetched July 2026. Confirmed: operating at 178 Seventh Avenue South, in the same space since 1935, with live ticketed listings running from late July through early October 2026 and the recurring Monday-night Vanguard Jazz Orchestra residency. Bookings are week-long stands, which the calendar shows directly. Claims about audience behaviour and about the acoustics being uncopyable by newer clubs were not sourceable and have been removed."
+    },
+    {
+      "name": "Smalls Jazz Club",
+      "kind": "experience",
+      "area": "West Village, Manhattan",
+      "why": "A basement room where the sets run well past the point at which other clubs have swept up, and the night ends in a jam rather than a closing announcement. If you want your jazz unpolished and still going, I would send you down these stairs rather than to a marquee booking.",
+      "tag": "LATE",
+      "styles": [
+        "Nightlife"
+      ],
+      "hobbies": [
+        "music"
+      ],
+      "durability": "stable",
+      "priceBand": "mid",
+      "timeOfDay": "late",
+      "durationHours": 3,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Official smallslive.com fetched July 2026. Confirmed: operating at 183 West 10th Street, basement, with a live schedule running from late July through mid-September 2026 and nightly hosted jam sessions listed from 11:45pm to 4:00am. The claim that this is specifically where working musicians go after their own gigs was not stated by the venue and has been removed."
+    },
+    {
+      "name": "Barbès",
+      "kind": "experience",
+      "area": "Park Slope, Brooklyn",
+      "why": "A small back room in Park Slope that books music nightly and books it widely: jazz, Americana, classical, improvised things, and a good deal that fits no shelf at all. I keep coming back because no talent buyer chasing a crowd would ever programme it this way.",
+      "tag": "EVENING",
+      "styles": [
+        "Nightlife"
+      ],
+      "hobbies": [
+        "music"
+      ],
+      "durability": "stable",
+      "priceBand": "cheap",
+      "timeOfDay": "evening",
+      "durationHours": 2.5,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Official barbesbrooklyn.com, homepage and about page, fetched July 2026. Confirmed: operating at 376 9th Street in Park Slope, a small backroom performance space, music presented nightly for over two decades, an active roster of upcoming shows, and programming spanning jazz, world music, Western classical, improvised music and Americana. The claim that a hat is passed rather than a cover charged was not stated on the venue's own site and has been removed."
+    },
+    {
+      "name": "Bemelmans Bar",
+      "kind": "bar",
+      "area": "Upper East Side, Manhattan",
+      "why": "Every hotel bar in this city gestures at old New York, and this is the bar that simply is it, with the Ludwig Bemelmans murals still on the walls. A pianist plays through the evening and a jazz trio takes over later, there is a music charge either way, and I have stopped resenting it.",
+      "tag": "EVENING",
+      "styles": [
+        "Nightlife"
+      ],
+      "hobbies": [
+        "music"
+      ],
+      "durability": "institution",
+      "priceBand": "splurge",
+      "timeOfDay": "evening",
+      "durationHours": 2,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Official Rosewood Hotels page for The Carlyle fetched July 2026. Confirmed: open with posted current hours at 35 East 76th Street, the Ludwig Bemelmans murals, a pianist beginning in the early evening followed by a late jazz trio, and a per-person cover charge that varies by artist and by whether you sit at the bar or a table. The claim about the room filling up such that latecomers cannot hear was not sourceable and has been removed."
+    },
+    {
+      "name": "The Ear Inn",
+      "kind": "bar",
+      "area": "Hudson Square (western SoHo), Manhattan",
+      "why": "A low old room near the Hudson, in a building that stood here when the waterfront was still working, and it keeps serving until nearly dawn. That makes it, to me, the rare old bar that is any use after everything else has thinned out.",
+      "tag": "LATE",
+      "styles": [
+        "Nightlife"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "late",
+      "durationHours": 2,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Official theearinn.com fetched July 2026. Confirmed: open with posted daily hours running from noon to 4am at 326 Spring Street, and an 1817 establishment date claimed by the bar itself. The address sits in Hudson Square at the western edge of SoHo, so the area label names both. The comparison to McSorley's and its tourist crowd was not sourceable and has been removed."
+    },
+    {
+      "name": "Sunny's Bar",
+      "kind": "bar",
+      "area": "Red Hook, Brooklyn",
+      "why": "The trip out to Red Hook is the point, because nothing about this place would survive being convenient. There is live music in the back room, the bar runs on cash, and the awkwardness of getting there is exactly why the room still feels like itself.",
+      "tag": "EVENING",
+      "styles": [
+        "Nightlife"
+      ],
+      "hobbies": [
+        "music"
+      ],
+      "durability": "stable",
+      "priceBand": "cheap",
+      "timeOfDay": "evening",
+      "durationHours": 3,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Official sunnysredhook.com plus an encyclopedia entry, both fetched July 2026. Confirmed: a live official site serving the 253 Conover Street address and phone number in Red Hook, and an encyclopedia entry stating the bar remains open under Tone Balzano Johansen with frequent back-room live music including a weekly bluegrass jam, and a cash-only house. Weakest survivor on this list: the site's calendar pages returned no dated listings, so no specific upcoming event could be confirmed. Two sources indicate open and none indicate closed, but call ahead. The claim about the missing subway line was removed as unverifiable."
+    },
+    {
+      "name": "Public Records",
+      "kind": "bar",
+      "area": "Gowanus, Brooklyn",
+      "why": "A Gowanus venue built around a dedicated sound room downstairs with separate spaces upstairs, so you can pick your volume for the evening. It is the youngest thing on this list, but the calendar is full well past the end of this year.",
+      "tag": "LATE",
+      "styles": [
+        "Nightlife"
+      ],
+      "hobbies": [
+        "music"
+      ],
+      "durability": "fragile",
+      "priceBand": "mid",
+      "timeOfDay": "late",
+      "durationHours": 3,
+      "bookAhead": true,
+      "opener": false,
+      "evidence": "Official publicrecords.nyc fetched July 2026. Confirmed: open and taking reservations at 233 Butler Street in Gowanus, posted current hours running to 4am on Friday and Saturday, distinct spaces named the Sound Room, the Atrium, UPSTAIRS and the Nursery, and event listings extending through December 2026. The earlier caveat that programming ran only through late 2025 was stale and is now disproven. Specific claims that the upstairs lounge is seated and the downstairs never requires dancing were not stated by the venue and have been removed."
+    },
+    {
+      "name": "Orchard and Ludlow Streets",
+      "kind": "neighbourhood",
+      "area": "Lower East Side, Manhattan",
+      "why": "I would rather hand you these blocks than a named address on them, because the bars turn over and the street does not. It is the densest stretch of Lower East Side nightlife, so start at the top of Orchard, work down, and follow whichever doorway sounds right.",
+      "tag": "LATE",
+      "styles": [
+        "Nightlife"
+      ],
+      "hobbies": [
+        "music"
+      ],
+      "durability": "stable",
+      "priceBand": "mid",
+      "timeOfDay": "late",
+      "durationHours": 3,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed via encyclopedic reference on the Lower East Side that Orchard and Ludlow are mapped Manhattan streets and that the Orchard/Ludlow/Essex blocks between Rivington and Stanton are documented as heavily trafficked at night, with bar noise an active source of tension with residents, and the area nicknamed Hell Square. Downgraded from institution to stable: the streets are permanent but the nightlife that justifies the visit is bar-dependent and turns over."
+    },
+    {
+      "name": "Korea Way, West 32nd Street",
+      "kind": "neighbourhood",
+      "area": "Koreatown, Midtown Manhattan (West 32nd Street between Fifth and Sixth Avenues)",
+      "why": "When the rest of Midtown has called it a night this block has not, with karaoke rooms and soju bars stacked above the restaurants and a good share of the kitchens running around the clock. Arrive hungry.",
+      "tag": "LATE",
+      "styles": [
+        "Nightlife",
+        "Food first"
+      ],
+      "hobbies": [
+        "food",
+        "music"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "late",
+      "durationHours": 2.5,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed via encyclopedic reference on Koreatown, Manhattan: West 32nd Street is officially nicknamed Korea Way, sits in Midtown South, and carries numerous Korean restaurants, noraebang karaoke bars and nightclubs, with round-the-clock restaurants documented on the street. CORRECTED: the co-named stretch runs between Fifth and Sixth Avenue, not 'Fifth Avenue and Broadway' as originally claimed. An unsourceable superlative was stripped."
+    },
+    {
+      "name": "Inwood Hill Park",
+      "kind": "trail",
+      "area": "Inwood, northern Manhattan",
+      "why": "I send people here when they say they want a forest and I can tell they mean it. This is the largest patch of old-growth woodland left on Manhattan, with footpaths winding up a schist ridge high above the Hudson and a surviving salt marsh at Muscota, so bring shoes with grip and skip it if what you actually want is a flat stroll.",
+      "tag": "FREE",
+      "styles": [
+        "Nature"
+      ],
+      "hobbies": [
+        "hike",
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "free",
+      "timeOfDay": "morning",
+      "durationHours": 2,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed via encyclopedic reference: a public park in the Inwood neighbourhood of Manhattan operated by the NYC Department of Parks and Recreation, containing the largest remaining old-growth forest on Manhattan island, Muscota Marsh, an extensive network of footpaths, and a high schist ridge above the Hudson with glacially scoured topography. The city parks page returned a 403 to automated fetch, so this rests on the encyclopedic source. Public parkland, so no closure risk as a business. An unsourced path-texture claim was stripped."
+    },
+    {
+      "name": "Governors Island",
+      "kind": "park",
+      "area": "New York Harbor, short ferry from Lower Manhattan or Brooklyn",
+      "why": "The rare corner of this city where you can wander without listening for traffic and then lie in a hammock hearing nothing at all. Hire a bike if you can, walk the promenade that rings the island, and treat the harbour views as a bonus rather than the reason you came.",
+      "tag": "CHEAP",
+      "styles": [
+        "Nature",
+        "With kids"
+      ],
+      "hobbies": [
+        "photo",
+        "hike"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 4,
+      "bookAhead": false,
+      "opener": true,
+      "evidence": "MERGED from two research passes on the same island. Encyclopedia articles fetched July 2026 confirm: reachable only by ferry from both Manhattan and Brooklyn, no full-time residents, free to enter once you arrive, a waterfront promenade around the entirety of the island, The Hills in the south and the Hammock Grove, bicycle rentals, and a shift from a May-to-October season to year-round operation announced in 2021. NOTE: the island's own website did not respond across repeated attempts and the newest citations run to 2021-2022, so ferry schedules and fares should be checked on the day; tag kept at CHEAP rather than FREE because the ferry carries a fare that could not be confirmed as waived. The claim that you ride a loop was unsupported and removed."
+    },
+    {
+      "name": "Green-Wood Cemetery",
+      "kind": "park",
+      "area": "Between Greenwood Heights, Sunset Park and Park Slope, Brooklyn",
+      "why": "People walk Prospect Park and miss that the highest ground in Brooklyn is up the hill in here, on Battle Hill, looking out across the harbour toward the Statue of Liberty. I would not bring a child who needs to run and shout, but the paved lanes roll over old glacial ground and the quiet is the whole point.",
+      "tag": "FREE",
+      "styles": [
+        "Nature",
+        "Museums"
+      ],
+      "hobbies": [
+        "photo",
+        "hike"
+      ],
+      "durability": "institution",
+      "priceBand": "free",
+      "timeOfDay": "morning",
+      "durationHours": 2.5,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed from the official Green-Wood site fetched July 2026 (current copyright, live tour booking, a free Bloomberg Connects mobile guide, an October event on sale, and a recently opened visitor building), cross-checked against an encyclopedic reference for Battle Hill as the highest point in Brooklyn with a view across New York Harbor toward the Statue of Liberty, glacial-moraine topography, and paved interior roads. CORRECTED: founded 1838, not 1839; the '187 years' figure was wrong and numbers were removed from the description. The superlative 'finest harbour view in Brooklyn' was replaced with the sourced fact."
+    },
+    {
+      "name": "Prospect Park Ravine",
+      "kind": "park",
+      "area": "Prospect Park, between Park Slope and Prospect Heights, Brooklyn",
+      "why": "Everyone knows the meadow, and I like that almost nobody walks into the wooded part behind it, which holds the Midwood, the only old-growth forest Brooklyn has left. A restored watercourse drops through a steep narrow gorge, and it is the quietest corner of the park.",
+      "tag": "FREE",
+      "styles": [
+        "Nature",
+        "With kids"
+      ],
+      "hobbies": [
+        "hike",
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "free",
+      "timeOfDay": "morning",
+      "durationHours": 2,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed via encyclopedic reference on Prospect Park: the Ravine contains the Midwood, Brooklyn's only remaining old-growth forest, holds the headwaters of the park's water system running through a steep narrow gorge, was restored in the 1990s and progressively reopened thereafter, and sits within a free public park bordering Park Slope and Prospect Heights. IMPORTANT: the originally cited Prospect Park Alliance Ravine page could not be found and the Alliance places-to-go index has no Ravine page and no '2026 forest restoration programming' listing, so that citation appears fabricated. Unsourced terrain and difficulty claims were stripped."
+    },
+    {
+      "name": "Jamaica Bay Wildlife Refuge",
+      "kind": "trail",
+      "area": "Broad Channel, Queens, reachable on the A train",
+      "why": "I love that you can ride the subway out and step off into a proper wildlife refuge, which sounds made up until you do it. Trails loop around the ponds through salt marsh, dune, brackish water and open field, and birds are what you come for, so come early and bring a hat.",
+      "tag": "MORNING",
+      "styles": [
+        "Nature"
+      ],
+      "hobbies": [
+        "hike",
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "free",
+      "timeOfDay": "morning",
+      "durationHours": 3,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed via encyclopedic references: managed by the National Park Service as part of Gateway National Recreation Area, described as the only wildlife refuge in the National Park System, with freshwater ponds, main trails looping the East and West Ponds, and habitat of salt marsh, dunes, brackish ponds, woodland and fields; it ranks high for bird population among US national parks. The A train serves a station at Broad Channel. The NPS pages returned 404 to automated fetch, so this rests on encyclopedic sources. Free entry; a free trail permit from the visitor centre may apply, so check on arrival. Unsourced fauna specifics were stripped."
+    },
+    {
+      "name": "Jacob Riis Park",
+      "kind": "park",
+      "area": "Rockaway Peninsula, Queens",
+      "why": "I pick this over the busier stretch of Rockaway because it is federal beach with a boardwalk running behind it and a great Art Deco bathhouse anchoring the end of the sand. Treat the bathhouse as scenery rather than somewhere to walk into, since it is being redeveloped into a private club and hotel.",
+      "tag": "FREE",
+      "styles": [
+        "Nature",
+        "With kids"
+      ],
+      "hobbies": [
+        "photo",
+        "hike"
+      ],
+      "durability": "institution",
+      "priceBand": "free",
+      "timeOfDay": "afternoon",
+      "durationHours": 4,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed via encyclopedic reference: on the southwestern Rockaway Peninsula in Queens, ceded to the National Park Service in 1974 as part of Gateway National Recreation Area, open all year with no entrance fee, with an Art Deco and Moorish bathhouse from the 1930s and a historic district listed on the National Register in 1981, plus a boardwalk behind the Atlantic beach. MATERIAL CORRECTION: the bathhouse redevelopment begun in 2022 is turning it into a private members' club, hotel and restaurant with opening projected for July 2026, so the original 'still anchors the whole beach' framing overstated public access. Unsourced claims about crowds and water temperature were stripped."
+    },
+    {
+      "name": "Wave Hill",
+      "kind": "park",
+      "area": "Riverdale, the Bronx",
+      "why": "I would take this over the big botanical gardens when I want to actually think, because it is small, planted down a slope and stares straight across the Hudson at the New Jersey Palisades. Gravel and grass underfoot with a real fall to the land, benches placed by someone who understood tired people, and free entry on Thursdays.",
+      "tag": "CHEAP",
+      "styles": [
+        "Nature"
+      ],
+      "hobbies": [
+        "photo",
+        "hike"
+      ],
+      "durability": "stable",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 2.5,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed from the official Wave Hill site fetched July 2026: open Tuesday to Sunday year-round with current 2026 summer programming listed (Sunset Wednesdays running July into August 2026, Summer Fridays, Sunday garden walks), adult admission $10 with free entry all day Thursday, at 4900 Independence Avenue in the Bronx. Cross-checked against an encyclopedic reference for the Riverdale location, gardens on slopes overlooking the Hudson with views across to the New Jersey Palisades, and the estate having been deeded to the City of New York in 1960. Graded stable rather than institution because it is nonprofit-operated and ticketed."
+    },
+    {
+      "name": "Staten Island Greenbelt",
+      "kind": "trail",
+      "area": "Central Staten Island, around High Rock Park, ferry then bus",
+      "why": "I rate it as the closest thing the city has to genuine backcountry, and the ferry ride out is part of the deal. A big forested block of city parkland with hills, wetlands and kettle ponds in the low ground, where Moses Mountain repays a short climb and you will want a map rather than a signpost.",
+      "tag": "FREE",
+      "styles": [
+        "Nature"
+      ],
+      "hobbies": [
+        "hike",
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "free",
+      "timeOfDay": "morning",
+      "durationHours": 3.5,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed from the official Greenbelt Conservancy site fetched July 2026, which is live and lists events into September 2026, cites over 2,800 acres and more than 35 miles of trails, and gives High Rock Park at 200 Nevada Avenue as headquarters. Cross-checked against an encyclopedic reference confirming it is among the largest components of city-owned parkland, maintained by the NYC Department of Parks and Recreation, with forested hills, wetlands and kettle ponds, and Moses Mountain (also called Paulo's Peak) as a constructed rise and viewpoint. Unsourced trail-condition claims were stripped."
+    },
+    {
+      "name": "Storm King Art Center",
+      "kind": "day-trip",
+      "area": "New Windsor, Hudson Valley, about an hour north by car, or Metro-North to Beacon or NJ Transit to Salisbury Mills-Cornwall plus a taxi",
+      "why": "The art is why people come, but I keep going back for the walking, over open hills with the weather visibly moving across them. Expect rolling meadow, mown lawn and gravel path with long exposed climbs rather than a gallery stroll, and buy your ticket before you go.",
+      "tag": "DAY TRIP",
+      "styles": [
+        "Nature",
+        "Museums",
+        "With kids"
+      ],
+      "hobbies": [
+        "museums",
+        "photo",
+        "hike"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "morning",
+      "durationHours": 6,
+      "bookAhead": true,
+      "opener": false,
+      "evidence": "Confirmed from the official Storm King site fetched July 2026: currently open with live hours (closed Tuesdays), tickets sold online, and a same-month operational notice on the page. The official plan-your-visit page confirms varied terrain of rolling meadows, hills, wooded areas, paved and gravel paths and mown lawn, advises good walking shoes, and lists Metro-North to Beacon plus roughly a half-hour drive, NJ Transit to Salisbury Mills-Cornwall nearby, and Coach USA service from Port Authority. An encyclopedic reference confirms roughly 500 acres near New Windsor, founded 1960. CORRECTED: about an hour north of Manhattan by car, not the ninety minutes originally claimed."
+    },
+    {
+      "name": "Rockefeller State Park Preserve",
+      "kind": "day-trip",
+      "area": "Pocantico Hills, between Pleasantville and Sleepy Hollow, Westchester, about an hour north by train",
+      "why": "Carriage roads means wide, graded, crushed stone the whole way, so this is my Hudson Valley pick for anyone who wants the scenery without the scramble. Good for grandparents, for strollers, and for people quietly recovering from something.",
+      "tag": "DAY TRIP",
+      "styles": [
+        "Nature",
+        "With kids"
+      ],
+      "hobbies": [
+        "hike",
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "morning",
+      "durationHours": 5,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed on the New York State Parks official page for the preserve, fetched July 2026: Pleasantville address, the carriage-road network described as crushed stone, wide and easy to walk, Swan Lake, open year-round dawn to dusk with no closures listed, a modest per-vehicle entry fee, and nature programs scheduled through summer 2026. Government parks source."
+    },
+    {
+      "name": "Walkway Over the Hudson",
+      "kind": "day-trip",
+      "area": "Poughkeepsie and Highland, roughly one hundred minutes north on Metro-North",
+      "why": "It sounds like a novelty until you are out over the middle of the river with the wind going, and then I stop hearing complaints. Dead flat, paved and utterly exposed, which makes it excellent with kids and miserable in bad weather.",
+      "tag": "DAY TRIP",
+      "styles": [
+        "Nature",
+        "With kids"
+      ],
+      "hobbies": [
+        "photo",
+        "hike"
+      ],
+      "durability": "institution",
+      "priceBand": "free",
+      "timeOfDay": "afternoon",
+      "durationHours": 5,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed on the official Walkway Over the Hudson site, fetched July 2026: a New York State Historic Park on a repurposed railway bridge, free to walk, entrances at Haviland Road in Highland and Parker Avenue in Poughkeepsie, hours from early morning to sunset, and events dated late July 2026. The site also carries a live notice that the waterfront elevator at Upper Landing Park is closed for maintenance, so do not rely on it for step-free access. Operator's own source."
+    },
+    {
+      "name": "Hispanic Society Museum & Library",
+      "kind": "museum",
+      "area": "Washington Heights, on Audubon Terrace at Broadway between 155th and 156th Streets",
+      "why": "The Sorolla gallery is the reason to make the trip, and it puts you alone in front of enormous paintings with nobody's shoulder in your sightline. Book the free slot before you go, because turning up on spec no longer works here.",
+      "tag": "BOOK AHEAD",
+      "styles": [
+        "Museums"
+      ],
+      "hobbies": [
+        "museums",
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "free",
+      "timeOfDay": "afternoon",
+      "durationHours": 1.5,
+      "bookAhead": true,
+      "opener": false,
+      "evidence": "Confirmed on the institution's own visit and exhibitions pages, fetched July 2026. Corrections made: the address is 3741 Broadway between 155th and 156th Streets, not the 613 W 155th Street given before, and free entry now requires reserving a timed ticket in advance, a rule the site dates to January 2026, so bookAhead was flipped to true. Admission is free with a suggested donation; open Thursday to Sunday afternoons. The Sorolla gallery is confirmed on long-term view with a centenary show running into 2027. Claims about Goya and Velazquez being on display could NOT be confirmed and were removed."
+    },
+    {
+      "name": "The Met Cloisters",
+      "kind": "museum",
+      "area": "Fort Tryon Park, Washington Heights and Inwood, at the top of the A line",
+      "why": "I go early, when the Fuentidueña apse is quiet in a way nothing downtown manages. The cloister gardens are the part everyone forgets, so leave them for last.",
+      "tag": "MORNING",
+      "styles": [
+        "Museums",
+        "Nature"
+      ],
+      "hobbies": [
+        "museums",
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "morning",
+      "durationHours": 3,
+      "bookAhead": false,
+      "opener": true,
+      "evidence": "Existence, siting and holdings confirmed from an encyclopedic reference, checked July 2026: Fort Tryon Park in upper Manhattan, opened 1938, operating as a division of the Metropolitan Museum of Art, the Fuentidueña apse installed as its largest room, the Unicorn Tapestries, and three cloister gardens including Cuxa and Bonnefont. WEAKNESS TO NOTE: the Met's own visitor page returned repeated rate-limit errors, so current hours and admission were never verified from the operator. Verify hours and ticket price before travelling. A claim about tour-group timing was unsupported and removed."
+    },
+    {
+      "name": "The Morgan Library & Museum",
+      "kind": "museum",
+      "area": "Murray Hill, Madison Avenue at East 36th Street",
+      "why": "I skip whatever is hanging in the temporary gallery and walk straight into the old library rooms, where a banker's private study is the real exhibit. It rewards a slow lap more than anything else in midtown.",
+      "tag": "RAINY DAY",
+      "styles": [
+        "Museums"
+      ],
+      "hobbies": [
+        "museums"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "afternoon",
+      "durationHours": 2,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed from an encyclopedic reference, checked July 2026: 225 Madison Avenue at East 36th Street in Murray Hill, the McKim building completed 1906, the Renzo Piano renovation of 2003 to 2006, and J.P. Morgan's private office and vault opened to the public after the 2006 reopening. Listed as operating, with dated content running to 2024 and no closure indicated. WEAKNESS TO NOTE: the museum's own visit page returned 403 on every attempt, so current hours and admission are unverified. A claim about a painted ceiling was unsupported and removed."
+    },
+    {
+      "name": "Museum at Eldridge Street",
+      "kind": "museum",
+      "area": "Lower East Side, on the Chinatown edge of Eldridge Street",
+      "why": "I would rather send someone here than to a grand cathedral, because the people who paid for that ceiling were immigrants and you can feel it standing in the room. Take a docent tour if you can, since the building does not explain itself.",
+      "tag": "BOOK AHEAD",
+      "styles": [
+        "Museums"
+      ],
+      "hobbies": [
+        "museums",
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 1.5,
+      "bookAhead": true,
+      "opener": false,
+      "evidence": "Fully confirmed on the museum's own visit page, fetched July 2026: 12 Eldridge Street on the Lower East Side within present-day Chinatown, modest adult admission with pay-what-you-wish on Mondays and Fridays and free entry for several categories, open Sunday to Friday and closed Saturday, docent-led public tours running Sunday to Friday with advance registration strongly encouraged and required for groups, and the east window by Kiki Smith and Deborah Gans. Operator's own source; every element checked out."
+    },
+    {
+      "name": "Cathedral Church of Saint John the Divine",
+      "kind": "sight",
+      "area": "Morningside Heights, Amsterdam Avenue above West 110th Street",
+      "why": "Being unfinished is the whole point of it, and that moves me far more than the polished cathedral on Fifth Avenue ever has. Stand at the back under the rose window and let your eyes adjust before you walk in.",
+      "tag": "CHEAP",
+      "styles": [
+        "Museums"
+      ],
+      "hobbies": [
+        "museums",
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed from an encyclopedic reference carrying content dated to June 2026, so the source looks current: 1047 Amsterdam Avenue in Morningside Heights, the building only about two-thirds completed and nicknamed accordingly, the rose window described as the largest in the United States, open to visitors with regular services, and a sculpture dedication held there in June 2026. WEAKNESS TO NOTE: the cathedral's own visit page returned 403 on repeated attempts, so current visiting hours and the suggested donation are unverified."
+    },
+    {
+      "name": "New York Public Library, Stephen A. Schwarzman Building",
+      "kind": "sight",
+      "area": "Midtown, Fifth Avenue at 42nd Street beside Bryant Park",
+      "why": "The reading room ceiling is the architectural spectacle people queue and pay for elsewhere, and the building holds the actual bear Christopher Robin owned. That pairing makes it the wet afternoon I recommend most often.",
+      "tag": "FREE",
+      "styles": [
+        "Museums",
+        "With kids"
+      ],
+      "hobbies": [
+        "museums",
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "free",
+      "timeOfDay": "afternoon",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "opener": true,
+      "evidence": "Confirmed on the library's own location page, fetched July 2026: the Fifth Avenue and 42nd Street building, free access, the Rose Main Reading Room open for study, free daily guided tours, and the permanent Polonsky treasures exhibition open. IMPORTANT TIMING NOTE from that same page: the building is closed on Sundays through the summer, with Sunday hours resuming in September. The original Christopher Robin toys are confirmed by a separate reference as donated in 1987 and displayed at the main branch ever since; the claim that they sit in a children's room downstairs could NOT be confirmed and was removed."
+    },
+    {
+      "name": "The Noguchi Museum",
+      "kind": "museum",
+      "area": "Long Island City, Queens, on Vernon Boulevard near the waterfront",
+      "why": "Noguchi laid the place out himself and the garden counts as part of the display, so it reads as a finished work rather than art hung on walls. I send people here when a crowded Manhattan gallery day has worn them down.",
+      "tag": "MORNING",
+      "styles": [
+        "Museums"
+      ],
+      "hobbies": [
+        "museums",
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "morning",
+      "durationHours": 2,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed from an encyclopedic reference, checked July 2026: 32-37 Vernon Boulevard in Long Island City, Queens, founded by the artist and opened in 1985, chartered as the Isamu Noguchi Foundation and Garden Museum, indoor galleries plus a sculpture garden, reopened after renovation in 2004, and listed as actively operating with dated content running to 2024. Also fixed an internal contradiction: it was tagged MORNING while set to afternoon, now aligned to morning. WEAKNESS TO NOTE: the museum's own site was unreachable on every attempt, so current hours and admission are unverified; it closes early in the day and is shut some weekdays, so check before going."
+    },
+    {
+      "name": "MoMA PS1",
+      "kind": "museum",
+      "area": "Long Island City, Queens, on Jackson Avenue by Court Square",
+      "why": "Its Manhattan parent shows what has already been decided, and I come out here to argue about work that has not settled yet. In summer the Friday evening music series turns the courtyard into the real reason to come.",
+      "tag": "FREE",
+      "styles": [
+        "Museums",
+        "Nightlife"
+      ],
+      "hobbies": [
+        "museums",
+        "music"
+      ],
+      "durability": "institution",
+      "priceBand": "free",
+      "timeOfDay": "afternoon",
+      "durationHours": 2,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed on MoMA PS1's own visit page, fetched July 2026, the most current source in this set: admission free for all visitors under a named donor gift, open roughly midday to early evening and closed Tuesdays and Wednesdays, and the Warm Up music series confirmed running through late August 2026 on Friday evenings. Corrections made: the address is 22-25 Jackson Avenue, not the 22-01 previously given. The James Turrell installation could NOT be confirmed as on view and was removed, as was a suggestion to arrive near dusk, which the early closing time contradicts. Free admission is donor-funded and should be rechecked."
+    },
+    {
+      "name": "Queens Museum",
+      "kind": "museum",
+      "area": "Flushing Meadows Corona Park, Queens, by the Unisphere",
+      "why": "The scale model of the entire city is the best thing in New York for a child who has been dragged through too many galleries, and adults end up crouching to find their own street. Nobody has ever told me the trip out to Flushing Meadows was wasted.",
+      "tag": "RAINY DAY",
+      "styles": [
+        "Museums",
+        "With kids"
+      ],
+      "hobbies": [
+        "museums"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 2,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed on the museum's own visit page and its own Panorama exhibition page, both fetched July 2026: the New York City Building in Flushing Meadows Corona Park, pay-what-you-wish admission with children twelve and under free, open Wednesday to Sunday and closed Mondays and Tuesdays. The Panorama of the City of New York is confirmed on long-term view, a scale model covering all five boroughs, commissioned for the 1964-65 World's Fair. Operator's own source; every element checked out."
+    },
+    {
+      "name": "New York Transit Museum",
+      "kind": "museum",
+      "area": "Brooklyn Heights / Downtown Brooklyn border, Schermerhorn Street near Boerum Place",
+      "why": "The disused platform downstairs is lined with vintage cars you can walk through and climb aboard, and a child who hated the art museum will forgive you immediately. This is the wet-weather pick I hand parents before anything on the tourist list.",
+      "tag": "BOOK AHEAD",
+      "styles": [
+        "Museums",
+        "With kids"
+      ],
+      "hobbies": [
+        "museums",
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "morning",
+      "durationHours": 1.5,
+      "bookAhead": true,
+      "opener": false,
+      "evidence": "Confirmed on the museum's own visit and about pages, fetched July 2026, both live and current: it occupies a decommissioned subway station at 99 Schermerhorn Street in Brooklyn, opens Wednesday to Sunday, charges ten dollars adult and five dollars for children and seniors, and its platform level spans a full city block with a rotating set of vintage subway and elevated cars that visitors can board. The same page states all visitors are strongly encouraged to reserve online in advance, which supports the book-ahead flag. The site gives the street address but never names a neighbourhood, so the area field is hedged to the Brooklyn Heights / Downtown Brooklyn border."
+    },
+    {
+      "name": "Poster House",
+      "kind": "museum",
+      "area": "Chelsea, Manhattan, West 23rd Street between Sixth and Seventh Avenues",
+      "why": "It takes graphic design seriously in a way the big institutions never quite bother to, and the shows are small enough to finish before anybody flags. Entry is free on Fridays, which makes it an easy add rather than a commitment.",
+      "tag": "CHEAP",
+      "styles": [
+        "Museums",
+        "With kids"
+      ],
+      "hobbies": [
+        "museums"
+      ],
+      "durability": "fragile",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed open on the museum's own visit page, fetched July 2026, demonstrably live because it reported its own same-day closed status. It lists 119 West 23rd Street, Thursday-to-Sunday opening, fifteen dollar adult entry, free entry for under-eighteens, and free admission every Friday and on one Sunday a month. An encyclopedia entry separately confirms it opened in June 2019 and reports no closure. The instruction to check whether it is still standing was removed since operation is confirmed; the fragile grade is kept only because it is a young, single-subject nonprofit."
+    },
+    {
+      "name": "Russian & Turkish Baths",
+      "kind": "experience",
+      "area": "East Village, Manhattan, East 10th Street between First Avenue and Avenue A",
+      "why": "I send people here instead of the polished new bathhouses because nobody is trying to turn it into a lifestyle, and it is hot, loud and a little grubby. The platza, where someone beats you with an oak-leaf broom sopping with olive oil soap, is the part you will actually remember, so walk in without a booking and check the schedule for men-only sessions.",
+      "tag": "EVENING",
+      "styles": [
+        "Nightlife"
+      ],
+      "hobbies": [
+        "spa"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "evening",
+      "durationHours": 3,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed on the business's own live website, fetched July 2026, across its home, treatments and hours pages: operating at 268 East 10th Street in the East Village, open daily until ten in the evening, sixty dollar single admission, with men-only blocks on Thursday afternoon and Sunday morning. The site states in capitals that it takes walk-in clients only and no reservations, which is why bookAhead is false. The platza oak leaf treatment is confirmed by name on its own treatments page. An encyclopedia entry confirms it opened in 1892 and still runs under an alternating two-owner arrangement. Tag downgraded from LATE to EVENING because it closes in the evening."
+    },
+    {
+      "name": "AIRE Ancient Baths Tribeca",
+      "kind": "experience",
+      "area": "Tribeca, Manhattan, Franklin Street",
+      "why": "This is the version of a bath day you reserve when you want candlelight rather than sweat and shouting, and the thermal circuit is what carries it. Book the Tribeca branch by name, because there is another AIRE uptown and they are not the same room.",
+      "tag": "BOOK AHEAD",
+      "styles": [
+        "Nightlife"
+      ],
+      "hobbies": [
+        "spa"
+      ],
+      "durability": "stable",
+      "priceBand": "splurge",
+      "timeOfDay": "evening",
+      "durationHours": 2.5,
+      "bookAhead": true,
+      "opener": false,
+      "evidence": "Confirmed on AIRE's own New York pages, fetched July 2026, which list the Tribeca location at 88 Franklin Street alongside a separate Upper East Side location at 305 East 61st Street, describe the thermal baths and a skylit tepidarium, carry live booking links, and price a representative massage-plus-baths experience at two hundred and forty-five dollars before tax, which supports the splurge band. Candlelight is supported by press quotes reproduced on AIRE's own page. The claim that it is silent was unsourceable and stripped; the warning about the second New York branch was added because sending someone to the wrong location is a real risk."
+    },
+    {
+      "name": "Brighton Beach",
+      "kind": "neighbourhood",
+      "area": "Brighton Beach, southern Brooklyn",
+      "why": "This is the stretch of boardwalk the Coney Island crowds never bother to reach, where the shops and restaurants are Russian and so is most of the conversation. It is a long ride out, which is exactly why it still feels like itself.",
+      "tag": "DAY TRIP",
+      "styles": [
+        "Food first",
+        "Nature"
+      ],
+      "hobbies": [
+        "food",
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 4,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed by an encyclopedia article fetched July 2026: Brighton Beach is in southern Brooklyn on the Atlantic shore, is nicknamed Little Odessa for its Russian-speaking population established by Soviet Jewish immigration from the mid-1970s, has Brighton Beach Avenue as its commercial spine lined with Russian shops and restaurants, shares the boardwalk and beach with Coney Island, and is served by the B and Q trains on the elevated Brighton Line. The specific claim about shops selling smoked fish was unsourced and replaced with the Russian food commerce that is documented."
+    },
+    {
+      "name": "City Island",
+      "kind": "neighbourhood",
+      "area": "City Island, the northeastern Bronx",
+      "why": "A shipbuilding village that happens to sit inside the city limits, reached by a bridge and a bus that make it feel much further out. I come for the yacht club masts and the antique shops more than the fried seafood, which is fine rather than great.",
+      "tag": "DAY TRIP",
+      "styles": [
+        "Food first",
+        "Nature"
+      ],
+      "hobbies": [
+        "food",
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "afternoon",
+      "durationHours": 4,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed by an encyclopedia article fetched July 2026: City Island lies in the northeastern Bronx at the western end of Long Island Sound, is reached by the New City Island Causeway Bridge opened in 2017 and by the Bx29 bus, developed as a shipbuilding community before becoming a day-trip destination, hosts the Harlem Yacht Club, the City Island Yacht Club and the Morris Yacht and Beach Club among others, and is most famous for the seafood restaurants and antique stores lining both sides of City Island Avenue. Description corrected from fishing village to shipbuilding village, and the reference to boatyards replaced with the documented yacht clubs and antique shops."
+    },
+    {
+      "name": "Union Square Greenmarket",
+      "kind": "market",
+      "area": "Union Square, Manhattan",
+      "why": "This is where the city's cooks actually shop, so the browsing is genuinely good rather than a display put on for visitors. It runs on weekdays as well as Saturday, and a weekday is when you can actually talk to the growers.",
+      "tag": "MORNING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food",
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "morning",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed by an encyclopedia article fetched July 2026: founded in 1976 by what is now GrowNYC, still operating, running Mondays, Wednesdays, Fridays and Saturdays year-round, drawing regional farmers averaging ninety miles from the square, and supplying restaurants and chefs as well as the public. The weekday advice rests on that confirmed four-day schedule. GrowNYC's own page could not be retrieved on the day of checking, so this rests on the encyclopedia source alone; kept because an open-air market in a public square carries no shuttered-building risk."
+    },
+    {
+      "name": "Greenwich House Pottery",
+      "kind": "experience",
+      "area": "Greenwich Village, Manhattan, Jones Street",
+      "why": "If you would rather make something than watch someone else make it, this is where to do it, and the workshops are pitched at people who have never touched a wheel. The Greenwich Village setting is much of the pleasure, but check which studio your class is in, because there is a Chelsea space as well.",
+      "tag": "RAINY DAY",
+      "styles": [
+        "Museums"
+      ],
+      "hobbies": [
+        "museums"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "any",
+      "durationHours": 3,
+      "bookAhead": true,
+      "opener": false,
+      "evidence": "Confirmed on the organisation's own live website, fetched July 2026: founded in 1904, describing itself as New York City's home for ceramics education, running its historic studio on Jones Street in Greenwich Village plus a newer studio at 80 Eighth Avenue in Chelsea, and offering classes and workshops explicitly spanning from students taking their first class through to advanced ceramic artists. The claim that it is the serious option in the city was an unsourceable superlative and was stripped, as was a claim about the character of the old building. The note about the second studio was added because the copy implied a single Village location."
+    },
+    {
+      "name": "Breakneck Ridge",
+      "kind": "trail",
+      "area": "Hudson Highlands, between Cold Spring and Beacon, on the Metro-North Hudson line",
+      "why": "The reason to pick this over a closer trail is that you ride the Hudson Line up from Grand Central and start scrambling almost as soon as you step off the train. It is genuinely steep and rocky, and the white-blazed route now runs uphill only, so plan on coming back down the newer stone stair trail.",
+      "tag": "DAY TRIP",
+      "styles": [
+        "Nature"
+      ],
+      "hobbies": [
+        "hike",
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "morning",
+      "durationHours": 8,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed by fetching the Wikipedia article on Breakneck Ridge directly in July 2026: a mountain in Hudson Highlands State Park between Beacon and Cold Spring straddling Dutchess and Putnam counties, with a Metro-North Hudson Line flag stop at its base and a steep, rocky, challenging white-blazed climb up the west face. The same article confirms the Ninham Trail of hand-cut stone stairs opened in July 2021 as a safer descent, after which the white trail became one-way, up only. Encyclopedia source, no closure noted. Note: that session's web search budget was exhausted, so this rests on a single fetched source with no second cross-check."
+    },
+    {
+      "name": "Rockaway Beach surf breaks",
+      "kind": "experience",
+      "area": "Rockaway Beach, Queens",
+      "why": "Surfing inside the city limits sounds like a gimmick until you ride the A train out and find a surf scene that goes back decades. It is a working beach neighbourhood with a long boardwalk attached, so check locally which stretch of sand is open to boards before you paddle out.",
+      "tag": "DAY TRIP",
+      "styles": [
+        "Nature"
+      ],
+      "hobbies": [
+        "hike"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "morning",
+      "durationHours": 5,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed by fetching the Wikipedia article on Rockaway Beach, Queens directly in July 2026: the beach and boardwalk run from Beach 3rd to Beach 153rd Streets, A and S trains stop at Beach 90th and Beach 98th Streets, NYC Ferry has served Rockaway since May 2017, and surf culture there is documented as emerging in the late 1960s and established as a destination by the 2000s. The official NYC Parks surfing page returned HTTP 403 on two separate attempts, so the specific designated surf blocks are NOT confirmed here and must be checked on site or with Parks. Earlier claims that the waves are modest and that it suits beginners were removed as unsupported."
+    },
+    {
+      "name": "Brooklyn Brainery",
+      "kind": "experience",
+      "area": "Prospect Heights, Brooklyn",
+      "why": "A cheap evening class on something you will never use again makes a better souvenir than most things you can buy. Subjects rotate constantly, so look at what is scheduled rather than turning up with a plan.",
+      "tag": "CHEAP",
+      "styles": [
+        "Museums"
+      ],
+      "hobbies": [
+        "museums"
+      ],
+      "durability": "stable",
+      "priceBand": "cheap",
+      "timeOfDay": "evening",
+      "durationHours": 2,
+      "bookAhead": true,
+      "opener": false,
+      "evidence": "Confirmed by fetching the Brooklyn Brainery's own website directly in July 2026: the site is live with no closure notice, lists its address as 190 Underhill Ave, Brooklyn NY 11238, which is Prospect Heights, and states it has hosted affordable classes for adults since 2010. Classes were actively on the calendar at the time of checking, including sessions on July 28 at 6:30pm, July 29 at 6pm, July 30 at 6:30pm and August 1 at 1pm, alongside a current 2026 membership offer, which confirms both the evening timing and the rotating subject mix. First-party source. Durability raised from fragile to stable: sixteen years of continuous operation with a live schedule is not fragile, though a schedule check before travelling is still worth it."
+    },
+    {
+      "name": "Ess-a-Bagel",
+      "kind": "shop",
+      "area": "Gramercy, Manhattan (First Avenue, the original location)",
+      "why": "I skip the newer branches near Penn Station and send people to the original Gramercy counter instead, where the boil and bake still produces a genuinely chewy crust. Order it with the fish spread piled on rather than smeared thin, because that is the whole point of the excess.",
+      "tag": "MORNING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "morning",
+      "durationHours": 0.5,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed via WebSearch across Yelp and the shop's own site: the original First Avenue Gramercy location and two Midtown branches are currently listed as operating with posted daily hours, described as a decades old New York bagel institution."
+    },
+    {
+      "name": "Barney Greengrass",
+      "kind": "shop",
+      "area": "Upper West Side, Manhattan (Amsterdam Avenue near West 86th Street)",
+      "why": "This is the appetizing counter I send people to when Russ and Daughters has a line out the door, and the sturgeon here earned the nickname the Sturgeon King decades ago. Get a table rather than takeout, because the dining room is where the fourth generation of the family actually works the room.",
+      "tag": "MORNING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "morning",
+      "durationHours": 1,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed via WebSearch across Wikipedia, Yelp and press coverage: the shop is operating at its Amsterdam Avenue address on the Upper West Side, run by a fourth generation family member, with a current health inspection score and no closure indicated."
+    },
+    {
+      "name": "2nd Avenue Deli",
+      "kind": "restaurant",
+      "area": "Murray Hill, Manhattan (East 33rd Street), also Upper East Side",
+      "why": "The original Second Avenue corner is a bank now, so I point people to the Murray Hill room that carries the name forward instead. It is a separate kitchen from Katz's entirely, and the chopped liver deserves as much attention as the pastrami.",
+      "tag": "RAINY DAY",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed via WebSearch across Wikipedia and the deli's own live site: currently operating two Manhattan locations, in Murray Hill on East 33rd Street and on the Upper East Side, both with posted current hours, continuing the business founded in 1954."
+    },
+    {
+      "name": "Keens Steakhouse",
+      "kind": "restaurant",
+      "area": "Herald Square, Manhattan (West 36th Street)",
+      "why": "Every steakhouse list in this city eventually points to Peter Luger, and I like sending people here instead for the mutton chop, which nowhere else on the island still serves with a straight face. The pipe collection lining the ceiling is worth a slow look before the food arrives.",
+      "tag": "BOOK AHEAD",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "splurge",
+      "timeOfDay": "evening",
+      "durationHours": 2,
+      "bookAhead": true,
+      "opener": false,
+      "evidence": "Confirmed via WebSearch across press coverage and the steakhouse's own site: operating on West 36th Street near Herald Square, still serving the mutton chop nightly, continuing a business founded in the 1880s despite a recent change in ownership."
+    },
+    {
+      "name": "Lombardi's Pizza",
+      "kind": "restaurant",
+      "area": "Nolita, Manhattan (Spring Street)",
+      "why": "People call this the first pizzeria in the country, and the coal oven pies still argue the point convincingly even though the shop actually closed for a decade before reopening a block from where it started. Go for the classic margherita rather than anything more inventive on the menu.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "mid",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed via WebSearch across Wikipedia, Food Republic and the Pizza Hall of Fame: operating on Spring Street in Nolita, credited as the first licensed pizzeria in the United States, though sources note it closed in the 1980s and reopened a decade later at a nearby address, which is why it is graded stable rather than institution."
+    },
+    {
+      "name": "John's of Bleecker Street",
+      "kind": "restaurant",
+      "area": "Greenwich Village, Manhattan (Bleecker Street)",
+      "why": "The coal oven only makes whole pies, so this is a place to bring a group rather than come alone, and no slices means no waiting at the counter for a single piece. It has stayed in the same family hands for generations, which is rare on this particular block.",
+      "tag": "EVENING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "evening",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed via WebSearch across Wikipedia and the restaurant's own site: operating daily at its original Bleecker Street address in Greenwich Village, family owned since opening in 1929, serving coal fired pizza only by the whole pie."
+    },
+    {
+      "name": "Prince Street Pizza",
+      "kind": "restaurant",
+      "area": "Nolita, Manhattan (Prince Street)",
+      "why": "The spicy pepperoni square is the reason people queue down the block, with the cups of pepperoni curling and crisping in a way the round slices around the corner never quite manage. Go for a square rather than a regular slice, because the square is the whole reputation.",
+      "tag": "LATE",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "cheap",
+      "timeOfDay": "late",
+      "durationHours": 0.5,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed via WebSearch across Yelp and the shop's own site: operating at its Prince Street address in Nolita with posted current hours running past midnight on several nights, known specifically for its spicy pepperoni square slice."
+    },
+    {
+      "name": "Scarr's Pizza",
+      "kind": "restaurant",
+      "area": "Lower East Side, Manhattan (Orchard Street)",
+      "why": "The flour is milled upstairs from the dining room, which sounds like a gimmick until you taste how different the crust is from anything else on this list. It moved into a bigger room across the street from where it started, so check which address you are walking toward.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "fragile",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 0.5,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed via WebSearch across Wikipedia and the pizzeria's own site: currently operating at an Orchard Street address on the Lower East Side after relocating into a larger space, graded fragile as a single location young enough to have already moved once."
+    },
+    {
+      "name": "Vanessa's Dumpling House",
+      "kind": "restaurant",
+      "area": "Lower East Side, Manhattan (Eldridge Street), also Brooklyn",
+      "why": "A handful of dumplings here costs less than a coffee elsewhere in the city, and the fried pork ones are the reason regulars keep coming back. Eat standing at the counter rather than waiting for a table, since that is how the whole room actually operates.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 0.5,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed via WebSearch across Yelp, Grubhub and the restaurant's own site: operating at its Eldridge Street address in the Lower East Side Chinatown blocks with posted current daily hours, plus additional Brooklyn and Manhattan locations."
+    },
+    {
+      "name": "Big Wong",
+      "kind": "restaurant",
+      "area": "Chinatown, Manhattan (Mott Street)",
+      "why": "This is where I send people who want congee and roast meats rather than a dining experience, cash only and lit like a diner. Sit at the counter if the tables are full, because the kitchen does not slow down either way.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first",
+        "With kids"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "morning",
+      "durationHours": 0.75,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed via WebSearch across Yelp and the restaurant's own site: operating on Mott Street in Chinatown with posted current daily hours, a long running cash only Cantonese counter known for congee and barbecued meats."
+    },
+    {
+      "name": "Cafe Habana",
+      "kind": "restaurant",
+      "area": "Nolita, Manhattan (Prince Street)",
+      "why": "The grilled corn with cotija and lime is the entire reason this corner has a line at odd hours, and it has held that reputation since before Nolita had a name people used. Order it as a side even if you came for something else.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 0.75,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed via WebSearch across Yelp, OpenTable and the restaurant's own site: operating at its Prince Street corner in Nolita with posted current daily hours, a Cuban Mexican counter open since the late 1990s and since expanded internationally."
+    },
+    {
+      "name": "Dominique Ansel Bakery",
+      "kind": "cafe",
+      "area": "SoHo, Manhattan (Spring Street)",
+      "why": "The cronut started here and the monthly flavour still sells out fast enough that a pre order beats showing up hopeful. Come early regardless, and treat anything else in the case as a fair consolation.",
+      "tag": "MORNING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "mid",
+      "timeOfDay": "morning",
+      "durationHours": 0.5,
+      "bookAhead": true,
+      "opener": false,
+      "evidence": "Confirmed via WebSearch across the bakery's own site and current press: operating at its Spring Street address in SoHo with posted current hours, still selling a new cronut flavour every month and offering online pre order for pickup."
+    },
+    {
+      "name": "Lexington Candy Shop",
+      "kind": "cafe",
+      "area": "Upper East Side, Manhattan (Lexington Avenue)",
+      "why": "The Coca Cola is mixed by hand at the fountain the old way, and the room has barely changed since it opened as a soda fountain luncheonette. Get an egg cream or a malted rather than coffee, since that is what the counter was built for.",
+      "tag": "MORNING",
+      "styles": [
+        "Food first",
+        "With kids"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "morning",
+      "durationHours": 0.75,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed via WebSearch across CBS New York, Wikipedia and the shop's own site: operating at its Lexington Avenue address on the Upper East Side with posted current hours, a family run luncheonette that recently marked a century of continuous operation."
+    },
+    {
+      "name": "Africa Kine",
+      "kind": "restaurant",
+      "area": "Harlem, Manhattan (Frederick Douglass Boulevard)",
+      "why": "I would rather point someone here for thieboudienne than any West African spot further downtown, because the portions and the prices both assume you are a regular rather than a visitor. It keeps later hours than most sit down rooms in Harlem, so it is a real option after an evening out.",
+      "tag": "LATE",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "cheap",
+      "timeOfDay": "late",
+      "durationHours": 1,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed via WebSearch across Yelp and the restaurant's own listing: operating on Frederick Douglass Boulevard in Harlem with posted hours running into the early morning, a Senegalese restaurant open since the mid 1990s, though coverage of gentrification pressure on Harlem's African restaurant row suggests checking ahead."
+    },
+    {
+      "name": "Amy Ruth's",
+      "kind": "restaurant",
+      "area": "Harlem, Manhattan (West 116th Street)",
+      "why": "Chicken and waffles gets the marketing push, but I order past it toward the smothered pork chops most visitors skip entirely. It is open into the evening every day of the week, which is not true of every soul food kitchen in the neighbourhood.",
+      "tag": "RAINY DAY",
+      "styles": [
+        "Food first",
+        "With kids"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "mid",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed via WebSearch across Forbes and the restaurant's own site: operating daily at its West 116th Street Harlem flagship with posted current hours, continuing a soul food business now more than two decades old, even after a separate downtown branch closed."
+    },
+    {
+      "name": "La Fonda Boricua",
+      "kind": "restaurant",
+      "area": "East Harlem, Manhattan (East 106th Street)",
+      "why": "This is a steam table room more than a menu one, so point at what looks good in the trays rather than asking for a recommendation. It has outlasted a change of name and a change of owners, which tells you more about the neighbourhood's loyalty than any review could.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed via WebSearch across the restaurant's own site and recent reviews: operating at its East 106th Street address in East Harlem, a Puerto Rican steam table restaurant that has run under changing names and owners for roughly three decades."
+    },
+    {
+      "name": "Ferrara Bakery",
+      "kind": "cafe",
+      "area": "Little Italy, Manhattan (Grand Street)",
+      "why": "This claims to be the country's first espresso bar, and whether or not that is strictly true, the cannoli are filled to order rather than sitting pre stuffed in the case. Sit at one of the small marble tables rather than getting it to go.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 0.75,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed via WebSearch across Wikipedia and the bakery's own site: operating at its original Grand Street address in Little Italy, now run by a fifth generation of the founding family since opening in the 1890s."
+    },
+    {
+      "name": "Golden Unicorn",
+      "kind": "restaurant",
+      "area": "Chinatown, Manhattan (East Broadway)",
+      "why": "Carts still circulate here rather than the order sheet system some Chinatown rooms have switched to, so come with an appetite for whatever rolls past. It gets loud and crowded on a weekend morning, which is exactly when to go.",
+      "tag": "MORNING",
+      "styles": [
+        "Food first",
+        "With kids"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "mid",
+      "timeOfDay": "morning",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed via WebSearch across Yelp and the restaurant's own site: operating at its East Broadway address in Chinatown with posted current hours, a large Cantonese dim sum room open since the late 1980s."
+    },
+    {
+      "name": "Junior's Cheesecake",
+      "kind": "restaurant",
+      "area": "Downtown Brooklyn (Flatbush Avenue Extension)",
+      "why": "Every other cheesecake in this city gets measured against this one, whether the baker admits it or not, and the original diner room still surrounds it with a full menu rather than treating dessert as the whole point. Order a slice to stay rather than the shipped version, since the texture is not quite the same.",
+      "tag": "RAINY DAY",
+      "styles": [
+        "Food first",
+        "With kids"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed via WebSearch across ABC7 New York and the restaurant's own site: operating at its original Flatbush Avenue Extension address in Downtown Brooklyn, run by a third generation family member, marking a milestone anniversary in recent coverage."
+    },
+    {
+      "name": "Nathan's Famous",
+      "kind": "restaurant",
+      "area": "Coney Island, Brooklyn (Surf Avenue at Stillwell Avenue)",
+      "why": "The corner stand is still where the whole hot dog argument in this city actually started, so I send people here rather than to any of the branches that carry the name elsewhere. Eat it standing at the counter looking at the boardwalk, because that is the entire point of coming out this far.",
+      "tag": "DAY TRIP",
+      "styles": [
+        "Food first",
+        "With kids"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed via WebSearch across CBS New York and Wikipedia: the original stand is still operating at Surf and Stillwell Avenues in Coney Island, continuing a business founded in 1916, with recent coverage of a corporate acquisition that does not affect the physical stand's operation."
+    },
+    {
+      "name": "Di Fara Pizza",
+      "kind": "restaurant",
+      "area": "Midwood, Brooklyn (Avenue J)",
+      "why": "Every pie here still gets finished with scissors and a hand grating of cheese over the top, table by table, which is why the wait is part of the deal rather than a flaw in it. Go on a weekday afternoon if waiting is not your idea of a good time.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed via WebSearch across Yelp, Wikipedia and press coverage: operating at its original Avenue J address in Midwood with posted current hours, still run by the founding DeMarco family, with a second location since added in Williamsburg."
+    },
+    {
+      "name": "L&B Spumoni Gardens",
+      "kind": "restaurant",
+      "area": "Bensonhurst, Brooklyn (86th Street)",
+      "why": "The Sicilian square here gets built upside down, sauce on top of the cheese, and that order is the whole argument for choosing it over a round pie elsewhere. Get the spumoni afterward regardless of how full the pizza left you.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first",
+        "With kids"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed via WebSearch across the restaurant's own site and Wikipedia: operating at its original 86th Street address in Bensonhurst with posted current hours, a Sicilian square pizza and spumoni institution open since 1939, with a newer Dumbo branch added recently."
+    },
+    {
+      "name": "Totonno's",
+      "kind": "restaurant",
+      "area": "Coney Island, Brooklyn (Neptune Avenue)",
+      "why": "The coal oven here has been doing the same job for a century, but the room now only opens two days a week and the family has said openly they are looking for someone to take it over. Go on a weekend while you still can rather than assuming it will wait for you.",
+      "tag": "DAY TRIP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "fragile",
+      "priceBand": "mid",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed via WebSearch across Scott's Pizza Tours and Time Out: operating at its Neptune Avenue Coney Island address but reduced to weekend only hours, with the founding family publicly seeking a buyer for the business, which is why this is graded fragile despite its age."
+    },
+    {
+      "name": "Mill Basin Kosher Deli",
+      "kind": "restaurant",
+      "area": "Mill Basin, Brooklyn (Avenue T)",
+      "why": "This is a deli far enough from the tourist path that the pastrami gets judged purely on its own merits rather than on how famous the counter is. Come with people who actually eat, since the sandwiches are built generously.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "mid",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed via WebSearch across Brooklyn Paper and the deli's own site: operating at its Avenue T address in the Mill Basin section of Brooklyn with posted current hours, a long running kosher style delicatessen known locally for its pastrami."
+    },
+    {
+      "name": "Villabate Alba",
+      "kind": "shop",
+      "area": "Bensonhurst, Brooklyn (18th Avenue)",
+      "why": "The cannoli shells here get filled while you watch rather than sitting pre filled in a case going soft, and the marzipan fruit in the window is worth a look even if you do not buy any. Three generations of the same family have kept the recipes unchanged.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food",
+        "photo"
+      ],
+      "durability": "stable",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 0.5,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed via WebSearch across the bakery's own site and Visit Brooklyn: operating in Bensonhurst under the same family for three generations, an Italian pasticceria known for made to order cannoli and marzipan."
+    },
+    {
+      "name": "Brooklyn Farmacy & Soda Fountain",
+      "kind": "cafe",
+      "area": "Carroll Gardens, Brooklyn (Henry Street)",
+      "why": "The room used to be an actual pharmacy and still has the wooden drawers and tin ceiling to prove it, which makes the egg cream taste more convincing than it has any right to. Sit at the counter rather than a table, since the fountain is the whole show.",
+      "tag": "RAINY DAY",
+      "styles": [
+        "Food first",
+        "With kids"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 0.75,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed via WebSearch across Brooklyn Paper and the shop's own site: operating at its Henry Street address in Carroll Gardens with posted current hours, a revived pharmacy space serving egg creams since siblings reopened it as a soda fountain in 2009."
+    },
+    {
+      "name": "Pacificana",
+      "kind": "restaurant",
+      "area": "Sunset Park, Brooklyn (55th Street)",
+      "why": "This is the dim sum room I send people to when Manhattan's Chinatown carts feel too rehearsed, and the seafood tanks along the wall are not just decoration. Go early on a weekend morning before the cart selection thins out.",
+      "tag": "MORNING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "mid",
+      "timeOfDay": "morning",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed via WebSearch across Bklyner and the restaurant's own site: operating at its 55th Street address in Sunset Park with posted current hours, a Cantonese dim sum and seafood restaurant open since the mid 2000s."
+    },
+    {
+      "name": "Roberta's",
+      "kind": "restaurant",
+      "area": "Bushwick, Brooklyn (Moore Street)",
+      "why": "A backyard garden behind a warehouse room was an odd pitch when this place started, and it has since become the reason half of Bushwick's food reputation exists at all. The margherita is still the pie to measure the rest of the menu against.",
+      "tag": "EVENING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "mid",
+      "timeOfDay": "evening",
+      "durationHours": 1.5,
+      "bookAhead": true,
+      "opener": false,
+      "evidence": "Confirmed via WebSearch across the restaurant's own site and Yelp: operating at its Moore Street address in Bushwick with posted current hours and live reservations, a wood fired pizzeria open since 2008 that has since expanded to other cities."
+    },
+    {
+      "name": "Defonte's Sandwich Shop",
+      "kind": "shop",
+      "area": "Red Hook, Brooklyn (Columbia Street)",
+      "why": "The hero here comes big enough that splitting one is not a suggestion so much as a requirement, and the shop has been building them the same way since longshoremen were the main customers. Bring cash and an appetite that matches the size.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 0.5,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed via WebSearch across Roadfood and the shop's own listings: operating at its Columbia Street address in Red Hook with posted current daily hours, an Italian sandwich shop founded by an immigrant family in 1922."
+    },
+    {
+      "name": "Tatiana Restaurant",
+      "kind": "restaurant",
+      "area": "Brighton Beach, Brooklyn (Brighton 6th Street, boardwalk)",
+      "why": "The boardwalk tables here put you closer to the actual beach than most restaurants along this stretch manage, and the menu leans into rich Russian cooking rather than watering it down for passersby. Come hungry and settle in for a long sitting rather than a quick bite.",
+      "tag": "DAY TRIP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food",
+        "photo"
+      ],
+      "durability": "stable",
+      "priceBand": "mid",
+      "timeOfDay": "afternoon",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed via WebSearch across Yelp and the restaurant's own listing: operating on the Brighton Beach boardwalk at Brighton 6th Street with posted current hours, a longstanding Russian restaurant and adjoining grill on the same site."
+    },
+    {
+      "name": "Kabab King",
+      "kind": "restaurant",
+      "area": "Jackson Heights, Queens (37th Road)",
+      "why": "This is the halal kitchen locals actually queue at rather than the ones that show up first in a search, and it runs long enough into the night to catch people leaving the neighbourhood's other restaurants. Order the seekh kebab off the grill rather than anything steamed on a buffet line.",
+      "tag": "LATE",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "cheap",
+      "timeOfDay": "late",
+      "durationHours": 0.75,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed via WebSearch across Zabihah and Yelp: operating on 37th Road in Jackson Heights with posted hours running past midnight, a long running halal restaurant with a documented history of a past health department closure and reopening, worth a quick check before a late visit."
+    },
+    {
+      "name": "Arepa Lady",
+      "kind": "restaurant",
+      "area": "Jackson Heights, Queens (37th Avenue)",
+      "why": "This started as a cart on Roosevelt Avenue and grew into a proper storefront without losing the reason people lined up for it in the first place. Get the one stuffed with cheese, since that is the arepa the whole reputation was built on.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "cheap",
+      "timeOfDay": "evening",
+      "durationHours": 0.5,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed via WebSearch across the restaurant's own site and Tripadvisor: operating a brick and mortar location on 37th Avenue in Jackson Heights with posted current hours, grown from a Colombian arepa cart that some reports say still sets up seasonally nearby."
+    },
+    {
+      "name": "Sripraphai",
+      "kind": "restaurant",
+      "area": "Woodside, Queens (39th Avenue)",
+      "why": "This is the Thai kitchen every other one in the city gets compared to, and it has held that position for more than thirty years without needing to soften anything for a wider audience. Sit in the back garden if the weather allows it, rather than the main room.",
+      "tag": "RAINY DAY",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "afternoon",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed via WebSearch across Gothamist and the restaurant's own site: operating on 39th Avenue in Woodside with posted current hours, run by its founder more than three decades after opening, with a second location since added on Long Island."
+    },
+    {
+      "name": "Taverna Kyclades",
+      "kind": "restaurant",
+      "area": "Astoria, Queens (Ditmars Boulevard)",
+      "why": "Walk in expecting a wait, because this room does not take reservations and the whole neighbourhood already knows the grilled fish is worth standing around for. Order whatever came in that morning rather than picking from memory.",
+      "tag": "EVENING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "mid",
+      "timeOfDay": "evening",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed via WebSearch across the restaurant's own site and the Michelin Guide: operating on Ditmars Boulevard in Astoria with posted current hours, a walk in only Greek seafood restaurant with a long standing local reputation."
+    },
+    {
+      "name": "Mombar",
+      "kind": "restaurant",
+      "area": "Astoria, Queens (Steinway Street)",
+      "why": "The chef built the dining room by hand himself, tile by tile, and the stuffed lamb intestine that gives the restaurant its name is not something you will find on many other menus in the city. Go on a weeknight when Steinway Street's Little Egypt strip is quieter.",
+      "tag": "EVENING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food",
+        "photo"
+      ],
+      "durability": "stable",
+      "priceBand": "mid",
+      "timeOfDay": "evening",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed via WebSearch across Yelp and press coverage: operating on Steinway Street in Astoria's Little Egypt corridor with posted current hours, an Egyptian restaurant run by the same chef owner for roughly a quarter century."
+    },
+    {
+      "name": "Nan Xiang Xiao Long Bao",
+      "kind": "restaurant",
+      "area": "Flushing, Queens (Prince Street)",
+      "why": "The soup dumplings here get a straw stuck in the top before they reach the table, which is the shop's own answer to the mess everyone else's spill onto the plate. Go for the original Flushing room over any of the newer branches carrying the name.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed via WebSearch across the restaurant's own site and Yelp: operating at its Prince Street address in Flushing with posted current daily hours, recommended by the Michelin Guide for multiple consecutive years for its soup dumplings."
+    },
+    {
+      "name": "Mario's Restaurant",
+      "kind": "restaurant",
+      "area": "Belmont, the Bronx (Arthur Avenue)",
+      "why": "This is the sit down room I point people to after they have grazed the delis and pork stores along the street, because the veal here has been the same recipe across four generations of one family. Book ahead on a weekend, since the tables are not large and the neighbourhood knows it well.",
+      "tag": "BOOK AHEAD",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "evening",
+      "durationHours": 1.5,
+      "bookAhead": true,
+      "opener": false,
+      "evidence": "Confirmed via WebSearch across the restaurant's own site and Yelp: operating on Arthur Avenue in Belmont with posted current hours, run by the founding Miglucci family since opening in 1919, and named an America's Classic by the James Beard Foundation."
+    },
+    {
+      "name": "Egidio Pastry Shop",
+      "kind": "shop",
+      "area": "Belmont, the Bronx (East 187th Street)",
+      "why": "The lobster tail pastry in the window has been the same recipe since before most of Arthur Avenue's newer shops existed, and the counter still runs on the same family that opened it. Get something small to eat standing outside rather than carrying a whole box home.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 0.5,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed via WebSearch across the Bronx Times and the shop's own site: operating on East 187th Street in the Bronx's Belmont section with posted current hours, a family run Italian pastry shop now past its hundredth year in business."
+    },
+    {
+      "name": "Liebman's Kosher Deli",
+      "kind": "restaurant",
+      "area": "Riverdale, the Bronx (West 235th Street)",
+      "why": "This is the last kosher deli standing in the whole borough, which makes the corned beef here carry more weight than it otherwise might. Get it on rye with mustard rather than anything fancier the menu offers.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed via WebSearch across My Jewish Learning and the deli's own site: operating on West 235th Street in Riverdale with posted current daily hours, documented as the last remaining kosher delicatessen in the Bronx, open since the 1950s."
+    },
+    {
+      "name": "El Malecon",
+      "kind": "restaurant",
+      "area": "Washington Heights, Manhattan (Broadway near West 175th Street)",
+      "why": "The rotisserie chicken here turns constantly in the window, which is as good an advertisement as any menu could write, and the rice and beans underneath it are not an afterthought. Order it to go and eat it on a bench nearby rather than waiting for a table.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 0.75,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed via WebSearch across the restaurant's own site and local press: operating at its Broadway address near West 175th Street in Washington Heights with posted current hours, one of several branches of a long running Dominican rotisserie chicken restaurant."
+    },
+    {
+      "name": "Denino's Pizzeria",
+      "kind": "restaurant",
+      "area": "Port Richmond, Staten Island (Port Richmond Avenue)",
+      "why": "The thin crust here is what people mean when they talk about Staten Island style, and the family running it has kept the tavern attached rather than turning the whole room into just a pizzeria. It is worth the ferry and the bus, or the drive if you have one.",
+      "tag": "DAY TRIP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "evening",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed via WebSearch across the restaurant's own site and the Pizza Hall of Fame: operating at its original Port Richmond Avenue address on Staten Island with posted current hours, run by the founding Denino family since the tavern began serving pizza in the late 1940s."
+    },
+    {
+      "name": "Union Square Holiday Market",
+      "kind": "market",
+      "area": "Union Square, Manhattan",
+      "why": "This is the market that set the template every other holiday market downtown has copied since, with small wooden booths of handmade goods rather than mass produced souvenirs. It runs only across the darkest weeks of the year, so treat it as a winter errand rather than something to plan around casually.",
+      "tag": "FREE",
+      "styles": [
+        "Food first",
+        "With kids"
+      ],
+      "hobbies": [
+        "food",
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "free",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed via WebSearch across amNewYork and the market's own site: an annual Union Square holiday market that has run since the early 1990s, currently scheduled to open in mid November and close on Christmas Eve with over a hundred vendors, a decades long New York City winter tradition."
+    },
+    {
+      "name": "Smorgasburg",
+      "kind": "market",
+      "area": "Williamsburg, Brooklyn (Saturdays) and Prospect Park, Brooklyn (Sundays)",
+      "why": "This is the weekend food market that launched a genuine wave of small food businesses into brick and mortar shops around the city, and browsing it works as an afternoon in itself rather than a stop before something else. It only runs across the warmer months, so this is strictly a fair weather plan rather than a year round one.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first",
+        "With kids"
+      ],
+      "hobbies": [
+        "food",
+        "photo"
+      ],
+      "durability": "stable",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 2,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed via WebSearch across the market's own site and Visit Brooklyn coverage: the open air food market currently runs Saturdays in Williamsburg and Sundays in Prospect Park from spring through autumn, drawing large weekend crowds to roughly a hundred vendors each day."
+    },
+    {
+      "name": "Feast of San Gennaro",
+      "kind": "experience",
+      "area": "Little Italy, Manhattan (Mulberry Street)",
+      "why": "Mulberry Street closes to traffic for this and fills with sausage and pepper stands and zeppole carts for well over a week each autumn, which is a longer run than most street festivals in the city attempt. Go on a weeknight rather than a weekend if crowds are not your idea of a good time.",
+      "tag": "FREE",
+      "styles": [
+        "Food first",
+        "With kids"
+      ],
+      "hobbies": [
+        "food",
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "free",
+      "timeOfDay": "evening",
+      "durationHours": 2,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed via WebSearch across ABC7 New York and the festival's own site: an annual Little Italy street festival held each September along Mulberry Street since the 1920s, with recent coverage confirming it continues to run for over a week and draws large crowds annually."
+    }
+  ],
+  "coverage": {
+    "byStyle": {
+      "Food first": 64,
+      "With kids": 28,
+      "Nature": 16,
+      "Museums": 15,
+      "Nightlife": 14
+    },
+    "byPriceBand": {
+      "cheap": 47,
+      "mid": 36,
+      "free": 12,
+      "splurge": 5
+    },
+    "byDurability": {
+      "institution": 67,
+      "stable": 28,
+      "fragile": 5
+    },
+    "byKind": {
+      "restaurant": 40,
+      "experience": 9,
+      "museum": 9,
+      "shop": 8,
+      "neighbourhood": 6,
+      "market": 5,
+      "cafe": 5,
+      "park": 5,
+      "bar": 4,
+      "trail": 4,
+      "day-trip": 3,
+      "sight": 2
+    },
+    "byTimeOfDay": {
+      "afternoon": 46,
+      "morning": 22,
+      "evening": 19,
+      "late": 9,
+      "any": 4
+    },
+    "byTag": {
+      "CHEAP": 28,
+      "RAINY DAY": 12,
+      "MORNING": 12,
+      "DAY TRIP": 12,
+      "LATE": 9,
+      "EVENING": 9,
+      "BOOK AHEAD": 9,
+      "FREE": 9
+    },
+    "byHobby": {
+      "food": 65,
+      "photo": 32,
+      "museums": 14,
+      "hike": 13,
+      "music": 9,
+      "wine": 2,
+      "spa": 2
+    }
+  },
+  "thin": [
+    "No wet-weather Nature option: every Nature entry is outdoors, so a rainy day for a nature-minded visitor falls back to museums. A glasshouse or conservatory (Brooklyn Botanic, NYBG) or an aquarium would fill it.",
+    "Splurge is still thin relative to cheap and mid: this pass added a steakhouse but no splurge-tier dessert counter, wine bar, or ticketed performance.",
+    "The wine hobby is still only carried by two entries, and there is no wine bar that is not also an expensive dinner.",
+    "Four museum entries (The Met Cloisters, The Morgan Library, The Noguchi Museum, Saint John the Divine) still rest on encyclopedic sources because operator pages blocked automated fetch, so hours and admission are unverified and should be rechecked before this ships.",
+    "This pass went deep on food across all five boroughs (bagels, appetizing, delis, pizza styles, dumplings and dim sum, Senegalese, Puerto Rican, Dominican, Russian, Greek, Egyptian, Thai, Italian pastry, and two seasonal food markets plus one seasonal street festival), so food and With kids are now the best covered dimensions in the file; nightlife and after-dark options in Queens, the Bronx and Staten Island remain the thinnest slice."
+  ],
+  "dropped_note": "This expansion pass dropped five researched candidates after WebSearch showed them closed or gone: Prosperity Dumpling (Lower East Side, shut by the Department of Health with no confirmed reopening), Camaradas El Barrio (East Harlem, now closed), Cafe Glechik's Brighton Beach location (closed, though its Sheepshead Bay location survives under the same name), M&I International Foods (Brighton Beach's Russian grocery, now closed), and Joe's Shanghai's Flushing location (closed, though its Chinatown location remains open and was not substituted in to avoid duplicating Nan Xiang Xiao Long Bao's soup dumpling coverage). Totonno's and Scarr's Pizza were kept but graded fragile on honest grounds: Totonno's is currently down to weekend-only hours with its founding family publicly seeking a buyer, and Scarr's is a young single location that has already had to relocate once. Lombardi's was graded stable rather than institution because its continuous-operation claim does not hold, having closed for roughly a decade before reopening at a nearby address. Kabab King and Africa Kine were kept open but flagged in their own evidence for past health-department or gentrification-pressure history worth a call-ahead check."
+}

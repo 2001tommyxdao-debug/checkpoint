@@ -1,0 +1,1980 @@
+{
+  "city": "Shanghai",
+  "country": "China",
+  "checkedOn": "2026-07-29",
+  "entries": [
+    {
+      "name": "Shanghai Museum East",
+      "kind": "museum",
+      "area": "Century Avenue, Pudong",
+      "why": "The People's Square building lost most of its thematic galleries to this branch, so this is where the bronzes, ceramics and paintings actually live now. Go on a weekday morning before the tour groups arrive at the East Bund entrance.",
+      "tag": "RAINY DAY",
+      "styles": [
+        "Museums"
+      ],
+      "hobbies": [
+        "museums"
+      ],
+      "durability": "institution",
+      "priceBand": "free",
+      "timeOfDay": "morning",
+      "durationHours": 3,
+      "bookAhead": false,
+      "evidence": "Confirmed open by web search in 2026: official museum site lists current hours and the East Bund address, and reviews confirm the People's Square branch shifted its thematic galleries here.",
+      "opener": true
+    },
+    {
+      "name": "Power Station of Art",
+      "kind": "museum",
+      "area": "Huangpu riverfront, Huangpu",
+      "why": "This was the first state museum in China built for contemporary art, set inside a retired power plant on the river with the old chimney still standing over the galleries. Exhibitions rotate often, so treat any single show as the reason to go rather than the building alone.",
+      "tag": "RAINY DAY",
+      "styles": [
+        "Museums"
+      ],
+      "hobbies": [
+        "museums"
+      ],
+      "durability": "stable",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 2,
+      "bookAhead": false,
+      "evidence": "Confirmed open by web search in 2026 showing current exhibitions including a techno themed show and a video art retrospective, with visitor notes on checking the schedule before admission.",
+      "opener": false
+    },
+    {
+      "name": "Rockbund Art Museum",
+      "kind": "museum",
+      "area": "Huqiu Road, Huangpu",
+      "why": "A heritage bank building on the Bund's back streets turned into one of the more serious contemporary art spaces in the city, well clear of the queues at the bigger museums. The scale means you can see a whole show properly without the fatigue that sets in elsewhere.",
+      "tag": "RAINY DAY",
+      "styles": [
+        "Museums"
+      ],
+      "hobbies": [
+        "museums"
+      ],
+      "durability": "stable",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "evidence": "Confirmed open by web search in 2026 listing current shows including a Peng Zuqiang exhibition and stated Tuesday to Sunday hours on the official museum site.",
+      "opener": false
+    },
+    {
+      "name": "Shanghai Natural History Museum",
+      "kind": "museum",
+      "area": "Jing'an",
+      "why": "Dinosaurs, taxidermy and a decent planetarium under one roof in Jing'an, built with families in mind rather than researchers. It gets busy on weekends, so a weekday visit buys you more room in front of the big skeletons.",
+      "tag": "RAINY DAY",
+      "styles": [
+        "Museums",
+        "With kids"
+      ],
+      "hobbies": [
+        "museums"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "morning",
+      "durationHours": 2.5,
+      "bookAhead": false,
+      "evidence": "Confirmed open by web search in 2026 with posted regular hours and special extended hours around the Spring Festival period on travel guide sites.",
+      "opener": false
+    },
+    {
+      "name": "Longhua Temple and Pagoda",
+      "kind": "sight",
+      "area": "Longhua, Xuhui",
+      "why": "The pagoda leans slightly from the soft ground under it, so these days you look at it rather than climb it, but the temple grounds still function as a working place of worship rather than a museum piece. Early morning is when the incense smoke and the chanting actually mean something.",
+      "tag": "MORNING",
+      "styles": [],
+      "hobbies": [
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "free",
+      "timeOfDay": "morning",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "evidence": "Confirmed open by web search in 2026 with current entry hours, free admission and the standing restriction on climbing the tilted pagoda.",
+      "opener": false
+    },
+    {
+      "name": "Saint Ignatius Cathedral",
+      "kind": "sight",
+      "area": "Xujiahui, Xuhui",
+      "why": "A working Catholic cathedral rather than a photo backdrop, so the visiting hours bend around the Mass schedule and Sundays are mostly off limits to sightseers. Come on a weekday afternoon if you want the twin spires without a service going on around you.",
+      "tag": "MORNING",
+      "styles": [],
+      "hobbies": [
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "free",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed open by web search in 2026 with current visiting hours, Mass times and the modest dress code listed on multiple travel guides.",
+      "opener": false
+    },
+    {
+      "name": "Shanghai Science and Technology Museum",
+      "kind": "museum",
+      "area": "Pudong",
+      "why": "This one shut for the better part of three years for a full overhaul and only reopened around the last Spring Festival, so what you are walking into now is essentially a new museum wearing the old name. Worth checking what has actually reopened before you build a day around it.",
+      "tag": "RAINY DAY",
+      "styles": [
+        "Museums",
+        "With kids"
+      ],
+      "hobbies": [
+        "museums"
+      ],
+      "durability": "stable",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 3,
+      "bookAhead": false,
+      "evidence": "Confirmed reopened by web search in 2026: Shanghai government and China Daily coverage describe the multi year renovation and the Spring Festival reopening with new exhibition halls.",
+      "opener": false
+    },
+    {
+      "name": "Shanghai Astronomy Museum",
+      "kind": "museum",
+      "area": "Lingang, Pudong",
+      "why": "The newest of the big state museums and out in Lingang, far enough from downtown that it rewards a proper day rather than a quick stop. The building itself, all curves and no straight lines, is worth the trip before you even get to the exhibits.",
+      "tag": "DAY TRIP",
+      "styles": [
+        "Museums",
+        "With kids"
+      ],
+      "hobbies": [
+        "museums"
+      ],
+      "durability": "stable",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 3,
+      "bookAhead": false,
+      "evidence": "Confirmed open by web search in 2026 with current hours, an extended Saturday evening schedule and the Lingang address on official and travel sites.",
+      "opener": false
+    },
+    {
+      "name": "M50 Creative Park",
+      "kind": "neighbourhood",
+      "area": "Moganshan Road, Putuo",
+      "why": "A former textile mill on Moganshan Road that turned into the closest thing Shanghai has to a proper gallery district, with dozens of independent studios rather than one big institution. Most rooms only open once the morning traffic has cleared, so late morning works better than an early start.",
+      "tag": "FREE",
+      "styles": [
+        "Museums"
+      ],
+      "hobbies": [
+        "museums",
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "free",
+      "timeOfDay": "afternoon",
+      "durationHours": 2,
+      "bookAhead": false,
+      "evidence": "Confirmed open by web search in 2026 describing over a hundred active galleries and studios with free entry and stated daily hours on travel guides.",
+      "opener": false
+    },
+    {
+      "name": "Shanghai Jewish Refugees Museum",
+      "kind": "museum",
+      "area": "Tilanqiao, Hongkou",
+      "why": "Built around the old Ohel Moshe synagogue in what was once the Shanghai ghetto, and it tells that specific wartime story with a directness you do not get from the bigger history museums downtown. It sits inside the Tilanqiao historic area, so pair it with a walk through the surrounding lanes.",
+      "tag": "RAINY DAY",
+      "styles": [
+        "Museums"
+      ],
+      "hobbies": [
+        "museums"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "evidence": "Confirmed open by web search in 2026 with current entry hours and the synagogue building described as part of the protected Tilanqiao historic district.",
+      "opener": false
+    },
+    {
+      "name": "Propaganda Poster Art Centre",
+      "kind": "museum",
+      "area": "Yan'an West Road, Changning",
+      "why": "It moved out of its old basement years ago, so ignore any address that mentions Huashan Road and head for the office tower on Yan'an West Road instead. The collection of thousands of original posters is the same one that made this place worth finding in the first place, just harder to stumble on by accident now.",
+      "tag": "RAINY DAY",
+      "styles": [
+        "Museums"
+      ],
+      "hobbies": [
+        "museums"
+      ],
+      "durability": "stable",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed current address by web search in 2026: multiple guides list the seventh floor office tower location on Yan'an West Road and describe the move away from the old Huashan Road basement.",
+      "opener": false
+    },
+    {
+      "name": "Wukang Road and Wukang Mansion",
+      "kind": "neighbourhood",
+      "area": "Former French Concession, Xuhui",
+      "why": "The flatiron mansion at the end of the road is the picture everyone takes, but the street itself, lined with plane trees and old villas turned into cafes and small galleries, is the actual reason to come. Arrive before the morning crowds if you want the building without a dozen people posing in front of it.",
+      "tag": "MORNING",
+      "styles": [],
+      "hobbies": [
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "free",
+      "timeOfDay": "morning",
+      "durationHours": 2,
+      "bookAhead": false,
+      "evidence": "Confirmed by web search in 2026: current guides describe the mansion's architect and construction era, the street's boutique frontage and the nearest metro exit.",
+      "opener": false
+    },
+    {
+      "name": "Shikumen Open House Museum",
+      "kind": "museum",
+      "area": "Xintiandi, Huangpu",
+      "why": "A furnished shikumen house inside Xintiandi that shows what the lane houses actually looked like before they were gutted and turned into restaurants around it. It is a quick visit, so fold it into an afternoon in the district rather than building a trip around it alone.",
+      "tag": "RAINY DAY",
+      "styles": [
+        "Museums"
+      ],
+      "hobbies": [
+        "museums"
+      ],
+      "durability": "stable",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed open by web search in 2026: travel guides describe the furnished period rooms and the Xintiandi location near the Huangpi South Road metro exit.",
+      "opener": false
+    },
+    {
+      "name": "Long Museum West Bund",
+      "kind": "museum",
+      "area": "West Bund, Xuhui",
+      "why": "One half of a private collection built by a single family of collectors, and the West Bund building, a converted coal wharf, is nearly as much of a draw as whatever show is running. Check what is actually on before you go since the calendar between big exhibitions can be thin.",
+      "tag": "RAINY DAY",
+      "styles": [
+        "Museums"
+      ],
+      "hobbies": [
+        "museums"
+      ],
+      "durability": "stable",
+      "priceBand": "mid",
+      "timeOfDay": "afternoon",
+      "durationHours": 2,
+      "bookAhead": false,
+      "evidence": "Confirmed open by web search in 2026 listing a current staircase hall exhibition and describing the West Bund coal wharf building on the museum's own site.",
+      "opener": false
+    },
+    {
+      "name": "Peace Hotel Jazz Bar",
+      "kind": "bar",
+      "area": "The Bund, Huangpu",
+      "why": "The band on stage most nights is largely the same one that has been playing since the eighties, working through the same set of prewar standards in a room that has not changed much either. Book ahead and expect a cover that includes your first drink.",
+      "tag": "EVENING",
+      "styles": [
+        "Nightlife"
+      ],
+      "hobbies": [
+        "music"
+      ],
+      "durability": "institution",
+      "priceBand": "splurge",
+      "timeOfDay": "evening",
+      "durationHours": 2,
+      "bookAhead": true,
+      "evidence": "Confirmed open by web search in 2026 with current nightly hours, cover charge and a description of the long running house band at the Fairmont Peace Hotel.",
+      "opener": true
+    },
+    {
+      "name": "JZ Club",
+      "kind": "bar",
+      "area": "Hengshan Road, Xuhui",
+      "why": "The brand has been Shanghai's most reliable jazz booking for two decades, but the room itself is new, having moved to a bigger space on Hengshan Road at the end of a recent year. Go for the double bill nights when there are two sets rather than one.",
+      "tag": "EVENING",
+      "styles": [
+        "Nightlife"
+      ],
+      "hobbies": [
+        "music"
+      ],
+      "durability": "stable",
+      "priceBand": "mid",
+      "timeOfDay": "evening",
+      "durationHours": 2,
+      "bookAhead": true,
+      "evidence": "Confirmed current address by web search in 2026: venue listings and a musician's own account describe the move to the Hengshan Road space and current show times.",
+      "opener": false
+    },
+    {
+      "name": "House of Blues and Jazz",
+      "kind": "bar",
+      "area": "The Bund, Huangpu",
+      "why": "A dark wood, old Shanghai style room behind the Bund that has booked touring blues and swing acts for three decades, with regulars known to get up and dance during the set. Some recent notices mention building restoration work, so it is worth a quick check before you plan a night around it.",
+      "tag": "EVENING",
+      "styles": [
+        "Nightlife"
+      ],
+      "hobbies": [
+        "music"
+      ],
+      "durability": "stable",
+      "priceBand": "mid",
+      "timeOfDay": "evening",
+      "durationHours": 2,
+      "bookAhead": false,
+      "evidence": "Confirmed by web search in 2026: Tripadvisor shows an active current ranking with recent reviews, alongside a venue social post referencing building restoration work.",
+      "opener": false
+    },
+    {
+      "name": "Yuyintown Cube",
+      "kind": "bar",
+      "area": "West Yan'an Road, Changning",
+      "why": "The largest room inside a new underground live music complex tucked beneath a mall on West Ya'an Road, built for full scale touring acts rather than the small club nights next door. It only opened recently, so treat it as a gig venue you check the calendar for rather than a fixed destination.",
+      "tag": "LATE",
+      "styles": [
+        "Nightlife"
+      ],
+      "hobbies": [
+        "music"
+      ],
+      "durability": "fragile",
+      "priceBand": "mid",
+      "timeOfDay": "late",
+      "durationHours": 2.5,
+      "bookAhead": true,
+      "evidence": "Confirmed open by web search in 2026 with listed touring acts through the year and a description of the venue's capacity and location beneath C Park.",
+      "opener": false
+    },
+    {
+      "name": "MAO Livehouse",
+      "kind": "bar",
+      "area": "Huangpu",
+      "why": "Shanghai's biggest and busiest mid sized concert room, booking everything from touring metal acts to electronic nights most weekends of the year. It is a proper standing venue, so check the lineup rather than expecting a chill listening room.",
+      "tag": "LATE",
+      "styles": [
+        "Nightlife"
+      ],
+      "hobbies": [
+        "music"
+      ],
+      "durability": "stable",
+      "priceBand": "mid",
+      "timeOfDay": "late",
+      "durationHours": 2.5,
+      "bookAhead": true,
+      "evidence": "Confirmed open by web search in 2026 through multiple ticketing platforms listing shows scheduled across the year at the Shanghai venue.",
+      "opener": false
+    },
+    {
+      "name": "Time Passage",
+      "kind": "bar",
+      "area": "Huashan Road, Xuhui",
+      "why": "A tucked away bar off Huashan Road that has been running since the nineties without much changing about it, down to the alley you have to find it through. It is the kind of place people describe as their local rather than a destination, which is the point.",
+      "tag": "LATE",
+      "styles": [
+        "Nightlife"
+      ],
+      "hobbies": [
+        "music"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "late",
+      "durationHours": 2,
+      "bookAhead": false,
+      "evidence": "Confirmed open by web search in 2026 with a venue profile describing continuous operation since the nineties and its current alley location off Huashan Road.",
+      "opener": false
+    },
+    {
+      "name": "C's Bar",
+      "kind": "bar",
+      "area": "Changning",
+      "why": "One of the scruffier dive bars left in the city, all graffiti and cheap drinks, running weekly electronic nights from independent promoters rather than anything polished. Go for the music, not the decor.",
+      "tag": "LATE",
+      "styles": [
+        "Nightlife"
+      ],
+      "hobbies": [
+        "music"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "late",
+      "durationHours": 2,
+      "bookAhead": false,
+      "evidence": "Confirmed open by web search in 2026 describing continuous operation since the early two thousands and weekly independent electronic nights at the current location.",
+      "opener": false
+    },
+    {
+      "name": "Specters",
+      "kind": "bar",
+      "area": "C Park, Changning",
+      "why": "The rock and punk crowd's basement bar resurfaced with more room after its old home closed, now inside the same underground complex as Yuyintown. It is new enough that the regulars are still figuring out the space, so treat it as unsettled rather than fixed.",
+      "tag": "LATE",
+      "styles": [
+        "Nightlife"
+      ],
+      "hobbies": [
+        "music"
+      ],
+      "durability": "fragile",
+      "priceBand": "cheap",
+      "timeOfDay": "late",
+      "durationHours": 2,
+      "bookAhead": false,
+      "evidence": "Confirmed open by web search in 2026 describing the recent move into the C Park complex and the same crew running it as before.",
+      "opener": false
+    },
+    {
+      "name": "C·PARK Haisu",
+      "kind": "neighbourhood",
+      "area": "Changning",
+      "why": "A newly built mixed use block in Changning that has quietly become a cluster point for the city's underground bars and live rooms, all stacked into one basement level rather than spread across a neighbourhood. Wander the whole level rather than committing to one venue for the night.",
+      "tag": "LATE",
+      "styles": [
+        "Nightlife"
+      ],
+      "hobbies": [
+        "music"
+      ],
+      "durability": "stable",
+      "priceBand": "mid",
+      "timeOfDay": "late",
+      "durationHours": 3,
+      "bookAhead": false,
+      "evidence": "Confirmed by web search in 2026 describing the mixed use development and its current roster of bars and live venues in Changning district.",
+      "opener": false
+    },
+    {
+      "name": "Wuyuan Lu and Anfu Lu strip",
+      "kind": "neighbourhood",
+      "area": "Former French Concession, Xuhui",
+      "why": "Two parallel streets in the former French Concession where the small boutiques, coffee shops and wine bars change constantly but the tree lined stretch itself does not. Wander without a plan and let whatever storefront looks interesting pull you in.",
+      "tag": "FREE",
+      "styles": [
+        "Food first",
+        "Nightlife"
+      ],
+      "hobbies": [],
+      "durability": "institution",
+      "priceBand": "free",
+      "timeOfDay": "afternoon",
+      "durationHours": 2,
+      "bookAhead": false,
+      "evidence": "Confirmed by web search in 2026 describing the current boutique and cafe scene along both streets in recent walking guides to the former French Concession.",
+      "opener": false
+    },
+    {
+      "name": "Fumin Lu and Changle Lu corner",
+      "kind": "neighbourhood",
+      "area": "Jing'an and Xuhui border",
+      "why": "Locals call this stretch the golden triangle for its density of small independent shops, wine bars and restaurants packed into a few blocks. The individual addresses turn over, but the corner itself has held this character for years.",
+      "tag": "FREE",
+      "styles": [
+        "Food first",
+        "Nightlife"
+      ],
+      "hobbies": [],
+      "durability": "institution",
+      "priceBand": "free",
+      "timeOfDay": "evening",
+      "durationHours": 2,
+      "bookAhead": false,
+      "evidence": "Confirmed by web search in 2026 listing current bars and restaurants along Fumin Lu and Changle Lu including a wine bar and a Mexican spot at the corner.",
+      "opener": false
+    },
+    {
+      "name": "Da Hu Chun",
+      "kind": "restaurant",
+      "area": "Middle Sichuan Road, Huangpu",
+      "why": "Widely credited as the place that started Shanghai's clear broth style of pan fried bun, and the original Sichuan Road shop is still the one to go to rather than any of its newer branches. Go early, since the queue barely thins out before closing.",
+      "tag": "MORNING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "morning",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed open by web search in 2026: Michelin Guide and travel sites list current hours at the Middle Sichuan Road address and its founding year.",
+      "opener": false
+    },
+    {
+      "name": "Nanxiang Mantou Dian",
+      "kind": "restaurant",
+      "area": "Yuyuan Bazaar, Huangpu",
+      "why": "The most famous soup dumpling counter in the city, sitting right beside the Yuyuan bridge and busy from the moment it opens. It is touristy in the way a genuinely good, long established shop earns rather than the manufactured kind.",
+      "tag": "MORNING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "morning",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed open by web search in 2026 with current daily hours and the Yuyuan Old Street address listed across travel and review sites.",
+      "opener": true
+    },
+    {
+      "name": "Jia Jia Tang Bao",
+      "kind": "restaurant",
+      "area": "Huanghe Road, Huangpu",
+      "why": "The soup dumplings here made this address famous, but the shop actually moved a few doors down the street and a copycat now trades under the old number, so double check you are walking into the real one before you queue. It has grown into several branches around the city since, so the original Huanghe Road counter is the one with the story attached.",
+      "tag": "MORNING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "cheap",
+      "timeOfDay": "morning",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed current address by web search in 2026: guides warn the shop moved along Huanghe Road and a copycat occupies the old storefront, with current hours listed for the real location.",
+      "opener": false
+    },
+    {
+      "name": "Fuchun Xiao Long Bao",
+      "kind": "restaurant",
+      "area": "Jianguo West Road, Xuhui",
+      "why": "A dumpling and noodle shop with a following that goes back to the late Qing era, known for filling that leans fattier and richer than the more delicate style across town. It has moved neighbourhoods over the years, so confirm the current Jianguo West Road address rather than trusting an old listing.",
+      "tag": "MORNING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed current address by web search in 2026: recent listings place the shop on Jianguo West Road in Xuhui with its founding history described across food guides.",
+      "opener": false
+    },
+    {
+      "name": "Xiao Yang Zhou scallion pancake cart",
+      "kind": "restaurant",
+      "area": "near Nanjing West Road, Jing'an",
+      "why": "One of the last street carts left in the city centre, run by a couple who have apparently been folding these pancakes on the same corner since the sixties. It is a five minute walk from the big coffee roastery nearby, so pair the two rather than making a special trip.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "fragile",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 0.5,
+      "bookAhead": false,
+      "evidence": "Confirmed by web search in 2026: a Shanghai food writer describes the cart's long running husband and wife team and current price per pancake near the Roastery.",
+      "opener": false
+    },
+    {
+      "name": "Lai Lai Xiao Long Bao",
+      "kind": "restaurant",
+      "area": "Huangpu",
+      "why": "A crab roe soup dumpling counter tucked into a busy alley that has held a Michelin recommendation for good, honestly priced cooking rather than a star. Go right at opening or mid afternoon if you want to skip the worst of the queue.",
+      "tag": "MORNING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "cheap",
+      "timeOfDay": "morning",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed by web search in 2026: the current Michelin Guide lists it as a Bib Gourmand pick with a description of its alley location and opening times.",
+      "opener": false
+    },
+    {
+      "name": "Wuzhong Market",
+      "kind": "market",
+      "area": "Wuzhong Road, Xuhui",
+      "why": "A neighbourhood wet market that got a design overhaul a few years back and came out the other side busier rather than sanitised, with the vegetable and fish stalls sitting right alongside a handful of small kitchens. Go in the morning when the stallholders are still bantering with regulars over prices.",
+      "tag": "MORNING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "cheap",
+      "timeOfDay": "morning",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed active by web search in 2026 describing a recent Spring Festival event at the market and its ongoing stallholder community programme.",
+      "opener": false
+    },
+    {
+      "name": "Huxi Mosque Friday market",
+      "kind": "market",
+      "area": "Changde Road, Jing'an",
+      "why": "An outdoor halal market that only runs one morning a week, drawing Xinjiang traders selling pilaf, skewers and dried fruit around the corner from the mosque itself. A newer indoor hall nearby now covers the rest of the week if you miss the Friday window.",
+      "tag": "MORNING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "cheap",
+      "timeOfDay": "morning",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed active by web search in 2026 describing current Friday hours, the Changde Road location and a newer permanent indoor hall nearby.",
+      "opener": false
+    },
+    {
+      "name": "Huxinting Teahouse",
+      "kind": "cafe",
+      "area": "Yuyuan Bazaar, Huangpu",
+      "why": "The oldest teahouse in the city, sitting on stilts in the middle of the Yuyuan lake and reachable only by the zigzag bridge, closed for a couple of years for careful restoration before reopening. Go for the pingtan performances upstairs rather than just the tea itself.",
+      "tag": "RAINY DAY",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "afternoon",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "evidence": "Confirmed reopened by web search in 2026: Shanghai government and district news sites describe the restoration completion and current exhibition and tea rooms.",
+      "opener": false
+    },
+    {
+      "name": "Deda",
+      "kind": "restaurant",
+      "area": "Yunnan South Road, Huangpu",
+      "why": "A Western style cafe and restaurant that has survived being requisitioned as a noodle shop, a factory and a dim sum outlet across a century of upheaval before returning to its original menu of fried pork chop and borscht. The current Yunnan South Road room still carries the old fashioned dining room feel that made it famous.",
+      "tag": "RAINY DAY",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "afternoon",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "evidence": "Confirmed open by web search in 2026: SmartShanghai's history feature and current restaurant listings describe the Yunnan South Road location and its founding era.",
+      "opener": false
+    },
+    {
+      "name": "Shao Wan Sheng",
+      "kind": "shop",
+      "area": "Nanjing East Road, Huangpu",
+      "why": "A preserved food shop specialising in wine cured river snails and drunken crab rather than anything sweet, using a Shaoxing wine brining method that predates the street around it. It is a shop rather than a sit down meal, so buy a jar and take it home.",
+      "tag": "MORNING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "morning",
+      "durationHours": 0.5,
+      "bookAhead": false,
+      "evidence": "Confirmed open by web search in 2026 describing the current Nanjing East Road store as an intangible cultural heritage recognised shop with its founding history.",
+      "opener": false
+    },
+    {
+      "name": "Wang Bao He",
+      "kind": "restaurant",
+      "area": "Fuzhou Road, Huangpu",
+      "why": "The restaurant that essentially invented the all crab banquet, working crab into everything from the xiaolongbao to the tofu once the season starts. Timing matters here, since the kitchen is built around the hairy crab calendar rather than running the same menu year round.",
+      "tag": "EVENING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "splurge",
+      "timeOfDay": "evening",
+      "durationHours": 2,
+      "bookAhead": true,
+      "evidence": "Confirmed open by web search in 2026 describing the current Fuzhou Road address and its long running reputation for crab season banquets.",
+      "opener": false
+    },
+    {
+      "name": "Taian Table",
+      "kind": "restaurant",
+      "area": "Zhenning Road, Changning",
+      "why": "A single chef's tasting menu room that has held onto the city's top Michelin rating since it opened, built around European technique with Asian ingredients folded in gently rather than forced. It moved once already after its original room closed, which is worth remembering for a kitchen this dependent on one person's vision.",
+      "tag": "BOOK AHEAD",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "fragile",
+      "priceBand": "splurge",
+      "timeOfDay": "evening",
+      "durationHours": 2.5,
+      "bookAhead": true,
+      "evidence": "Confirmed open by web search in 2026 describing the current Zhenning Road location, chef and the multi course seasonal menu structure.",
+      "opener": false
+    },
+    {
+      "name": "Century Park",
+      "kind": "park",
+      "area": "Pudong",
+      "why": "Downtown's biggest park dropped its fences and its entry fee a couple of years back, so it now runs all day and all night rather than closing at dusk. The scale means you can actually get some quiet here even on a weekend.",
+      "tag": "FREE",
+      "styles": [
+        "Nature"
+      ],
+      "hobbies": [
+        "hike",
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "free",
+      "timeOfDay": "any",
+      "durationHours": 2,
+      "bookAhead": false,
+      "evidence": "Confirmed by web search in 2026 describing the twenty four hour access and free entry that began when the perimeter fencing came down.",
+      "opener": true
+    },
+    {
+      "name": "Yuyuan Garden",
+      "kind": "sight",
+      "area": "Old City, Huangpu",
+      "why": "A private Ming dynasty garden of rockeries, ponds and covered walkways that somehow survives being wedged inside one of the busiest tourist bazaars in the city. Go right at opening if you want the pavilions without the crowds that fill the surrounding lanes by midmorning.",
+      "tag": "MORNING",
+      "styles": [
+        "Nature"
+      ],
+      "hobbies": [
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "morning",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "evidence": "Confirmed open by web search in 2026 with current seasonal hours listed by multiple travel guides for the historic garden.",
+      "opener": false
+    },
+    {
+      "name": "Xuhui Runway Park",
+      "kind": "park",
+      "area": "West Bund, Xuhui",
+      "why": "Built along the old runway of the city's first civilian airport, so the park is one long straight line rather than a wandering path, which makes it oddly good for a proper walk or run. It sits right along the West Bund riverside, so you can fold it into a longer stretch by the water.",
+      "tag": "FREE",
+      "styles": [
+        "Nature"
+      ],
+      "hobbies": [
+        "hike",
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "free",
+      "timeOfDay": "any",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "evidence": "Confirmed open by web search in 2026 describing the former airport runway design and free public access along the Xuhui riverfront.",
+      "opener": false
+    },
+    {
+      "name": "The Bund waterfront promenade",
+      "kind": "viewpoint",
+      "area": "The Bund, Huangpu",
+      "why": "The mile long stretch facing the river is free, open around the clock and does the one thing no photograph quite captures, putting the colonial buildings on one bank against the glass towers on the other. Early evening, once both sides light up, is when it earns the reputation.",
+      "tag": "EVENING",
+      "styles": [
+        "Nature"
+      ],
+      "hobbies": [
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "free",
+      "timeOfDay": "evening",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed open by web search in 2026 describing the promenade as a free, all day public waterfront with recommended evening lighting hours.",
+      "opener": true
+    },
+    {
+      "name": "Zhujiajiao water town",
+      "kind": "day-trip",
+      "area": "Qingpu, western suburbs",
+      "why": "A canal town outside the city that has been standing for the better part of two thousand years, with a stone bridge over the water old enough to still be the one everyone photographs. It is far enough out to need most of a day, so pair the boat ride with the old gardens rather than rushing through on a stopover.",
+      "tag": "DAY TRIP",
+      "styles": [
+        "Nature"
+      ],
+      "hobbies": [
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "morning",
+      "durationHours": 5,
+      "bookAhead": false,
+      "evidence": "Confirmed open by web search in 2026 with current metro access, entry costs for individual sites and recommended visiting times from multiple travel guides.",
+      "opener": true
+    },
+    {
+      "name": "Qibao old town",
+      "kind": "day-trip",
+      "area": "Minhang",
+      "why": "A Ming and Qing era town swallowed by the western suburbs, small enough to walk in an afternoon and still built around its old snacks and a working pawnshop rather than just souvenir stalls. It is close enough on the metro that it barely counts as leaving the city.",
+      "tag": "DAY TRIP",
+      "styles": [
+        "Nature",
+        "Food first"
+      ],
+      "hobbies": [
+        "food",
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 3,
+      "bookAhead": false,
+      "evidence": "Confirmed open by web search in 2026 with current metro directions and a description of its snack stalls, pawnshop and winery attractions.",
+      "opener": false
+    },
+    {
+      "name": "Fuxing Park",
+      "kind": "park",
+      "area": "Former French Concession, Huangpu",
+      "why": "The first park in the city ever open to both foreigners and locals, laid out in the French style with clipped hedges rather than the classical Chinese gardens found elsewhere. Mornings belong to the tai chi and ballroom dancing crowd, which is honestly the best reason to come early.",
+      "tag": "FREE",
+      "styles": [
+        "Nature"
+      ],
+      "hobbies": [
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "free",
+      "timeOfDay": "morning",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed open by web search in 2026 describing the park's origin as the city's first public park and its current free access.",
+      "opener": false
+    },
+    {
+      "name": "Gucun Park",
+      "kind": "park",
+      "area": "Baoshan",
+      "why": "Shanghai's largest cherry blossom forest, with well over a hundred varieties planted across the grounds, turns the whole park pink for about a month each spring including a run of evening viewing hours. Outside that window it is a quieter, more ordinary suburban park, so time the visit if the blossoms are the point.",
+      "tag": "DAY TRIP",
+      "styles": [
+        "Nature"
+      ],
+      "hobbies": [
+        "hike",
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 2,
+      "bookAhead": false,
+      "evidence": "Confirmed by web search in 2026 describing the annual cherry blossom festival dates, tree varieties and extended night viewing hours at the park.",
+      "opener": false
+    },
+    {
+      "name": "Sheshan National Forest Park",
+      "kind": "day-trip",
+      "area": "Songjiang",
+      "why": "A cluster of low hills in the western suburbs that counts as close to mountains as this part of the country gets, topped by a basilica on one side and an old observatory turned astronomy museum on the other. Free entry to the hills themselves makes it an easy add on to a longer day out west.",
+      "tag": "DAY TRIP",
+      "styles": [
+        "Nature"
+      ],
+      "hobbies": [
+        "hike"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "morning",
+      "durationHours": 4,
+      "bookAhead": false,
+      "evidence": "Confirmed open by web search in 2026 describing free access to the eastern and western hills and current admission for the observatory and basilica.",
+      "opener": false
+    },
+    {
+      "name": "Chongming Island",
+      "kind": "day-trip",
+      "area": "Chongming",
+      "why": "A river island large enough to feel like proper countryside, with wetlands that pull in migratory birds and a forest park built for slow walks rather than sightseeing checklists. A newer metro connection has made the trip out considerably less of a production than it used to be.",
+      "tag": "DAY TRIP",
+      "styles": [
+        "Nature"
+      ],
+      "hobbies": [
+        "hike",
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "morning",
+      "durationHours": 6,
+      "bookAhead": false,
+      "evidence": "Confirmed by web search in 2026 describing wetland parks, forest park activities and improved metro access to the island from central Shanghai.",
+      "opener": false
+    },
+    {
+      "name": "Suzhou Creek waterfront walk",
+      "kind": "trail",
+      "area": "Jing'an and Huangpu",
+      "why": "The quieter cousin of the Bund promenade, running along the old industrial waterway with colonial remnants standing next to glass towers in a way that feels less staged than the main riverfront. The city keeps extending the walkable stretch, so a section that was inaccessible a few years ago might be open now.",
+      "tag": "FREE",
+      "styles": [
+        "Nature"
+      ],
+      "hobbies": [
+        "photo",
+        "hike"
+      ],
+      "durability": "stable",
+      "priceBand": "free",
+      "timeOfDay": "afternoon",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "evidence": "Confirmed by web search in 2026 describing ongoing waterfront extension plans and current public access points near People's Square and Nanjing Road.",
+      "opener": false
+    },
+    {
+      "name": "Jing'an Sculpture Park",
+      "kind": "park",
+      "area": "Jing'an",
+      "why": "A free, round the clock park built around a rotating outdoor sculpture collection rather than the usual pavilions and ponds, with a serious run of cherry trees that bloom alongside the tulips each spring. It is small enough to see properly on a lunchtime walk if you work nearby.",
+      "tag": "FREE",
+      "styles": [
+        "Nature"
+      ],
+      "hobbies": [
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "free",
+      "timeOfDay": "any",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed open by web search in 2026 describing free, all day access and the current sculpture and cherry tree plantings within the park.",
+      "opener": false
+    },
+    {
+      "name": "Shanghai Tower observation deck",
+      "kind": "viewpoint",
+      "area": "Lujiazui, Pudong",
+      "why": "The observation floor near the top of the tallest building in the country delivers the view the postcard promises, looking straight down on towers that feel enormous from the street. Bring identification, since entry is checked against it rather than just the ticket.",
+      "tag": "BOOK AHEAD",
+      "styles": [],
+      "hobbies": [
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "splurge",
+      "timeOfDay": "afternoon",
+      "durationHours": 1.5,
+      "bookAhead": true,
+      "evidence": "Confirmed open by web search in 2026 with current ticket prices, hours and identification requirements listed across booking platforms.",
+      "opener": false
+    },
+    {
+      "name": "Tianzifang",
+      "kind": "neighbourhood",
+      "area": "Taikang Road, Huangpu",
+      "why": "A maze of old lane houses turned into boutiques, studios and cafes, dense enough that getting a little lost is part of the experience rather than a problem. The shops themselves turn over constantly, so go for the wander rather than any specific storefront.",
+      "tag": "RAINY DAY",
+      "styles": [
+        "Food first",
+        "Museums"
+      ],
+      "hobbies": [
+        "photo",
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "free",
+      "timeOfDay": "afternoon",
+      "durationHours": 2,
+      "bookAhead": false,
+      "evidence": "Confirmed open by web search in 2026 describing current shop hours and the lane layout at Taikang Road in Huangpu district.",
+      "opener": false
+    },
+    {
+      "name": "Ligulong Cheongsam",
+      "kind": "shop",
+      "area": "Changle Road, Huangpu",
+      "why": "The oldest cheongsam tailor on a street that specialises in exactly this, still using hand fastened frogs instead of zippers and hand embroidered cloth sourced from a local workshop. A proper order takes time, so this is a plan ahead purchase rather than something you pick up on the way past.",
+      "tag": "BOOK AHEAD",
+      "styles": [],
+      "hobbies": [],
+      "durability": "stable",
+      "priceBand": "mid",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": true,
+      "evidence": "Confirmed open by web search in 2026 describing the shop's Changle Road address and its standing as the oldest cheongsam tailor on the street.",
+      "opener": false
+    },
+    {
+      "name": "Mei-Long-Zhen Professional Cooking School",
+      "kind": "experience",
+      "area": "near the former Expo site, Xuhui",
+      "why": "A licensed, nonprofit cooking school running for about two decades near the old Expo site, built for people who already know their way around a kitchen rather than absolute beginners. Classes are arranged around specific dishes rather than a generic tourist demo.",
+      "tag": "BOOK AHEAD",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "mid",
+      "timeOfDay": "afternoon",
+      "durationHours": 3,
+      "bookAhead": true,
+      "evidence": "Confirmed by web search in 2026 describing the school's licensed nonprofit status, two decade history and hands on class format near the Expo site.",
+      "opener": false
+    },
+    {
+      "name": "South Bund Fabric Market",
+      "kind": "market",
+      "area": "Lujiabang Road, Huangpu",
+      "why": "Four floors of tailors and fabric stalls where a made to measure suit or a silk qipao gets built while you wait out the fitting days, at prices well under what a boutique would charge. Bring patience for the first visit, since picking a stall you trust takes some walking around.",
+      "tag": "RAINY DAY",
+      "styles": [],
+      "hobbies": [
+        "photo"
+      ],
+      "durability": "stable",
+      "priceBand": "mid",
+      "timeOfDay": "afternoon",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "evidence": "Confirmed open by web search in 2026 with current daily hours, floor layout and pricing for custom suits and qipao at the Lujiabang Road address.",
+      "opener": false
+    },
+    {
+      "name": "Xintiandi at night",
+      "kind": "neighbourhood",
+      "area": "Huangpu",
+      "why": "A rebuilt shikumen block turned into a dense run of restaurants, bars and boutiques, and it genuinely comes alive once the streetlamps take over from daylight rather than during the day. Treat it as a district to wander rather than any single address, since what is trending inside it changes constantly.",
+      "tag": "EVENING",
+      "styles": [
+        "Nightlife",
+        "Food first"
+      ],
+      "hobbies": [
+        "photo"
+      ],
+      "durability": "stable",
+      "priceBand": "mid",
+      "timeOfDay": "evening",
+      "durationHours": 2,
+      "bookAhead": false,
+      "evidence": "Confirmed open by web search in 2026 describing the district's free public access, evening programming and current restaurant and bar mix.",
+      "opener": false
+    },
+    {
+      "name": "Wanling Tea House",
+      "kind": "experience",
+      "area": "near Jing'an Temple, Jing'an",
+      "why": "Run by the same tea master since the mid two thousands even though the actual address has moved a few times, most recently into a lane house near Jing'an Temple. Sessions are by appointment only and taught in English, so message ahead rather than hoping to walk in.",
+      "tag": "BOOK AHEAD",
+      "styles": [],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "mid",
+      "timeOfDay": "afternoon",
+      "durationHours": 2,
+      "bookAhead": true,
+      "evidence": "Confirmed by web search in 2026 describing the current Julu Road area location, appointment only booking and continuous operation since the mid two thousands.",
+      "opener": false
+    },
+    {
+      "name": "Fuyou Antique Market",
+      "kind": "market",
+      "area": "Fangbang Road, Huangpu",
+      "why": "A market that gets serious once the weekend comes, when extra floors open and traders drive in from outside the city to sell alongside the permanent stallholders. Go on a Sunday morning rather than midweek, when the building is mostly quiet.",
+      "tag": "MORNING",
+      "styles": [],
+      "hobbies": [
+        "photo"
+      ],
+      "durability": "stable",
+      "priceBand": "cheap",
+      "timeOfDay": "morning",
+      "durationHours": 2,
+      "bookAhead": false,
+      "evidence": "Confirmed open by web search in 2026 with current Sunday hours and a description of the weekend expansion onto additional floors at the Fangbang Road building.",
+      "opener": false
+    },
+    {
+      "name": "Columbia Circle",
+      "kind": "neighbourhood",
+      "area": "Yan'an West Road, Changning",
+      "why": "A cluster of villas built in the nineteen twenties for the city's American expatriate community, restored into a low key hub of small shops and studios rather than the loud retail nearby. It works well as a quieter counterpoint to the crowds on Wukang Road a short ride away.",
+      "tag": "RAINY DAY",
+      "styles": [],
+      "hobbies": [
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "free",
+      "timeOfDay": "afternoon",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "evidence": "Confirmed open by web search in 2026 describing the architect, construction era and current shops and galleries inside the restored compound.",
+      "opener": false
+    },
+    {
+      "name": "Wang Jia Sha",
+      "kind": "restaurant",
+      "area": "Nanjing West Road, Jing'an",
+      "why": "This time honoured dim sum house has been turning out xiaolongbao, wontons and dan dan noodles since the mid nineteen forties, and a renovated ground floor now runs like a dumpling supermarket for grab and go orders. Come hungry enough to try more than one dumpling style, since that spread is the actual point of the place.",
+      "tag": "MORNING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "morning",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed open by web search in 2026: SmartShanghai and Time Out Shanghai list the current Nanjing West Road address and describe the ground floor's conversion into a dumpling counter.",
+      "opener": false
+    },
+    {
+      "name": "Lao Fandian",
+      "kind": "restaurant",
+      "area": "Fuyou Road, Old City, Huangpu",
+      "why": "Trading since the eighteen seventies under an earlier name before it became Shanghai's own reference restaurant for red braising, this kitchen is credited with the style rather than borrowing it from Jiangsu or Cantonese cooking. The eight treasure duck is the dish worth booking a table around.",
+      "tag": "EVENING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "evening",
+      "durationHours": 2,
+      "bookAhead": true,
+      "evidence": "Confirmed open by web search in 2026: SmartShanghai and Trip.com list current hours near Lishui Road and describe the restaurant's founding history and signature eight treasure duck.",
+      "opener": false
+    },
+    {
+      "name": "Xiao Shao Xing",
+      "kind": "restaurant",
+      "area": "Yunnan South Road, Huangpu",
+      "why": "The white cut chicken here is cooked plain enough that there is nowhere for a bad bird to hide, and this flagship has held its ground on Yunnan South Road through waves of redevelopment that flattened its neighbours. Order the chicken rice soup alongside the chicken itself rather than as an afterthought.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed open by web search in 2026: recent blog and travel reviews describe the current Yunnan South Road flagship and its long standing reputation as the city's benchmark white cut chicken restaurant.",
+      "opener": false
+    },
+    {
+      "name": "Lubolang",
+      "kind": "restaurant",
+      "area": "Yuyuan Garden, Huangpu",
+      "why": "Right inside Yuyuan Garden and rebuilt with a fresh interior a few years back while keeping the same menu, this is where turnip pastry and osmanthus rice cake get taken seriously rather than treated as bazaar snacks. Michelin still rates it a good value pick, which counts for more than the tourist foot traffic outside might suggest.",
+      "tag": "RAINY DAY",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "afternoon",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "evidence": "Confirmed open by web search in 2026: the current Michelin Guide lists it as a Bib Gourmand pick inside Yuyuan Garden with a description of its recent interior refresh.",
+      "opener": false
+    },
+    {
+      "name": "Bao Luo Restaurant",
+      "kind": "restaurant",
+      "area": "Fumin Road, Jing'an",
+      "why": "A French style townhouse dining room that has run close to around the clock service for nearly two decades, drawing a crowd that ranges from late shift workers to hairy crab regulars depending on the hour. Come without a plan for what to order and let the handwritten specials board decide.",
+      "tag": "LATE",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "mid",
+      "timeOfDay": "late",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "evidence": "Confirmed by web search in 2026: SmartShanghai and Wanderlog list the current Fumin Road address, extended overnight hours and its reputation for hairy crab in season.",
+      "opener": false
+    },
+    {
+      "name": "Jesse Restaurant",
+      "kind": "restaurant",
+      "area": "Tianping Road, Xuhui",
+      "why": "Seven tables and a menu of homestyle Shanghainese cooking that has not needed to change much since it opened in the early two thousands, which is exactly why the wait outside can run longer than the meal itself. The scallion oil noodles are worth ordering even if you came for the braised pork.",
+      "tag": "EVENING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "mid",
+      "timeOfDay": "evening",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "evidence": "Confirmed open by web search in 2026: recent food blog visits and restaurant guides describe the current Tianping Road address and continuous operation since its opening in the early two thousands.",
+      "opener": false
+    },
+    {
+      "name": "Fu 1088",
+      "kind": "restaurant",
+      "area": "Zhenning Road, Jing'an",
+      "why": "Sixteen private rooms inside a restored nineteen twenties villa turn a Shanghainese tasting menu into something closer to a dinner party than a restaurant booking, with crab roe soup dumplings and smoked mackerel belly among the dishes worth remembering. It has carried a Michelin star every year since the award started covering the city, so the kitchen is not coasting on the architecture alone.",
+      "tag": "BOOK AHEAD",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "splurge",
+      "timeOfDay": "evening",
+      "durationHours": 2,
+      "bookAhead": true,
+      "evidence": "Confirmed open by web search in 2026: the Michelin Guide lists a current star for the restaurant and describes the restored Spanish style villa location on Zhenning Road.",
+      "opener": false
+    },
+    {
+      "name": "Gongdelin",
+      "kind": "restaurant",
+      "area": "Nanjing West Road, Huangpu",
+      "why": "A fully vegetarian kitchen that has been disguising mock meat as the real thing since the nineteen twenties, with a ground floor breakfast counter that fills up fast given its modest size. The mock duck and the mugwort rice dumplings sold at the attached shop are the two things worth carrying home.",
+      "tag": "MORNING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "morning",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed open by web search in 2026: Tripadvisor and HappyCow list current hours at the Nanjing West Road address and describe its founding in the nineteen twenties.",
+      "opener": false
+    },
+    {
+      "name": "Songyuelou",
+      "kind": "restaurant",
+      "area": "City God Temple, Huangpu",
+      "why": "The oldest vegetarian kitchen in the old city, tucked into the lanes behind Yuyuan rather than sitting on the main bazaar strip, splits its counter between quick noodles downstairs and a proper mock meat menu on the floor above. The vegetable buns are the thing regulars queue for, not the fancier dishes upstairs.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed open by web search in 2026: Tripadvisor and SmartShanghai list the current Jiuxiaochang Road address near Yuyuan and describe the restaurant's history since the early nineteen tens.",
+      "opener": false
+    },
+    {
+      "name": "Laodachang",
+      "kind": "shop",
+      "area": "Ruijin Second Road, Huangpu",
+      "why": "A Russian style bakery that lost its old Huaihai Road storefront to a street wide retail overhaul, went quiet for years, then found its footing again a few doors from where the old French Concession bakeries used to cluster. The curry beef pastries and the ice cream sandwiches are the two things people specifically detour for.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 0.5,
+      "bookAhead": false,
+      "evidence": "Confirmed open by web search in 2026: current restaurant listings place the shop on Ruijin Second Road and describe its earlier closure and relocation away from Huaihai Road.",
+      "opener": false
+    },
+    {
+      "name": "Song Fang Maison de The",
+      "kind": "cafe",
+      "area": "Yongjia Road, Xuhui",
+      "why": "A French Concession lane house turned three floor tea salon by a Parisian tea importer, stocking a wall of blue tins with a range that runs from classic Chinese greens to French blends. The upstairs rooms, all wicker chairs and old floral prints, are worth the climb past the ground floor shop.",
+      "tag": "RAINY DAY",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "mid",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed by web search in 2026: no closure is listed for it on the current Shanghai restaurant closure trackers, and venue listings describe the Yongjia Road lane house location and tea selection.",
+      "opener": false
+    },
+    {
+      "name": "Shen Dacheng",
+      "kind": "restaurant",
+      "area": "Nanjing East Road, Huangpu",
+      "why": "A pedestrian street institution since the eighteen seventies that treats shrimp wonton soup and fried noodles with meat sauce as seriously as its more famous soup dumplings. It fills up fast at lunch, so treat the queue as part of the deal rather than a reason to skip it.",
+      "tag": "MORNING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "morning",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed open by web search in 2026: the shop holds a China Time honoured Brand designation and current listings give hours and a menu for the Nanjing East Road address.",
+      "opener": false
+    },
+    {
+      "name": "A Niang Mianguan",
+      "kind": "restaurant",
+      "area": "Sinan Road, Huangpu",
+      "why": "A canteen style noodle counter that earned a Michelin nod for scallion oil noodles piled with dried shrimp rather than anything fancier, and the pay first, sit after ordering system keeps the turnover brisk. The yellow croaker noodles are worth the extra wait if the kitchen has them that day.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed open by web search in 2026: the Michelin Guide lists a current Bib Gourmand recognition and gives the Sinan Road address and ordering system.",
+      "opener": false
+    },
+    {
+      "name": "Lao Shaoxing Doujiang",
+      "kind": "restaurant",
+      "area": "Zhaozhou Road, Huangpu",
+      "why": "An overnight breakfast stand that only really gets going once most of the city has gone to bed, ladling out soy milk and frying dough sticks for a line that never seems to shrink. The founding owner has since retired, so go for the doujiang itself rather than expecting the same face behind the counter.",
+      "tag": "LATE",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "cheap",
+      "timeOfDay": "late",
+      "durationHours": 0.5,
+      "bookAhead": false,
+      "evidence": "Confirmed by web search in 2026: Culinary Backstreets describes the current Zhaozhou Road stand, its overnight hours and the recent change in who runs the counter.",
+      "opener": false
+    },
+    {
+      "name": "Lao Zheng Xing",
+      "kind": "restaurant",
+      "area": "Fuzhou Road, Huangpu",
+      "why": "Widely credited as the oldest Shanghainese restaurant in the city and still turning out the fried river shrimp and braised sea cucumber it is said to have originated, this kitchen carries a Michelin star that has nothing to do with fine dining polish. It moved to its current Fuzhou Road building decades ago and has stayed put since.",
+      "tag": "EVENING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "evening",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "evidence": "Confirmed open by web search in 2026: the Michelin Guide lists a current star and describes the restaurant's founding in the eighteen sixties and its move to the Fuzhou Road address.",
+      "opener": false
+    },
+    {
+      "name": "Zhapu Road Food Street",
+      "kind": "neighbourhood",
+      "area": "Hongkou",
+      "why": "Once a run of over a hundred restaurants packed into a single stretch before decades of ageing infrastructure and traffic hollowed it out, this street is now being rebuilt around its surviving noodle shops and new film industry tenants rather than left to fade. Go for the mix of restored buildings and working kitchens rather than expecting the density of its heyday.",
+      "tag": "FREE",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "cheap",
+      "timeOfDay": "evening",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "evidence": "Confirmed by web search in 2026: Shanghai government and China Daily coverage describe the street's ongoing restoration and its expanded current food guide.",
+      "opener": false
+    },
+    {
+      "name": "Jiashan Market",
+      "kind": "market",
+      "area": "Jiashan Road, Xuhui",
+      "why": "A twice monthly farmers market set inside a converted low rise textile factory, where home bakers and small growers sell alongside a regular coffee roaster rather than the produce sellers you would find at a wet market. It only runs a couple of Saturdays a month, so check the calendar before making the trip.",
+      "tag": "FREE",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "fragile",
+      "priceBand": "free",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed active by web search in 2026: recent event listings give the current Jiashan Road location and the first and third Saturday schedule.",
+      "opener": false
+    },
+    {
+      "name": "Guang Ming Cun",
+      "kind": "shop",
+      "area": "Huaihai Road, Xuhui",
+      "why": "A pastry counter on Huaihai Road that turns into a genuine queuing event each year once its stove baked pork mooncakes go on sale, with regulars treating the wait as part of the ritual rather than a nuisance. Outside that stretch of the year it is a quieter shop for Chinese style meat pastries.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 0.5,
+      "bookAhead": false,
+      "evidence": "Confirmed by web search in 2026: current features describe the Huaihai Road shop's stove baked pork mooncakes and the seasonal queues they draw each year.",
+      "opener": false
+    },
+    {
+      "name": "Xibo",
+      "kind": "restaurant",
+      "area": "Changshu Road, Xuhui",
+      "why": "A long running Xinjiang and Xibe minority kitchen that put skewered lamb and hand pulled noodles on Shanghai's radar well before the current wave of regional Chinese cuisines, now spread across a few branches rather than a single room. The sun room seating at the original location is worth asking for over a standard table.",
+      "tag": "EVENING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "mid",
+      "timeOfDay": "evening",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "evidence": "Confirmed open by web search in 2026: current venue listings describe multiple active Shanghai locations and the restaurant's founding in the late two thousands.",
+      "opener": false
+    },
+    {
+      "name": "Red House Restaurant",
+      "kind": "restaurant",
+      "area": "Shaanxi South Road, Xuhui",
+      "why": "Opened under a different name by an Italian restaurateur and his French wife before the war, this is one of the few places left serving the Western food that once defined the old French Concession, right down to the onion soup and baked clams. It trades more on nostalgia than luxury these days, which is honestly part of the appeal.",
+      "tag": "RAINY DAY",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "afternoon",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "evidence": "Confirmed by web search in 2026: recent reviews and historical features describe the current Shaanxi South Road address and its founding by an Italian restaurateur before the war.",
+      "opener": false
+    },
+    {
+      "name": "Ye Shanghai",
+      "kind": "restaurant",
+      "area": "near Xintiandi, Huangpu",
+      "why": "A polished Shanghainese dining room that built its name inside Xintiandi before moving a couple of streets over into a shopping mall, so do not trust an old address if you have not been in a few years. The kitchen's version of drunken chicken is still the reason regulars keep coming back.",
+      "tag": "BOOK AHEAD",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "splurge",
+      "timeOfDay": "evening",
+      "durationHours": 2,
+      "bookAhead": true,
+      "evidence": "Confirmed open by web search in 2026: the Michelin Guide lists a current recognition and recent listings describe the restaurant's move from Xintiandi into a nearby mall.",
+      "opener": false
+    },
+    {
+      "name": "Wujiang Road Food Street",
+      "kind": "neighbourhood",
+      "area": "Jing'an",
+      "why": "A once scruffy snack strip near West Nanjing Road that got a full clean up and now runs tidy and green rather than chaotic, with the two chains that made the street famous still anchoring either end. Weekend crowds are heavy enough that a weekday visit buys real breathing room.",
+      "tag": "FREE",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed by web search in 2026: recent travel guides describe the renovated street's current layout, seating and metro access near West Nanjing Road.",
+      "opener": false
+    },
+    {
+      "name": "1221 Restaurant",
+      "kind": "restaurant",
+      "area": "Yan'an West Road, Changning",
+      "why": "A long serving Shanghainese dining room favoured by a mix of local regulars and long term expatriates rather than the tour bus crowd that fills the bigger names downtown. The duck dishes and the honey glazed pork ribs are what keep tables full on an ordinary weeknight.",
+      "tag": "EVENING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "mid",
+      "timeOfDay": "evening",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "evidence": "Confirmed open by web search in 2026: current listings give operating hours and contact details for the Yan'an West Road address in Changning.",
+      "opener": false
+    },
+    {
+      "name": "Shanghai No.1 Food Store",
+      "kind": "shop",
+      "area": "Nanjing East Road, Huangpu",
+      "why": "A European style department store built to sell food rather than clothes, stacking Shanghainese pastries, preserved duck, white rabbit sweets and fresh meat mooncakes under one roof since the nineteen fifties. It is a shop to browse and buy from rather than sit down in, so bring a bag.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed open by web search in 2026: current listings give hours for the Nanjing East Road pedestrian street address and describe its founding in the nineteen fifties.",
+      "opener": false
+    },
+    {
+      "name": "Rui Fu Yuan",
+      "kind": "restaurant",
+      "area": "Maoming South Road, Huangpu",
+      "why": "An unpretentious homestyle Shanghainese room that has run since the mid nineties on a menu built around one specific dish, a yellow croaker wonton soup rich enough that regulars call ahead just to make sure the kitchen has it. The room stays buzzy with the same faces rather than a rotating tourist crowd.",
+      "tag": "EVENING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "mid",
+      "timeOfDay": "evening",
+      "durationHours": 1.5,
+      "bookAhead": true,
+      "evidence": "Confirmed open by web search in 2026: recent restaurant features describe the current Maoming South Road address and its founding in the mid nineties.",
+      "opener": false
+    },
+    {
+      "name": "Xin Ya",
+      "kind": "restaurant",
+      "area": "Nanjing East Road, Huangpu",
+      "why": "A Cantonese dining room that opened at the entrance to what became Nanjing Road's pedestrian stretch back in the nineteen twenties, and it has kept serving through nearly a century of the street changing around it. Come for the roast meats rather than expecting Shanghainese cooking under a Shanghai address.",
+      "tag": "RAINY DAY",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "afternoon",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "evidence": "Confirmed open by web search in 2026: current listings and reviews describe the Nanjing East Road address and the restaurant's founding in the nineteen twenties.",
+      "opener": false
+    },
+    {
+      "name": "Huanghe Road Food Street",
+      "kind": "neighbourhood",
+      "area": "Huangpu",
+      "why": "Once home to more than a hundred restaurants before the financial crisis of the late nineties and a health scare in the early two thousands thinned it out, this street has since found new life as a nostalgia trip for camera toting visitors as much as a dinner destination. Cheap scallion pancakes and steamed dumplings now do more business than the surviving formal dining rooms.",
+      "tag": "EVENING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "cheap",
+      "timeOfDay": "evening",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed by web search in 2026: China Daily and Shanghai government coverage describe the street's decline through past decades and its recent revival as a food destination.",
+      "opener": false
+    },
+    {
+      "name": "Cejerdary",
+      "kind": "restaurant",
+      "area": "The Bund, Huangpu",
+      "why": "A hairy crab specialist built entirely around one extravagant bowl of noodles loaded with the meat and roe of a dozen crabs, and it has become the reference point other crab kitchens get compared against rather than the other way round. Go hungry and expect the bill to reflect how much crab actually went into your bowl.",
+      "tag": "BOOK AHEAD",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "splurge",
+      "timeOfDay": "evening",
+      "durationHours": 1.5,
+      "bookAhead": true,
+      "evidence": "Confirmed open by web search in 2026: current reviews and listings give daily hours near the Bund and describe the restaurant's founding around two thousand ten.",
+      "opener": false
+    },
+    {
+      "name": "Ren He Guan",
+      "kind": "restaurant",
+      "area": "Zhaojiabang Road, Xuhui",
+      "why": "A Michelin starred kitchen built around the owner's own crab farm, with the crab meat and roe on rice dish alone worth the wait that a no reservations policy tends to create. It leans on red braising elsewhere on the menu, so order beyond the crab dish if you want the fuller picture.",
+      "tag": "BOOK AHEAD",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "splurge",
+      "timeOfDay": "evening",
+      "durationHours": 1.5,
+      "bookAhead": true,
+      "evidence": "Confirmed open by web search in 2026: the Michelin Guide lists a current star for the Zhaojiabang Road address and describes the owner's own crab farm sourcing.",
+      "opener": false
+    },
+    {
+      "name": "Jianguo 328",
+      "kind": "restaurant",
+      "area": "Jianguo West Road, Xuhui",
+      "why": "A no frills neighbourhood room run without any added flavour enhancer, known mostly for a bowl of scallion noodles simple enough to expose a kitchen that is not paying attention. It is the kind of place locals treat as a default rather than an occasion.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed open by web search in 2026: current restaurant listings give the Jianguo West Road address and describe the kitchen's no added flavour enhancer policy.",
+      "opener": false
+    },
+    {
+      "name": "Xindalu China Kitchen",
+      "kind": "restaurant",
+      "area": "Hyatt on the Bund, Hongkou",
+      "why": "A hotel dining room built around Lower Yangtze cooking rather than the generic Chinese banquet menu most five star kitchens default to, with applewood smoked duck and beggar's chicken as the dishes worth planning a visit around. The river view helps, but the kitchen would carry the room on its own.",
+      "tag": "BOOK AHEAD",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "splurge",
+      "timeOfDay": "evening",
+      "durationHours": 2,
+      "bookAhead": true,
+      "evidence": "Confirmed open by web search in 2026: the hotel's own dining pages and current restaurant listings describe the menu and Hyatt on the Bund location.",
+      "opener": false
+    },
+    {
+      "name": "Wei Xiang Zhai",
+      "kind": "restaurant",
+      "area": "Yandang Road, Huangpu",
+      "why": "A Michelin recognised noodle counter on a quiet lane house street that has been making the same sesame noodles for more than eighty years, opening early enough that a line is already snaking out the door by mid morning. Order at the counter and expect to share a table once you are seated.",
+      "tag": "MORNING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "morning",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed open by web search in 2026: the Michelin Guide lists a current Plate recognition and gives the Yandang Road address and opening hours.",
+      "opener": false
+    },
+    {
+      "name": "Zhen Lao Da Fang",
+      "kind": "shop",
+      "area": "Nanjing East Road, Huangpu",
+      "why": "A time honoured brand shop selling Chinese candies, dried goods and cured meats since the very end of the eighteen hundreds, with fresh meat mooncakes joining the counter each year around the Mid Autumn Festival. It rewards browsing rather than a single planned purchase.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 0.5,
+      "bookAhead": false,
+      "evidence": "Confirmed open by web search in 2026: current listings describe the Nanjing East Road shop, its time honoured brand status and its founding at the end of the eighteen hundreds.",
+      "opener": false
+    },
+    {
+      "name": "Xin Yuan Lou",
+      "kind": "restaurant",
+      "area": "Ruijin Second Road, Huangpu",
+      "why": "A Cantonese dining room set inside a restored nineteen twenties villa on the InterContinental's Ruijin compound, with period furniture and a working fireplace doing as much work as the kitchen. It holds a current Michelin recommendation, so the old world atmosphere is not covering for ordinary food.",
+      "tag": "BOOK AHEAD",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "splurge",
+      "timeOfDay": "evening",
+      "durationHours": 2,
+      "bookAhead": true,
+      "evidence": "Confirmed open by web search in 2026: the Michelin Guide lists a current Plate recognition and gives the Ruijin Second Road villa address.",
+      "opener": false
+    },
+    {
+      "name": "Xin Rong Ji",
+      "kind": "restaurant",
+      "area": "West Nanjing Road, Jing'an",
+      "why": "A seafood specialist that flies product in from Taizhou daily and lets you pick your own fish or crab at the entrance stall before deciding how it gets cooked, which is a more hands on approach than most Michelin starred rooms bother with. Call ahead if you want a specific signature like the braised yellow croaker held for you.",
+      "tag": "BOOK AHEAD",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "splurge",
+      "timeOfDay": "evening",
+      "durationHours": 2,
+      "bookAhead": true,
+      "evidence": "Confirmed open by web search in 2026: the Michelin Guide lists a current star and describes the daily Taizhou seafood delivery and the West Nanjing Road address.",
+      "opener": false
+    },
+    {
+      "name": "Shanghai Hairy Crab Season",
+      "kind": "experience",
+      "area": "city wide, markets and restaurants",
+      "why": "Autumn across Shanghai means hairy crab everywhere at once, from vending machines in subway stations to full tasting menus, as crabs from the nearby lake region hit their peak richness once the weather cools. Prices swing hard by size and origin tagging, so treat any single stall's price as a starting point for comparison rather than the going rate.",
+      "tag": "BOOK AHEAD",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "evening",
+      "durationHours": 2,
+      "bookAhead": true,
+      "evidence": "Confirmed by web search in 2026: recent food and culture features describe the citywide autumn hairy crab season, its lake region sourcing and price swings tied to size and origin tagging.",
+      "opener": false
+    },
+    {
+      "name": "Yu Garden Lantern Festival",
+      "kind": "sight",
+      "area": "Yuyuan Bazaar, Huangpu",
+      "why": "Every winter once the Lunar New Year season arrives, Yuyuan's lanes fill with illuminated lantern displays built around that year's zodiac animal, a tradition the tourist mart has run since the mid nineties. The crowds get dense enough that a weekday evening beats a weekend one by a wide margin.",
+      "tag": "EVENING",
+      "styles": [],
+      "hobbies": [
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "evening",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "evidence": "Confirmed by web search in 2026: Chinadaily and Shanghai government coverage describe the annual Yuyuan Lantern Festival running since the mid nineties with current zodiac themed installations.",
+      "opener": false
+    }
+  ],
+  "coverage": {
+    "byStyle": {
+      "Museums": 12,
+      "With kids": 3,
+      "Nightlife": 12,
+      "Food first": 55,
+      "Nature": 12,
+      "no style chip": 10
+    },
+    "byPriceBand": {
+      "free": 16,
+      "cheap": 44,
+      "mid": 25,
+      "splurge": 11
+    },
+    "byDurability": {
+      "institution": 48,
+      "stable": 43,
+      "fragile": 5
+    },
+    "byKind": {
+      "museum": 10,
+      "sight": 4,
+      "neighbourhood": 11,
+      "bar": 8,
+      "restaurant": 35,
+      "market": 5,
+      "cafe": 2,
+      "shop": 6,
+      "park": 5,
+      "viewpoint": 2,
+      "day-trip": 4,
+      "trail": 1,
+      "experience": 3
+    },
+    "byTimeOfDay": {
+      "morning": 21,
+      "afternoon": 39,
+      "evening": 25,
+      "late": 8,
+      "any": 3
+    },
+    "byTag": {
+      "RAINY DAY": 18,
+      "MORNING": 17,
+      "DAY TRIP": 6,
+      "FREE": 11,
+      "EVENING": 14,
+      "LATE": 8,
+      "CHEAP": 9,
+      "BOOK AHEAD": 13
+    },
+    "openers": 6,
+    "bookAhead": 20,
+    "total": 96
+  },
+  "thin": [
+    "Nightlife district entries (Wuyuan Lu and Anfu Lu, Fumin Lu and Changle Lu, C-PARK Haisu) are geography rather than single venues, so they will always read a little generic compared to a named bar.",
+    "Wan Shou Zhai was dropped for thin recent confirmation rather than included on a hedge, so Hongkou is light on old-school xiaolongbao coverage relative to Huangpu.",
+    "Experiences leans heavily on Huangpu and the former French Concession; Pudong and the outer districts are represented mostly through day trips and museums rather than bookable experiences.",
+    "This expansion pass leans heavily on Huangpu and Xuhui for the new food entries, since that is where the verifiable, currently trading institutions concentrate; Pudong and the outer districts still have thin standalone food coverage outside existing museum and day trip entries."
+  ],
+  "dropped_note": "Dropped Fu Zhong Market (could not confirm the venue exists under that name), Yunnan Road food street (evidence of major demolition and no confirmation of the claimed relocation, so entrants would likely be sent to an empty block), Wan Shou Zhai (only a stale 2023 review and a static ranking page could be found, no recent confirmation of current operation), Dongtai Road Antiques Market (confirmed ninety five percent demolished with only a token remnant left, per the standing instruction to never use it), and Yang's Fry Dumpling (excluded before research as a two-hundred-plus branch chain). This food expansion pass additionally dropped: Wu Fang Zhai (confirmed a Jiaxing-origin chain with nearly five hundred branches rather than a distinct Shanghai institution), Lynn Modern Shanghai Cuisine (confirmed closed by Time Out Shanghai despite older sources showing it as open), M on the Bund (confirmed closed in 2022 after twenty three years), Deyuelou (confirmed to be a Suzhou restaurant, not a Shanghai one), Tangjiawan Wet Market (confirmed shut down in 2017), Shouning Road crayfish street (confirmed boarded up, no revival found), Xiaonanguo (current operating status could not be confirmed from its parent company's own current brand list), Xin Ji Shi (dropped for confusing overlap with the already-listed Jesse Restaurant, a related brand), Bandaoxuan, Ganquan Ice Cream, Chenxiangge nunnery restaurant, Southern Barbarian and Chun Feng De Yi Teahouse (none could be confirmed as currently operating from available search results), and Kangding Road wet market (insufficient evidence of current operation)."
+}

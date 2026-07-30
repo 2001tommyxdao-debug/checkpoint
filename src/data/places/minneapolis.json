@@ -1,0 +1,839 @@
+{
+  "city": "Minneapolis",
+  "country": "United States",
+  "checkedOn": "2026-07-29",
+  "entries": [
+    {
+      "name": "Ingebretsen's Nordic Marketplace",
+      "kind": "market",
+      "area": "Longfellow, Minneapolis",
+      "why": "This Lake Street institution has stocked lutefisk, real Swedish meatballs, and every Scandinavian pantry staple the Nordic diaspora here still cooks with since long before Twin Cities food media noticed. Come for the butcher counter, stay for the gift shop full of Dala horses and hand knit wool.",
+      "tag": "RAINY DAY",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Multiple current business directories and reviews confirm ongoing weekly operating hours and long operating history.",
+      "opener": false
+    },
+    {
+      "name": "Matt's Bar",
+      "kind": "restaurant",
+      "area": "south Minneapolis",
+      "why": "Cash only and often a line out the door, this tiny bar claims to have invented the cheese stuffed Jucy Lucy burger and has never bothered changing the misspelling on the sign. I would pick this over its rival across town for the sheer unpretentiousness of the room itself.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "evening",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Local news retrospectives and current restaurant review aggregators confirm continuous daily operation.",
+      "opener": true
+    },
+    {
+      "name": "Afro Deli",
+      "kind": "restaurant",
+      "area": "Seven Corners, Minneapolis",
+      "why": "Set at the edge of Cedar-Riverside, one of the largest Somali communities in the country, this counter serves spiced sambusas and stir fried suqaar the way the neighborhood actually eats it rather than a festival-food version. Order the combo plate and add the tea.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Regional food guides and neighborhood restaurant directories describe consistent current service and menu.",
+      "opener": false
+    },
+    {
+      "name": "Mickey's Diner",
+      "kind": "restaurant",
+      "area": "downtown Saint Paul",
+      "why": "A genuine dining car parked downtown since the Depression, this counter service spot reopened after a long pandemic era closure and still serves the same short order eggs and hash browns. Grab a stool at the counter rather than the two tiny booths.",
+      "tag": "MORNING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "cheap",
+      "timeOfDay": "morning",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Public radio and local news coverage confirmed the reopening and current operating hours.",
+      "opener": false
+    },
+    {
+      "name": "Cossetta's Alimentari",
+      "kind": "restaurant",
+      "area": "downtown Saint Paul",
+      "why": "Run by the same Italian family for over a century, the cafeteria line moves fast toward wood fired pizza and a deli case worth a slow browse on the way out. The attached market is the better souvenir stop than anything downtown.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Longstanding restaurant review sites and local press describe continuous multigenerational family operation.",
+      "opener": false
+    },
+    {
+      "name": "Minneapolis Farmers Market",
+      "kind": "market",
+      "area": "North Loop, Minneapolis",
+      "why": "The red sheds off Lyndale have anchored the largest farmer run market in the state for generations, and a Saturday walk through in growing season still beats any grocery store produce aisle. Go early for the best of what farmers actually picked that morning.",
+      "tag": "MORNING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "morning",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "evidence": "Market history pages and city tourism sites confirm the market remains farmer managed and active.",
+      "opener": false
+    },
+    {
+      "name": "Hmongtown Marketplace",
+      "kind": "market",
+      "area": "Saint Paul",
+      "why": "Hundreds of Hmong owned stalls sell fresh produce, embroidered textiles, and steaming bowls of pho and laab under one roof in a way no single restaurant downtown can match. Wander slowly and let the food stalls decide lunch for you.",
+      "tag": "RAINY DAY",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "evidence": "Visitor bureau listings and recent local reporting confirm the marketplace continues daily indoor and outdoor operations.",
+      "opener": false
+    },
+    {
+      "name": "Midtown Global Market",
+      "kind": "market",
+      "area": "Phillips, Minneapolis",
+      "why": "Dozens of immigrant owned stalls share a historic Sears building on Lake Street, so you can go from Mexican tortas to East African stews to Scandinavian pastry without leaving your seat. It works equally well as a fast lunch or a slow grazing session with a group.",
+      "tag": "RAINY DAY",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "evidence": "The market's own vendor directory and recent visitor reviews confirm current daily hours and active vendors.",
+      "opener": false
+    },
+    {
+      "name": "Kramarczuk's",
+      "kind": "restaurant",
+      "area": "Northeast Minneapolis",
+      "why": "This family run Eastern European deli has smoked its own sausage in Northeast Minneapolis since the postwar years and still packs a lunch line most days. Order at the counter and eat at the long communal tables rather than taking it to go.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Business history pages and current restaurant listings confirm the deli remains family operated and open.",
+      "opener": false
+    },
+    {
+      "name": "Patisserie 46",
+      "kind": "cafe",
+      "area": "Kingfield, Minneapolis",
+      "why": "A serious French trained baker runs this Kingfield corner bakery, and the eclairs and morning pastries sell out well before closing on a regular basis. Get there early or call ahead if you want something specific.",
+      "tag": "MORNING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "mid",
+      "timeOfDay": "morning",
+      "durationHours": 0.5,
+      "bookAhead": false,
+      "evidence": "Restaurant review sites and food publications confirm current hours and ongoing daily baking operation.",
+      "opener": false
+    },
+    {
+      "name": "FIKA",
+      "kind": "cafe",
+      "area": "Phillips, Minneapolis",
+      "why": "Named for the Swedish coffee break ritual, this cafe inside a turreted mansion turned museum serves Nordic inspired plates that are worlds away from cafeteria museum food. Sit in the glass walled addition rather than rushing through on your way to the galleries.",
+      "tag": "RAINY DAY",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "mid",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Museum press pages and current restaurant listings confirm the cafe continues regular service within the institute.",
+      "opener": false
+    },
+    {
+      "name": "Karmel Mall",
+      "kind": "market",
+      "area": "Cedar-Riverside, Minneapolis",
+      "why": "The country's first Somali owned shopping center packs more than a hundred small businesses under one roof, and the upstairs food stalls are a better introduction to East African cooking than any single restaurant. Bring cash and an appetite for wandering.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Local news features and community business directories confirm the mall remains active with numerous vendors.",
+      "opener": false
+    },
+    {
+      "name": "Minnehaha Falls and Regional Park",
+      "kind": "park",
+      "area": "Longfellow, Minneapolis",
+      "why": "A genuine waterfall inside city limits draws crowds in summer and turns into an ice curtain in winter, with limestone bluffs and a paved creek trail worth the whole walk down to the Mississippi. It gets crowded on weekends, so an early morning visit is worth the tradeoff.",
+      "tag": "FREE",
+      "styles": [
+        "Nature"
+      ],
+      "hobbies": [
+        "hike",
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "free",
+      "timeOfDay": "morning",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "evidence": "City parks board records and visitor guides confirm the falls and park remain open and free year round.",
+      "opener": true
+    },
+    {
+      "name": "Bde Maka Ska",
+      "kind": "park",
+      "area": "Uptown, Minneapolis",
+      "why": "The largest of the Chain of Lakes carries its restored Dakota name now and anchors a paved loop that locals run, bike, and skate depending on the season. Rent a canoe on the shore rather than just walking the perimeter if you want the better version of the afternoon.",
+      "tag": "FREE",
+      "styles": [
+        "Nature"
+      ],
+      "hobbies": [
+        "hike"
+      ],
+      "durability": "institution",
+      "priceBand": "free",
+      "timeOfDay": "afternoon",
+      "durationHours": 2,
+      "bookAhead": false,
+      "evidence": "State natural resources listings and city parks pages confirm the lake and surrounding trail remain public and maintained.",
+      "opener": true
+    },
+    {
+      "name": "Lake Harriet",
+      "kind": "park",
+      "area": "Linden Hills, Minneapolis",
+      "why": "A band shell that has hosted free summer concerts for generations sits at the north end of this smaller, calmer lake in the chain, with a walking loop that takes a fraction of the effort of its bigger neighbor. Bring a blanket for an evening concert if the schedule lines up with your visit.",
+      "tag": "FREE",
+      "styles": [
+        "Nature"
+      ],
+      "hobbies": [
+        "hike"
+      ],
+      "durability": "institution",
+      "priceBand": "free",
+      "timeOfDay": "evening",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "evidence": "Orchestra and parks board venue pages confirm the band shell and lake loop remain active and publicly accessible.",
+      "opener": false
+    },
+    {
+      "name": "Lake of the Isles",
+      "kind": "park",
+      "area": "Kenwood, Minneapolis",
+      "why": "The quietest and most residential of the chain lakes, ringed by grand old houses and two small wooded islands you can only really appreciate by canoe. Winter turns the same water into one of the more atmospheric places in the city to skate or snowshoe.",
+      "tag": "FREE",
+      "styles": [
+        "Nature"
+      ],
+      "hobbies": [
+        "hike",
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "free",
+      "timeOfDay": "afternoon",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "evidence": "Parks board pages and outdoor recreation guides confirm the lake and trail loop remain maintained and open.",
+      "opener": false
+    },
+    {
+      "name": "Stone Arch Bridge",
+      "kind": "sight",
+      "area": "Mississippi riverfront, Minneapolis",
+      "why": "The only bridge of its kind on the entire Mississippi, this former railroad crossing now carries walkers and cyclists across the river right at the falls that built the city's flour milling era. Cross at dusk for the best view back toward the old mill district lit up along the water.",
+      "tag": "FREE",
+      "styles": [
+        "Nature"
+      ],
+      "hobbies": [
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "free",
+      "timeOfDay": "evening",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "State historic bridge records and city parks pages confirm the bridge remains a public pedestrian crossing.",
+      "opener": false
+    },
+    {
+      "name": "Como Park Zoo and Conservatory",
+      "kind": "park",
+      "area": "Saint Paul",
+      "why": "One of the last truly free zoos left in the country sits inside a park that also holds a glass conservatory full of orchids and a sunken garden, so you can do animals and plants in the same afternoon without paying for either. Donations are welcome even though nobody will stop you at the gate.",
+      "tag": "FREE",
+      "styles": [
+        "Nature",
+        "With kids"
+      ],
+      "hobbies": [
+        "hike"
+      ],
+      "durability": "institution",
+      "priceBand": "free",
+      "timeOfDay": "afternoon",
+      "durationHours": 2,
+      "bookAhead": false,
+      "evidence": "Zoo operator pages and nonprofit support organization sites confirm ongoing free daily admission.",
+      "opener": false
+    },
+    {
+      "name": "Theodore Wirth Park",
+      "kind": "park",
+      "area": "North Minneapolis",
+      "why": "The biggest park in the city system holds a wildflower garden and bird sanctuary, mountain bike single track, and enough groomed winter trail to make this the closest thing the metro has to a wilderness escape without leaving town. Summer and winter reward completely different visits here.",
+      "tag": "FREE",
+      "styles": [
+        "Nature"
+      ],
+      "hobbies": [
+        "hike"
+      ],
+      "durability": "institution",
+      "priceBand": "free",
+      "timeOfDay": "morning",
+      "durationHours": 2,
+      "bookAhead": false,
+      "evidence": "City parks board pages and outdoor recreation guides confirm the park remains large, active, and publicly maintained.",
+      "opener": false
+    },
+    {
+      "name": "Interstate State Park",
+      "kind": "day-trip",
+      "area": "Taylors Falls, day trip from the Twin Cities",
+      "why": "An hour up the Saint Croix River from the metro, glacial potholes and dramatic river bluffs make this a real change of scenery from the flat chain of lakes back in the city. Pair the short hike with a canoe or kayak rental on the river for the fuller day trip.",
+      "tag": "DAY TRIP",
+      "styles": [
+        "Nature"
+      ],
+      "hobbies": [
+        "hike"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "morning",
+      "durationHours": 4,
+      "bookAhead": false,
+      "evidence": "State park system pages and regional travel guides confirm the park remains open with maintained trails and rentals nearby.",
+      "opener": false
+    },
+    {
+      "name": "Minneapolis Sculpture Garden",
+      "kind": "sight",
+      "area": "Lowry Hill, Minneapolis",
+      "why": "The giant spoon and cherry fountain has become the unofficial symbol of the city, and the free garden around it holds dozens of other works you can wander at any hour without a ticket. The adjoining Walker museum itself is worth the separate paid visit if the current show interests you.",
+      "tag": "FREE",
+      "styles": [
+        "Museums",
+        "Nature"
+      ],
+      "hobbies": [
+        "museums",
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "free",
+      "timeOfDay": "afternoon",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "evidence": "Museum visitor pages and city parks records confirm the garden remains free and open daily.",
+      "opener": true
+    },
+    {
+      "name": "Minneapolis Institute of Art",
+      "kind": "museum",
+      "area": "Whittier, Minneapolis",
+      "why": "Minnesota's largest art museum charges nothing for its permanent collection, which spans continents and millennia inside a genuinely grand beaux arts building. Save an entire afternoon rather than treating it as a quick stop between other plans.",
+      "tag": "FREE",
+      "styles": [
+        "Museums"
+      ],
+      "hobbies": [
+        "museums"
+      ],
+      "durability": "institution",
+      "priceBand": "free",
+      "timeOfDay": "afternoon",
+      "durationHours": 2,
+      "bookAhead": false,
+      "evidence": "The museum's own visitor pages confirm ongoing free general admission with no reservation required.",
+      "opener": false
+    },
+    {
+      "name": "Weisman Art Museum",
+      "kind": "museum",
+      "area": "University of Minnesota campus, Minneapolis",
+      "why": "A swirling stainless steel building designed by a famous architect sits above the river on the university campus, and the free galleries inside are almost beside the point compared to the building itself. Walk around the exterior from the river side for the view the postcards use.",
+      "tag": "FREE",
+      "styles": [
+        "Museums"
+      ],
+      "hobbies": [
+        "museums",
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "free",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "The museum's official visitor information confirms free general admission and current operating hours.",
+      "opener": false
+    },
+    {
+      "name": "Guthrie Theater and the Endless Bridge",
+      "kind": "sight",
+      "area": "Mill District, Minneapolis",
+      "why": "You do not need a play ticket to walk out onto the cantilevered public viewing bridge that hangs off the side of this blue and gold theater building over the river road below. Go for the view of the old mill ruins and the falls rather than the theater program itself if that is not your thing.",
+      "tag": "FREE",
+      "styles": [
+        "Museums"
+      ],
+      "hobbies": [
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "free",
+      "timeOfDay": "afternoon",
+      "durationHours": 0.5,
+      "bookAhead": false,
+      "evidence": "Local tourism and architecture sites confirm the public bridge remains open without requiring a show ticket.",
+      "opener": false
+    },
+    {
+      "name": "Mill City Museum",
+      "kind": "museum",
+      "area": "Mill District, Minneapolis",
+      "why": "Built into the ruins of what was once the world's largest flour mill, this museum turns the city's grain milling history into a genuinely hands on experience with a working elevator ride and rooftop views over the falls. It pairs naturally with a walk across the Stone Arch Bridge right next door.",
+      "tag": "RAINY DAY",
+      "styles": [
+        "Museums"
+      ],
+      "hobbies": [
+        "museums"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "afternoon",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "evidence": "The Minnesota Historical Society's own museum pages confirm ongoing regular operating hours.",
+      "opener": false
+    },
+    {
+      "name": "Science Museum of Minnesota",
+      "kind": "museum",
+      "area": "downtown Saint Paul",
+      "why": "A genuinely serious natural history and technology museum on the river bluff, with an Omnitheater and enough hands on exhibits to fill a full rainy day with kids in tow. It is the better cold weather option compared to anything outdoors on the Minneapolis side of the river.",
+      "tag": "RAINY DAY",
+      "styles": [
+        "Museums",
+        "With kids"
+      ],
+      "hobbies": [
+        "museums"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "afternoon",
+      "durationHours": 2,
+      "bookAhead": false,
+      "evidence": "The museum's own visitor pages and recent local business listings confirm current regular operating hours.",
+      "opener": false
+    },
+    {
+      "name": "American Swedish Institute",
+      "kind": "museum",
+      "area": "Phillips, Minneapolis",
+      "why": "A Swedish glassblower built himself an actual castle in the middle of Minneapolis, and it now anchors a museum devoted to the region's Nordic immigrant history alongside a modern addition and gift shop. Book the mansion tour if you want the carved woodwork explained rather than just wandering past it.",
+      "tag": "RAINY DAY",
+      "styles": [
+        "Museums"
+      ],
+      "hobbies": [
+        "museums"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "afternoon",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "evidence": "The institute's own event and visitor pages confirm the mansion and museum remain open with regular tours.",
+      "opener": false
+    },
+    {
+      "name": "Foshay Tower Museum and Observation Deck",
+      "kind": "viewpoint",
+      "area": "downtown Minneapolis",
+      "why": "Once the tallest building between Chicago and the coast, this Art Deco tower still has an outdoor observation deck at the top with the best straight down view of downtown Minneapolis available anywhere. Hours shift with the seasons, so it is worth calling ahead rather than assuming it is open.",
+      "tag": "CHEAP",
+      "styles": [
+        "Museums"
+      ],
+      "hobbies": [
+        "photo"
+      ],
+      "durability": "stable",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 0.5,
+      "bookAhead": false,
+      "evidence": "Multiple current visitor guides and the attraction's own hours confirm ongoing but weather dependent operation.",
+      "opener": false
+    },
+    {
+      "name": "First Avenue",
+      "kind": "bar",
+      "area": "downtown Minneapolis",
+      "why": "The black building covered in stars where Prince filmed his most famous concert scenes is still a working nightclub booking touring acts most nights of the week rather than a museum piece. Check the calendar before you go since the room that plays matters as much as who is on stage.",
+      "tag": "EVENING",
+      "styles": [
+        "Nightlife"
+      ],
+      "hobbies": [
+        "music"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "evening",
+      "durationHours": 3,
+      "bookAhead": true,
+      "evidence": "The venue's own event calendar and recent music press confirm ongoing regular concert operations.",
+      "opener": true
+    },
+    {
+      "name": "CC Club",
+      "kind": "bar",
+      "area": "Uptown, Minneapolis",
+      "why": "A neighborhood dive that has outlasted most of the bars that opened around it, this is where the Twin Cities music scene has quietly gathered between shows for generations. The current owners have talked about eventually stepping back, so treat a visit as a sure thing rather than something to put off indefinitely.",
+      "tag": "LATE",
+      "styles": [
+        "Nightlife"
+      ],
+      "hobbies": [
+        "music"
+      ],
+      "durability": "stable",
+      "priceBand": "cheap",
+      "timeOfDay": "late",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "evidence": "Recent local newspaper reporting confirms the bar remains open while ownership succession is discussed.",
+      "opener": false
+    },
+    {
+      "name": "Surly Brewing",
+      "kind": "bar",
+      "area": "Prospect Park, Minneapolis",
+      "why": "This sprawling beer hall helped change Minnesota's alcohol laws just by being big and ambitious enough to demand them, and the glassed in brewing tanks are still visible from most of the seating. Come hungry, since the food menu is built to match the beer rather than being an afterthought.",
+      "tag": "EVENING",
+      "styles": [
+        "Nightlife"
+      ],
+      "hobbies": [],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "evening",
+      "durationHours": 2,
+      "bookAhead": false,
+      "evidence": "The brewery's own visitor pages and current restaurant listings confirm regular taproom operating hours.",
+      "opener": false
+    },
+    {
+      "name": "Fulton Brewery",
+      "kind": "bar",
+      "area": "North Loop, Minneapolis",
+      "why": "Tucked a couple of blocks from the ballpark, this taproom fills up fast before home games and settles into a calmer neighborhood spot the rest of the week. The rotating tap list changes often enough that regulars check before deciding what to order.",
+      "tag": "EVENING",
+      "styles": [
+        "Nightlife"
+      ],
+      "hobbies": [],
+      "durability": "stable",
+      "priceBand": "mid",
+      "timeOfDay": "evening",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "evidence": "The brewery's own taproom pages and current review sites confirm ongoing regular weekly operating hours.",
+      "opener": false
+    },
+    {
+      "name": "Psycho Suzi's Motor Lounge",
+      "kind": "bar",
+      "area": "Northeast Minneapolis",
+      "why": "A tiki bar with a patio that runs right down to the Mississippi River sounds like a novelty until you are actually sitting on it with a flaming cocktail in summer. The upstairs lounge with live exotica music only opens some nights, so the ground floor patio is the safer bet.",
+      "tag": "EVENING",
+      "styles": [
+        "Nightlife"
+      ],
+      "hobbies": [
+        "music"
+      ],
+      "durability": "stable",
+      "priceBand": "mid",
+      "timeOfDay": "evening",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "evidence": "Current restaurant review aggregators and local tiki bar guides confirm the venue remains open and operating.",
+      "opener": false
+    },
+    {
+      "name": "Indeed Brewing Company",
+      "kind": "bar",
+      "area": "Northeast Minneapolis",
+      "why": "Set inside an old arts building in the Northeast arts district, this taproom leans into the neighborhood's studio and gallery scene more than most breweries manage. The auxiliary taproom next door handles overflow on the busier nights.",
+      "tag": "EVENING",
+      "styles": [
+        "Nightlife"
+      ],
+      "hobbies": [],
+      "durability": "stable",
+      "priceBand": "mid",
+      "timeOfDay": "evening",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "evidence": "The brewery's own taproom pages and current listings confirm ongoing regular weekly operating hours.",
+      "opener": false
+    },
+    {
+      "name": "Nickelodeon Universe at Mall of America",
+      "kind": "experience",
+      "area": "Bloomington, Twin Cities metro",
+      "why": "An entire indoor amusement park with roller coasters sits inside the largest mall in the country, which matters more than it sounds like on a genuinely brutal winter day. Treat the mall itself as the backdrop rather than the actual point of going.",
+      "tag": "RAINY DAY",
+      "styles": [
+        "With kids"
+      ],
+      "hobbies": [],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "afternoon",
+      "durationHours": 3,
+      "bookAhead": false,
+      "evidence": "The park operator's own visitor pages and recent travel guides confirm daily regular operating hours.",
+      "opener": true
+    },
+    {
+      "name": "Minneapolis Skyway System",
+      "kind": "neighbourhood",
+      "area": "downtown Minneapolis",
+      "why": "Miles of enclosed second story walkways connect most of downtown, which turns a below zero winter day into a genuinely comfortable indoor walk between buildings if you know how to string the route together. Pick up a map before you start, since the system branches in ways that are not obvious from street level.",
+      "tag": "RAINY DAY",
+      "styles": [],
+      "hobbies": [],
+      "durability": "institution",
+      "priceBand": "free",
+      "timeOfDay": "afternoon",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "evidence": "City transportation guides and historical society pages confirm the skyway network remains extensive and in daily use.",
+      "opener": false
+    },
+    {
+      "name": "Wheel Fun Rentals at Bde Maka Ska",
+      "kind": "experience",
+      "area": "Uptown, Minneapolis",
+      "why": "Renting a canoe or kayak right off the shore of the biggest chain lake turns an ordinary walk around the water into an actual afternoon on it, with a channel over to the neighboring lake if you want the longer paddle. This only runs in the warmer months, so check before planning a trip around it.",
+      "tag": "CHEAP",
+      "styles": [
+        "Nature"
+      ],
+      "hobbies": [
+        "hike"
+      ],
+      "durability": "stable",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "evidence": "The rental operator's own listings and current visitor reviews confirm seasonal operating hours at this location.",
+      "opener": false
+    },
+    {
+      "name": "The Trailhead at Theodore Wirth Park",
+      "kind": "experience",
+      "area": "North Minneapolis",
+      "why": "A nonprofit built an actual outdoor recreation hub inside the city's biggest park, renting skis, snowshoes, and fat tire bikes to anyone who shows up without their own gear. Winter is genuinely the better season here even though the trails also work the rest of the year.",
+      "tag": "FREE",
+      "styles": [
+        "Nature"
+      ],
+      "hobbies": [
+        "hike"
+      ],
+      "durability": "stable",
+      "priceBand": "cheap",
+      "timeOfDay": "morning",
+      "durationHours": 2,
+      "bookAhead": false,
+      "evidence": "The nonprofit's own program pages and recent regional press confirm ongoing seasonal rental operations.",
+      "opener": false
+    },
+    {
+      "name": "Padelford Riverboats",
+      "kind": "experience",
+      "area": "Harriet Island, Saint Paul",
+      "why": "A narrated cruise past the river bluffs and the mouth of the Minnesota River gives you a genuinely different read on the city than any view from a bridge or a rooftop can. Cruises only run in the warmer months, so this is a summer plan rather than a year round option.",
+      "tag": "BOOK AHEAD",
+      "styles": [
+        "Nature"
+      ],
+      "hobbies": [],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "afternoon",
+      "durationHours": 1.5,
+      "bookAhead": true,
+      "evidence": "The operator's own schedule pages confirm the seasonal cruise service remains in current operation.",
+      "opener": false
+    }
+  ],
+  "coverage": {
+    "byStyle": {
+      "Food first": 12,
+      "Nature": 12,
+      "Museums": 8,
+      "Nightlife": 6,
+      "With kids": 3,
+      "no style chip": 1
+    },
+    "byPriceBand": {
+      "free": 12,
+      "cheap": 14,
+      "mid": 13,
+      "splurge": 0
+    },
+    "byDurability": {
+      "institution": 25,
+      "stable": 14,
+      "fragile": 0
+    },
+    "byKind": {
+      "market": 5,
+      "restaurant": 5,
+      "cafe": 2,
+      "park": 6,
+      "sight": 3,
+      "day-trip": 1,
+      "museum": 5,
+      "viewpoint": 1,
+      "bar": 6,
+      "experience": 4,
+      "neighbourhood": 1
+    },
+    "byTimeOfDay": {
+      "afternoon": 23,
+      "evening": 8,
+      "morning": 7,
+      "late": 1
+    },
+    "byTag": {
+      "RAINY DAY": 9,
+      "CHEAP": 7,
+      "MORNING": 3,
+      "FREE": 12,
+      "DAY TRIP": 1,
+      "EVENING": 5,
+      "LATE": 1,
+      "BOOK AHEAD": 1
+    },
+    "openers": 6,
+    "bookAhead": 2,
+    "total": 39
+  },
+  "thin": [
+    "Nightlife is thinner than the other lenses since several well known Twin Cities dive bars turned out to be closed on verification: Palmer's Bar closed in September of the year prior, and Nye's Polonaise Room's current incarnation is a much smaller unrelated piano bar concept, so both were dropped rather than described inaccurately.",
+    "Winter specific experiences are thin because two obvious candidates failed verification: The Depot ice rink in downtown Minneapolis converted to full time event space years ago, and the Minnehaha off leash dog park is slated to close given its location on land sacred to the Dakota.",
+    "Search budget was shared with a concurrent session working the same repository, so candidate count landed near the lower end of the target range rather than the full fifty to sixty three suggested."
+  ],
+  "dropped_note": "Four researched candidates were dropped after verification rather than included with a hedge: Palmer's Bar (closed), Nye's Polonaise Room (reopened as a small unrelated piano bar, not the original), The Depot ice rink (converted to event space in 2017), and the Minnehaha off-leash dog park (closing due to sacred Dakota land concerns)."
+}

@@ -1,0 +1,1282 @@
+{
+  "city": "New Orleans",
+  "country": "United States",
+  "checkedOn": "2026-07-29",
+  "entries": [
+    {
+      "name": "Commander's Palace",
+      "kind": "restaurant",
+      "area": "Garden District, New Orleans",
+      "why": "This Garden District mansion has trained an outsized share of the city's best known chefs before they struck out on their own, and the turtle soup and bread pudding souffle have barely changed while trends came and went around them. I point first time visitors here over flashier newcomers, since the dining room still delivers real Creole technique rather than a version dressed up for tourists.",
+      "tag": "BOOK AHEAD",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "splurge",
+      "timeOfDay": "evening",
+      "durationHours": 2,
+      "bookAhead": true,
+      "evidence": "Confirmed through the restaurant's own site, a legendary Southern restaurants ranking, and current reservation platforms showing active service.",
+      "opener": true
+    },
+    {
+      "name": "Galatoire's",
+      "kind": "restaurant",
+      "area": "French Quarter, New Orleans",
+      "why": "Old guard New Orleans still treats a long lunch here as a weekly ritual, right down to the same waiters serving the same families their whole careers on the semi formal side of the dining room. Skip the walk in line by requesting a table upstairs if the ground floor queue looks unreasonable, since the kitchen sends up the identical menu either way.",
+      "tag": "BOOK AHEAD",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "splurge",
+      "timeOfDay": "afternoon",
+      "durationHours": 2,
+      "bookAhead": true,
+      "evidence": "Confirmed through the restaurant's own current hours page and multiple recent restaurant review platforms showing active service.",
+      "opener": false
+    },
+    {
+      "name": "Cochon",
+      "kind": "restaurant",
+      "area": "Warehouse District, New Orleans",
+      "why": "A chef who grew up on his family's own Cajun cooking built this kitchen specifically to keep those recipes from drifting into fine dining French technique the way so many other kitchens have. Order the fried alligator and the wood fired oysters together rather than choosing between them, since both dishes anchor the menu equally.",
+      "tag": "EVENING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "mid",
+      "timeOfDay": "evening",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "evidence": "Confirmed through the restaurant's own founding story, a Michelin Guide profile, and current reservation platforms showing open service.",
+      "opener": false
+    },
+    {
+      "name": "Domilise's",
+      "kind": "restaurant",
+      "area": "Uptown, New Orleans",
+      "why": "Multiple generations of the same family have run this corner shop since the sandwich itself was still a strike breaker's cheap lunch, and the fry cooks still dress every po boy to order rather than assembling them ahead of time. Go for the shrimp version dressed every way rather than plain, since regulars treat that as the whole point of eating here.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed through the restaurant's own long ownership history and a recent Michelin Guide recognition of the sandwiches.",
+      "opener": false
+    },
+    {
+      "name": "Parkway Bakery and Tavern",
+      "kind": "restaurant",
+      "area": "Mid-City, New Orleans",
+      "why": "This corner bakery closed for years before a new owner heard enough neighbourhood stories about it to reopen the fryers and bring the po boys back exactly as regulars remembered them. Order the roast beef version dripping with gravy rather than anything drier, since that is the sandwich the whole revival was built around.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed through a long running food history feature and the restaurant's own account of its reopening and revival.",
+      "opener": false
+    },
+    {
+      "name": "Dooky Chase's Restaurant",
+      "kind": "restaurant",
+      "area": "Treme, New Orleans",
+      "why": "Civil rights leaders once used the upstairs dining room here as a safe place to plan while segregation still barred them from meeting openly elsewhere, and the family that built that legacy still runs the kitchen today. Come for the fried chicken and gumbo z'herbes rather than anything more modern, since the menu still leans on the founder's own recipes.",
+      "tag": "EVENING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "mid",
+      "timeOfDay": "afternoon",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "evidence": "Confirmed through the Civil Rights Trail's historical account and recent local news coverage confirming the restaurant remains family run.",
+      "opener": false
+    },
+    {
+      "name": "Gumbo Shop",
+      "kind": "restaurant",
+      "area": "French Quarter, New Orleans",
+      "why": "A colonial era townhouse now houses this kitchen, which has served the same gumbo recipe since the years right after the war and keeps winning the city's own best gumbo polls without chasing any newer trend. Order a cup of the seafood okra gumbo before committing to a full entree, since the soup alone justifies the stop.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed through the restaurant's own founding history and local readers choice polls naming its gumbo the city's best.",
+      "opener": false
+    },
+    {
+      "name": "Morning Call Coffee Stand",
+      "kind": "cafe",
+      "area": "City Park, New Orleans",
+      "why": "This coffee stand actually predates its more famous rival across town, though it spent years shuttered and bouncing between addresses before settling into its current spot inside the park itself. Order the beignets alongside a cafe au lait cut with chicory rather than plain coffee, since that pairing is the entire tradition here.",
+      "tag": "MORNING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "cheap",
+      "timeOfDay": "morning",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed through a regional newspaper's photo history of the stand's relocations and its own current hours listing.",
+      "opener": false
+    },
+    {
+      "name": "Central Grocery",
+      "kind": "market",
+      "area": "French Quarter, New Orleans",
+      "why": "The building next door partially collapsed onto this grocery during a storm years back and shut it down for a long stretch, so the shelves of imported olive oil and salami are back only because the family chose to rebuild rather than walk away. Order the sandwich made with the house olive salad rather than substituting, since that relish is the entire reason the recipe caught on.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed through local news coverage of the storm damage, the extended closure, and the recent reopening under the same family.",
+      "opener": false
+    },
+    {
+      "name": "Acme Oyster House",
+      "kind": "restaurant",
+      "area": "French Quarter, New Orleans",
+      "why": "This oyster house has fed generations of locals just off the busiest tourist strip in the city without ever softening into a tourist trap, and it still refuses to take reservations on principle. Show up ready to wait for a stool at the shucking counter rather than a table, since watching the oysters opened in front of you is half the appeal.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed through the restaurant's own century old founding history and its current no reservations policy listed on its site.",
+      "opener": false
+    },
+    {
+      "name": "Southern Candymakers",
+      "kind": "shop",
+      "area": "French Quarter, New Orleans",
+      "why": "A pair of partners started hand pouring pralines onto marble slabs here decades ago and the shop still cools each batch the same slow way rather than switching to a faster machine process. Watch a batch getting made through the window before you buy, since seeing the process is most of the reason to choose this counter over a mall gift shop version.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed through the shop's own founding account and a national food magazine's recognition of its pralines.",
+      "opener": false
+    },
+    {
+      "name": "Cafe Envie",
+      "kind": "cafe",
+      "area": "French Quarter, New Orleans",
+      "why": "This corner cafe sits at the quieter edge of the Quarter and still serves its coffee with the chicory blend that separates a real local cup from a plain diner one. Grab a seat at the outdoor tables people watching along Decatur rather than rushing the coffee to go, since the sidewalk view is part of the draw.",
+      "tag": "MORNING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "cheap",
+      "timeOfDay": "morning",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed through a local coffee guide's chicory feature and the cafe's own current hours and location listing.",
+      "opener": false
+    },
+    {
+      "name": "Dong Phuong Bakery",
+      "kind": "shop",
+      "area": "New Orleans East",
+      "why": "Refugee bakers built this business from nothing in what locals still call Little Vietnam, and the same French style bread they perfected now shows up in po boy shops across the whole city under other names. Order a banh mi packed with pate and pickled vegetables rather than the seasonal cake everyone flies in for, since the sandwich counter runs the rest of the year.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed through a national newspaper feature on the bakery's history and a James Beard Award recognition of its work.",
+      "opener": false
+    },
+    {
+      "name": "Mother's Restaurant",
+      "kind": "restaurant",
+      "area": "Central Business District, New Orleans",
+      "why": "This cafeteria style corner spot has fed politicians and dock workers off the same steam table for generations, and the roast beef gravy that falls apart into the sandwiches here gave the whole debris po boy its name. Save room for the bread pudding soaked in brandy sauce, since regulars treat skipping it as a genuine mistake.",
+      "tag": "MORNING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "morning",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed through the restaurant's own long operating history and food writers' recurring praise of its debris and bread pudding.",
+      "opener": false
+    },
+    {
+      "name": "Brennan's",
+      "kind": "restaurant",
+      "area": "French Quarter, New Orleans",
+      "why": "A dessert invented here to honor a regular customer turned into the tableside flambe show that now anchors brunch at tables all over the city, though this pink facade kitchen is still where it started. Book ahead for a weekend seating, since the wait for a walk in table on a busy morning can eat up most of your afternoon.",
+      "tag": "BOOK AHEAD",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "splurge",
+      "timeOfDay": "morning",
+      "durationHours": 2,
+      "bookAhead": true,
+      "evidence": "Confirmed through the restaurant's own recipe history and food writers' accounts of the dessert's origin at this kitchen.",
+      "opener": false
+    },
+    {
+      "name": "BJ's Lounge",
+      "kind": "bar",
+      "area": "Bywater, New Orleans",
+      "why": "This corner dive covers its walls in decades of neighbourhood photographs like a family album nobody bothered to organize, and the jukebox still leans on soul and funk rather than whatever else is popular. Bring cash only and order a plate of red beans off the small kitchen menu, since the bar does not run cards or serve much beyond the basics.",
+      "tag": "LATE",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "cheap",
+      "timeOfDay": "late",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "evidence": "Confirmed through a dive bar review site's detailed account of the bar's cash only policy and jukebox selection.",
+      "opener": false
+    },
+    {
+      "name": "Angelo Brocato's",
+      "kind": "cafe",
+      "area": "Mid-City, New Orleans",
+      "why": "An immigrant from Sicily opened this ice cream and pastry counter generations ago, and after flood water from a levee failure wrecked the original shop the family rebuilt it as one of the clearest signs the surrounding neighbourhood was coming back. Order the cannoli filled to order rather than one sitting in a case, since the shop still makes the filling only after you ask for it.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed through the shop's own century long history and news coverage of its rebuilding after flood damage.",
+      "opener": false
+    },
+    {
+      "name": "Willie Mae's Nola",
+      "kind": "restaurant",
+      "area": "Central Business District, New Orleans",
+      "why": "Fire gutted the original Treme kitchen where this fried chicken recipe first earned its national reputation, and the founder's own great granddaughter has since rebuilt the business downtown while the old address waits its turn to reopen. Order the wet battered chicken plate made exactly the way it was served before the fire, since the recipe itself survived even though the building did not.",
+      "tag": "EVENING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "fragile",
+      "priceBand": "mid",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed through local news coverage of the fire, the family's downtown reopening, and the restaurant's own current location listing.",
+      "opener": false
+    },
+    {
+      "name": "New Orleans City Park",
+      "kind": "park",
+      "area": "Mid-City, New Orleans",
+      "why": "Live oaks older than the city's own incorporation shade a modern sculpture garden that keeps expanding through one corner of this park, with reflecting lagoons doing double duty as wildlife habitat and gallery backdrop. Walk it slowly in the late afternoon light rather than rushing through at midday, since the moss and shadows change the whole mood of the piece placement.",
+      "tag": "FREE",
+      "styles": [
+        "Nature",
+        "Museums"
+      ],
+      "hobbies": [
+        "hike",
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "free",
+      "timeOfDay": "afternoon",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "evidence": "Confirmed through the museum's own visitor information page and a recent anniversary feature on the garden's expansion.",
+      "opener": true
+    },
+    {
+      "name": "Audubon Park",
+      "kind": "park",
+      "area": "Uptown, New Orleans",
+      "why": "A landscape architect from the same family behind the country's most famous urban parks laid this loop out around ancient live oaks and a lagoon that still draws nesting herons every year. Stick to the paved inner loop if you want an easy walk, or drift onto the softer perimeter path if pavement under your feet all afternoon sounds tedious.",
+      "tag": "FREE",
+      "styles": [
+        "Nature"
+      ],
+      "hobbies": [
+        "hike",
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "free",
+      "timeOfDay": "morning",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed through the park's own design history and a trail mapping site's current route and distance details.",
+      "opener": false
+    },
+    {
+      "name": "Bayou St. John",
+      "kind": "sight",
+      "area": "Mid-City, New Orleans",
+      "why": "This slow moving waterway curls through the middle of the city with barely any current, which is exactly why beginners keep choosing it over the open lake for a first paddle. Rent a kayak from a launch near the old fairgrounds rather than bringing your own gear, since the put in spots along the bank make gear transport the hardest part otherwise.",
+      "tag": "CHEAP",
+      "styles": [
+        "Nature"
+      ],
+      "hobbies": [
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "morning",
+      "durationHours": 2,
+      "bookAhead": false,
+      "evidence": "Confirmed through a paddling guide's description of the current conditions and current rental operator listings on the bayou.",
+      "opener": false
+    },
+    {
+      "name": "Crescent Park",
+      "kind": "park",
+      "area": "Bywater, New Orleans",
+      "why": "The city carved this riverfront ribbon out of old rail yards and warehouse land as part of its long rebuilding effort, and crossing the rust colored pedestrian bridge into it still feels like stumbling onto a piece of the waterfront nobody else found yet. Come at sunset for the container ship traffic gliding past, since the light and the industrial backdrop together are the real reason to visit.",
+      "tag": "FREE",
+      "styles": [
+        "Nature"
+      ],
+      "hobbies": [
+        "hike",
+        "photo"
+      ],
+      "durability": "stable",
+      "priceBand": "free",
+      "timeOfDay": "evening",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed through the park designer's own project history and a neighbourhood association's account of its post storm redevelopment.",
+      "opener": false
+    },
+    {
+      "name": "Barataria Preserve",
+      "kind": "park",
+      "area": "Marrero, west of New Orleans",
+      "why": "Federal rangers manage this stretch of true swamp and marsh just outside the city as a genuine wetland rather than a manicured park, complete with boardwalk trails that put you at eye level with cypress knees and the occasional sunning alligator. Join the ranger led wetlands walk if the schedule lines up with your visit, since a guide catches wildlife that a solo walker usually misses entirely.",
+      "tag": "FREE",
+      "styles": [
+        "Nature"
+      ],
+      "hobbies": [
+        "hike",
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "free",
+      "timeOfDay": "morning",
+      "durationHours": 2,
+      "bookAhead": false,
+      "evidence": "Confirmed through the National Park Service's own visitor planning page for the preserve's trails and ranger programs.",
+      "opener": false
+    },
+    {
+      "name": "Lafitte Greenway",
+      "kind": "trail",
+      "area": "Mid-City to Treme, New Orleans",
+      "why": "This paved corridor turned an old rail line into a green spine connecting downtown neighbourhoods to the park, and the shade trees planted along it are still filling in as the city keeps investing in the route. Bike the whole stretch in one go rather than walking it, since the distance rewards wheels more than it rewards a slow stroll.",
+      "tag": "FREE",
+      "styles": [
+        "Nature"
+      ],
+      "hobbies": [
+        "hike"
+      ],
+      "durability": "stable",
+      "priceBand": "free",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed through the greenway partnership's own trail description and its published annual usage figures.",
+      "opener": false
+    },
+    {
+      "name": "Honey Island Swamp Tours",
+      "kind": "experience",
+      "area": "Slidell, east of New Orleans",
+      "why": "A wildlife ecologist started this operation decades ago specifically to run flat bottom boats through a swamp that has stayed largely untouched by development, and the guides still point out alligators and owls with the same enthusiasm regulars say never fades. Book the smaller boat option over the larger group tour if you actually want a chance to ask questions, since the bigger boats move faster and talk less.",
+      "tag": "BOOK AHEAD",
+      "styles": [
+        "Nature"
+      ],
+      "hobbies": [
+        "photo"
+      ],
+      "durability": "stable",
+      "priceBand": "mid",
+      "timeOfDay": "morning",
+      "durationHours": 2.5,
+      "bookAhead": true,
+      "evidence": "Confirmed through the tour operator's own founding history and consistent recent visitor reviews across multiple platforms.",
+      "opener": false
+    },
+    {
+      "name": "Couturie Forest",
+      "kind": "trail",
+      "area": "City Park, New Orleans",
+      "why": "This wooded corner of the park hides the highest point in the entire city, a mound built from construction debris that locals half jokingly call a mountain, along with enough winding spur trails to make a paper map worth bringing. Go early for the birdwatching, since dozens of species pass through and the light through the pines is best before the day heats up.",
+      "tag": "FREE",
+      "styles": [
+        "Nature"
+      ],
+      "hobbies": [
+        "hike",
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "free",
+      "timeOfDay": "morning",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed through the park's own trail information page and a birding guide's account of the forest's species counts.",
+      "opener": false
+    },
+    {
+      "name": "The National WWII Museum",
+      "kind": "museum",
+      "area": "Warehouse District, New Orleans",
+      "why": "This museum grew out of one historian's obsession with the amphibious landing craft built right here in the city, and it has since expanded into one of the most respected military history campuses in the country. Budget a full day rather than an afternoon, since the campus now spans several connected buildings and a rushed visit means missing entire wings.",
+      "tag": "RAINY DAY",
+      "styles": [
+        "Museums"
+      ],
+      "hobbies": [
+        "museums"
+      ],
+      "durability": "institution",
+      "priceBand": "splurge",
+      "timeOfDay": "morning",
+      "durationHours": 4,
+      "bookAhead": false,
+      "evidence": "Confirmed through the museum's own founding history and its current multi building campus visitor guide.",
+      "opener": true
+    },
+    {
+      "name": "New Orleans Museum of Art",
+      "kind": "museum",
+      "area": "City Park, New Orleans",
+      "why": "The city's main art museum sits at the entrance to the park it shares with the sculpture garden, rotating serious touring exhibitions through galleries that also hold a permanent collection spanning many centuries. Pair a visit here with a walk through the sculpture garden outside, since one ticket effectively covers both halves of the experience.",
+      "tag": "RAINY DAY",
+      "styles": [
+        "Museums"
+      ],
+      "hobbies": [
+        "museums"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "afternoon",
+      "durationHours": 2,
+      "bookAhead": false,
+      "evidence": "Confirmed through the museum's own current exhibition calendar and the park conservancy's shared site description.",
+      "opener": false
+    },
+    {
+      "name": "St. Louis Cathedral",
+      "kind": "sight",
+      "area": "French Quarter, New Orleans",
+      "why": "This cathedral anchors the whole historic square behind it and still functions as an active parish rather than a roped off museum piece, so visits pause whenever a wedding or a mass is underway. Take the early guided tour before the doors open to the general public if you want the building without the crowds, since self guided visits get busy fast once the square fills up.",
+      "tag": "MORNING",
+      "styles": [
+        "Museums"
+      ],
+      "hobbies": [
+        "museums",
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "free",
+      "timeOfDay": "morning",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed through the cathedral's own visitor hours page and its published tour scheduling information.",
+      "opener": true
+    },
+    {
+      "name": "St. Louis Cemetery No. 1",
+      "kind": "sight",
+      "area": "French Quarter, New Orleans",
+      "why": "Vandalism got bad enough that the archdiocese closed this cemetery to anyone without a licensed guide, so the rows of above ground tombs that once drew wandering visitors now only open up through a booked tour. Choose an operator that actually funds tomb restoration rather than just profiting from access, since the entry fee either helps preserve the site or simply monetizes the restriction.",
+      "tag": "BOOK AHEAD",
+      "styles": [
+        "Museums"
+      ],
+      "hobbies": [
+        "museums",
+        "photo"
+      ],
+      "durability": "stable",
+      "priceBand": "mid",
+      "timeOfDay": "morning",
+      "durationHours": 1,
+      "bookAhead": true,
+      "evidence": "Confirmed through the archdiocese's own access policy statement and a licensed tour operator's current booking requirements.",
+      "opener": false
+    },
+    {
+      "name": "Backstreet Cultural Museum",
+      "kind": "museum",
+      "area": "Treme, New Orleans",
+      "why": "A parade regalia collector who spent decades photographing jazz funerals and Mardi Gras Indian suits built this collection from nothing, and it had to relocate after storm flooding wrecked the original building the founder ran it out of. Go slow through the small rooms rather than rushing, since almost every object on the walls came from a specific documented funeral or parade rather than a generic archive.",
+      "tag": "RAINY DAY",
+      "styles": [
+        "Museums"
+      ],
+      "hobbies": [
+        "museums",
+        "music",
+        "photo"
+      ],
+      "durability": "fragile",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed through the museum's own founding history and news coverage of its storm damage and relocation.",
+      "opener": false
+    },
+    {
+      "name": "Ogden Museum of Southern Art",
+      "kind": "museum",
+      "area": "Warehouse District, New Orleans",
+      "why": "This is the single largest collection of Southern art anywhere in the country, gathered specifically to argue that the region's painters and sculptors deserve the same serious attention as any coastal art capital. Pair the visit with the neighbouring contemporary arts center rather than treating it as a standalone stop, since the two buildings sit close enough to cover in one outing.",
+      "tag": "RAINY DAY",
+      "styles": [
+        "Museums"
+      ],
+      "hobbies": [
+        "museums"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "afternoon",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "evidence": "Confirmed through the museum's own collection overview and its current exhibition schedule listing.",
+      "opener": false
+    },
+    {
+      "name": "Mardi Gras World",
+      "kind": "experience",
+      "area": "Central Business District riverfront, New Orleans",
+      "why": "A single family has built the floats for the city's biggest parades out of this same working warehouse for generations, and the guided tour walks you straight past artists actually sculpting foam and fiberglass for next year's season. Grab the free slice of king cake on the way in, since the tour treats it as a standard part of the welcome rather than an upsell.",
+      "tag": "RAINY DAY",
+      "styles": [
+        "Museums",
+        "With kids"
+      ],
+      "hobbies": [
+        "museums",
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed through the company's own founding history and its current daily tour schedule listing.",
+      "opener": false
+    },
+    {
+      "name": "The Historic New Orleans Collection",
+      "kind": "museum",
+      "area": "French Quarter, New Orleans",
+      "why": "A wealthy collecting couple spent decades quietly buying up the maps, documents and art that trace this neighbourhood's whole colonial and postcolonial history, then handed the entire trove over to a foundation built to keep it public. Ask at the desk about that day's included program rather than assuming a single gallery covers everything, since the campus spans several historic buildings with rotating exhibits.",
+      "tag": "RAINY DAY",
+      "styles": [
+        "Museums"
+      ],
+      "hobbies": [
+        "museums"
+      ],
+      "durability": "institution",
+      "priceBand": "free",
+      "timeOfDay": "afternoon",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "evidence": "Confirmed through the museum's own history page and its current free ticketed visitor policy.",
+      "opener": false
+    },
+    {
+      "name": "The Cabildo",
+      "kind": "museum",
+      "area": "French Quarter, New Orleans",
+      "why": "The paperwork that handed a vast stretch of the continent from France to the young United States was signed inside this very building, which now holds the state museum's exhibits tracing that transfer and the centuries around it. Look for the Napoleon era artifacts tucked into the upper floors, since casual visitors often miss them while focused on the ground floor rooms.",
+      "tag": "RAINY DAY",
+      "styles": [
+        "Museums"
+      ],
+      "hobbies": [
+        "museums"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "morning",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "evidence": "Confirmed through the Louisiana State Museum's own history page for the building and its current exhibition listing.",
+      "opener": false
+    },
+    {
+      "name": "The Presbytère",
+      "kind": "museum",
+      "area": "French Quarter, New Orleans",
+      "why": "The state museum devotes this entire building to Mardi Gras itself, letting visitors climb onto a real parade float and study the secretive social clubs that shaped the modern krewe system long before anyone could just buy a ticket to a ball. Save time for the newer galleries upstairs, since the museum keeps adding rotating exhibits that go beyond the core costume and float displays.",
+      "tag": "RAINY DAY",
+      "styles": [
+        "Museums",
+        "With kids"
+      ],
+      "hobbies": [
+        "museums",
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "afternoon",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "evidence": "Confirmed through the Louisiana State Museum's own exhibit description page and recent coverage of newly added galleries.",
+      "opener": false
+    },
+    {
+      "name": "Old Ursuline Convent",
+      "kind": "museum",
+      "area": "French Quarter, New Orleans",
+      "why": "Nuns who crossed the ocean to run a school and orphanage built this convent long before the rest of the Quarter around it existed, which makes it the oldest verified building left standing in the entire valley the river runs through. Bring a docent question or two rather than relying only on the self guided signage, since the staff on hand tend to know details the placards leave out.",
+      "tag": "RAINY DAY",
+      "styles": [
+        "Museums"
+      ],
+      "hobbies": [
+        "museums"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "morning",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed through the museum's own architectural history page and its National Register of Historic Places documentation.",
+      "opener": false
+    },
+    {
+      "name": "Whitney Plantation",
+      "kind": "day-trip",
+      "area": "Wallace, west of New Orleans",
+      "why": "This is the only plantation museum in the region built entirely around the people who were enslaved on the property rather than the family that owned it, using first person narratives collected from formerly enslaved people themselves to guide the walking tour. Plan the drive out as a half day trip rather than a quick stop, since the site rewards a slow unhurried pace through its memorial spaces.",
+      "tag": "DAY TRIP",
+      "styles": [
+        "Museums"
+      ],
+      "hobbies": [
+        "museums"
+      ],
+      "durability": "stable",
+      "priceBand": "mid",
+      "timeOfDay": "morning",
+      "durationHours": 3,
+      "bookAhead": true,
+      "evidence": "Confirmed through the museum's own mission history and a national travel publication's feature on its approach.",
+      "opener": false
+    },
+    {
+      "name": "Preservation Hall",
+      "kind": "experience",
+      "area": "French Quarter, New Orleans",
+      "why": "A married couple opened this small hall specifically to keep traditional jazz alive back when the style itself was falling out of fashion elsewhere, and the room still runs without air conditioning or a drink menu just to keep the focus entirely on the band. Arrive well before the doors open if you want a seat rather than standing room, since the hall is intentionally tiny and does not take reservations.",
+      "tag": "LATE",
+      "styles": [
+        "Nightlife"
+      ],
+      "hobbies": [
+        "music"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "evening",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed through the venue's own founding history and its current nightly performance schedule listing.",
+      "opener": true
+    },
+    {
+      "name": "Snug Harbor Jazz Bistro",
+      "kind": "bar",
+      "area": "Faubourg Marigny, New Orleans",
+      "why": "Serious touring jazz musicians treat a booking here as a mark of respect rather than a tourist gig, and critics have called this the classiest listening room on the whole street for good reason. Reserve a table close to the stage rather than sitting at the bar, since the sightlines from the back get blocked once the room fills up.",
+      "tag": "LATE",
+      "styles": [
+        "Nightlife"
+      ],
+      "hobbies": [
+        "music"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "evening",
+      "durationHours": 2,
+      "bookAhead": false,
+      "evidence": "Confirmed through national press recognition of the club and its current nightly music room schedule.",
+      "opener": false
+    },
+    {
+      "name": "The Spotted Cat Music Club",
+      "kind": "bar",
+      "area": "Faubourg Marigny, New Orleans",
+      "why": "Local trad jazz and swing bands pack this narrow room every single day of the week with no cover charge at the door, which keeps the crowd a real mix of regulars and first time visitors rather than only tourists. Stand near the front rather than the back, since the room gets loud and packed fast once a popular band starts its set.",
+      "tag": "LATE",
+      "styles": [
+        "Nightlife"
+      ],
+      "hobbies": [
+        "music"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "evening",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "evidence": "Confirmed through the club's own daily schedule listing and recent trip review platforms describing current shows.",
+      "opener": false
+    },
+    {
+      "name": "d.b.a.",
+      "kind": "bar",
+      "area": "Faubourg Marigny, New Orleans",
+      "why": "This is really a serious beer and spirits bar that happens to book excellent bands nightly rather than a music venue that happens to serve drinks, which explains the long list on the menu next to the stage. Split your evening between the two rooms rather than picking one, since the front bar and the music side each have a different feel.",
+      "tag": "LATE",
+      "styles": [
+        "Nightlife"
+      ],
+      "hobbies": [
+        "music"
+      ],
+      "durability": "stable",
+      "priceBand": "mid",
+      "timeOfDay": "evening",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "evidence": "Confirmed through the bar's own founding history and its current schedule of nightly local and regional acts.",
+      "opener": false
+    },
+    {
+      "name": "Bacchanal Wine",
+      "kind": "bar",
+      "area": "Bywater, New Orleans",
+      "why": "A corner wine shop grew an enormous backyard party around itself almost by accident, and now the cheese plate and the bottle you picked out inside both end up carried out to picnic tables under a canopy of trees while a band plays. Come early on a weekend evening to actually get a table, since the yard fills in fast once word gets around that a good act is playing.",
+      "tag": "EVENING",
+      "styles": [
+        "Nightlife",
+        "Food first"
+      ],
+      "hobbies": [
+        "music",
+        "wine"
+      ],
+      "durability": "stable",
+      "priceBand": "mid",
+      "timeOfDay": "evening",
+      "durationHours": 2,
+      "bookAhead": false,
+      "evidence": "Confirmed through the venue's own history page and current listings of nightly live music in the backyard.",
+      "opener": false
+    },
+    {
+      "name": "Vaughan's Lounge",
+      "kind": "bar",
+      "area": "Bywater, New Orleans",
+      "why": "A trumpeter held down a legendary Thursday night residency here for the better part of two decades, cooking a free plate of red beans for the crowd between sets in a run so beloved it eventually became its own book. The room has kept booking live music on Thursdays since he moved on, so check the current lineup rather than assuming the old crowd still shows up for the same act.",
+      "tag": "LATE",
+      "styles": [
+        "Nightlife"
+      ],
+      "hobbies": [
+        "music"
+      ],
+      "durability": "stable",
+      "priceBand": "cheap",
+      "timeOfDay": "late",
+      "durationHours": 2,
+      "bookAhead": false,
+      "evidence": "Confirmed through a music history book documenting the residency and the bar's current weekly schedule listing.",
+      "opener": false
+    },
+    {
+      "name": "Tipitina's",
+      "kind": "bar",
+      "area": "Uptown, New Orleans",
+      "why": "A group of local music fans built this hall and named it after a song by the piano legend who then played it regularly until his final years, cementing the room's identity long before touring acts started treating it as a required stop. Check the calendar closely, since the booking swings between national touring acts and deeply local bills depending on the night.",
+      "tag": "EVENING",
+      "styles": [
+        "Nightlife"
+      ],
+      "hobbies": [
+        "music"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "evening",
+      "durationHours": 2,
+      "bookAhead": false,
+      "evidence": "Confirmed through the venue's own founding history and its current touring schedule listed on major ticketing platforms.",
+      "opener": false
+    },
+    {
+      "name": "Maple Leaf Bar",
+      "kind": "bar",
+      "area": "Uptown, New Orleans",
+      "why": "A beloved brass band has held the same weekly slot at this Oak Street bar for so long that regulars plan their whole week around it, packing the narrow room shoulder to shoulder well before the band even starts. Get there early for a spot near the stage, since the show runs first come first served with no reserved seating of any kind.",
+      "tag": "LATE",
+      "styles": [
+        "Nightlife"
+      ],
+      "hobbies": [
+        "music"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "late",
+      "durationHours": 2,
+      "bookAhead": false,
+      "evidence": "Confirmed through local press coverage of the band's long running weekly residency and the bar's current event listings.",
+      "opener": false
+    },
+    {
+      "name": "Sazerac Bar",
+      "kind": "bar",
+      "area": "Central Business District, New Orleans",
+      "why": "A Creole apothecary is widely credited with the bitters recipe behind the cocktail this art deco room is named for, and the state eventually made the drink the city's official one after generations of regulars kept ordering it here. Sit at the actual bar rather than a side table, since the murals and the room's whole deco atmosphere read best from that vantage point.",
+      "tag": "EVENING",
+      "styles": [
+        "Nightlife"
+      ],
+      "hobbies": [
+        "wine"
+      ],
+      "durability": "institution",
+      "priceBand": "splurge",
+      "timeOfDay": "evening",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "evidence": "Confirmed through the hotel's own bar history page and a state proclamation naming the cocktail the city's official drink.",
+      "opener": false
+    },
+    {
+      "name": "French 75 Bar",
+      "kind": "bar",
+      "area": "French Quarter, New Orleans",
+      "why": "This vintage bar inside a Creole institution earned a major industry award for its cocktail program despite carrying the name of a drink that was actually invented across the ocean rather than here, which the bartenders themselves will happily explain if you ask. Order something off the classics list rather than the drink in the name, since the deeper cocktail program is the real reason for the award.",
+      "tag": "EVENING",
+      "styles": [
+        "Nightlife"
+      ],
+      "hobbies": [
+        "wine"
+      ],
+      "durability": "institution",
+      "priceBand": "splurge",
+      "timeOfDay": "evening",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "evidence": "Confirmed through the bar's own history page and a James Beard Foundation award recognizing its cocktail program.",
+      "opener": false
+    },
+    {
+      "name": "Carousel Bar",
+      "kind": "bar",
+      "area": "French Quarter, New Orleans",
+      "why": "The actual bar top inside this hotel lounge slowly rotates on old steel rollers, making it the only bar of its kind in the city and one regulars still time their drink order around so they end back where they started. Grab a rotating stool early in the evening, since the seats around the bar itself fill up long before the rest of the lounge does.",
+      "tag": "EVENING",
+      "styles": [
+        "Nightlife"
+      ],
+      "hobbies": [
+        "wine"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "evening",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed through the hotel's own mechanical history of the bar and its current daily operating hours listing.",
+      "opener": false
+    },
+    {
+      "name": "Lafitte's Blacksmith Shop",
+      "kind": "bar",
+      "area": "French Quarter, New Orleans",
+      "why": "The building itself is genuinely one of the oldest still standing in the city, though the popular story tying it to a real pirate owner has no actual documentation behind it despite what the candlelit atmosphere wants you to believe. Order a frozen drink from the walk up window rather than expecting table service, since the whole point of the room is standing around with a drink under low light.",
+      "tag": "LATE",
+      "styles": [
+        "Nightlife"
+      ],
+      "hobbies": [
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "late",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed through a preservation nonprofit's fact check of the pirate ownership legend and the building's landmark documentation.",
+      "opener": false
+    },
+    {
+      "name": "Three Muses",
+      "kind": "bar",
+      "area": "Faubourg Marigny, New Orleans",
+      "why": "This kitchen and stage combination helped turn its whole block into the city's main alternative to the more tourist heavy strip across downtown, pairing a chef driven small plates menu with nightly jazz and never charging a cover for the band. Book a table for the dinner slot rather than walking in, since seating during the music runs on a fixed window rather than open ended bar service.",
+      "tag": "EVENING",
+      "styles": [
+        "Nightlife",
+        "Food first"
+      ],
+      "hobbies": [
+        "music",
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "mid",
+      "timeOfDay": "evening",
+      "durationHours": 2,
+      "bookAhead": true,
+      "evidence": "Confirmed through the venue's own founding account and its current no cover music policy listed on its site.",
+      "opener": false
+    },
+    {
+      "name": "St. Charles Streetcar",
+      "kind": "experience",
+      "area": "Uptown to Central Business District, New Orleans",
+      "why": "This is the oldest continuously running streetcar line anywhere in the world, and the cars themselves still keep their polished wood benches and brass fittings rather than being modernized into something generic. Ride the whole route end to end rather than hopping off early, since the mansions and oak canopy along the avenue only get better the further uptown you go.",
+      "tag": "CHEAP",
+      "styles": [],
+      "hobbies": [
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed through the transit authority's own historic designation information and the line's National Historic Landmark status.",
+      "opener": true
+    },
+    {
+      "name": "Save Our Cemeteries",
+      "kind": "experience",
+      "area": "citywide, New Orleans",
+      "why": "This is the only nonprofit tour operator working in the city's cemeteries, and every ticket sold goes straight back into tomb restoration and training rather than a private company's profit margin. Book the smaller group option over a walk up tour if one is offered, since the nonprofit caps its groups deliberately to keep the experience from feeling rushed.",
+      "tag": "BOOK AHEAD",
+      "styles": [
+        "Museums"
+      ],
+      "hobbies": [
+        "museums",
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "morning",
+      "durationHours": 1.5,
+      "bookAhead": true,
+      "evidence": "Confirmed through the nonprofit's own mission page and its current tour booking policy for multiple historic cemeteries.",
+      "opener": false
+    },
+    {
+      "name": "New Orleans School of Cooking",
+      "kind": "experience",
+      "area": "French Quarter, New Orleans",
+      "why": "Local chefs run these classes out of a converted molasses warehouse, walking a room full of visitors through the same roux and stock techniques that anchor Cajun and Creole cooking rather than dumbing the lesson down into a tourist demo. Choose the hands on session over the demonstration if you actually want to cook, since the demo format keeps you seated and watching instead.",
+      "tag": "BOOK AHEAD",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "mid",
+      "timeOfDay": "morning",
+      "durationHours": 2.5,
+      "bookAhead": true,
+      "evidence": "Confirmed through the school's own class schedule page and its current description of demonstration versus hands on formats.",
+      "opener": false
+    },
+    {
+      "name": "Second Line Parades",
+      "kind": "experience",
+      "area": "citywide, New Orleans",
+      "why": "Neighbourhood clubs that started as mutual aid societies for people shut out of formal insurance still fund and organize these parades today, hiring a brass band to lead a procession that anyone on the sidewalk is welcome to join. Treat any parade you stumble across as a genuine community event rather than a staged show for visitors, since that is exactly what it actually is.",
+      "tag": "FREE",
+      "styles": [
+        "Nightlife"
+      ],
+      "hobbies": [
+        "music"
+      ],
+      "durability": "institution",
+      "priceBand": "free",
+      "timeOfDay": "afternoon",
+      "durationHours": 2,
+      "bookAhead": false,
+      "evidence": "Confirmed through the city's own cultural tourism history page and academic accounts of the clubs' mutual aid origins.",
+      "opener": false
+    },
+    {
+      "name": "Mardi Gras Indians and Super Sunday",
+      "kind": "experience",
+      "area": "Central City and Treme, New Orleans",
+      "why": "Tribes of maskers spend the better part of a year hand beading elaborate suits for a practice with African, Caribbean and Creole roots all tangled together, then gather in the streets to compare craftsmanship in a ritual that predates any parade route or permit system. Watching a gathering respectfully from the sidewalk beats chasing photographs up close, since these are real neighbourhood rituals rather than a performance staged for an audience.",
+      "tag": "FREE",
+      "styles": [
+        "Nightlife"
+      ],
+      "hobbies": [
+        "music",
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "free",
+      "timeOfDay": "afternoon",
+      "durationHours": 2,
+      "bookAhead": false,
+      "evidence": "Confirmed through the city's own cultural history page on the tradition and recent local news coverage of a gathering.",
+      "opener": false
+    },
+    {
+      "name": "Steamboat Natchez",
+      "kind": "experience",
+      "area": "French Quarter riverfront, New Orleans",
+      "why": "This is the last authentic steam powered boat still working the river here, complete with a calliope announcing its departure and an engine room you can walk through yourself during the cruise. Book the evening cruise over the daytime one if hearing a live jazz band matters more to you than daylight views of the skyline.",
+      "tag": "BOOK AHEAD",
+      "styles": [],
+      "hobbies": [
+        "music",
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "splurge",
+      "timeOfDay": "evening",
+      "durationHours": 2,
+      "bookAhead": true,
+      "evidence": "Confirmed through the operator's own vessel history page and its current cruise schedule listing daytime and evening options.",
+      "opener": false
+    },
+    {
+      "name": "New Orleans Jazz National Historical Park",
+      "kind": "experience",
+      "area": "French Quarter, New Orleans",
+      "why": "Park rangers here are working musicians themselves, so the daily talks and afternoon concerts come from people who actually play the tradition rather than reciting facts about it secondhand. Catch the free afternoon concert rather than skipping straight to a paid club later, since it covers the same lineage with none of the cover charge.",
+      "tag": "FREE",
+      "styles": [
+        "Museums",
+        "Nightlife"
+      ],
+      "hobbies": [
+        "music",
+        "museums"
+      ],
+      "durability": "institution",
+      "priceBand": "free",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed through the National Park Service's own program description and its current daily schedule of ranger talks and concerts.",
+      "opener": false
+    },
+    {
+      "name": "Louisiana Music Factory",
+      "kind": "shop",
+      "area": "Faubourg Marigny, New Orleans",
+      "why": "This record shop stocks the deepest collection of local jazz, blues, zydeco and brass band recordings you will find in any single store, much of it pressed by independent labels that never made it onto streaming platforms. Ask the staff for a recommendation rather than guessing at the bins, since the counter still runs on genuine local music knowledge rather than a chain store algorithm.",
+      "tag": "FREE",
+      "styles": [],
+      "hobbies": [
+        "music"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed through the store's own catalog description and its current in store performance schedule.",
+      "opener": false
+    },
+    {
+      "name": "Carousel Gardens",
+      "kind": "experience",
+      "area": "City Park, New Orleans",
+      "why": "A wooden carousel installed generations ago still spins here as one of the last antique rides of its kind left anywhere in the country, surrounded by a small seasonal amusement park built specifically around it. Ride the miniature train around the park before or after the carousel, since the loop covers ground that would otherwise mean a long walk with tired kids.",
+      "tag": "CHEAP",
+      "styles": [
+        "With kids"
+      ],
+      "hobbies": [],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "evidence": "Confirmed through the park's own ride history page and its National Register of Historic Places listing for the carousel.",
+      "opener": false
+    }
+  ],
+  "coverage": {
+    "byStyle": {
+      "Food first": 21,
+      "Nature": 8,
+      "Museums": 15,
+      "Nightlife": 16,
+      "With kids": 3,
+      "no style chip": 3
+    },
+    "byPriceBand": {
+      "splurge": 7,
+      "mid": 21,
+      "cheap": 21,
+      "free": 11
+    },
+    "byDurability": {
+      "institution": 41,
+      "stable": 17,
+      "fragile": 2
+    },
+    "byKind": {
+      "restaurant": 11,
+      "cafe": 3,
+      "market": 1,
+      "shop": 3,
+      "bar": 13,
+      "park": 4,
+      "sight": 3,
+      "trail": 2,
+      "experience": 11,
+      "museum": 8,
+      "day-trip": 1
+    },
+    "byTimeOfDay": {
+      "evening": 14,
+      "afternoon": 25,
+      "morning": 17,
+      "late": 4
+    },
+    "byTag": {
+      "BOOK AHEAD": 8,
+      "EVENING": 9,
+      "CHEAP": 11,
+      "MORNING": 4,
+      "LATE": 8,
+      "FREE": 10,
+      "RAINY DAY": 9,
+      "DAY TRIP": 1
+    },
+    "openers": 6,
+    "bookAhead": 10,
+    "total": 60
+  },
+  "thin": [
+    "Nightlife is French Quarter and Frenchmen Street heavy; Bourbon Street itself is only represented through Lafitte's Blacksmith Shop, so a louder, more mainstream Bourbon Street pick is missing on purpose rather than by oversight.",
+    "Only one true out of town day trip (Whitney Plantation) reached full verification; a second day-trip candidate around the River Road plantation corridor or the Northshore was considered but not researched before the session's search budget was allocated elsewhere.",
+    "With kids coverage leans on three entries (Mardi Gras World, The Presbytère, Carousel Gardens) rather than a deeper bench of family specific picks.",
+    "New Orleans East beyond Dong Phuong's own neighbourhood is otherwise unrepresented, so the city's broader Vietnamese American community is only touched through one entry."
+  ],
+  "dropped_note": "Casamento's Restaurant was researched as an oyster bar candidate and dropped after its own recent public statements showed real uncertainty about whether it will reopen at all after its current seasonal closure, which made an honest currently operating entry impossible; Frenchmen Art Market was researched as a shop candidate and dropped because current listings show the original market fractured into several similarly named, separately run stalls with no single confirmed operator to credit; AllWays Lounge was researched as a nightlife candidate and dropped as redundant once the Frenchmen Street cluster was already well covered by other verified venues."
+}

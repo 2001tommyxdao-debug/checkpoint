@@ -1,0 +1,111 @@
+{
+  "city": "Tokyo",
+  "checkedOn": "2026-07-29",
+  "hotels": [
+    {
+      "name": "Shibuya Tokyu REI Hotel",
+      "area": "Shibuya",
+      "priceBand": "budget",
+      "why": "Simple, comfortable rooms just minutes from Shibuya Crossing.",
+      "bookAhead": false
+    },
+    {
+      "name": "Tokyo Bay Maihama Hotel First Resort",
+      "area": "Near Tokyo Disneyland",
+      "priceBand": "budget",
+      "why": "Basic resort-style rooms with easy access to Disneyland for less.",
+      "bookAhead": false
+    },
+    {
+      "name": "Park Hotel Tokyo",
+      "area": "Shiodome/Ginza",
+      "priceBand": "mid",
+      "why": "Art-filled rooms with skyline views and quick access to Shiodome Station.",
+      "bookAhead": false
+    },
+    {
+      "name": "Onyado Nono Asakusa Hot Springs",
+      "area": "Asakusa",
+      "priceBand": "mid",
+      "why": "Natural hot spring baths on site with old-Tokyo neighborhood charm.",
+      "bookAhead": false
+    },
+    {
+      "name": "Park Hyatt Tokyo",
+      "area": "Shinjuku",
+      "priceBand": "luxury",
+      "why": "Iconic high-floor city views made famous by 'Lost in Translation'.",
+      "bookAhead": true
+    },
+    {
+      "name": "Aman Tokyo",
+      "area": "Otemachi",
+      "priceBand": "luxury",
+      "why": "Minimalist urban sanctuary occupying the top floors of an Otemachi tower.",
+      "bookAhead": true
+    },
+    {
+      "name": "The Ritz-Carlton, Tokyo",
+      "area": "city centre",
+      "priceBand": "luxury",
+      "why": "Top of Midtown Tower with Fuji views; clears 1c even midweek.",
+      "bookAhead": true,
+      "priceEstimate": "$1,100-1,800/night (award-chart estimate, not live)",
+      "source": "marriott loyalty program award chart"
+    },
+    {
+      "name": "Courtyard Tokyo Station",
+      "area": "city centre",
+      "priceBand": "budget",
+      "why": "Steps from Tokyo Station; points hold value on weekends and holidays.",
+      "bookAhead": false,
+      "priceEstimate": "$280-380/night (award-chart estimate, not live)",
+      "source": "marriott loyalty program award chart"
+    },
+    {
+      "name": "Conrad Tokyo",
+      "area": "city centre",
+      "priceBand": "mid",
+      "why": "Shiodome tower with bay views; cherry blossom and autumn dates are when to redeem.",
+      "bookAhead": false,
+      "priceEstimate": "$400-700/night (award-chart estimate, not live)",
+      "source": "hilton loyalty program award chart"
+    },
+    {
+      "name": "Andaz Tokyo Toranomon Hills",
+      "area": "city centre",
+      "priceBand": "luxury",
+      "why": "Cat 7 - book off-peak weekdays at 25k when cash spikes past $600 during cherry blossom and autumn.",
+      "bookAhead": true,
+      "priceEstimate": "$520/night (award-chart estimate, not live)",
+      "source": "hyatt loyalty program award chart"
+    },
+    {
+      "name": "The Prince Park Tower Tokyo",
+      "area": "city centre",
+      "priceBand": "mid",
+      "why": "Shiba Park tower with Tokyo Tower views; check pricing after the two 2026 Japan devaluations.",
+      "bookAhead": false,
+      "priceEstimate": "$250-600/night (award-chart estimate, not live)",
+      "source": "choice loyalty program award chart"
+    },
+    {
+      "name": "Comfort Hotel Tokyo Kiyosumi Shirakawa",
+      "area": "city centre",
+      "priceBand": "budget",
+      "why": "Post-devaluation Tokyo is 20-30k - only worth it on sold-out Golden Week or marathon dates.",
+      "bookAhead": false,
+      "priceEstimate": "$130/night (award-chart estimate, not live)",
+      "source": "choice loyalty program award chart"
+    },
+    {
+      "name": "ibis Tokyo Shinjuku",
+      "area": "city centre",
+      "priceBand": "budget",
+      "why": "The value floor in practice - small rooms, same 2c per point as Raffles, which is the whole model.",
+      "bookAhead": false,
+      "priceEstimate": "$130/night (award-chart estimate, not live)",
+      "source": "accor loyalty program award chart"
+    }
+  ]
+}

@@ -1,0 +1,96 @@
+{
+  "park": "Shenandoah National Park",
+  "states": [
+    "Virginia"
+  ],
+  "checkedOn": "2026-07-29",
+  "overview": "Shenandoah is built around Skyline Drive, a roughly 105-mile scenic road running the entire length of the park along the Blue Ridge crest, with numbered mile markers (0 at Front Royal to 105 near Waynesboro/Rockfish Gap) that almost every trailhead references. First-time visitors should expect a mix of easy overlook strolls, waterfall hikes, and one genuinely hard rock scramble (Old Rag), plus common black bears and, if visiting in October, heavy leaf-peeping traffic on the Drive.",
+  "importantToKnow": [
+    "Skyline Drive is the park's spine: a ~105-mile road with mile markers 0 (Front Royal, north end) to 105 (near Waynesboro, south end), and nearly every trailhead below is described by its milepost.",
+    "Black bears are common throughout the park; NPS asks visitors to store all food and scented items in bear-proof lockers or a locked vehicle and never leave food or coolers unattended at trailheads or campsites.",
+    "Old Rag requires an advance $2 day-use ticket (booked on recreation.gov) from March 1 through November 30, in addition to a park entrance pass; tickets are not required in December, January, or February.",
+    "Fall foliage, usually peaking in mid-to-late October, is the park's busiest season and can make Skyline Drive bumper-to-bumper on October weekends; visiting on a weekday or entering via the Swift Run or Rockfish Gap entrances helps avoid the worst of it.",
+    "The best times to visit are spring (March-May) for wildflowers and thinner crowds, and fall (September-November) for foliage; summer is hot and humid at lower elevations, and winter can bring snow/ice closures on sections of Skyline Drive.",
+    "As of July 1, 2025 the park moved to fully cashless fee collection — only credit/debit or mobile payment is accepted at entrance stations, so bring a card, not cash."
+  ],
+  "hikes": [
+    {
+      "name": "Limberlost Trail",
+      "trailhead": "Skyline Drive Mile 43",
+      "distanceMiles": 1.3,
+      "type": "loop",
+      "difficulty": "easy",
+      "elevationGainFeet": 130,
+      "estimatedTimeHours": 0.75,
+      "why": "This is the park's fully accessible option: a flat, crushed-greenstone boardwalk-and-bridge loop through a quiet hemlock/hardwood forest, good for wheelchairs, strollers, or anyone wanting scenery without elevation gain.",
+      "importantToKnow": "Pets are not allowed on this trail; it's a designated kids TRACK trail with interpretive signage. Bears do pass through this area, so don't leave food unattended at the trailhead.",
+      "evidence": "NPS official trail page cross-checked against AllTrails aggregate data, which shows a slightly different but consistent distance/elevation reading."
+    },
+    {
+      "name": "Stony Man",
+      "trailhead": "Skyline Drive Mile 41.7 (Stony Man parking area)",
+      "distanceMiles": 1.6,
+      "type": "out-and-back",
+      "difficulty": "easy",
+      "elevationGainFeet": 340,
+      "estimatedTimeHours": 1,
+      "why": "A short climb on the Appalachian Trail to a rocky overlook that NPS rates as its easiest summit view in the park, with a payoff (Shenandoah Valley and Massanutten Mountain panorama) well out of proportion to the effort.",
+      "importantToKnow": "Pets are not allowed on this trail. The rocky summit outcrops have real exposure at the edges, so keep kids close, and this area sees black bear activity in warmer months.",
+      "evidence": "NPS official trail page cross-checked against AllTrails aggregate data (both agree on roughly 1.5-1.6 miles round trip and 320-340 feet of gain)."
+    },
+    {
+      "name": "Dark Hollow Falls",
+      "trailhead": "Skyline Drive Mile 50.7",
+      "distanceMiles": 1.4,
+      "type": "out-and-back",
+      "difficulty": "moderate",
+      "elevationGainFeet": 440,
+      "estimatedTimeHours": 1,
+      "why": "The closest waterfall to Skyline Drive and the most-traveled trail in the park, dropping to a 70-foot cascade over basalt ledges; it's short, but the return climb is steep enough that it earns its moderate rating.",
+      "importantToKnow": "Rocks near the falls are slick when wet; this is bear country, and the trail's popularity means the small parking area fills early on weekends and during fall foliage.",
+      "evidence": "NPS official trail page cross-checked against AllTrails aggregate data and multiple independent trail guides, all reporting matching 1.4 mi / 440 ft figures."
+    },
+    {
+      "name": "Whiteoak Canyon to Upper Falls",
+      "trailhead": "Skyline Drive Mile 42.6 (Whiteoak Canyon parking area)",
+      "distanceMiles": 4.7,
+      "type": "out-and-back",
+      "difficulty": "moderate",
+      "elevationGainFeet": 980,
+      "estimatedTimeHours": 2.75,
+      "why": "Reaches the park's tallest and arguably most dramatic waterfall without committing to the full 10-mile, 2,400-plus-foot-gain canyon-to-valley-floor trail, making it the more realistic choice for most day hikers.",
+      "importantToKnow": "Start from the Skyline Drive mile 42.6 lot, not the separate Route 600 boundary parking area in Madison County, which has a history of periodic closures for road and bridge repair. Black bears frequent this canyon; secure food and pack out trash.",
+      "evidence": "NPS official trail page cross-checked against AllTrails aggregate data, both converging on roughly 4.6-4.7 miles round trip and 980-1,040 feet of gain."
+    },
+    {
+      "name": "Hawksbill Summit via Lower Hawksbill Trail",
+      "trailhead": "Skyline Drive Mile 45.5 (Hawksbill Gap parking area)",
+      "distanceMiles": 1.7,
+      "type": "out-and-back",
+      "difficulty": "moderate",
+      "elevationGainFeet": 690,
+      "estimatedTimeHours": 1.25,
+      "why": "The shortest, most direct route to the highest point in the park (about 4,050 feet), trading a steeper climb for a much shorter distance than the Upper Hawksbill or Appalachian Trail approaches.",
+      "importantToKnow": "The direct route is steep and rocky underfoot; the summit viewing platform is exposed and windy. Bears are regularly seen in this area, especially in berry season.",
+      "evidence": "NPS official trail page cross-checked against AllTrails aggregate data, which independently report the same 1.7 mi / 690 ft figures for this route."
+    },
+    {
+      "name": "Old Rag Mountain Circuit",
+      "trailhead": "Old Rag parking area off Route 600 near Nethers, VA (eastern boundary access, not off Skyline Drive)",
+      "distanceMiles": 9.4,
+      "type": "loop",
+      "difficulty": "strenuous",
+      "elevationGainFeet": 2348,
+      "estimatedTimeHours": 7.5,
+      "why": "The park's signature hike and most popular destination: a mile-long boulder scramble up the Ridge Trail to a 360-degree summit, descending via the Saddle Trail and Weakley Hollow Fire Road. Reserve this for a full day and good weather, not a quick add-on.",
+      "importantToKnow": "Requires a separate $2 Old Rag day-use ticket (booked in advance on recreation.gov) from March 1 through November 30, plus the standard park entrance pass; no ticket is needed December-February. The main parking lot is undergoing paving/entrance-station construction through roughly November 2026, so use Lot 2 or the overflow lot on Nethers Road. This is prime bear habitat and the scramble sections require using both hands, so pack accordingly and start early.",
+      "evidence": "NPS official trail page and current NPS news release on the ticketing program, cross-checked against AllTrails aggregate data (which reports a slightly higher 9.3 mi / 2,598 ft, within normal source variance)."
+    }
+  ],
+  "thin": [
+    "Backcountry camping permits, campground-specific bear box coverage, and winter road-closure patterns on Skyline Drive are not covered here.",
+    "Distance and elevation figures vary by 5-10% between NPS and AllTrails for several trails (typical GPS/measurement variance); this file uses the NPS figure as primary where both were available.",
+    "Only 6 of the park's roughly 500 miles of trails are represented; other well-known hikes (Bearfence Rock Scramble, Riprap Trail, South River Falls) were not verified for this file and are not included."
+  ],
+  "dropped_note": "Considered including the full Whiteoak Canyon-to-Cedar Run loop as a second strenuous option, but the connecting Whiteoak-Cedar Run Link Trail is permanently closed due to flood damage and the alternate reroute's exact distance/elevation figures were not consistently reported across sources, so it was dropped in favor of the shorter, cleanly-verified Whiteoak Canyon to Upper Falls out-and-back."
+}

@@ -1,0 +1,95 @@
+{
+  "park": "Bryce Canyon National Park",
+  "states": [
+    "Utah"
+  ],
+  "checkedOn": "2026-07-29",
+  "overview": "Bryce Canyon is a high plateau park built around a natural amphitheater of orange and pink hoodoo spires, and its defining fact is elevation: the rim sits 8,000-9,000+ feet up, which is unusually high for a Utah desert park. First-time visitors should know that this makes Bryce noticeably cooler than Zion or the surrounding red-rock country in summer, but also means real winter snow and ice on trails for much of the year and a genuine chance of feeling short of breath or lightheaded even on an easy walk.",
+  "importantToKnow": [
+    "The rim of the Bryce Amphitheater runs roughly 8,000-8,300 feet, climbing to about 9,115 feet at Rainbow Point at the south end of the park road; at 8,000 feet, effective oxygen is only about 75% of sea level, and shortness of breath, headache, and fatigue are the most common visitor complaints reported at the park's first-aid station, so pacing and hydration matter even on short hikes.",
+    "Because of that elevation, Bryce is one of the few desert-adjacent parks where summer is genuinely pleasant: highs typically run in the 73-79F range at the rim, roughly 10-20 degrees cooler than nearby Zion, even as surrounding lower-elevation desert bakes.",
+    "The park runs a free, seasonal shuttle (2026 season April 3 - October 18, operated by Red Canyon Transit) connecting the visitor center to the main amphitheater viewpoints and trailheads roughly every 15 minutes; riding it is strongly recommended in summer since parking at Sunrise, Sunset, and Bryce Points fills quickly.",
+    "Winter snowfall averages close to 100 inches at this elevation, and trail conditions swing dramatically by season: after fresh snow many trails require snowshoes, and once packed down they become icy enough that microspikes or other traction devices (sold at the park) are genuinely necessary on the steeper below-rim trails well into spring.",
+    "As of mid-2026, the Wall Street side of the classic Navajo Loop is subject to a scheduled partial closure (Monday-Thursday, 6 a.m. to noon) for trail stabilization work for the rest of the season, while the Two Bridges side of the loop remains open; hikers should check the park's current conditions page the day of their visit rather than assume the full loop is open.",
+    "May through early October is generally the most comfortable and fully-open window (mild temperatures, all trailhead roads open), while late May and September offer a good balance of good weather and thinner crowds."
+  ],
+  "hikes": [
+    {
+      "name": "Rim Trail (Sunrise Point to Sunset Point)",
+      "trailhead": "Sunrise Point or Sunset Point",
+      "distanceMiles": 1.2,
+      "type": "out-and-back",
+      "difficulty": "easy",
+      "elevationGainFeet": 85,
+      "estimatedTimeHours": 0.75,
+      "why": "This is the easiest way to see the main amphitheater's hoodoo views without descending below the rim, and it is paved and largely flat, making it the obvious pick for anyone short on time, adjusting to the elevation, or hiking with kids.",
+      "importantToKnow": "The paved segment between these two points is essentially flat with minimal elevation change; it is open year-round but can still ice over in winter, and the shuttle serves both endpoints so it can also be walked one-way and ridden back.",
+      "evidence": "NPS official Rim Trail page (which lists the Sunrise-Sunset paved segment as roughly 0.5 miles one-way with about 34 feet of gain) cross-checked against AllTrails' aggregate listing for the same out-and-back segment."
+    },
+    {
+      "name": "Mossy Cave Trail",
+      "trailhead": "Mossy Cave Trailhead, Highway 12 (north end of park)",
+      "distanceMiles": 0.8,
+      "type": "out-and-back",
+      "difficulty": "easy",
+      "elevationGainFeet": 150,
+      "estimatedTimeHours": 1,
+      "why": "This short walk to a waterfall and a small cave sits in a different, quieter part of the park away from the main amphitheater crowds, and does not require entering through the main fee booths, making it a good low-effort add-on to a Bryce day.",
+      "importantToKnow": "Open year-round and the least altitude-sensitive hike in this list since it stays near the highway rather than climbing toward the higher rim points; it gets busy between roughly 10 a.m. and 6 p.m., so early or late visits are recommended.",
+      "evidence": "NPS official trail page cross-checked against AllTrails aggregate data, which reports a slightly shorter distance and lower elevation gain but agrees this is a short, easy out-and-back."
+    },
+    {
+      "name": "Queen's Garden Trail",
+      "trailhead": "Sunrise Point",
+      "distanceMiles": 1.8,
+      "type": "out-and-back",
+      "difficulty": "moderate",
+      "elevationGainFeet": 450,
+      "estimatedTimeHours": 1.5,
+      "why": "NPS describes this as the least difficult of the trails that actually descend into the amphitheater among the hoodoos, so it is the pick for visitors who want the below-rim experience without committing to a longer loop.",
+      "importantToKnow": "The trail drops from the rim and climbs back out, so it has real, if moderate, elevation change; expect ice and packed snow on the descent and switchbacks outside the summer months, and start early in summer since there is little shade below the rim.",
+      "evidence": "NPS official trail page cross-checked against AllTrails aggregate data for the same trail and trailhead."
+    },
+    {
+      "name": "Navajo Loop and Queen's Garden Combined Trail",
+      "trailhead": "Sunset Point (or Sunrise Point)",
+      "distanceMiles": 2.9,
+      "type": "loop",
+      "difficulty": "moderate",
+      "elevationGainFeet": 625,
+      "estimatedTimeHours": 2.5,
+      "why": "This combined loop links Bryce's two most iconic below-rim trails, passing Thor's Hammer, Queen Victoria, and the Wall Street slot section, and is the standard recommendation over doing either trail alone because it covers the park's signature scenery in one loop.",
+      "importantToKnow": "As of mid-2026 the Wall Street side of the Navajo Loop portion is closed Monday-Thursday from 6 a.m. to noon for trail stabilization work for the rest of the season, while the Two Bridges side of the loop stays open; check the park's current conditions page before relying on the classic Wall Street route, and expect ice on shaded switchbacks outside summer.",
+      "evidence": "NPS official Queen's Garden/Navajo combination trail page cross-checked against AllTrails aggregate data, which reports a very close distance (about 3.0 miles) and elevation gain (about 646 feet)."
+    },
+    {
+      "name": "Peekaboo Loop Trail",
+      "trailhead": "Bryce Point",
+      "distanceMiles": 5.5,
+      "type": "loop",
+      "difficulty": "strenuous",
+      "elevationGainFeet": 1560,
+      "estimatedTimeHours": 3.5,
+      "why": "This loop goes deeper into the amphitheater than Queen's Garden or Navajo Loop, reaching formations like the Wall of Windows and the Cathedral, and is a better full below-rim loop than Navajo alone for hikers wanting more distance and less foot traffic.",
+      "importantToKnow": "Rated strenuous by NPS due to rapid elevation change and switchbacks with grades up to 27%; the trail is shared with horse and mule trips in summer, and can be inaccessible in mid-winter under deep snow, so this is best planned for the warmer months.",
+      "evidence": "NPS official trail page cross-checked against AllTrails aggregate data, which shows some variation in reported elevation gain depending on route variant but agrees on the overall distance and strenuous rating."
+    },
+    {
+      "name": "Fairyland Loop Trail",
+      "trailhead": "Fairyland Point",
+      "distanceMiles": 8,
+      "type": "loop",
+      "difficulty": "strenuous",
+      "elevationGainFeet": 1716,
+      "estimatedTimeHours": 4.5,
+      "why": "This is the longest and least crowded of Bryce's day hikes, dropping below the rim past Boat Mesa and the Tower Bridge formation for a quieter, more solitary version of the amphitheater scenery than the busier Navajo/Queen's Garden loop.",
+      "importantToKnow": "Rated strenuous by NPS for its length and elevation change; the access road to Fairyland Point closes seasonally in winter (hikers can substitute a start from Sunrise Point in that season), and there is little shade, so an early start and extra water matter in summer heat.",
+      "evidence": "NPS official trail page cross-checked against AllTrails aggregate data, which reports a very similar distance (about 8.1 miles) though a somewhat lower elevation-gain figure, likely due to differing measurement methodology."
+    }
+  ],
+  "thin": [
+    "Under-the-Rim Trail and other backcountry/overnight routes are not covered here; this file focuses on maintained day hikes.",
+    "Exact current hour-by-hour shuttle wait times and real-time trail ice conditions change day to day and were not independently re-verified beyond the sources cited above; check the park's current conditions page on the day of a visit."
+  ],
+  "dropped_note": "No hikes were dropped outright, but the Wall Street side of the Navajo Loop is flagged rather than presented as unconditionally open, since current sources show a scheduled partial closure through the rest of the 2026 season."
+}

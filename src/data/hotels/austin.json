@@ -1,0 +1,57 @@
+{
+  "city": "Austin",
+  "checkedOn": "2026-07-29",
+  "hotels": [
+    {
+      "name": "The Driskill",
+      "area": "Downtown",
+      "priceBand": "luxury",
+      "why": "Historic 1886 landmark with a grand lobby that's practically an Austin institution.",
+      "bookAhead": false
+    },
+    {
+      "name": "Hotel Saint Cecilia",
+      "area": "South Congress",
+      "priceBand": "luxury",
+      "why": "Rock-and-roll boutique bungalows with a small, exclusive room count.",
+      "bookAhead": true
+    },
+    {
+      "name": "Fairmont Austin",
+      "area": "Downtown",
+      "priceBand": "luxury",
+      "why": "Large modern high-rise close to Rainey Street and the convention center.",
+      "bookAhead": false
+    },
+    {
+      "name": "Hotel Van Zandt",
+      "area": "Rainey Street",
+      "priceBand": "mid",
+      "why": "Music-district location with a lively bar scene right outside the door.",
+      "bookAhead": false
+    },
+    {
+      "name": "South Congress Hotel",
+      "area": "South Congress",
+      "priceBand": "mid",
+      "why": "Trendy boutique steps from SoCo's shops, murals, and food trucks.",
+      "bookAhead": false
+    },
+    {
+      "name": "Orangewood Inn & Suites Midtown",
+      "area": "Midtown",
+      "priceBand": "budget",
+      "why": "Simple, comfortable budget option favored by business travelers.",
+      "bookAhead": false
+    },
+    {
+      "name": "Miraval Austin",
+      "area": "city centre",
+      "priceBand": "luxury",
+      "why": "All-inclusive wellness resort - meals, classes and a $175 spa credit included.",
+      "bookAhead": true,
+      "priceEstimate": "$1,400/night (award-chart estimate, not live)",
+      "source": "hyatt loyalty program award chart"
+    }
+  ]
+}

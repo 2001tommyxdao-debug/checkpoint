@@ -1,0 +1,107 @@
+{
+  "park": "Mount Rainier National Park",
+  "states": [
+    "Washington"
+  ],
+  "checkedOn": "2026-07-29",
+  "overview": "Mount Rainier is an active (though dormant) volcano and one of the most heavily glaciated peaks in the Lower 48, ringed by subalpine wildflower meadows at Paradise and Sunrise that sit right at the edge of a genuinely hazardous landscape. First-time visitors should know that the high country has a short hiking season with snow lingering into July some years, that weather at elevation can turn to whiteout conditions fast even in summer, and that certain river valleys carry real lahar and glacial-outburst-flood risk.",
+  "importantToKnow": [
+    "Mount Rainier has no timed-entry or vehicle-reservation system in 2026 (the pilot program used in 2024-2025 at the Paradise and Sunrise corridors was cancelled); visitors simply pay the entrance fee at the gate, though the park is managing parking directly and popular lots at Paradise and Sunrise still fill by mid-morning on summer weekends.",
+    "High-elevation trails have a short hiking season: snow can linger into July some years, especially on north-facing sections near Burroughs Mountain, though as of mid-to-late July 2026 the Sunrise-area trails and Paradise (snow stake reading 0 inches on July 25, 2026) were reported clear and in good condition.",
+    "The park sits on an active volcano with more glacial ice than any other Cascade peak, and certain river valleys (notably the Puyallup, Nisqually, and White River drainages) carry a real, documented risk of lahars and sudden glacial outburst floods, which are most likely during hot, dry spells or heavy rain and can occur with little warning.",
+    "Weather at elevation changes quickly: clear meadows at Paradise or Sunrise can turn to wind, rain, or whiteout fog within an hour even in mid-summer, so carry layers and be ready to turn back regardless of season.",
+    "Access roads are seasonal and weather-dependent: Sunrise Road and the Chinook Pass (SR 410)/Cayuse Pass (SR 123) corridor typically open in late May to late June and close for the season by early October, so several of the hikes below are only reachable for a few months each year.",
+    "Best overall season is July through September, when Sunrise and Paradise are fully open, subalpine wildflowers peak, and trail conditions are most reliable; early July can still have residual snow on the higher routes."
+  ],
+  "hikes": [
+    {
+      "name": "Nisqually Vista Trail",
+      "trailhead": "Paradise",
+      "distanceMiles": 1.2,
+      "type": "loop",
+      "difficulty": "easy",
+      "elevationGainFeet": 200,
+      "estimatedTimeHours": 0.75,
+      "why": "This paved loop is the easiest way to get a real Mount Rainier view without committing to the crowds or elevation of the Skyline Trail, ending at an overlook of the Nisqually Glacier and its valley.",
+      "importantToKnow": "Stroller-friendly but not fully wheelchair accessible due to a short stair section near the start; weather at Paradise can shift quickly even on an easy walk, so bring a layer.",
+      "evidence": "NPS official trail page cross-checked against AllTrails aggregate data, both reporting essentially the same 1.1-1.2 mile loop and roughly 200 feet of gain."
+    },
+    {
+      "name": "Trail of the Shadows",
+      "trailhead": "Longmire",
+      "distanceMiles": 0.7,
+      "type": "loop",
+      "difficulty": "easy",
+      "elevationGainFeet": 20,
+      "estimatedTimeHours": 0.25,
+      "why": "A flat, low-key loop past bubbling mineral springs and a historic homestead cabin replica, this is the best short leg-stretch option for visitors based at Longmire or arriving via the Nisqually Entrance.",
+      "importantToKnow": "Open essentially year-round since it sits at the low-elevation Longmire area; still, check current conditions after storms since standing water can form on parts of the trail.",
+      "evidence": "The Mountaineers and Washington Trails Association trail guides cross-checked against AllTrails aggregate data, which agree on the 0.7-mile loop distance and roughly 20 feet of elevation gain."
+    },
+    {
+      "name": "Naches Peak Loop",
+      "trailhead": "Tipsoo Lake, off SR 410 near Chinook Pass",
+      "distanceMiles": 3.75,
+      "type": "loop",
+      "difficulty": "moderate",
+      "elevationGainFeet": 575,
+      "estimatedTimeHours": 2.25,
+      "why": "This loop circles Naches Peak along the Pacific Crest Trail, crossing between national forest and national park land for alpine lake views, wildflower meadows, and a Mount Rainier viewpoint without the crowds of the Paradise side of the park.",
+      "importantToKnow": "Only reachable once Chinook Pass (SR 410) and Cayuse Pass (SR 123) open for the season, typically late May; go clockwise so Mount Rainier stays in front of you rather than at your back for most of the hike.",
+      "evidence": "Washington Trails Association trail guide cross-checked against AllTrails aggregate data, which report figures (roughly 3.75-4.2 miles and 575-660 feet of gain) that agree within a normal margin."
+    },
+    {
+      "name": "Mount Fremont Lookout",
+      "trailhead": "Sunrise",
+      "distanceMiles": 5.6,
+      "type": "out-and-back",
+      "difficulty": "moderate",
+      "elevationGainFeet": 900,
+      "estimatedTimeHours": 3,
+      "why": "This is the best short hike from Sunrise for a big destination payoff, climbing through meadows and rocky ridgeline to one of the park's four surviving 1930s fire lookouts, with sweeping views north toward the Sourdough Ridge and Grand Park.",
+      "importantToKnow": "Exposed, mostly shade-free ridgeline hiking means weather and sun exposure can change fast; only accessible once Sunrise Road opens for the season (typically late June to early July).",
+      "evidence": "NPS official trail page cross-checked against AllTrails aggregate data, both reporting approximately 5.6-6.0 miles round trip and roughly 900-1,236 feet of elevation gain."
+    },
+    {
+      "name": "Burroughs Mountain (First Burroughs)",
+      "trailhead": "Sunrise",
+      "distanceMiles": 4.7,
+      "type": "out-and-back",
+      "difficulty": "moderate",
+      "elevationGainFeet": 900,
+      "estimatedTimeHours": 3,
+      "why": "First Burroughs gets hikers onto real alpine tundra with an up-close view of Mount Rainier's Emmons Glacier for less distance and elevation gain than pushing on to Second or Third Burroughs, making it a good moderate option from the same trailhead.",
+      "importantToKnow": "A snowfield on the approach can linger into early summer some years; as of mid-July 2026 hikers reported dry, clear trail conditions, but conditions should be checked close to the visit since this section sits above 6,000 feet.",
+      "evidence": "NPS official trail page cross-checked against independent trail guides, which converge on roughly 4.7-4.8 miles round trip and about 900 feet of elevation gain to First Burroughs."
+    },
+    {
+      "name": "Burroughs Mountain (Second Burroughs)",
+      "trailhead": "Sunrise",
+      "distanceMiles": 7,
+      "type": "out-and-back",
+      "difficulty": "strenuous",
+      "elevationGainFeet": 1150,
+      "estimatedTimeHours": 4.5,
+      "why": "Pushing on past First Burroughs to Second Burroughs adds real vertical and exposed ridge walking for a view down into Glacier Basin and a far more expansive look at Mount Rainier's north side than the shorter version of this hike offers.",
+      "importantToKnow": "Narrow, rocky trail with steep drop-offs in places, and a snowfield can linger into early summer on the approach; this is genuinely high alpine terrain above 7,000 feet where weather and wind can change quickly, so confirm current conditions before setting out.",
+      "evidence": "NPS official trail page (reporting roughly 7 miles and 1,150 feet of gain) cross-checked against Washington Trails Association's guide (reporting roughly 6 miles and 1,345 feet of gain), which agree within a normal margin for this route."
+    },
+    {
+      "name": "Skyline Trail Loop (Panorama Point)",
+      "trailhead": "Paradise",
+      "distanceMiles": 5.5,
+      "type": "loop",
+      "difficulty": "strenuous",
+      "elevationGainFeet": 1700,
+      "estimatedTimeHours": 4.5,
+      "why": "This is the signature hike at Mount Rainier: a full loop through Paradise's wildflower meadows past Myrtle Falls and up to Panorama Point, with views stretching to Mount Adams, Mount St. Helens, and sometimes Mount Hood on a clear day.",
+      "importantToKnow": "NPS rates this trail strenuous due to the sustained climb to over 7,000 feet; snow and ice can linger on the upper sections into July some years, and afternoon weather at this elevation can turn to wind, rain, or whiteout fog quickly.",
+      "evidence": "NPS official Paradise Area Trails guide cross-checked against AllTrails aggregate data, which converge on roughly 5.5-6.2 miles and 1,700-1,900 feet of elevation gain for the full loop."
+    }
+  ],
+  "thin": [
+    "Estimated hiking times for the Burroughs Mountain segments and Naches Peak Loop are drawn mainly from NPS ranges and third-party trail guides rather than a single precise NPS time figure, since official pages give distance and elevation more consistently than time.",
+    "Current-year snow status was confirmed via SNOTEL/snow-stake data and mid-July 2026 trip reports for Paradise and the Sunrise/Burroughs area specifically; conditions on Naches Peak Loop and the Skyline Trail's uppermost sections were checked via road-opening and general park season data rather than a trail-specific July 2026 trip report."
+  ],
+  "dropped_note": "Dropped the extension to Third Burroughs Mountain: sources disagreed too widely on distance and elevation gain (roughly 9 miles with elevation gain figures ranging from about 2,150 to 2,500 feet depending on source and trailhead), so it did not clear the two-source agreement bar."
+}

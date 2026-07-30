@@ -1,0 +1,48 @@
+{
+  "city": "Phoenix",
+  "checkedOn": "2026-07-29",
+  "hotels": [
+    {
+      "name": "La Quinta Inn & Suites by Wyndham Phoenix Sky Harbor Airport",
+      "area": "Sky Harbor Airport",
+      "priceBand": "budget",
+      "why": "Reliable value stay with free shuttle right by the airport.",
+      "bookAhead": false
+    },
+    {
+      "name": "Extended Stay America Suites Phoenix - Tempe",
+      "area": "Tempe",
+      "priceBand": "budget",
+      "why": "In-room kitchens make it a solid pick for longer stays near ASU.",
+      "bookAhead": false
+    },
+    {
+      "name": "Kimpton Hotel Palomar Phoenix",
+      "area": "Downtown/CityScape",
+      "priceBand": "mid",
+      "why": "Boutique high-rise steps from CityScape dining and Chase Field.",
+      "bookAhead": false
+    },
+    {
+      "name": "The Westin Phoenix Downtown",
+      "area": "Downtown",
+      "priceBand": "mid",
+      "why": "Central location with a rooftop pool and easy walk to convention center events.",
+      "bookAhead": false
+    },
+    {
+      "name": "Hermosa Inn",
+      "area": "Paradise Valley",
+      "priceBand": "luxury",
+      "why": "Art-filled adobe hacienda with a top-rated Sonoran-inspired restaurant.",
+      "bookAhead": false
+    },
+    {
+      "name": "Royal Palms Resort and Spa",
+      "area": "Arcadia",
+      "priceBand": "luxury",
+      "why": "Spanish Colonial architecture and Tuscan-style gardens under Camelback Mountain.",
+      "bookAhead": true
+    }
+  ]
+}

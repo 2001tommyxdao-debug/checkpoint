@@ -1,0 +1,121 @@
+{
+  "park": "Yellowstone National Park",
+  "states": [
+    "Wyoming",
+    "Montana",
+    "Idaho"
+  ],
+  "checkedOn": "2026-07-29",
+  "overview": "Yellowstone is the world's first national park, spanning parts of Wyoming, Montana, and Idaho over an active volcanic caldera that holds more than half the planet's known geysers and hydrothermal features. First-time visitors should plan around its size (drives between areas routinely take hours), its altitude (most visitor areas sit above 7,000 feet), and its wildlife (this is grizzly, black bear, and bison country, and both demand real caution, not just a photo).",
+  "importantToKnow": [
+    "No timed-entry reservation is required to enter Yellowstone as of 2026 — a standard entrance pass gets you in any time during operating hours — but parking lots at Old Faithful, Midway Geyser Basin, and other marquee stops routinely fill by mid-morning in July and August.",
+    "Most interior park roads close to regular vehicles from early November through mid-April; the only road open to cars year-round runs between the North Entrance (Gardiner, MT) and Northeast Entrance (Cooke City, MT) via Mammoth, Tower, and Lamar Valley. Spring reopening dates shift with snowpack and are sometimes delayed by storms.",
+    "Most trailheads and visitor areas sit between roughly 6,200 and 8,000 feet, with thinner, drier air than most visitors are used to — drink more water than usual, pace yourself on the steeper hikes, and consider a day to acclimate if you're arriving from near sea level.",
+    "This is bear country: carry bear spray, know how to use it, and hike in groups of three or more where recommended. Stay at least 100 yards from bears and wolves and at least 25 yards from bison, elk, and other large animals — bison have injured more Yellowstone visitors than any other animal in the park's history.",
+    "A grizzly bear injured two hikers on the Mystic Falls Trail on May 4, 2026; the resulting trail, campsite, and fishing closures near Old Faithful were lifted July 6, 2026 after rangers found no fresh sign of bear activity. It's a good reminder that trail access can change with little notice — check the park's current backcountry conditions report before you go.",
+    "Late May through September has the most road and trail access and the best weather; September in particular offers cooler temperatures, noticeably thinner crowds than the June-August peak, and active wildlife heading into fall. Winter (roughly December-March) closes nearly all interior roads to cars but opens the park to snowcoach and snowmobile touring."
+  ],
+  "hikes": [
+    {
+      "name": "Grand Prismatic Overlook Trail",
+      "trailhead": "Fairy Falls Trailhead, 1 mile south of Midway Geyser Basin on the Fountain Flat Drive side of Grand Loop Road",
+      "distanceMiles": 1.6,
+      "type": "out-and-back",
+      "difficulty": "easy",
+      "elevationGainFeet": 200,
+      "estimatedTimeHours": 1,
+      "why": "A short climb to a hillside overlook gives you the classic aerial view of Grand Prismatic Spring's rings of color, which you can't fully appreciate from the boardwalk at ground level. It's the best return-on-effort short hike in the geyser basins.",
+      "importantToKnow": "No permit needed; bear spray recommended as a general precaution but this is a short, well-trafficked frontcountry trail. No water available on trail. Parking at the trailhead is very limited and fills early in summer.",
+      "evidence": "NPS official trail description page cross-checked against AllTrails aggregate hiker GPS data for distance, elevation, and time."
+    },
+    {
+      "name": "Trout Lake",
+      "trailhead": "Small pullout about 1.5 miles south of Pebble Creek Campground on the Northeast Entrance Road",
+      "distanceMiles": 1.2,
+      "type": "loop",
+      "difficulty": "easy",
+      "elevationGainFeet": 150,
+      "estimatedTimeHours": 1,
+      "why": "A steep quarter-mile climb at the start gives way to an easy loop around a quiet lake where cutthroat trout spawn in early summer and otters, osprey, and the occasional grizzly show up. It's one of the best short payoffs in the Lamar Valley area.",
+      "importantToKnow": "No permit needed; open year-round. Grizzly activity is regular in this area, so carry bear spray and stay alert, especially near the inlet stream. No potable water on trail.",
+      "evidence": "NPS official trail page and AllTrails aggregate hiker data agree closely on distance, elevation gain, and time."
+    },
+    {
+      "name": "Fairy Falls",
+      "trailhead": "Fairy Falls Trailhead, 1 mile south of Midway Geyser Basin (Fountain Flat Drive is the alternate trailhead, adding distance)",
+      "distanceMiles": 5.4,
+      "type": "out-and-back",
+      "difficulty": "easy",
+      "elevationGainFeet": 200,
+      "estimatedTimeHours": 2.5,
+      "why": "A flat, easy walk through young lodgepole forest to a 200-foot waterfall that feels remote despite being minutes from Old Faithful traffic. Add the short spur to Spray and Imperial Geysers if you want more than just the falls.",
+      "importantToKnow": "No permit needed; trail and backcountry conditions were briefly restricted here after a May 2026 bear incident near Old Faithful but closures were lifted July 6, 2026. Carry bear spray and travel in a group of three or more where possible. Trailhead parking is very limited.",
+      "evidence": "NPS official trail page for distance and difficulty, cross-checked against AllTrails aggregate data for elevation and typical pace; both agree the trail is flat and easy despite its length."
+    },
+    {
+      "name": "Mystic Falls",
+      "trailhead": "Biscuit Basin boardwalk (currently closed to parking — use the Daisy Trailhead detour, a pullout about 0.25 miles south of Biscuit Basin on the Grand Loop Road)",
+      "distanceMiles": 2.4,
+      "type": "out-and-back",
+      "difficulty": "moderate",
+      "elevationGainFeet": 200,
+      "estimatedTimeHours": 1.5,
+      "why": "A short creekside walk through conifer forest to a 70-foot waterfall, without the multi-mile commitment of the park's longer hikes. Skip the optional overlook loop unless you want another 500 feet of climbing for a view over the Upper Geyser Basin.",
+      "importantToKnow": "Biscuit Basin itself (parking lot and boardwalk) has been closed since a July 2024 hydrothermal explosion and has no announced reopening date; reach the falls via the Daisy Trailhead detour instead. A grizzly injured two hikers on this trail on May 4, 2026; the resulting closure was lifted July 6, 2026, but carry bear spray and stay alert.",
+      "evidence": "NPS official trail page and AllTrails aggregate hiker data agree on the roughly 2.4-mile round trip; current access confirmed against NPS's July 2026 backcountry conditions report."
+    },
+    {
+      "name": "Brink of the Lower Falls",
+      "trailhead": "North Rim Drive, Grand Canyon of the Yellowstone, Canyon Village area",
+      "distanceMiles": 0.8,
+      "type": "out-and-back",
+      "difficulty": "moderate",
+      "elevationGainFeet": 300,
+      "estimatedTimeHours": 0.75,
+      "why": "Short on distance but steep, this paved trail drops you right to the lip of the 308-foot Lower Falls where you can feel the spray and see the drop that Uncle Tom's Trail used to reach before it was permanently closed. Best short payoff view in the canyon.",
+      "importantToKnow": "No permit needed. Trail is closed in winter. The paved descent is steep enough that NPS flags it as not recommended for visitors with heart or lung conditions — the climb back out is the hard part. No water on trail.",
+      "evidence": "NPS official trail page for trailhead and distance, cross-checked against AllTrails and a third independent trail-guide site for elevation gain, since figures for this short trail vary somewhat by source."
+    },
+    {
+      "name": "Lamar Valley to Cache Creek",
+      "trailhead": "Lamar River (Soda Butte) Trailhead, Northeast Entrance Road, about 15 miles east of Tower Junction",
+      "distanceMiles": 7.1,
+      "type": "out-and-back",
+      "difficulty": "moderate",
+      "elevationGainFeet": 670,
+      "estimatedTimeHours": 3,
+      "why": "This walks the open, wildlife-rich Lamar Valley on the Lamar River Trail out to the Cache Creek confluence and back, without committing to the full 33-mile trail. Bison, pronghorn, and wolves are commonly seen from this stretch, especially early or late in the day.",
+      "importantToKnow": "No permit needed for a day hike (backcountry permit required only if camping overnight). This is prime grizzly and wolf habitat — carry bear spray and hike in a group. There's an unbridged river ford early on that can run high in early summer; use caution.",
+      "evidence": "NPS trailhead description cross-checked against two independent hiking-guide sites that closely agree on distance and elevation gain to the Cache Creek turnaround."
+    },
+    {
+      "name": "Mount Washburn via Dunraven Pass",
+      "trailhead": "Dunraven Pass Trailhead, 4.5 miles north of Canyon Junction on the Grand Loop Road",
+      "distanceMiles": 6,
+      "type": "out-and-back",
+      "difficulty": "strenuous",
+      "elevationGainFeet": 1400,
+      "estimatedTimeHours": 4,
+      "why": "A steady climb above treeline to a working fire lookout at 10,219 feet, with views that stretch 20 to 50 miles across the park on a clear day. It's the most accessible true summit hike in Yellowstone.",
+      "importantToKnow": "No permit needed. No water on trail — carry all you need. Grizzlies frequent this area, especially in fall feeding on whitebark pine nuts; carry bear spray. Lightning risk above treeline, so watch weather and turn back if storms build.",
+      "evidence": "NPS official trail page for trailhead, difficulty, and time estimate, cross-checked against AllTrails aggregate hiker data for elevation gain."
+    },
+    {
+      "name": "Avalanche Peak",
+      "trailhead": "Eleanor Lake picnic area on the East Entrance Road, about 8 miles west of the East Entrance",
+      "distanceMiles": 4.2,
+      "type": "out-and-back",
+      "difficulty": "strenuous",
+      "elevationGainFeet": 2100,
+      "estimatedTimeHours": 3.5,
+      "why": "A short but relentlessly steep climb up talus slopes and a narrow ridgeline to one of the best summit views over Yellowstone Lake and the Absaroka Range, packed into just over 4 miles round trip instead of Washburn's more graded 6.",
+      "importantToKnow": "No permit needed. Often snow-covered until early July; carry rain gear and warm layers even on warm days for the exposed ridgeline. NPS advises against hiking this trail in September and October due to grizzlies feeding on whitebark pine nuts nearby. No water on trail.",
+      "evidence": "NPS official trail page for trailhead, distance, elevation gain, and seasonal cautions, cross-checked against AllTrails aggregate hiker data."
+    }
+  ],
+  "thin": [
+    "Lone Star Geyser (an easy, mostly-paved 4.8-mile out-and-back to a geyser that erupts roughly every three hours) was verified as open and worth a visit but left out here to avoid duplicating Fairy Falls' easy, flat, roughly 5-mile profile — worth adding in a future revision if the list expands past 8.",
+    "Elevation gain for Brink of the Lower Falls has real spread across sources (roughly 265 to 600 feet depending on the guide); the figure used here (300 ft) reflects the two sources that were closer to each other, not a full resolution of the discrepancy."
+  ],
+  "dropped_note": "Uncle Tom's Trail (the stairway into the Grand Canyon of the Yellowstone near Lower Falls) was dropped because NPS has permanently closed it since 2019 with no reopening planned and it has been removed from official park publications."
+}

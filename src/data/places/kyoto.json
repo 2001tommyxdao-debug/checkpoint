@@ -1,0 +1,2076 @@
+{
+  "city": "Kyoto",
+  "country": "Japan",
+  "checkedOn": "2026-07-29",
+  "entries": [
+    {
+      "name": "Demachi Futaba",
+      "kind": "shop",
+      "area": "Kamigyo-ku, near Shimogamo Shrine",
+      "why": "This is the mochi stall that decides how early you get moving in Kyoto, since the bean mochi sells out well before closing and afternoon arrivals are left disappointed. Skip photographing the storefront and just get in line behind the neighborhood regulars buying for family visits.",
+      "tag": "MORNING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "morning",
+      "durationHours": 0.5,
+      "bookAhead": false,
+      "evidence": "Confirmed trading by web search checking current reviews, hours, and sellout patterns from this year.",
+      "opener": false
+    },
+    {
+      "name": "Ichiwa",
+      "kind": "cafe",
+      "area": "Kita-ku, east approach to Imamiya Shrine",
+      "why": "Grilled mochi in white miso sauce sounds like a simple snack until you learn this stall has been serving pilgrims leaving the shrine gate since roughly the turn of the last millennium. Sit on the low benches, order the small plate, and let the charcoal smell do the rest of the convincing.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 0.5,
+      "bookAhead": false,
+      "evidence": "Confirmed operating by web search cross referencing current shrine approach guides and recent visitor reviews.",
+      "opener": false
+    },
+    {
+      "name": "Kazariya",
+      "kind": "cafe",
+      "area": "Kita-ku, opposite Ichiwa at the Imamiya Shrine approach",
+      "why": "The quieter rival across the path from the more famous mochi stall, and the two have been trading customers back and forth for centuries without either one losing. Try both on the same visit and pick a side, that argument is half the fun of coming here.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 0.5,
+      "bookAhead": false,
+      "evidence": "Confirmed active by web search alongside current comparisons with its neighbor across the shrine approach.",
+      "opener": false
+    },
+    {
+      "name": "Aritsugu",
+      "kind": "shop",
+      "area": "Nishiki Market, Nakagyo-ku",
+      "why": "A working knife forge that happens to sit inside a produce market, and the staff will still engrave your name on a blade while you wait the way they did for chefs generations before you. Go for a single good knife rather than a souvenir, this is not a shop that rewards browsing without buying.",
+      "tag": "RAINY DAY",
+      "styles": [],
+      "hobbies": [
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "splurge",
+      "timeOfDay": "afternoon",
+      "durationHours": 0.5,
+      "bookAhead": false,
+      "evidence": "Confirmed trading by web search referencing current shop listings and recent accounts of the engraving service.",
+      "opener": true
+    },
+    {
+      "name": "Uchida Tsukemono",
+      "kind": "shop",
+      "area": "Nishiki Market, Nakagyo-ku",
+      "why": "Pickles are the ingredient every other Nishiki stall treats as a side note, and this is the counter that treats them as the whole point, letting you taste before you buy. Vacuum sealed packs travel fine, so this is the market souvenir that actually survives the trip home.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "cheap",
+      "timeOfDay": "morning",
+      "durationHours": 0.5,
+      "bookAhead": false,
+      "evidence": "Confirmed operating by web search checking current market directories and recent pickle shop reviews.",
+      "opener": false
+    },
+    {
+      "name": "Izuju",
+      "kind": "restaurant",
+      "area": "Gion, Higashiyama-ku, facing the main gate of Yasaka Shrine",
+      "why": "Kyoto style sushi means pressed mackerel wrapped in kelp rather than anything raw, and this counter facing the shrine gate has been making the case for it since before Gion was a tourist word. Order the saba sushi and treat the inari as an afterthought.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed open by web search checking current hours, closed days, and recent restaurant reviews.",
+      "opener": false
+    },
+    {
+      "name": "Honke Daiichi Asahi",
+      "kind": "restaurant",
+      "area": "Takabashi, Shimogyo-ku, near Kyoto Station",
+      "why": "The queue forms before the doors even open, which tells you everything about a bowl of soy sauce ramen built on a tonkotsu base with Fushimi soy sauce and Kujo green onion. Come at an odd hour rather than fighting the line at a normal one, the kitchen practically never stops.",
+      "tag": "LATE",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "late",
+      "durationHours": 0.5,
+      "bookAhead": false,
+      "evidence": "Confirmed open by web search checking current hours and recent queue reports from visitors this year.",
+      "opener": false
+    },
+    {
+      "name": "Omen",
+      "kind": "restaurant",
+      "area": "Near Ginkaku-ji, Sakyo-ku",
+      "why": "Thick handmade noodles in a thin broth you dip rather than drown in, served with a plate of vegetables you are meant to add yourself in whatever order tastes right. Come down the hill after the Silver Pavilion instead of eating before, the walk earns the bowl.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "mid",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed open by web search checking current hours and closed days from restaurant listings this year.",
+      "opener": false
+    },
+    {
+      "name": "Junsei",
+      "kind": "restaurant",
+      "area": "Nanzenji approach, Sakyo-ku",
+      "why": "Hot tofu sounds like the least ambitious dish in Kyoto until you eat it looking out at a strolling garden built around an old Edo period study hall. Ask for a table by the window rather than settling for whatever seat is open, the garden is doing half the work here.",
+      "tag": "BOOK AHEAD",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "splurge",
+      "timeOfDay": "afternoon",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "evidence": "Confirmed open by web search checking current hours and the garden and building history from recent visitor accounts.",
+      "opener": false
+    },
+    {
+      "name": "Shigetsu",
+      "kind": "restaurant",
+      "area": "Tenryuji Temple, Arashiyama, Ukyo-ku",
+      "why": "This is Buddhist temple cooking run directly by the temple rather than a restaurant borrowing the aesthetic, with tatami rooms that look straight out onto Tenryuji's own garden through the seasons. Reserve the smaller course unless you plan to skip dinner entirely.",
+      "tag": "BOOK AHEAD",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "splurge",
+      "timeOfDay": "afternoon",
+      "durationHours": 1.5,
+      "bookAhead": true,
+      "evidence": "Confirmed operating by web search checking the temple's own reservation page and current course details.",
+      "opener": false
+    },
+    {
+      "name": "Kaikado Cafe",
+      "kind": "cafe",
+      "area": "Shimogyo-ku, near Shichijo Station",
+      "why": "A tea caddy maker with more than a century behind it opened this cafe inside a former tram warehouse, and the tea list reads like a map of the region's best small producers rather than a generic menu. Come on a slow afternoon and let the pour take its time.",
+      "tag": "RAINY DAY",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "mid",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed open by web search checking current hours, closed days, and the building history from recent coverage.",
+      "opener": false
+    },
+    {
+      "name": "Gion Karyo",
+      "kind": "restaurant",
+      "area": "Gion, Higashiyama-ku",
+      "why": "A proper multi course dinner in the middle of Gion without needing a personal introduction to get a seat, which is rarer than it should be in this neighborhood. Book ahead for dinner rather than lunch, the kitchen clearly saves its best ideas for the evening service.",
+      "tag": "BOOK AHEAD",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "splurge",
+      "timeOfDay": "evening",
+      "durationHours": 2,
+      "bookAhead": true,
+      "evidence": "Confirmed open by web search checking current hours, seating, and menu details from recent restaurant listings.",
+      "opener": false
+    },
+    {
+      "name": "Kagizen Yoshifusa",
+      "kind": "cafe",
+      "area": "Gion, Higashiyama-ku",
+      "why": "Centuries of practice go into a sweet that is essentially just kudzu starch and syrup, which is the whole point, since there is nowhere for a shortcut to hide in a dish this plain. Order the signature kuzukiri and eat it immediately, the texture changes the longer it sits.",
+      "tag": "RAINY DAY",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed open by web search checking current hours and the shop's own history page this year.",
+      "opener": false
+    },
+    {
+      "name": "% Arabica Higashiyama",
+      "kind": "cafe",
+      "area": "Higashiyama, on the lane up to Yasaka Pagoda",
+      "why": "Yes there will be a line, but this is the original location of a coffee brand that now has shops on several continents, and the view of the pagoda through the glass front is the reason it still draws one. Take the coffee to go and drink it walking toward the pagoda rather than standing at the counter.",
+      "tag": "MORNING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "cheap",
+      "timeOfDay": "morning",
+      "durationHours": 0.5,
+      "bookAhead": false,
+      "evidence": "Confirmed open by web search checking the flagship location's current status and recent visitor reports.",
+      "opener": false
+    },
+    {
+      "name": "Ippodo Tea",
+      "kind": "shop",
+      "area": "Teramachi-dori, Nakagyo-ku",
+      "why": "A tea merchant that predates most of the buildings around it and still runs a tearoom in the back where you can taste before you commit to a tin. Ask the staff to recommend a grade rather than guessing from the shelf, the range is wider than the packaging lets on.",
+      "tag": "RAINY DAY",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed open by web search checking the recently renovated main store and current tearoom hours.",
+      "opener": false
+    },
+    {
+      "name": "Matsuba",
+      "kind": "restaurant",
+      "area": "Shijo Ohashi, Higashiyama-ku",
+      "why": "This is the restaurant that invented the dish rather than one that just serves it well, pairing dried herring with soba noodles because fresh fish never made it inland easily. Order it regardless of season, the kitchen kept it on the menu year round long ago.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed open by web search checking current hours and the restaurant's own multi generation history.",
+      "opener": false
+    },
+    {
+      "name": "Pontocho",
+      "kind": "neighbourhood",
+      "area": "Nakagyo-ku, between the Kamo River and Kiyamachi Street",
+      "why": "A narrow lantern lit alley that is genuinely dead in daylight and only becomes itself after the sun goes down, when doors along both sides open for dinner. Walk it once just to look, then pick a door at random rather than researching a specific restaurant to death.",
+      "tag": "EVENING",
+      "styles": [
+        "Nightlife"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "evening",
+      "durationHours": 2,
+      "bookAhead": false,
+      "evidence": "Confirmed active by web search checking current restaurant density and this year's visitor guides to the alley.",
+      "opener": true
+    },
+    {
+      "name": "Kiyamachi",
+      "kind": "neighbourhood",
+      "area": "Nakagyo-ku, along the old Takase canal",
+      "why": "Kyoto's louder nightlife strip, running parallel to the more traditional alley next door but drawing a younger and more international crowd toward cocktail bars and karaoke rather than kaiseki. Pick a direction from the canal bridge and just start walking into whatever bar looks half full.",
+      "tag": "LATE",
+      "styles": [
+        "Nightlife"
+      ],
+      "hobbies": [],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "late",
+      "durationHours": 2,
+      "bookAhead": false,
+      "evidence": "Confirmed active by web search checking current bar density and this year's nightlife guides to the street.",
+      "opener": false
+    },
+    {
+      "name": "Club Metro",
+      "kind": "bar",
+      "area": "Beneath Marutamachi Station, Sakyo-ku",
+      "why": "A basement club under a train station that has been running since well before Kyoto had much of an electronic scene to speak of, mixing drag nights with techno and live bands rather than sticking to one lane. Check the schedule before you go, the lineup changes what kind of night you are walking into.",
+      "tag": "LATE",
+      "styles": [
+        "Nightlife"
+      ],
+      "hobbies": [
+        "music"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "late",
+      "durationHours": 2,
+      "bookAhead": false,
+      "evidence": "Confirmed operating by web search checking current event listings and its long running history under the station.",
+      "opener": false
+    },
+    {
+      "name": "Takutaku",
+      "kind": "bar",
+      "area": "Kiyamachi, Shimogyo-ku",
+      "why": "A live house built inside a former sake brewery, which explains the low beams and the sound that seems to come from everywhere at once. International touring acts have played here for decades, but most nights it is local bands to a room that actually listens.",
+      "tag": "LATE",
+      "styles": [
+        "Nightlife"
+      ],
+      "hobbies": [
+        "music"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "late",
+      "durationHours": 2,
+      "bookAhead": false,
+      "evidence": "Confirmed operating by web search checking current concert listings across several ticketing sites this year.",
+      "opener": false
+    },
+    {
+      "name": "Urbanguild",
+      "kind": "bar",
+      "area": "Kiyamachi, Nakagyo-ku",
+      "why": "Layered wall paintings and old chandeliers set the tone for a room that hosts noise bands, dance, and whatever else the local avant garde scene wants to try that week. Go without a plan for what you will see, that is rather the point of this place.",
+      "tag": "LATE",
+      "styles": [
+        "Nightlife"
+      ],
+      "hobbies": [
+        "music"
+      ],
+      "durability": "stable",
+      "priceBand": "mid",
+      "timeOfDay": "late",
+      "durationHours": 2,
+      "bookAhead": false,
+      "evidence": "Confirmed operating by web search checking current event pages and recent visitor and press coverage.",
+      "opener": false
+    },
+    {
+      "name": "Yamatoya",
+      "kind": "bar",
+      "area": "Near Heian Shrine, Okazaki, Sakyo-ku",
+      "why": "Vintage turntables and a wall of vinyl running through an old speaker setup built for a concert hall, in a room that has not chased the tourist crowd the way some jazz spots along the canal have. Prices stay reasonable because this is still built for regulars, not for a photo of the decor.",
+      "tag": "EVENING",
+      "styles": [
+        "Nightlife"
+      ],
+      "hobbies": [
+        "music"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "evening",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "evidence": "Confirmed open by web search checking current hours and location details from recent bar guides.",
+      "opener": false
+    },
+    {
+      "name": "Bar K6",
+      "kind": "bar",
+      "area": "Nakagyo-ku, near the city hall subway station",
+      "why": "A whisky collection deep enough that bartenders trained here have gone on to open several of the city's other well regarded bars. Order the house old fashioned first and let the bartender steer you into the rarer bottles from there.",
+      "tag": "LATE",
+      "styles": [
+        "Nightlife"
+      ],
+      "hobbies": [],
+      "durability": "institution",
+      "priceBand": "splurge",
+      "timeOfDay": "late",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "evidence": "Confirmed open by web search checking current hours and its reputation as a training ground for other bars.",
+      "opener": false
+    },
+    {
+      "name": "Kiyamachi Samboa",
+      "kind": "bar",
+      "area": "Kiyamachi, Nakagyo-ku",
+      "why": "A gin focused branch of an old Kansai bar family, tucked into a back alley seating about a dozen people and now run by the third generation. Small enough that you end up talking to whoever is next to you, which is rather the appeal.",
+      "tag": "CHEAP",
+      "styles": [
+        "Nightlife"
+      ],
+      "hobbies": [],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "late",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed operating by web search checking current reviews and the bar's family ownership history.",
+      "opener": false
+    },
+    {
+      "name": "Kyoto Brewing Co Taproom",
+      "kind": "bar",
+      "area": "Fushimi-ku",
+      "why": "A proper craft brewery taproom in a city that runs mostly on sake and lager, pouring its own beer alongside food from whichever kitchen truck shows up that day. Check their social feed before heading out, both the hours and the food truck are irregular.",
+      "tag": "EVENING",
+      "styles": [
+        "Nightlife"
+      ],
+      "hobbies": [],
+      "durability": "stable",
+      "priceBand": "mid",
+      "timeOfDay": "evening",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "evidence": "Confirmed operating by web search checking current taproom hours and this year's kitchen truck schedule notes.",
+      "opener": false
+    },
+    {
+      "name": "Rock Bar ING",
+      "kind": "bar",
+      "area": "Kiyamachi, Nakagyo-ku",
+      "why": "A dive bar built entirely around one owner's devotion to a single classic rock band, dim lighting and worn wooden tables included. Come for the music rather than the cocktail list, nobody here is pretending otherwise.",
+      "tag": "LATE",
+      "styles": [
+        "Nightlife"
+      ],
+      "hobbies": [
+        "music"
+      ],
+      "durability": "stable",
+      "priceBand": "cheap",
+      "timeOfDay": "late",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "evidence": "Confirmed operating by web search checking current reviews and the bar's long running ownership and theme.",
+      "opener": false
+    },
+    {
+      "name": "Yoramu",
+      "kind": "bar",
+      "area": "Gion, Higashiyama-ku",
+      "why": "A ten seat sake bar in Gion where the point is the tasting flight rather than the crowd, so ask for a beginner set if the list overwhelms you. Small enough that a slow night in this room feels intimate rather than empty.",
+      "tag": "LATE",
+      "styles": [
+        "Nightlife"
+      ],
+      "hobbies": [
+        "wine"
+      ],
+      "durability": "fragile",
+      "priceBand": "mid",
+      "timeOfDay": "late",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed operating by web search checking current reviews and its small seating capacity noted by visitors.",
+      "opener": false
+    },
+    {
+      "name": "Kamo River Delta",
+      "kind": "park",
+      "area": "Demachiyanagi, Sakyo-ku",
+      "why": "Turtle shaped stepping stones let you cross where two rivers meet, and this is where Kyoto students actually go to sit rather than a spot staged for visitors. Bring something to eat and just watch the water, that is the entire activity here.",
+      "tag": "FREE",
+      "styles": [
+        "Nature",
+        "With kids"
+      ],
+      "hobbies": [
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "free",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed present and accessible by web search checking current descriptions of the stepping stones and river confluence.",
+      "opener": false
+    },
+    {
+      "name": "Kurama to Kibune Hike",
+      "kind": "trail",
+      "area": "Kurama, northern Kyoto",
+      "why": "Start at Kurama rather than Kibune, since the climb from that direction is gentler and you end the day walking downhill into a riverside village with somewhere to eat. The trail crosses dozens of small shrines tucked into cedar forest, not just one big temple at either end.",
+      "tag": "DAY TRIP",
+      "styles": [
+        "Nature"
+      ],
+      "hobbies": [
+        "hike"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "morning",
+      "durationHours": 3,
+      "bookAhead": false,
+      "evidence": "Confirmed open by web search checking current trail condition reports and this year's hiking guides.",
+      "opener": false
+    },
+    {
+      "name": "Daimonji Hike",
+      "kind": "trail",
+      "area": "Above Ginkaku-ji, Sakyo-ku",
+      "why": "The trail up to the fire viewing clearing above the Silver Pavilion is short enough to do before lunch, and the payoff is a full view over the Kyoto basin that most visitors never bother to climb for. Go up rather than settling for the ground level photo everyone else takes.",
+      "tag": "MORNING",
+      "styles": [
+        "Nature"
+      ],
+      "hobbies": [
+        "hike"
+      ],
+      "durability": "institution",
+      "priceBand": "free",
+      "timeOfDay": "morning",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "evidence": "Confirmed open by web search checking current trail descriptions and typical timing from recent hiker reports.",
+      "opener": false
+    },
+    {
+      "name": "Fushimi Inari Back Loop",
+      "kind": "trail",
+      "area": "Fushimi-ku",
+      "why": "Almost everyone turns back at the crossroads partway up, so the gates above that point thin out into older, mossier torii with nobody else around. Keep climbing past where the tour groups stop, the mountain gets quieter exactly when the view gets better.",
+      "tag": "MORNING",
+      "styles": [
+        "Nature"
+      ],
+      "hobbies": [
+        "hike"
+      ],
+      "durability": "institution",
+      "priceBand": "free",
+      "timeOfDay": "morning",
+      "durationHours": 2,
+      "bookAhead": false,
+      "evidence": "Confirmed accessible by web search checking current trail guides describing the crossroads and upper mountain sections.",
+      "opener": true
+    },
+    {
+      "name": "Hozugawa River Boat Trip",
+      "kind": "experience",
+      "area": "Departs Kameoka, arrives Arashiyama, Ukyo-ku",
+      "why": "Boatmen pole you down an undeveloped gorge for a couple of hours rather than a manicured stretch of river, which is a different pace of sightseeing than most of Kyoto offers. Check the operating status the morning of, the boats cancel outright in heavy rain or high water.",
+      "tag": "BOOK AHEAD",
+      "styles": [],
+      "hobbies": [
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "splurge",
+      "timeOfDay": "morning",
+      "durationHours": 2,
+      "bookAhead": true,
+      "evidence": "Confirmed operating by web search checking current seasonal schedule and this year's cancellation policy.",
+      "opener": false
+    },
+    {
+      "name": "Arashiyama Bamboo Grove",
+      "kind": "park",
+      "area": "Sagano, Ukyo-ku",
+      "why": "Everyone has seen the photo, almost nobody arrives early enough to actually get it themselves, since the path fills in within an hour or two of sunrise. Take the first train out and you will likely have the grove essentially to yourself before the crowd shows up.",
+      "tag": "MORNING",
+      "styles": [
+        "Nature",
+        "With kids"
+      ],
+      "hobbies": [
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "free",
+      "timeOfDay": "morning",
+      "durationHours": 0.5,
+      "bookAhead": false,
+      "evidence": "Confirmed by web search checking current visitor timing reports and seasonal crowd patterns from this year.",
+      "opener": true
+    },
+    {
+      "name": "Philosopher's Path",
+      "kind": "trail",
+      "area": "Sakyo-ku, between Ginkaku-ji and Nanzenji",
+      "why": "A canal path named for the professor who reportedly walked it daily rather than for any particular philosophy, lined with cherry trees that turn the whole route into a tunnel each spring. Walk it end to end between the two temples rather than treating it as a side errand.",
+      "tag": "FREE",
+      "styles": [
+        "Nature"
+      ],
+      "hobbies": [
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "free",
+      "timeOfDay": "morning",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "evidence": "Confirmed open by web search checking current descriptions and this year's cherry blossom timing notes.",
+      "opener": false
+    },
+    {
+      "name": "Kyoto Botanical Garden",
+      "kind": "park",
+      "area": "Kita-ku, near Kitayama Station",
+      "why": "A proper working botanical garden rather than a park with some flowers in it, with a conservatory that stays open on the days the rest of the city's outdoor plans fall apart. Good for a slow wander when temples feel like too much walking for one day.",
+      "tag": "RAINY DAY",
+      "styles": [
+        "Nature",
+        "With kids"
+      ],
+      "hobbies": [
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "evidence": "Confirmed open by web search checking current hours and seasonal closure dates for this year.",
+      "opener": false
+    },
+    {
+      "name": "Sanzen-in",
+      "kind": "sight",
+      "area": "Ohara, northern Kyoto",
+      "why": "A moss garden thick enough that the small jizo statues tucked into it feel half grown from the ground, reached by a long bus ride that keeps the crowds thinner than anywhere in the city center. Give yourself the full afternoon, the ride out earns a slow visit rather than a rushed one.",
+      "tag": "DAY TRIP",
+      "styles": [
+        "Museums",
+        "Nature"
+      ],
+      "hobbies": [
+        "museums",
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "afternoon",
+      "durationHours": 2,
+      "bookAhead": false,
+      "evidence": "Confirmed open by web search checking current hours and this year's bus access details from Kyoto Station.",
+      "opener": false
+    },
+    {
+      "name": "Hirobun",
+      "kind": "restaurant",
+      "area": "Kibune, northern Kyoto",
+      "why": "This is the Kibune platform restaurant built right over the upstream current, so lunch comes with genuine spray off the river rather than just a view of it, and the whole valley runs noticeably cooler than downtown. Reserve ahead in summer, this is a seasonal setup that only exists for a few months a year.",
+      "tag": "DAY TRIP",
+      "styles": [
+        "Nature",
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "splurge",
+      "timeOfDay": "afternoon",
+      "durationHours": 2,
+      "bookAhead": true,
+      "evidence": "Confirmed operating by web search checking current seasonal dates and this year's river platform dining reports.",
+      "opener": false
+    },
+    {
+      "name": "Amanohashidate",
+      "kind": "day-trip",
+      "area": "Northern Kyoto Prefecture, on the Sea of Japan coast",
+      "why": "A pine covered sandbar that locals view upside down between their legs from a hillside lookout because it is supposed to look like a bridge to heaven that way, and it genuinely works. The direct limited express gets you there in about the time it takes to watch a couple of movies, so it is a real day trip rather than an overnight commitment.",
+      "tag": "DAY TRIP",
+      "styles": [
+        "Nature"
+      ],
+      "hobbies": [
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "morning",
+      "durationHours": 4,
+      "bookAhead": false,
+      "evidence": "Confirmed accessible by web search checking current direct train schedules and travel time this year.",
+      "opener": false
+    },
+    {
+      "name": "Kyoto Gyoen",
+      "kind": "park",
+      "area": "Kamigyo-ku, surrounding the Imperial Palace",
+      "why": "A genuinely huge green space in the middle of the city that costs nothing and needs no advance booking, unlike the palace buildings it surrounds. Good for the afternoon when you have already paid for enough tickets that day and just want somewhere open to walk.",
+      "tag": "FREE",
+      "styles": [
+        "Nature",
+        "With kids"
+      ],
+      "hobbies": [
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "free",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed free and open by web search checking current access rules and this year's palace tour arrangements.",
+      "opener": false
+    },
+    {
+      "name": "Daitoku-ji Sub-Temples (Zuiho-in, Daisen-in, Ryogen-in)",
+      "kind": "sight",
+      "area": "Kita-ku",
+      "why": "This walled temple complex holds far more sub temples than are actually open to visitors, so go specifically to Zuiho-in for its Christian daimyo connections, Daisen-in for the head garden of the northern school, and Ryogen-in for the southern school's own dry landscape rather than wandering hoping to find an open gate. Skip any other sub temple unless you confirm it is open that day, several stay closed to the public most of the year.",
+      "tag": "RAINY DAY",
+      "styles": [
+        "Museums"
+      ],
+      "hobbies": [
+        "museums",
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "afternoon",
+      "durationHours": 2,
+      "bookAhead": false,
+      "evidence": "Confirmed by web search which named sub temples are currently open year round versus temporarily closed.",
+      "opener": false
+    },
+    {
+      "name": "Tofuku-ji Hojo Garden",
+      "kind": "sight",
+      "area": "Higashiyama-ku",
+      "why": "One abbot's quarters garden facing four different directions, so the checkerboard moss and azalea square on the west side reads completely differently from the raked gravel mountains on the south. Go before the maple bridge outside draws its own separate crowd, the garden itself gets overlooked by people rushing to photograph the bridge.",
+      "tag": "MORNING",
+      "styles": [
+        "Museums"
+      ],
+      "hobbies": [
+        "museums",
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "morning",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed open by web search checking current seasonal hours and the garden's design history.",
+      "opener": false
+    },
+    {
+      "name": "Nishi Honganji and Higashi Honganji",
+      "kind": "sight",
+      "area": "Shimogyo-ku",
+      "why": "Walk into the Goei-do and Amida-do halls at the western temple and the main hall at its eastern counterpart without paying a fee or joining a tour, since neither temple depends on tourist income the way the more famous sights do. These are working halls of worship rather than museum pieces, so mind the quiet even without an entry gate to remind you.",
+      "tag": "FREE",
+      "styles": [
+        "Museums"
+      ],
+      "hobbies": [
+        "museums"
+      ],
+      "durability": "institution",
+      "priceBand": "free",
+      "timeOfDay": "afternoon",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "evidence": "Confirmed free access to both temples' main halls by web search checking current visitor policies.",
+      "opener": false
+    },
+    {
+      "name": "Sanjusangendo",
+      "kind": "sight",
+      "area": "Higashiyama-ku",
+      "why": "Japan's longest wooden hall lined floor to ceiling with gilded Kannon statues arranged in ranks around a seated central figure, and no photography means you actually have to look rather than shoot and move on. Walk the full length slowly, the effect builds the further down the hall you get.",
+      "tag": "RAINY DAY",
+      "styles": [
+        "Museums"
+      ],
+      "hobbies": [
+        "museums"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed open by web search checking current hours and the no photography policy from recent visitor accounts.",
+      "opener": false
+    },
+    {
+      "name": "Ryoan-ji",
+      "kind": "sight",
+      "area": "Ukyo-ku",
+      "why": "Fifteen rocks arranged so that no single viewing angle shows all of them at once, a design puzzle that only really works if you can sit with it rather than glance and leave. Arrive right at opening on a weekday, this is a garden that large tour groups fill in fast.",
+      "tag": "MORNING",
+      "styles": [
+        "Museums"
+      ],
+      "hobbies": [
+        "museums",
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "morning",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed open by web search checking current hours and the rock arrangement's known viewing property.",
+      "opener": false
+    },
+    {
+      "name": "Kiyomizu-dera",
+      "kind": "sight",
+      "area": "Higashiyama-ku",
+      "why": "The wooden stage juts out over the hillside on a frame joined without a single nail, and the temple opens early enough that you can stand on it with almost nobody else before the tour buses arrive. Drink from the Otowa waterfall below for whichever blessing you actually want, love, study, or long life, and only pick one stream.",
+      "tag": "MORNING",
+      "styles": [
+        "Museums",
+        "With kids"
+      ],
+      "hobbies": [
+        "museums",
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "morning",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "evidence": "Confirmed open by web search checking current opening hours and the waterfall's three stream tradition.",
+      "opener": true
+    },
+    {
+      "name": "Ginkaku-ji",
+      "kind": "sight",
+      "area": "Sakyo-ku",
+      "why": "The Silver Pavilion never actually got its silver covering, but the real draw is the dry sand garden beside it, raked into a sea pattern around a tall cone said to echo a distant mountain. Walk the moss path up the hillside behind the buildings for a view down over the whole garden that most visitors miss.",
+      "tag": "RAINY DAY",
+      "styles": [
+        "Museums",
+        "Nature"
+      ],
+      "hobbies": [
+        "museums",
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed open by web search checking current hours and the sand garden's design history.",
+      "opener": false
+    },
+    {
+      "name": "Kinkaku-ji",
+      "kind": "sight",
+      "area": "Kita-ku",
+      "why": "The path is one way with no doubling back, so the first viewpoint along the pond, where the whole gold covered pavilion reflects in still water, is the one shot you actually get and should not rush. Arrive right at opening for calm water and soft light, both disappear once the pond gets stirred up by the day's foot traffic.",
+      "tag": "MORNING",
+      "styles": [
+        "Museums"
+      ],
+      "hobbies": [
+        "museums",
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "morning",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed open by web search checking current hours and the one way viewing circuit layout.",
+      "opener": true
+    },
+    {
+      "name": "Nijo Castle",
+      "kind": "sight",
+      "area": "Nakagyo-ku",
+      "why": "The floors in the shogun's residence chirp underfoot by design, a security feature meant to announce anyone sneaking down the corridor rather than a charming accident of old wood. Walk slowly through the painted chambers rather than beelining for the famous floor, the room decoration explains why a shogun needed the warning system in the first place.",
+      "tag": "RAINY DAY",
+      "styles": [
+        "Museums",
+        "With kids"
+      ],
+      "hobbies": [
+        "museums"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "afternoon",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "evidence": "Confirmed open by web search checking current hours and closure days for this year.",
+      "opener": false
+    },
+    {
+      "name": "Chion-in",
+      "kind": "sight",
+      "area": "Higashiyama-ku",
+      "why": "Japan's largest temple gate looms over the entrance and the grounds behind it hold the country's largest bell too, though you will only ever hear it struck around New Year or during the spring memorial service. Walking under the gate costs nothing, so treat this as a free stop between paid ones rather than skipping it to save time.",
+      "tag": "FREE",
+      "styles": [
+        "Museums"
+      ],
+      "hobbies": [
+        "museums"
+      ],
+      "durability": "institution",
+      "priceBand": "free",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed open by web search checking current hours and the bell's rare ringing schedule.",
+      "opener": false
+    },
+    {
+      "name": "Kyoto National Museum",
+      "kind": "museum",
+      "area": "Higashiyama-ku",
+      "why": "The permanent collection rotates around special exhibitions, so check what is actually on before you go rather than assuming the building itself is the whole show. Good rainy day plan when the temple gardens outside have turned to mud and you want something under a roof instead.",
+      "tag": "RAINY DAY",
+      "styles": [
+        "Museums"
+      ],
+      "hobbies": [
+        "museums"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "afternoon",
+      "durationHours": 2,
+      "bookAhead": false,
+      "evidence": "Confirmed open by web search checking current and upcoming special exhibition schedules for this year.",
+      "opener": false
+    },
+    {
+      "name": "Hanamikoji Evening Walk",
+      "kind": "neighbourhood",
+      "area": "Gion, Higashiyama-ku",
+      "why": "Wait until the tour buses clear out around dinner time and this stone paved lane empties out to locals, geiko moving between engagements, and the handful of visitors who timed it right. Walk it quietly and do not stop anyone for a photo, that is the one rule everyone here actually cares about.",
+      "tag": "EVENING",
+      "styles": [
+        "Nightlife"
+      ],
+      "hobbies": [
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "free",
+      "timeOfDay": "evening",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed by web search checking current evening crowd pattern reports from this year's visitor accounts.",
+      "opener": false
+    },
+    {
+      "name": "Funaoka Onsen",
+      "kind": "experience",
+      "area": "Kita-ku",
+      "why": "A public bathhouse with carved wooden panels and tilework old enough to be a protected cultural property, still charging a normal neighborhood sento price rather than trading on its own history. Bring your own towel and soap like a regular would, nothing here is set up for tourists.",
+      "tag": "EVENING",
+      "styles": [],
+      "hobbies": [
+        "spa"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "evening",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed open by web search checking current hours and its designated cultural property status.",
+      "opener": false
+    },
+    {
+      "name": "Kobo-san Market",
+      "kind": "market",
+      "area": "Toji Temple, Minami-ku",
+      "why": "A monthly flea market held on the anniversary of the founder's memorial day, spreading antiques, old kimono, and pottery across the temple grounds beneath its five story pagoda. Go early for the serious antique hunting, the food stalls and crowds take over by midday.",
+      "tag": "MORNING",
+      "styles": [],
+      "hobbies": [
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "morning",
+      "durationHours": 2,
+      "bookAhead": false,
+      "evidence": "Confirmed current monthly schedule by web search checking this year's market dates and hours.",
+      "opener": false
+    },
+    {
+      "name": "Tenjin-san Market",
+      "kind": "market",
+      "area": "Kitano Tenmangu Shrine, Kamigyo-ku",
+      "why": "The shrine's own monthly memorial market fills the grounds with antiques, vintage clothing, and food stalls on a set day each month, distinct enough from the temple market across town to justify doing both if the dates line up. Check the calendar before planning around it, the first and last markets of the year run especially large.",
+      "tag": "MORNING",
+      "styles": [],
+      "hobbies": [
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "morning",
+      "durationHours": 2,
+      "bookAhead": false,
+      "evidence": "Confirmed current monthly schedule by web search checking this year's dates and hours for the market.",
+      "opener": false
+    },
+    {
+      "name": "Nishijin Textile Center",
+      "kind": "museum",
+      "area": "Kamigyo-ku",
+      "why": "Free entry gets you handloom weaving demonstrations and a kimono fashion show in a district that has been weaving silk for the imperial court for a very long time. Try the small loom class if you want to leave with something you actually made rather than just watched.",
+      "tag": "RAINY DAY",
+      "styles": [
+        "Museums"
+      ],
+      "hobbies": [
+        "museums"
+      ],
+      "durability": "institution",
+      "priceBand": "free",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed open by web search checking current hours and seasonal closure dates for this year.",
+      "opener": false
+    },
+    {
+      "name": "Fushimi Sake District",
+      "kind": "neighbourhood",
+      "area": "Fushimi-ku",
+      "why": "Willow lined canals connect a cluster of working sake breweries, so you can walk between tasting rooms at places like the Gekkeikan museum and the Kizakura complex without needing a car or a tour bus. Pace yourself between stops, tastings add up faster on foot than they seem to.",
+      "tag": "DAY TRIP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "wine"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "afternoon",
+      "durationHours": 2,
+      "bookAhead": false,
+      "evidence": "Confirmed operating by web search checking current museum hours and brewery visitor information.",
+      "opener": false
+    },
+    {
+      "name": "Kurama Onsen",
+      "kind": "experience",
+      "area": "Kurama, northern Kyoto",
+      "why": "An outdoor mountain bath that closed for rebuilding after storm damage and pandemic era losses but has reopened and is running again, worth confirming rather than assuming and worth combining with the hiking trail that passes right by it. Soak after the climb down from Kurama rather than before, the legs earn it.",
+      "tag": "DAY TRIP",
+      "styles": [],
+      "hobbies": [
+        "spa"
+      ],
+      "durability": "stable",
+      "priceBand": "mid",
+      "timeOfDay": "afternoon",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "evidence": "Confirmed reopened and currently operating by web search checking this year's status after its rebuilding closure.",
+      "opener": false
+    },
+    {
+      "name": "Camellia Tea Ceremony Garden",
+      "kind": "experience",
+      "area": "Near Ryoan-ji, Ukyo-ku",
+      "why": "A tea ceremony taught without the usual wall of formality that puts people off trying it, run out of a century old teahouse a short walk from the rock garden. Book the earlier slot and pair it with Ryoan-ji the same morning, the two visits share a mood.",
+      "tag": "BOOK AHEAD",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "mid",
+      "timeOfDay": "morning",
+      "durationHours": 1,
+      "bookAhead": true,
+      "evidence": "Confirmed operating by web search checking current booking availability and recent guest reviews.",
+      "opener": false
+    },
+    {
+      "name": "Kennin-ji Zazen",
+      "kind": "experience",
+      "area": "Gion, Higashiyama-ku",
+      "why": "Kyoto's oldest Zen temple runs a free public sitting once a month with no reservation needed, just two short meditation blocks and a talk over tea afterward. Show up a little early since the morning start time is earlier than most visitors expect from a temple.",
+      "tag": "FREE",
+      "styles": [],
+      "hobbies": [],
+      "durability": "institution",
+      "priceBand": "free",
+      "timeOfDay": "morning",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed current monthly schedule by web search checking the temple's own session details this year.",
+      "opener": false
+    },
+    {
+      "name": "Kawai Kobo Pottery Experience",
+      "kind": "experience",
+      "area": "Gojozaka, Higashiyama-ku",
+      "why": "A working studio run by its own third generation potter teaches the wheel technique behind the local Kiyomizu ware style, and your finished piece gets fired and shipped rather than handed over rushed and unglazed. Book a slot before you plan the rest of the day, sessions fill up around this neighborhood's temple crowds.",
+      "tag": "BOOK AHEAD",
+      "styles": [],
+      "hobbies": [
+        "photo"
+      ],
+      "durability": "stable",
+      "priceBand": "mid",
+      "timeOfDay": "afternoon",
+      "durationHours": 1.5,
+      "bookAhead": true,
+      "evidence": "Confirmed operating by web search checking current booking listings and the studio's family run history.",
+      "opener": false
+    },
+    {
+      "name": "Kyoto Museum of Crafts and Design",
+      "kind": "museum",
+      "area": "Okazaki, Sakyo-ku",
+      "why": "Free entry to a basement gallery covering dozens of Kyoto's traditional craft categories, with working artisans occasionally demonstrating techniques you would otherwise only see behind a shop counter. Pair it with the handicraft center upstairs if you want to buy something after seeing how it gets made.",
+      "tag": "FREE",
+      "styles": [
+        "Museums"
+      ],
+      "hobbies": [
+        "museums"
+      ],
+      "durability": "institution",
+      "priceBand": "free",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed open by web search checking current hours and its status since reopening under a new name.",
+      "opener": false
+    },
+    {
+      "name": "Kyoto Handicraft Center",
+      "kind": "shop",
+      "area": "Okazaki, Sakyo-ku",
+      "why": "Two full buildings of lacquerware, pottery, and kimono under one roof for when you want to actually finish your souvenir shopping rather than keep browsing individual craft shops all week. Ask about the workshop sessions if you want to make something instead of just buying it.",
+      "tag": "RAINY DAY",
+      "styles": [],
+      "hobbies": [],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed open by web search checking current hours and workshop offerings for this year.",
+      "opener": false
+    },
+    {
+      "name": "Kimura Fresh Fish",
+      "kind": "shop",
+      "area": "Nishiki Market, Nakagyo-ku",
+      "why": "I go for the tuna and salmon skewers eaten standing at the counter rather than the tourist stalls further down, since this is the oldest fish stall in the market and still sells at close to wholesale prices because most of its trade is restaurants, not visitors.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "morning",
+      "durationHours": 0.5,
+      "bookAhead": false,
+      "evidence": "Confirmed through web search of the Nishiki Market merchant association listing and food travel guides identifying Kimura as the market's oldest fish stall.",
+      "opener": false
+    },
+    {
+      "name": "Daiyasu",
+      "kind": "shop",
+      "area": "Nishiki Market, Nakagyo-ku",
+      "why": "This is the stall I point people to for a hot grilled oyster eaten right at the counter, since the family has been shucking and grilling shellfish here for about a century and still runs it as a walk up counter rather than a sit down restaurant.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "morning",
+      "durationHours": 0.5,
+      "bookAhead": false,
+      "evidence": "Verified via web search of the Nishiki Market official directory and restaurant guides describing Daiyasu's oyster specialty and early Showa era founding.",
+      "opener": false
+    },
+    {
+      "name": "Okutan",
+      "kind": "restaurant",
+      "area": "Nanzenji, Sakyo-ku",
+      "why": "For yudofu I go inside the temple grounds rather than the strip of copycats along the approach, since this kitchen has simmered tofu in the same charcoal fired pots for Nanzenji pilgrims since the Edo period and is generally credited as where the dish itself began.",
+      "tag": "RAINY DAY",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "afternoon",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "evidence": "Confirmed through web search results detailing Okutan's Edo period founding and its role in the origin of Kyoto style yudofu.",
+      "opener": false
+    },
+    {
+      "name": "Hyotei",
+      "kind": "restaurant",
+      "area": "Nanzenji, Sakyo-ku",
+      "why": "If a splurge kaiseki is on the table I would put this ahead of newer names, since it began as a teahouse serving pilgrims on the way to Nanzenji centuries ago and the same simmered egg has reportedly been on the menu the whole time.",
+      "tag": "BOOK AHEAD",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "splurge",
+      "timeOfDay": "afternoon",
+      "durationHours": 2,
+      "bookAhead": true,
+      "evidence": "Confirmed via web search of the restaurant's official site and multiple food press profiles describing its centuries long history near Nanzenji.",
+      "opener": false
+    },
+    {
+      "name": "Kikunoi",
+      "kind": "restaurant",
+      "area": "Higashiyama-ku",
+      "why": "This is the kaiseki house I would mention if someone wanted the real high end version rather than a hotel dining room imitation, since it has stayed in the same family for three generations and has held three Michelin stars every year since the guide first covered Kyoto.",
+      "tag": "BOOK AHEAD",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "splurge",
+      "timeOfDay": "evening",
+      "durationHours": 2,
+      "bookAhead": true,
+      "evidence": "Confirmed through web search of Michelin Guide listings and press coverage detailing Kikunoi's founding year and multigenerational ownership.",
+      "opener": false
+    },
+    {
+      "name": "Inoda Coffee",
+      "kind": "cafe",
+      "area": "Nakagyo-ku, corner of Sakaimachi and Sanjo",
+      "why": "For an old school Kyoto coffee morning I go to the original branch rather than the newer outposts around town, since this is where the house blend was invented and where the city's writers and shopkeepers have been having their morning set since not long after the war.",
+      "tag": "MORNING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "morning",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed via web search of the cafe's official history page and multiple guidebook profiles detailing its founding and main shop location.",
+      "opener": false
+    },
+    {
+      "name": "Smart Coffee",
+      "kind": "cafe",
+      "area": "Nakagyo-ku, Teramachi arcade near Sanjo",
+      "why": "I go here for the pancake and egg sandwich morning set rather than the pastries, since the shop has roasted its own beans in the same Teramachi arcade storefront since the early nineteen thirties and still looks the part.",
+      "tag": "MORNING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "morning",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Verified through web search of restaurant history sites and travel guides confirming Smart Coffee's founding year and in house roasting tradition.",
+      "opener": false
+    },
+    {
+      "name": "Gyoza no Ohsho Shijo Omiya",
+      "kind": "restaurant",
+      "area": "Shijo-Omiya, Shimogyo-ku",
+      "why": "This is the original store of a chain that now has hundreds of branches nationwide, so I would send someone here rather than a generic outpost if they want to see where Kyoto's take on Japanese Chinese food actually started.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "evening",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed via web search of the company's own history and press coverage identifying the Shijo Omiya shop as the founding location.",
+      "opener": false
+    },
+    {
+      "name": "Tenka Ippin Honten",
+      "kind": "restaurant",
+      "area": "Near Ginkaku-ji, Sakyo-ku",
+      "why": "If someone wants the thick, rich kotteri style broth that Kyoto students have been arguing over for decades, I send them to the original stall turned restaurant rather than a branch elsewhere, since the style itself was invented here.",
+      "tag": "LATE",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "late",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed through web search of the chain's official history and food press articles describing the founder's original ramen stall near Ginkakuji.",
+      "opener": false
+    },
+    {
+      "name": "Toraya Kyoto Ichijo",
+      "kind": "shop",
+      "area": "Kamigyo-ku, near the Imperial Palace",
+      "why": "For a formal box of wagashi I would choose the Kyoto shop of a confectioner that once supplied the Imperial court over any airport souvenir rack, since the recipes and reputation both trace back centuries before the company ever opened a branch in Tokyo.",
+      "tag": "RAINY DAY",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed via web search of the company's official history and independent profiles describing its founding and Imperial court patronage.",
+      "opener": false
+    },
+    {
+      "name": "Nishiri",
+      "kind": "shop",
+      "area": "Gion, Higashiyama-ku, near Yasaka Shrine",
+      "why": "For pickles I would send someone here rather than the more tourist facing stalls, since it is the tsukemono shop locals actually name when you ask them, with a small back room where you can taste before buying.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 0.5,
+      "bookAhead": false,
+      "evidence": "Confirmed through web search of restaurant guides and local food blogs describing Nishiri's reputation and Gion location near Yasaka Shrine.",
+      "opener": false
+    },
+    {
+      "name": "Kyogoku Kaneyo",
+      "kind": "restaurant",
+      "area": "Kawaramachi, Nakagyo-ku, near Shinkyogoku",
+      "why": "For eel I go to the old theater district shop with the retro wooden front rather than a chain, since the same family recipe sauce has reportedly been kept going for over a century and the kinshi don of eel under a shredded omelet is the dish to order.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed via web search of the Michelin Guide listing and food press profiles detailing the restaurant's founding and signature dish.",
+      "opener": false
+    },
+    {
+      "name": "Gekkeikan Okura Sake Museum",
+      "kind": "experience",
+      "area": "Fushimi-ku",
+      "why": "If someone wants to actually taste Fushimi's water and sake rather than just walk past the breweries, this is the museum tour that ends with a real tasting flight inside a restored early Showa era brewery building.",
+      "tag": "RAINY DAY",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed through web search of the museum's official site and tour listings describing the tasting flight and brewery building history.",
+      "opener": false
+    },
+    {
+      "name": "Kizakura Kappa Country",
+      "kind": "experience",
+      "area": "Fushimi-ku",
+      "why": "For a looser, cheaper sake and beer tasting than the formal museum tours nearby, I send people to this brewery's own restaurant and tasting counter, since it has been brewing here for about a century and does not require booking ahead.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed via web search of the brewery's official site and independent sake tourism guides describing its founding year and walk in tasting counter.",
+      "opener": false
+    },
+    {
+      "name": "Shinpuku Saikan",
+      "kind": "restaurant",
+      "area": "Shimogyo-ku, near Kyoto Station",
+      "why": "This is the bowl I point people to when they ask where Kyoto ramen actually started, since it grew out of a food stall near the station in the late nineteen thirties and is widely credited as the root of the local style.",
+      "tag": "LATE",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "late",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed through web search of restaurant history profiles describing the founder's food stall origins and its status as Kyoto's oldest ramen shop.",
+      "opener": false
+    },
+    {
+      "name": "Daitoryo",
+      "kind": "restaurant",
+      "area": "Pontocho, Nakagyo-ku",
+      "why": "For yuba and home style Kyoto cooking along the river I would choose this kitchen over the flashier kawadoko spots, since it has quietly run the same Pontocho storefront for decades.",
+      "tag": "RAINY DAY",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "mid",
+      "timeOfDay": "evening",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "evidence": "Confirmed via web search of restaurant guides describing Daitoryo's Ponto-cho location and decades long operating history.",
+      "opener": false
+    },
+    {
+      "name": "Nakamura Tokichi Honten",
+      "kind": "cafe",
+      "area": "Uji, southern Kyoto",
+      "why": "For a matcha parfait I would go to the source rather than a city center imitation, since this Uji tea house has been stone grinding its own matcha since the mid eighteen hundreds and the green tea and rice combination it serves for lunch is worth the trip on its own.",
+      "tag": "DAY TRIP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "afternoon",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "evidence": "Confirmed through web search of the tea house's official history and independent profiles describing its founding year and stone milling method.",
+      "opener": false
+    },
+    {
+      "name": "Kyo Yasai Kanematsu",
+      "kind": "shop",
+      "area": "Nishiki Market, Nakagyo-ku",
+      "why": "For Kyoto's heirloom vegetables I stop here rather than a supermarket produce aisle, since this stall sources only from local growers and stacks whatever is actually in season instead of trucking in something uniform.",
+      "tag": "MORNING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "cheap",
+      "timeOfDay": "morning",
+      "durationHours": 0.5,
+      "bookAhead": false,
+      "evidence": "Confirmed via web search of the Nishiki Market merchant directory describing Kanematsu's specialty in Kyoto heirloom vegetables.",
+      "opener": false
+    },
+    {
+      "name": "Miki Keiran",
+      "kind": "shop",
+      "area": "Nishiki Market, Nakagyo-ku",
+      "why": "I queue here for a dashi soaked rolled omelet rather than anywhere else in the market, since this stall has specialized in nothing but dashimaki tamago since the late nineteen twenties and the line moves fast for what it is.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "morning",
+      "durationHours": 0.5,
+      "bookAhead": false,
+      "evidence": "Confirmed through web search of the Nishiki Market directory and food guides detailing Miki Keiran's founding year and dashimaki tamago specialty.",
+      "opener": false
+    },
+    {
+      "name": "Marukyu Koyamaen",
+      "kind": "shop",
+      "area": "Uji, southern Kyoto",
+      "why": "This is the matcha producer serious tea people actually name, not a tourist cafe, since the same family has been growing and stone grinding tea on the same Uji estate since the seventeen hundreds and supplies temples and tea schools rather than souvenir racks.",
+      "tag": "DAY TRIP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed via web search of the company's official history and tea industry profiles describing its founding period and multigenerational ownership.",
+      "opener": false
+    },
+    {
+      "name": "Tsukimochiya Naomasa",
+      "kind": "shop",
+      "area": "Sanjo Kawaramachi, Nakagyo-ku",
+      "why": "For warabimochi in the busiest part of downtown I go here rather than a convenience store version, since the kinako coated version served cold is the whole point and it is a short detour from the main shopping streets.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 0.5,
+      "bookAhead": false,
+      "evidence": "Confirmed through web search of Kyoto sweets guides describing Tsukimochiya Naomasa's warabimochi specialty and Sanjo Kawaramachi location.",
+      "opener": false
+    },
+    {
+      "name": "Shichijo Kanshundo",
+      "kind": "shop",
+      "area": "Higashiyama-ku",
+      "why": "For a formal wagashi gift I would choose this Higashiyama confectioner over a department store box, since it has supplied local shrines and temples for well over a century and its tea bowl shaped sweet is a genuine local classic, not a tourist invention.",
+      "tag": "RAINY DAY",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "afternoon",
+      "durationHours": 0.5,
+      "bookAhead": false,
+      "evidence": "Confirmed via web search of the shop's history and press coverage describing its founding year and long standing relationships with local temples.",
+      "opener": false
+    },
+    {
+      "name": "Mishima-tei",
+      "kind": "restaurant",
+      "area": "Teramachi Sanjo, Nakagyo-ku",
+      "why": "For sukiyaki in a genuinely old building I choose this over a hotel dining room, since it opened as a butcher and beef restaurant in the eighteen seventies when eating beef was still a novelty in Japan and the same family still runs it.",
+      "tag": "BOOK AHEAD",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "splurge",
+      "timeOfDay": "evening",
+      "durationHours": 2,
+      "bookAhead": true,
+      "evidence": "Confirmed through web search of the restaurant's official site and food press profiles describing its founding year and machiya building.",
+      "opener": false
+    },
+    {
+      "name": "Kappo Nakagawa",
+      "kind": "restaurant",
+      "area": "Kiyamachi, Nakagyo-ku",
+      "why": "For hamo in summer I go to the kitchen credited with popularizing the shabu style version of the dish rather than a generic kaiseki menu, since pike conger cooked tableside in kelp broth is its whole reason for existing.",
+      "tag": "BOOK AHEAD",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "splurge",
+      "timeOfDay": "evening",
+      "durationHours": 2,
+      "bookAhead": true,
+      "evidence": "Confirmed via web search of restaurant guides crediting this Kiyamachi kappo restaurant with popularizing the hamo shabu preparation.",
+      "opener": false
+    },
+    {
+      "name": "Gion Tsujiri",
+      "kind": "cafe",
+      "area": "Gion, Higashiyama-ku",
+      "why": "For matcha sweets in Gion I go to the shop with actual tea trading history behind it rather than a themed dessert chain, since the family business started selling Uji tea in the eighteen sixties long before matcha soft serve was a tourist photo prop.",
+      "tag": "RAINY DAY",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed through web search of the company's own history page describing its founding year and Uji tea origins.",
+      "opener": false
+    },
+    {
+      "name": "Fuka",
+      "kind": "shop",
+      "area": "Nishiki Market, Nakagyo-ku",
+      "why": "For fu, the wheat gluten cake that shows up throughout Kyoto vegetarian cooking, I stop at this family shop rather than a supermarket packet, since they were supplying the Imperial court with it well over a century ago and still make it by hand.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "morning",
+      "durationHours": 0.5,
+      "bookAhead": false,
+      "evidence": "Confirmed via web search of the shop's official history page describing its supply of nama fu to the Imperial Palace and family lineage.",
+      "opener": false
+    },
+    {
+      "name": "Mamehachi",
+      "kind": "restaurant",
+      "area": "Pontocho, Nakagyo-ku",
+      "why": "For obanzai built around tofu rather than random small plates, I choose this machiya restaurant in Pontocho, since the tofu itself comes from a Kyoto maker with over a century of history and the seasonal side dishes change with what is actually in season.",
+      "tag": "RAINY DAY",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "mid",
+      "timeOfDay": "evening",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "evidence": "Confirmed through web search of restaurant listings describing Mamehachi's tofu sourcing and Pontocho machiya setting.",
+      "opener": false
+    },
+    {
+      "name": "Honke Nishio Yatsuhashi",
+      "kind": "shop",
+      "area": "Sakyo-ku, near Shogoin",
+      "why": "For the cinnamon scented yatsuhashi sweet I would pick a house with three centuries of paperwork behind it rather than a random souvenir rack at the station, even though more than one Kyoto shop still argues over who invented it first.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 0.5,
+      "bookAhead": false,
+      "evidence": "Confirmed via web search of the company's Wikipedia entry and independent profiles describing its founding year and Shogoin area origins.",
+      "opener": false
+    },
+    {
+      "name": "Tsuen Chaya",
+      "kind": "shop",
+      "area": "Uji, southern Kyoto, beside Uji Bridge",
+      "why": "This is the tea house I mention when someone doubts how old Kyoto's tea culture really is, since the same family has run it beside Uji Bridge since the eleven hundreds and it is recognized as the oldest tea shop in the country.",
+      "tag": "DAY TRIP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed through web search identifying Tsuen Tea as Japan's oldest continuously operating tea house, founded beside Uji Bridge.",
+      "opener": false
+    },
+    {
+      "name": "Itohkyuemon",
+      "kind": "cafe",
+      "area": "Uji, southern Kyoto",
+      "why": "For a seasonal matcha parfait in Uji I would go to this tea specialist rather than its more famous neighbor, since it has been in the tea trade since the early eighteen hundreds and changes its parfait design with the season instead of running one version year round.",
+      "tag": "DAY TRIP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed via web search of press coverage describing Itohkyuemon's founding year and seasonal matcha parfait offerings.",
+      "opener": false
+    },
+    {
+      "name": "Rakusho",
+      "kind": "cafe",
+      "area": "Higashiyama-ku, near Kodaiji",
+      "why": "For warabimochi with a proper garden to sit in, I choose this quiet spot near Kodaiji over the crowded stalls closer to Kiyomizu, since the koi pond out back is as much the draw as the sweet itself.",
+      "tag": "RAINY DAY",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed through web search of travel guides describing Rakusho's warabimochi and its garden setting near Kodaiji temple.",
+      "opener": false
+    },
+    {
+      "name": "Tousuiro",
+      "kind": "restaurant",
+      "area": "Kiyamachi, Nakagyo-ku",
+      "why": "For a full tofu kaiseki course rather than a single yudofu pot, I would choose this Kiyamachi restaurant with its terrace over the river, since every course from starter to dessert is built around soybeans and water.",
+      "tag": "RAINY DAY",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "mid",
+      "timeOfDay": "evening",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "evidence": "Confirmed via web search of the restaurant's official site describing its tofu focused kaiseki menu and Kiyamachi riverside terrace.",
+      "opener": false
+    },
+    {
+      "name": "Nezameya",
+      "kind": "shop",
+      "area": "Fushimi Inari approach, Fushimi-ku",
+      "why": "On the walk up to the shrine I would grab inari zushi here rather than at a random stall, since this shop reportedly got its name from Toyotomi Hideyoshi and has been selling the fox associated snack on this approach for centuries.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "morning",
+      "durationHours": 0.5,
+      "bookAhead": false,
+      "evidence": "Confirmed through web search of shop histories crediting Nezameya's founding to the fifteen hundreds on the Fushimi Inari approach.",
+      "opener": false
+    },
+    {
+      "name": "Ichijoji Ramen Street",
+      "kind": "neighbourhood",
+      "area": "Ichijoji, Sakyo-ku",
+      "why": "If someone wants to understand why Kyoto takes ramen so seriously I send them to wander this stretch rather than to a single famous bowl, since it has been a dense cluster of competing shops since the nineteen seventies and the rivalry itself is the attraction.",
+      "tag": "LATE",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "late",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "evidence": "Confirmed via web search of multiple ramen guides describing Ichijoji as a decades old cluster of competing ramen shops.",
+      "opener": false
+    },
+    {
+      "name": "Doi Shibazuke Honpo",
+      "kind": "shop",
+      "area": "Ohara, northern Kyoto",
+      "why": "For proper shibazuke I go to Ohara itself rather than a Nishiki Market imitation, since this village invented the shiso pickled vegetable centuries ago and this shop has been making it there since the turn of the twentieth century.",
+      "tag": "DAY TRIP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 0.5,
+      "bookAhead": false,
+      "evidence": "Confirmed through web search of the company's official history describing shibazuke's origin in Ohara and the shop's founding year.",
+      "opener": false
+    },
+    {
+      "name": "Gion Matsuri",
+      "kind": "experience",
+      "area": "Downtown Kyoto, centered on Yasaka Shrine",
+      "why": "If a trip happens to land in the middle of summer this is the festival worth building a day around, since the float processions and month of related events have been running in some form for over a thousand years, though exact dates and routes shift year to year so it is worth checking before counting on it.",
+      "tag": "FREE",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "free",
+      "timeOfDay": "evening",
+      "durationHours": 2,
+      "bookAhead": false,
+      "evidence": "Confirmed via web search of Yasaka Shrine's official site and UNESCO listings describing Gion Matsuri's annual July timing and centuries long history.",
+      "opener": false
+    },
+    {
+      "name": "Kawadoko Season on the Kamo River",
+      "kind": "experience",
+      "area": "Kamo River, Pontocho and Kibune",
+      "why": "When the summer heat gets heavy I mention this rather than a normal restaurant booking, since restaurants along the Kamo River and up in Kibune build platforms out over the water for a stretch of the warm months to catch the breeze, and it is worth asking ahead which restaurants currently have theirs open before planning around it.",
+      "tag": "BOOK AHEAD",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "evening",
+      "durationHours": 2,
+      "bookAhead": true,
+      "evidence": "Confirmed through web search of multiple travel guides describing kawadoko or noryo yuka as a recurring warm season riverside dining tradition in Pontocho and Kibune.",
+      "opener": false
+    },
+    {
+      "name": "Maruyama Park Cherry Blossom Season",
+      "kind": "park",
+      "area": "Higashiyama-ku, beside Yasaka Shrine",
+      "why": "When cherry blossoms are the goal this is the park I point people to over a random riverbank, since its towering weeping cherry gets lit up at night and the whole park fills with picnicking crowds for a stretch each spring, though the exact timing moves with the weather every year.",
+      "tag": "FREE",
+      "styles": [
+        "Nature",
+        "Food first"
+      ],
+      "hobbies": [
+        "food",
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "free",
+      "timeOfDay": "evening",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "evidence": "Confirmed via web search of Japan National Tourism Organization and independent guides describing Maruyama Park's famous illuminated weeping cherry tree.",
+      "opener": false
+    },
+    {
+      "name": "Eikando Zenrin-ji Autumn Foliage",
+      "kind": "sight",
+      "area": "Sakyo-ku, near Nanzenji",
+      "why": "For fall colors I would send someone here before the more famous temples nearby, since its maple covered valley and reflecting pond are considered among the best in the city and it runs evening illuminations for part of the season, though peak color still depends on how the weather runs that particular year.",
+      "tag": "EVENING",
+      "styles": [
+        "Nature"
+      ],
+      "hobbies": [
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "evening",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "evidence": "Confirmed through web search of multiple Kyoto tourism guides describing Eikando Zenrin-ji as one of the city's premier autumn foliage destinations.",
+      "opener": false
+    }
+  ],
+  "coverage": {
+    "byStyle": {
+      "Food first": 56,
+      "no style chip": 9,
+      "Nightlife": 12,
+      "Nature": 14,
+      "With kids": 6,
+      "Museums": 14
+    },
+    "byPriceBand": {
+      "cheap": 41,
+      "splurge": 11,
+      "mid": 35,
+      "free": 14
+    },
+    "byDurability": {
+      "institution": 80,
+      "stable": 20,
+      "fragile": 1
+    },
+    "byKind": {
+      "shop": 19,
+      "cafe": 11,
+      "restaurant": 20,
+      "neighbourhood": 5,
+      "bar": 9,
+      "park": 5,
+      "trail": 4,
+      "experience": 10,
+      "sight": 12,
+      "day-trip": 1,
+      "museum": 3,
+      "market": 2
+    },
+    "byTimeOfDay": {
+      "morning": 26,
+      "afternoon": 46,
+      "late": 12,
+      "evening": 17
+    },
+    "byTag": {
+      "MORNING": 14,
+      "CHEAP": 18,
+      "RAINY DAY": 21,
+      "LATE": 11,
+      "BOOK AHEAD": 11,
+      "EVENING": 6,
+      "FREE": 9,
+      "DAY TRIP": 11
+    },
+    "openers": 6,
+    "bookAhead": 11,
+    "total": 101
+  },
+  "thin": [
+    "Nightlife stays deliberately thin. Kyoto's after dark scene is smaller and quieter than Osaka's or Tokyo's, so this file leans on a handful of durable jazz bars, one live house, one club, and two named streets rather than padding with generic izakaya crawls.",
+    "Day trip coverage is light by design. Ohara and Amanohashidate are included as realistic single day options, but Kyoto has many more shrine towns within reach that were left out for lack of time to verify each one properly.",
+    "Culture leans heavily on temple and shrine sights because that is genuinely what Kyoto is, but each entry was checked for a specific hall, garden, or hour rather than left as a generic recommendation to visit.",
+    "Food coverage was deliberately deepened in this expansion pass with Nishiki Market stalls, Uji tea houses, a kaiseki pair, a ramen pair, and Fushimi sake tasting rooms, but Kyoto's fine dining kaiseki scene is far larger than the two houses included here, and only the most thoroughly documented names were added rather than attempting to rank the whole top tier."
+  ],
+  "dropped_note": "Dropped Honke Owariya (soba maker closed for an extended period from January 2026, confectionery side shut entirely), Koto-in sub-temple at Daitoku-ji (closed to the public since the pandemic with no confirmed reopening date beyond occasional special openings), and Weekenders Coffee's Tominokoji location (confirmed permanently closed, its remaining roastery location keeps irregular weekend-only hours too thin to include). During this food expansion pass, Ganko was researched as a possible kaiseki and sukiyaki entry but dropped since it originated in Osaka rather than Kyoto and is not a distinctly Kyoto institution. Sobashubo Ichii, a reservation only duck soba restaurant, was researched but dropped for lack of independent confirmation of its current operating status beyond thin listings. A search for Kyoto's oldest yoshoku (Japanese Western food) restaurant did not turn up one clearly documented, verifiable candidate, so that category was left out rather than guessed at."
+}

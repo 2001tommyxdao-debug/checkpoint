@@ -1,0 +1,48 @@
+{
+  "city": "Boston",
+  "checkedOn": "2026-07-29",
+  "hotels": [
+    {
+      "name": "No. 284",
+      "area": "Back Bay",
+      "priceBand": "luxury",
+      "why": "Small luxury guest house in a restored Victorian mansion overlooking Commonwealth Ave Mall; very few rooms.",
+      "bookAhead": true
+    },
+    {
+      "name": "The Newbury Boston",
+      "area": "Back Bay",
+      "priceBand": "luxury",
+      "why": "Five-star stay right on the Newbury Street shopping strip.",
+      "bookAhead": false
+    },
+    {
+      "name": "Mandarin Oriental Boston",
+      "area": "Back Bay",
+      "priceBand": "luxury",
+      "why": "Legendary-service luxury with a full spa in the middle of Back Bay.",
+      "bookAhead": false
+    },
+    {
+      "name": "The Lenox Hotel",
+      "area": "Back Bay",
+      "priceBand": "mid",
+      "why": "Historic 4-star near Prudential Center with restaurants and a bar on site.",
+      "bookAhead": false
+    },
+    {
+      "name": "Hotel AKA Back Bay",
+      "area": "Back Bay",
+      "priceBand": "mid",
+      "why": "Apartment-style suites close to Copley Square and the John Hancock Tower.",
+      "bookAhead": false
+    },
+    {
+      "name": "HI Boston Hostel",
+      "area": "Downtown",
+      "priceBand": "budget",
+      "why": "Affordable dorms and private rooms a short walk from Boston Common.",
+      "bookAhead": false
+    }
+  ]
+}

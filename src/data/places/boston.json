@@ -1,0 +1,1136 @@
+{
+  "city": "Boston",
+  "country": "United States",
+  "checkedOn": "2026-07-29",
+  "entries": [
+    {
+      "name": "Union Oyster House",
+      "kind": "restaurant",
+      "area": "Government Center, Boston",
+      "why": "This chowder house has served the same simple bowl of clams, cream, and potato since long before the Civil War, and the marble oyster bar just inside the door still shucks to order the way it always has. Skip the trendier seafood towers along the wharf and sit right at that bar instead, since the chowder recipe is the actual reason the place is famous.",
+      "tag": "RAINY DAY",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "afternoon",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "evidence": "Confirmed through the restaurant's own site, national food writing about its founding, and current listings showing open daily service.",
+      "opener": true
+    },
+    {
+      "name": "Neptune Oyster",
+      "kind": "restaurant",
+      "area": "North End, Boston",
+      "why": "This tiny North End room takes no reservations and a wait is simply the price of the warm buttered lobster roll everyone actually comes for. Order that over the cold mayo version if you only get one dish, since the kitchen built its reputation on getting that one right.",
+      "tag": "EVENING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "splurge",
+      "timeOfDay": "evening",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "evidence": "Confirmed through extensive current restaurant review coverage and its own posted hours showing the small dining room still operating.",
+      "opener": false
+    },
+    {
+      "name": "Mike's Pastry",
+      "kind": "cafe",
+      "area": "North End, Boston",
+      "why": "The pink boxes stacked by the door are the surest sign you have found the North End, and the cannoli here get filled to order rather than sitting pre stuffed in a case. Its crosstown rival across the street has its own loyal camp, so I treat picking a side as part of the fun rather than a real debate.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 0.5,
+      "bookAhead": false,
+      "evidence": "Confirmed through the bakery's own history page and current reviews describing the same pink box tradition today.",
+      "opener": true
+    },
+    {
+      "name": "Modern Pastry",
+      "kind": "cafe",
+      "area": "North End, Boston",
+      "why": "Three generations of the same family have run this narrow shop since the years before the Depression, importing its cannoli shells rather than baking them in house to keep the shell properly crisp. I send people here when the line at its more famous neighbor gets absurd, since the pastry case is every bit as good.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 0.5,
+      "bookAhead": false,
+      "evidence": "Confirmed through food press coverage of its long running rivalry and current reviews showing active daily service.",
+      "opener": false
+    },
+    {
+      "name": "Regina Pizzeria",
+      "kind": "restaurant",
+      "area": "North End, Boston",
+      "why": "The brick oven in this original location has turned out the same thin crust pies since a Neapolitan immigrant opened the doors nearly a century ago, and the dough still gets aged the old way rather than rushed. Go to the first Thacher Street room rather than one of the newer branches around town, since that kitchen is the one with the real oven.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "evening",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed through the pizzeria's own history and a dedicated pizza history archive documenting its founding and continued operation.",
+      "opener": false
+    },
+    {
+      "name": "Kelly's Roast Beef",
+      "kind": "restaurant",
+      "area": "Revere Beach, Revere",
+      "why": "Two partners with leftover roast beef from a cancelled party accidentally invented a sandwich here, and the walk up window on the beach still slices it thin and piles it high the same way. Order it dressed with the barbecue sauce rather than plain, since that combination is the one locals actually grew up on.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 0.75,
+      "bookAhead": false,
+      "evidence": "Confirmed through the company's own founding story and current reviews describing the same walk up window in operation.",
+      "opener": false
+    },
+    {
+      "name": "Deluxe Town Diner",
+      "kind": "restaurant",
+      "area": "Watertown, Greater Boston",
+      "why": "This diner car was built right into its current building rather than trucked in whole, and the counter and booths were restored to their original look after a long stretch under cheap paneling. Come hungry for the blue plate specials rather than a quick coffee, since a full breakfast is really the point.",
+      "tag": "MORNING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "morning",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed through its listing on the National Register of Historic Places and current local press covering the restored interior.",
+      "opener": false
+    },
+    {
+      "name": "China Pearl",
+      "kind": "restaurant",
+      "area": "Chinatown, Boston",
+      "why": "The same family has wheeled dim sum carts through this dining room for decades, and the kitchen still runs a full Cantonese banquet menu once the carts stop for the night. Go early for the widest cart selection rather than late, since the best trays sell out well before closing.",
+      "tag": "MORNING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "morning",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "evidence": "Confirmed through current restaurant listings and reviews describing the same family run dim sum service today.",
+      "opener": false
+    },
+    {
+      "name": "James Hook and Co",
+      "kind": "market",
+      "area": "Fort Point Channel, Boston",
+      "why": "A family that once trucked lobster down from Maine by hand still runs this waterfront outfit, shipping and selling straight off the dock rather than through a middleman. Buy a live lobster to cook at home or grab the roll from the walk up window, since both sides of the business run out of the same building.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "afternoon",
+      "durationHours": 0.5,
+      "bookAhead": false,
+      "evidence": "Confirmed through the company's own history page and current reviews describing active retail and shipping operations.",
+      "opener": false
+    },
+    {
+      "name": "Zaftigs Delicatessen",
+      "kind": "restaurant",
+      "area": "Coolidge Corner, Brookline",
+      "why": "This Jewish deli built its name on a proper matzo ball soup and a griddle full of latkes rather than chasing trends, and it kept its following even after a fire forced a long rebuild. Go for a weekend brunch rather than a weekday dinner, since that is when the kitchen shows off the widest spread.",
+      "tag": "MORNING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "mid",
+      "timeOfDay": "morning",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed through current local press covering its rebuild and reopening plus active restaurant review platforms.",
+      "opener": false
+    },
+    {
+      "name": "Sam LaGrassa's",
+      "kind": "restaurant",
+      "area": "Downtown Crossing, Boston",
+      "why": "A family has run this lunch only sandwich counter since the sixties, and the pastrami still gets piled so high that regulars bring a plan for how to actually eat it. Show up right when it opens rather than at the lunch rush peak, since the line out the door starts early.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 0.75,
+      "bookAhead": false,
+      "evidence": "Confirmed through current reviews and local press describing continuous family ownership and daily lunch service.",
+      "opener": false
+    },
+    {
+      "name": "Haymarket",
+      "kind": "market",
+      "area": "Blackstone Block, Boston",
+      "why": "The city's oldest open air market still sets up its folding tables of produce and fish every week the way it has for generations, undercutting supermarket prices by simply selling what will not keep until tomorrow. Bring cash and arrive close to closing for the steepest markdowns, since vendors would rather sell cheap than haul it all back.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 0.75,
+      "bookAhead": false,
+      "evidence": "Confirmed through the market's own organization and recent local press covering its continued weekly operation.",
+      "opener": false
+    },
+    {
+      "name": "Boston Public Garden",
+      "kind": "park",
+      "area": "Back Bay, Boston",
+      "why": "The country's oldest public botanical garden still sends the same family owned pedal boats shaped like swans gliding around its lagoon each warm season, a business now run by the founder's own great granddaughter. Cross over the little suspension bridge for the best view of the lagoon rather than shooting from the bank, since that angle catches the whole scene.",
+      "tag": "FREE",
+      "styles": [
+        "Nature"
+      ],
+      "hobbies": [
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "free",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed through the garden's preservation organization and recent public radio coverage of the swan boat family business.",
+      "opener": true
+    },
+    {
+      "name": "Boston Common",
+      "kind": "park",
+      "area": "Downtown, Boston",
+      "why": "This is the oldest public park in the entire country, grazed by actual cows for two centuries before anyone thought to plant a flower bed. Cut through it on foot rather than around it, since it connects the State House side of downtown to the Public Garden faster than any street route.",
+      "tag": "FREE",
+      "styles": [
+        "Nature"
+      ],
+      "hobbies": [
+        "hike"
+      ],
+      "durability": "institution",
+      "priceBand": "free",
+      "timeOfDay": "any",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed through National Park Service documentation and the city's own parks department describing its founding and current use.",
+      "opener": false
+    },
+    {
+      "name": "Charles River Esplanade",
+      "kind": "park",
+      "area": "Back Bay, Boston",
+      "why": "A symphony violinist who dreamed of bringing music outside the concert hall got his outdoor bandshell built along this riverside park, and free concerts still fill the lawn most summer nights. Walk or bike the river path at golden hour rather than midday, since the skyline reflection across the water is the real payoff.",
+      "tag": "FREE",
+      "styles": [
+        "Nature"
+      ],
+      "hobbies": [
+        "hike",
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "free",
+      "timeOfDay": "evening",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "evidence": "Confirmed through the bandshell's operating history and current summer concert programming listed by its own organization.",
+      "opener": false
+    },
+    {
+      "name": "Arnold Arboretum",
+      "kind": "park",
+      "area": "Jamaica Plain, Boston",
+      "why": "Harvard has managed this tree collection under a rent of a single dollar a year for well over a century, and the deal still leaves the whole landscape free and open to anyone who walks in. Come during the lilac bloom rather than deep summer, since that is the one weekend the whole neighborhood treats the grounds like a festival.",
+      "tag": "FREE",
+      "styles": [
+        "Nature"
+      ],
+      "hobbies": [
+        "hike",
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "free",
+      "timeOfDay": "morning",
+      "durationHours": 2,
+      "bookAhead": false,
+      "evidence": "Confirmed through Harvard's own arboretum site and National Park Service records describing the ongoing lease arrangement.",
+      "opener": false
+    },
+    {
+      "name": "Georges Island",
+      "kind": "sight",
+      "area": "Boston Harbor Islands",
+      "why": "A Civil War era fort still stands mostly intact on this island a short ferry ride from downtown, complete with the sealed off corner locals call the dungeon. Catch an early boat out from Long Wharf rather than a later one, since the ferry schedule is seasonal and afternoon return lines can run long.",
+      "tag": "DAY TRIP",
+      "styles": [
+        "Nature"
+      ],
+      "hobbies": [
+        "hike",
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "morning",
+      "durationHours": 3,
+      "bookAhead": true,
+      "evidence": "Confirmed through National Park Service ferry information and the harbor islands organization describing current seasonal access.",
+      "opener": false
+    },
+    {
+      "name": "Spectacle Island",
+      "kind": "park",
+      "area": "Boston Harbor Islands",
+      "why": "This island spent a former life as the city dump before harbor cleanup and highway project fill turned it into two real sandy beaches with a genuine view back at the skyline. Pack a picnic rather than counting on the small snack counter, since the visitor building keeps modest hours.",
+      "tag": "DAY TRIP",
+      "styles": [
+        "Nature"
+      ],
+      "hobbies": [
+        "hike",
+        "photo"
+      ],
+      "durability": "stable",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 3,
+      "bookAhead": true,
+      "evidence": "Confirmed through the harbor islands organization and recent visitor reviews describing current beach and trail access.",
+      "opener": false
+    },
+    {
+      "name": "Salem",
+      "kind": "day-trip",
+      "area": "Salem, North Shore",
+      "why": "A single commuter rail ride north drops you in the town that still trades hard on its dark history of witch trial hysteria, with an old burying ground and a memorial that treat the story with more weight than the souvenir shops around them do. Go on a weekday rather than a weekend in the fall, since crowds that time of year can swallow the whole downtown.",
+      "tag": "DAY TRIP",
+      "styles": [],
+      "hobbies": [
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "morning",
+      "durationHours": 4,
+      "bookAhead": false,
+      "evidence": "Confirmed through commuter rail schedule information and current coverage of the witch trial memorial and museum sites.",
+      "opener": false
+    },
+    {
+      "name": "Paul Revere House",
+      "kind": "sight",
+      "area": "North End, Boston",
+      "why": "This is the oldest building left standing in downtown Boston, and it happens to be the actual home of the man who rode out to warn that British troops were on the move. It is also the only stop on the Freedom Trail that is a private home rather than a public building, so go expecting low ceilings and narrow stairs rather than a grand hall.",
+      "tag": "MORNING",
+      "styles": [
+        "Museums"
+      ],
+      "hobbies": [
+        "museums"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "morning",
+      "durationHours": 0.75,
+      "bookAhead": false,
+      "evidence": "Confirmed through the Freedom Trail's official site and the house museum's own visitor information.",
+      "opener": false
+    },
+    {
+      "name": "Old North Church",
+      "kind": "sight",
+      "area": "North End, Boston",
+      "why": "Two lanterns hung briefly in this steeple to warn that troops were crossing the river by boat rather than marching the long way around, a signal that still anchors the whole Revere legend. It remains an active parish rather than a roped off museum piece, so time a visit around open hours rather than a service.",
+      "tag": "MORNING",
+      "styles": [
+        "Museums"
+      ],
+      "hobbies": [
+        "museums"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "morning",
+      "durationHours": 0.75,
+      "bookAhead": false,
+      "evidence": "Confirmed through National Park Service records and the church's own current visiting hours and admission information.",
+      "opener": false
+    },
+    {
+      "name": "Faneuil Hall",
+      "kind": "sight",
+      "area": "Government Center, Boston",
+      "why": "A wealthy merchant gave the city this meeting hall, and abolitionists later used the same podium that once hosted Revolutionary firebrands to make their own case. The market stalls surrounding it now sell mostly souvenirs and food, so come for the hall's history upstairs rather than the shopping around it.",
+      "tag": "FREE",
+      "styles": [
+        "Museums"
+      ],
+      "hobbies": [
+        "museums"
+      ],
+      "durability": "institution",
+      "priceBand": "free",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed through the Freedom Trail's official site and city records describing its founding and continued public use.",
+      "opener": false
+    },
+    {
+      "name": "USS Constitution",
+      "kind": "sight",
+      "area": "Charlestown Navy Yard, Boston",
+      "why": "Sailors still crew this working warship and lead free tours of the deck themselves rather than handing the job to a museum guide. Its nickname came from the way British cannonballs reportedly bounced off the hull, so look closely at the timber construction that supposedly made that possible.",
+      "tag": "FREE",
+      "styles": [
+        "Museums"
+      ],
+      "hobbies": [
+        "museums"
+      ],
+      "durability": "institution",
+      "priceBand": "free",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed through National Park Service information describing free public tours led by active Navy crew.",
+      "opener": false
+    },
+    {
+      "name": "Granary Burying Ground",
+      "kind": "sight",
+      "area": "Downtown, Boston",
+      "why": "Three signers of the Declaration of Independence rest in this small graveyard alongside the victims of the Boston Massacre, all packed into a plot far smaller than the crowd of names suggests. Rows of headstones were straightened for a lawn mower decades ago, so do not assume the neat lines reflect where anyone actually lies.",
+      "tag": "FREE",
+      "styles": [
+        "Museums"
+      ],
+      "hobbies": [
+        "museums",
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "free",
+      "timeOfDay": "afternoon",
+      "durationHours": 0.5,
+      "bookAhead": false,
+      "evidence": "Confirmed through the Freedom Trail's official site and National Park Service records describing notable burials.",
+      "opener": false
+    },
+    {
+      "name": "Bunker Hill Monument",
+      "kind": "sight",
+      "area": "Charlestown, Boston",
+      "why": "The obelisk on this hill marks a battle the colonists technically lost but still claimed as a moral win, since British forces paid dearly for the ground. Climb the stairs inside rather than admiring it from the base, since the view over Charlestown and the harbor is the real reward.",
+      "tag": "FREE",
+      "styles": [
+        "Museums"
+      ],
+      "hobbies": [
+        "museums",
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "free",
+      "timeOfDay": "afternoon",
+      "durationHours": 0.75,
+      "bookAhead": false,
+      "evidence": "Confirmed through the Freedom Trail's official site describing the monument's location and current public access.",
+      "opener": false
+    },
+    {
+      "name": "Old State House",
+      "kind": "museum",
+      "area": "Downtown, Boston",
+      "why": "A star shaped marker in the traffic circle outside marks roughly where British troops killed colonists in the event that became the Boston Massacre, right beneath the balcony where independence was later read aloud to the crowd below. Go inside for the small museum on that history rather than just photographing the star from the sidewalk, since the exhibits fill in what the marker leaves out.",
+      "tag": "RAINY DAY",
+      "styles": [
+        "Museums"
+      ],
+      "hobbies": [
+        "museums"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed through the operating nonprofit's own site and National Park Service information on current hours and admission.",
+      "opener": false
+    },
+    {
+      "name": "Museum of Fine Arts",
+      "kind": "museum",
+      "area": "Fenway, Boston",
+      "why": "This encyclopedic collection covers everything from ancient Egypt to contemporary art without ever feeling like it is trying to be the Met, and rotating shows keep even a repeat visit worthwhile. Come on the discounted evening rather than a weekend afternoon, since the galleries thin out considerably after the after work crowd fades.",
+      "tag": "RAINY DAY",
+      "styles": [
+        "Museums"
+      ],
+      "hobbies": [
+        "museums"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "evening",
+      "durationHours": 2,
+      "bookAhead": false,
+      "evidence": "Confirmed through the museum's own current exhibition schedule and its published discounted evening admission program.",
+      "opener": false
+    },
+    {
+      "name": "Isabella Stewart Gardner Museum",
+      "kind": "museum",
+      "area": "Fenway, Boston",
+      "why": "Thieves dressed as police officers walked out of this museum decades ago with a haul that remains the largest unsolved art theft in the country, and empty frames still hang exactly where the stolen paintings once were as a quiet reminder. The Venetian style courtyard at the center of the building is worth the ticket even without the heist story, so do not treat this as a true crime stop only.",
+      "tag": "RAINY DAY",
+      "styles": [
+        "Museums"
+      ],
+      "hobbies": [
+        "museums",
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "afternoon",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "evidence": "Confirmed through Federal Bureau of Investigation case records and the museum's own description of the empty frame display.",
+      "opener": true
+    },
+    {
+      "name": "Boston Tea Party Ships and Museum",
+      "kind": "museum",
+      "area": "Fort Point Channel, Boston",
+      "why": "Replica ships docked at the actual wharf let visitors reenact the tea dumping that gave the event its name, and the collection includes one of the few surviving tea chests from that night. Treat it as a family friendly recreation rather than a somber history lesson, since the whole point is the hands on reenactment.",
+      "tag": "BOOK AHEAD",
+      "styles": [
+        "Museums",
+        "With kids"
+      ],
+      "hobbies": [
+        "museums"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": true,
+      "evidence": "Confirmed through current visitor information describing daily timed tours and the museum's featured tea chest artifact.",
+      "opener": false
+    },
+    {
+      "name": "Harvard Museum of Natural History",
+      "kind": "museum",
+      "area": "Harvard Square, Cambridge",
+      "why": "A father and son glassblowing team spent decades in Germany crafting thousands of botanically accurate flower models for this collection, and no one has managed to reproduce their exact technique since. Pair the visit with the rest of Harvard's science museums under the same roof rather than treating it as a single small gallery, since one ticket covers all of them.",
+      "tag": "RAINY DAY",
+      "styles": [
+        "Museums",
+        "With kids"
+      ],
+      "hobbies": [
+        "museums"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "afternoon",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "evidence": "Confirmed through the museum's own exhibition information describing the glass flower collection and current admission.",
+      "opener": false
+    },
+    {
+      "name": "Boston Public Library",
+      "kind": "sight",
+      "area": "Copley Square, Boston",
+      "why": "Sargent and other major painters covered the walls of this building in murals, and the words carved above the entrance still promise that the whole collection is free to everyone. Slip into the quiet courtyard in the middle of the building rather than only browsing the reading rooms, since most visitors never realize it is there.",
+      "tag": "FREE",
+      "styles": [
+        "Museums"
+      ],
+      "hobbies": [
+        "museums",
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "free",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed through the library's own historical documentation and current information on public access to the building.",
+      "opener": false
+    },
+    {
+      "name": "Harvard Yard",
+      "kind": "sight",
+      "area": "Harvard Square, Cambridge",
+      "why": "Student guides still lead free walks through this yard most days, mixing campus history with the kind of stories only someone currently living there would know. Wander in on your own on a weekend instead if the guided slots are full, since the gates stay open to the public most of the year.",
+      "tag": "FREE",
+      "styles": [
+        "Museums"
+      ],
+      "hobbies": [
+        "museums",
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "free",
+      "timeOfDay": "morning",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed through Harvard's own visitor information describing free student led tours and general public access.",
+      "opener": false
+    },
+    {
+      "name": "John F. Kennedy Presidential Library and Museum",
+      "kind": "museum",
+      "area": "Columbia Point, Boston",
+      "why": "This waterfront building holds the personal archive of a president who grew up not far from here, arranged into galleries that walk through his campaign and administration in order. Give yourself real time rather than rushing through, since the galleries run deeper than the compact building suggests from outside.",
+      "tag": "RAINY DAY",
+      "styles": [
+        "Museums"
+      ],
+      "hobbies": [
+        "museums"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "afternoon",
+      "durationHours": 2,
+      "bookAhead": false,
+      "evidence": "Confirmed through the library's own current hours and admission information posted for visitors.",
+      "opener": false
+    },
+    {
+      "name": "Trinity Church",
+      "kind": "sight",
+      "area": "Copley Square, Boston",
+      "why": "An architect built this church in a bold stone style that ended up named after him, and the American Institute of Architects still ranks the result among the most significant buildings in the country. Book the docent led tour rather than the self guided option if the schedule allows, since the murals and stained glass reward a slower explanation.",
+      "tag": "RAINY DAY",
+      "styles": [
+        "Museums"
+      ],
+      "hobbies": [
+        "museums",
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed through the church's own tour information and its recognition by the American Institute of Architects.",
+      "opener": false
+    },
+    {
+      "name": "Symphony Hall",
+      "kind": "sight",
+      "area": "Fenway, Boston",
+      "why": "A Harvard physicist worked out the acoustic formula for this hall before it was ever built, making it one of the first concert venues designed around actual science rather than guesswork. Catch the orchestra in its regular season rather than a private rental, since that is when the hall sounds the way it was engineered to.",
+      "tag": "BOOK AHEAD",
+      "styles": [
+        "Museums"
+      ],
+      "hobbies": [
+        "museums"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "evening",
+      "durationHours": 2,
+      "bookAhead": true,
+      "evidence": "Confirmed through the orchestra's own historical archive describing the hall's acoustic design and continued use.",
+      "opener": false
+    },
+    {
+      "name": "New England Aquarium",
+      "kind": "museum",
+      "area": "Downtown waterfront, Boston",
+      "why": "A sea turtle who arrived not long after the building opened still swims the central tank today, older than most of the staff who now feed her. Head straight for the penguin colony at feeding time rather than saving it for last, since that is when the exhibit is most active.",
+      "tag": "RAINY DAY",
+      "styles": [
+        "Museums",
+        "With kids"
+      ],
+      "hobbies": [
+        "museums"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "afternoon",
+      "durationHours": 2,
+      "bookAhead": false,
+      "evidence": "Confirmed through the aquarium's own history page describing its opening and the tank's original resident turtle.",
+      "opener": false
+    },
+    {
+      "name": "Harvard Book Store",
+      "kind": "shop",
+      "area": "Harvard Square, Cambridge",
+      "why": "One family kept this shop independent for generations before finally selling to new owners who kept it that way, still stocking new, used, and remaindered titles side by side under one roof. Check the events calendar before visiting rather than after, since the author series here draws names that could easily fill a bigger venue.",
+      "tag": "RAINY DAY",
+      "styles": [
+        "Museums"
+      ],
+      "hobbies": [
+        "museums"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed through the store's own history page and current listings of its author event programming.",
+      "opener": false
+    },
+    {
+      "name": "The Black Rose",
+      "kind": "bar",
+      "area": "Government Center, Boston",
+      "why": "A local paper once called this the most iconic pub for Irish music in the whole city, and the same two acts have anchored its nightly lineup for a quarter century running. Come for a full traditional session rather than just a pint, since live music happens every single night of the year here.",
+      "tag": "EVENING",
+      "styles": [
+        "Nightlife"
+      ],
+      "hobbies": [
+        "music"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "evening",
+      "durationHours": 2,
+      "bookAhead": false,
+      "evidence": "Confirmed through Boston Globe coverage of the pub's history and its own current nightly live music schedule.",
+      "opener": false
+    },
+    {
+      "name": "Wally's Cafe Jazz Club",
+      "kind": "bar",
+      "area": "South End, Boston",
+      "why": "The first Black owner of a nightclub in New England opened this room, and it now stands as the last survivor of a whole strip of jazz clubs that once lined this same street. Music runs every night of the year rather than on a curated schedule, so there is rarely a wrong night to show up.",
+      "tag": "LATE",
+      "styles": [
+        "Nightlife"
+      ],
+      "hobbies": [
+        "music"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "late",
+      "durationHours": 2,
+      "bookAhead": false,
+      "evidence": "Confirmed through the club's own history page and its designation as a historic business by the city's heritage project.",
+      "opener": false
+    },
+    {
+      "name": "The Sevens Ale House",
+      "kind": "bar",
+      "area": "Beacon Hill, Boston",
+      "why": "A single family has kept this narrow neighborhood pub running since the years right after Prohibition ended, and it still looks and feels like the kind of bar Beacon Hill residents built for themselves rather than for visitors. Order the reuben with a local draft rather than anything fancier, since simple bar food is the whole point here.",
+      "tag": "EVENING",
+      "styles": [
+        "Nightlife"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "evening",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "evidence": "Confirmed through current local coverage describing continuous family ownership and its long running Beacon Hill location.",
+      "opener": false
+    },
+    {
+      "name": "Grendel's Den",
+      "kind": "bar",
+      "area": "Harvard Square, Cambridge",
+      "why": "The owners here once fought a state law all the way to the Supreme Court over a church's right to veto a liquor license, and their win changed similar laws across the country. Duck downstairs to the bar rather than staying in the upstairs dining room, since that lower level is where the case's actual history lives.",
+      "tag": "EVENING",
+      "styles": [
+        "Nightlife"
+      ],
+      "hobbies": [
+        "music"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "evening",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "evidence": "Confirmed through the bar's own history and coverage of the Supreme Court case tied to its liquor license fight.",
+      "opener": false
+    },
+    {
+      "name": "The Middle East",
+      "kind": "bar",
+      "area": "Central Square, Cambridge",
+      "why": "What started as a Lebanese restaurant slowly grew into a cluster of five connected rooms that now anchors the whole neighborhood's live music scene, upstairs and downstairs both booking touring acts most nights. Check both room's calendars before committing to one, since a bigger name might be playing the smaller stage the same night.",
+      "tag": "LATE",
+      "styles": [
+        "Nightlife"
+      ],
+      "hobbies": [
+        "music"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "late",
+      "durationHours": 2,
+      "bookAhead": false,
+      "evidence": "Confirmed through venue booking listings and press coverage describing its growth from restaurant to music complex.",
+      "opener": false
+    },
+    {
+      "name": "Warren Tavern",
+      "kind": "bar",
+      "area": "Charlestown, Boston",
+      "why": "This was the very first building raised in Charlestown after the British burned the neighborhood down, built by a soldier who named it for a friend killed fighting alongside him. Order a pint under the low beams upstairs rather than rushing straight to the Bunker Hill Monument outside, since Revere and Washington reportedly drank at this same bar.",
+      "tag": "EVENING",
+      "styles": [
+        "Nightlife"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "evening",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "evidence": "Confirmed through the tavern's own history and local historical accounts of its founding after the Revolutionary War.",
+      "opener": false
+    },
+    {
+      "name": "Bell in Hand Tavern",
+      "kind": "bar",
+      "area": "Downtown, Boston",
+      "why": "A former town crier opened what is now considered the oldest continuously run tavern in the country, closing only once for the entire stretch of Prohibition across nearly two and a half centuries of business. The bar top itself reportedly predates the current building, so treat every scratch in the wood as part of the story rather than wear and tear to complain about.",
+      "tag": "EVENING",
+      "styles": [
+        "Nightlife"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "evening",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "evidence": "Confirmed through the tavern's own history and independent travel press documenting its continuous operation record.",
+      "opener": false
+    },
+    {
+      "name": "The Beehive",
+      "kind": "bar",
+      "area": "South End, Boston",
+      "why": "Live music fills this bohemian basement room every single night, moving through jazz, blues, and burlesque depending on who is booked rather than sticking to one genre. Go for the weekend brunch set rather than only the late show, since the room turns out to be just as lively at midday.",
+      "tag": "LATE",
+      "styles": [
+        "Nightlife"
+      ],
+      "hobbies": [
+        "music"
+      ],
+      "durability": "stable",
+      "priceBand": "mid",
+      "timeOfDay": "late",
+      "durationHours": 2,
+      "bookAhead": false,
+      "evidence": "Confirmed through the venue's own current programming showing nightly live music and weekend brunch performances.",
+      "opener": false
+    },
+    {
+      "name": "Cheers Beacon Hill",
+      "kind": "bar",
+      "area": "Beacon Hill, Boston",
+      "why": "This working neighborhood pub only became famous after a television crew used its exterior as the model for a fictional bar where everybody supposedly knew your name. Come to see the real building that inspired the show rather than expecting the actual television set, since that interior was built on a studio lot rather than here.",
+      "tag": "MORNING",
+      "styles": [
+        "Nightlife"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed through National Trust for Historic Preservation coverage and the bar's own current operating information.",
+      "opener": false
+    },
+    {
+      "name": "L Street Tavern",
+      "kind": "bar",
+      "area": "South Boston, Boston",
+      "why": "A beloved Southie film about two working class friends used this exact bar as their hangout, and the new owners who bought it promised to keep its neighborhood traditions intact rather than polish it up for tourists. Go on a weeknight for the real neighborhood crowd rather than a weekend, since film fans tend to cluster later in the week for photos.",
+      "tag": "EVENING",
+      "styles": [
+        "Nightlife"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "cheap",
+      "timeOfDay": "evening",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "evidence": "Confirmed through recent local news coverage of its sale and the new owners' commitment to its traditions.",
+      "opener": false
+    },
+    {
+      "name": "Freedom Trail Walk into History Tour",
+      "kind": "experience",
+      "area": "Boston Common to Downtown, Boston",
+      "why": "Guides dressed in colonial costume lead this walk through the trail's most important stops, folding real Revolutionary storytelling in rather than reciting a dry list of dates. Book the official foundation's version over a copycat tour, since the guides here are the ones actually trained on the accurate history.",
+      "tag": "BOOK AHEAD",
+      "styles": [
+        "Museums"
+      ],
+      "hobbies": [
+        "museums"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "morning",
+      "durationHours": 1.5,
+      "bookAhead": true,
+      "evidence": "Confirmed through the Freedom Trail Foundation's own tour description and independent travel booking platforms.",
+      "opener": true
+    },
+    {
+      "name": "Boston Duck Tours",
+      "kind": "experience",
+      "area": "Back Bay, Boston",
+      "why": "This amphibious tour still runs the same converted vehicles that roll from the street straight into the Charles River without missing a beat, a novelty that has kept families coming back for decades. Sit toward the front if you can choose your seat, since the driver's running commentary works best when you can actually hear it clearly.",
+      "tag": "BOOK AHEAD",
+      "styles": [
+        "With kids"
+      ],
+      "hobbies": [
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "afternoon",
+      "durationHours": 1.5,
+      "bookAhead": true,
+      "evidence": "Confirmed through the company's own history page and current departure information from three Boston locations.",
+      "opener": false
+    },
+    {
+      "name": "New England Aquarium Whale Watch",
+      "kind": "experience",
+      "area": "Downtown waterfront, Boston",
+      "why": "Aquarium naturalists ride along on every trip out to Stellwagen Bank, narrating in real time rather than playing a recorded track over the speakers. Dress warmer than you think you need to, since the open deck gets cold fast once the boat picks up speed offshore.",
+      "tag": "BOOK AHEAD",
+      "styles": [
+        "Nature"
+      ],
+      "hobbies": [
+        "photo"
+      ],
+      "durability": "stable",
+      "priceBand": "splurge",
+      "timeOfDay": "morning",
+      "durationHours": 4,
+      "bookAhead": true,
+      "evidence": "Confirmed through the aquarium's own current season announcement and its partnership details with the cruise operator.",
+      "opener": false
+    },
+    {
+      "name": "Boston Harbor Sunset Cruise",
+      "kind": "experience",
+      "area": "Long Wharf, Boston",
+      "why": "New England's oldest and largest harbor cruise operator has been running boats out of this same waterfront since long before most of the surrounding skyline existed. Pick the sunset departure over the daytime sightseeing run, since the skyline lighting up against the water is the whole reason to go.",
+      "tag": "BOOK AHEAD",
+      "styles": [
+        "Nature"
+      ],
+      "hobbies": [
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "evening",
+      "durationHours": 1.5,
+      "bookAhead": true,
+      "evidence": "Confirmed through the operator's own company history and current seasonal sunset cruise scheduling information.",
+      "opener": false
+    },
+    {
+      "name": "Fenway Park",
+      "kind": "experience",
+      "area": "Fenway, Boston",
+      "why": "This is the oldest ballpark still hosting games anywhere in the major leagues, and the towering left field wall known as the Green Monster remains the park's defining quirk. Take the ballpark tour on a day without a game if tickets are out of reach, since it gets you onto the field and up close to that wall either way.",
+      "tag": "BOOK AHEAD",
+      "styles": [
+        "With kids"
+      ],
+      "hobbies": [
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "splurge",
+      "timeOfDay": "afternoon",
+      "durationHours": 3,
+      "bookAhead": true,
+      "evidence": "Confirmed through official baseball history references and the ballpark's own current tour and game schedule information.",
+      "opener": true
+    },
+    {
+      "name": "Saint Anthony's Feast",
+      "kind": "experience",
+      "area": "North End, Boston",
+      "why": "Italian immigrants from a single small hometown started this street festival, and it has grown into the largest Italian religious feast anywhere in the region. Time a visit for the procession itself rather than just the food stalls, since that slow march through the neighborhood is the actual heart of the event.",
+      "tag": "FREE",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 3,
+      "bookAhead": false,
+      "evidence": "Confirmed through the feast organization's own history and regional press describing its scale and yearly draw.",
+      "opener": false
+    }
+  ],
+  "coverage": {
+    "byStyle": {
+      "Food first": 13,
+      "Nature": 8,
+      "Museums": 19,
+      "Nightlife": 10,
+      "With kids": 5,
+      "no style chip": 1
+    },
+    "byPriceBand": {
+      "mid": 22,
+      "splurge": 3,
+      "cheap": 18,
+      "free": 10
+    },
+    "byDurability": {
+      "institution": 48,
+      "stable": 5
+    },
+    "byKind": {
+      "restaurant": 8,
+      "cafe": 2,
+      "market": 2,
+      "park": 5,
+      "sight": 11,
+      "day-trip": 1,
+      "museum": 7,
+      "shop": 1,
+      "bar": 10,
+      "experience": 6
+    },
+    "byTimeOfDay": {
+      "afternoon": 26,
+      "evening": 12,
+      "morning": 11,
+      "any": 1,
+      "late": 3
+    },
+    "byTag": {
+      "RAINY DAY": 9,
+      "EVENING": 7,
+      "CHEAP": 7,
+      "MORNING": 6,
+      "FREE": 11,
+      "DAY TRIP": 3,
+      "BOOK AHEAD": 7,
+      "LATE": 3
+    },
+    "openers": 6,
+    "bookAhead": 9,
+    "total": 53
+  },
+  "thin": [
+    "Only one true day trip beyond the harbor islands (Salem); Cape Cod was researched but dropped for realistic distance versus Salem's short commuter rail ride, so coastal day-trip variety is thin.",
+    "Deli representation leans on Brookline and Downtown Crossing rather than the North End itself, since no current North End deli institution turned up in research.",
+    "Dive bar and late-night nightlife outside jazz and Irish pub traditions is thin; Boston's college-bar scene beyond Cambridge (Allston specifically) did not yield a currently open, well-documented pick."
+  ],
+  "dropped_note": "Dropped Durgin-Park, Doyle's Cafe, Rubin's Kosher Deli, Sunset Grill and Tap, and Bull McCabe's after confirming each has permanently closed; also dropped Green Dragon Tavern since its current building is a nineteen ninety three recreation rather than the historic original, and Skywalk Observatory since it appears to have been replaced by View Boston."
+}

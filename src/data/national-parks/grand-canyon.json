@@ -1,0 +1,120 @@
+{
+  "park": "Grand Canyon National Park",
+  "states": [
+    "Arizona"
+  ],
+  "checkedOn": "2026-07-29",
+  "overview": "Grand Canyon is a mile-deep, mostly high-desert canyon carved by the Colorado River, and nearly all visitor infrastructure sits on the South Rim, which is open year-round while the North Rim runs on a much more limited, weather- and wildfire-dependent schedule. First-time visitors should know the rim and the canyon floor are essentially two different climates: cool pine forest at 6,800-7,400 feet up top, desert heat down at the river, and the trails connecting them are steep, exposed, and unforgiving if you underestimate the climb back out.",
+  "importantToKnow": [
+    "The South Rim is open year-round and is served by a free NPS shuttle bus system with four routes; private vehicles are barred from the road to Yaki Point and the South Kaibab Trailhead year-round, and Hermit Road is closed to private vehicles from March 1 through November 30, so shuttle or bike/foot is required for those areas during those windows.",
+    "The North Rim closed to all visitor access in November 2025 after the 2025 Dragon Bravo Fire destroyed the historic Grand Canyon Lodge and dozens of other structures; NPS has announced a scaled-back reopening for summer 2026 (day use and limited backcountry access only, no potable water on the rim, lodge not operating), so anyone planning a North Rim visit should check the park's current North Rim status page before going, not treat any date as fixed.",
+    "Inner-canyon heat is a real, documented killer here, not a generic warning: temperatures at the bottom of the canyon regularly exceed 100-110 degrees Fahrenheit in summer, and NPS actively warns hikers to avoid strenuous hiking in the inner canyon between 10 a.m. and 4 p.m. and runs a dedicated 'Hike Smart' prevention program because people die attempting a rim-to-river-and-back day hike without enough water or a realistic sense of the return climb.",
+    "The South Rim sits at roughly 6,800 to 7,400 feet above sea level, which is high enough that visitors coming from lower elevations can feel short of breath or fatigued even before starting a descent, and the canyon floor near the Colorado River is only about 2,400 to 2,600 feet, so corridor trails involve 3,000-4,500+ feet of elevation change one-way.",
+    "Spring (March-May) and fall (September-November) are the best times to visit for hiking: daytime highs are typically in the 60s-80s Fahrenheit on the rim and the inner canyon is not yet at its most dangerous heat, whereas summer (June-August) brings the highest crowds, the highest heat risk, and afternoon monsoon thunderstorms, and winter can bring snow and ice on rim trails and North Rim road closures.",
+    "As of spring 2026, NPS closures tied to a 2025 rockfall and the Transcanyon Waterline replacement project have kept the River Trail (east of the Bright Angel River Resthouse) and Silver Bridge closed near the bottom of the canyon; none of the hikes in this file go that far, but anyone planning to continue past Havasupai Gardens or Phantom Ranch toward the river crossing should check current NPS trail status first."
+  ],
+  "hikes": [
+    {
+      "name": "Rim Trail: Mather Point to Bright Angel Trailhead",
+      "trailhead": "Mather Point",
+      "distanceMiles": 6,
+      "type": "point-to-point",
+      "difficulty": "easy",
+      "elevationGainFeet": 442,
+      "estimatedTimeHours": 2.5,
+      "why": "This segment of the paved Rim Trail gives first-timers a big, low-effort taste of the canyon with constant views, and it is walkable in sections so you can bail early to a shuttle stop rather than committing to the whole distance.",
+      "importantToKnow": "The trail is paved and mostly flat with only a few steeper unpaved stretches west of Bright Angel Lodge; it stays on the rim the entire way so it does not carry the heat/water risk of the inner-canyon trails, but there is still sun exposure and no continuous shade, and it's easy to underestimate 6 miles of walking on a hot day. The free shuttle runs along this corridor if you want to cut the hike short.",
+      "evidence": "NPS Rim Trail day-hike page and trail-distance figures cross-checked against AllTrails' aggregate data for this named segment."
+    },
+    {
+      "name": "Shoshone Point",
+      "trailhead": "Shoshone Point Trailhead (unsigned dirt pullout on Desert View Drive)",
+      "distanceMiles": 2.1,
+      "type": "out-and-back",
+      "difficulty": "easy",
+      "elevationGainFeet": 154,
+      "estimatedTimeHours": 1,
+      "why": "It's a flat, mile-long walk down an old dirt road to one of the South Rim's least-crowded viewpoints, a good pick for visitors who want a real overlook without trailhead crowds or a shuttle ride.",
+      "importantToKnow": "The gravel access gate is unmarked and usually closed to cars, which is why foot traffic stays light; there's a vault toilet and picnic pavilion at the point but no water, and the point is occasionally reserved for private events, which can gate off public access for a few hours.",
+      "evidence": "AllTrails aggregate trail data cross-checked against multiple current trip-report and guide sources describing the same access gate and mileage."
+    },
+    {
+      "name": "Bright Angel Trail to 1.5 Mile Resthouse",
+      "trailhead": "Bright Angel Trailhead",
+      "distanceMiles": 3.2,
+      "type": "out-and-back",
+      "difficulty": "moderate",
+      "elevationGainFeet": 1130,
+      "estimatedTimeHours": 3,
+      "why": "This is the NPS-recommended turnaround for a first inner-canyon hike: far enough to feel the exposed switchbacks and get real views, short enough that most reasonably fit visitors can manage the climb back out in a morning.",
+      "importantToKnow": "The return climb is the hard part, not the descent — this is the exact hike NPS's 'Hike Smart' messaging targets, since it's tempting to keep going down and then run out of water or energy on the way back up in the heat. Seasonal water (roughly mid-May to mid-October) is available at the resthouse, but check current status before relying on it, and plan to be off the exposed sections before mid-morning in summer.",
+      "evidence": "NPS official Bright Angel Trail distance/elevation page cross-checked against AllTrails aggregate data for the same resthouse turnaround."
+    },
+    {
+      "name": "South Kaibab Trail to Ooh Aah Point",
+      "trailhead": "South Kaibab Trailhead",
+      "distanceMiles": 1.8,
+      "type": "out-and-back",
+      "difficulty": "moderate",
+      "elevationGainFeet": 790,
+      "estimatedTimeHours": 1.5,
+      "why": "It's the shortest way to get a genuine down-in-the-canyon view with dramatic drop-offs, and the trail's ridge-line routing (rather than switchbacks in a side canyon) makes the exposure and scale obvious almost immediately.",
+      "importantToKnow": "There is no water anywhere on the South Kaibab Trail and very little shade, so bring everything you'll drink; the trailhead itself is closed to private vehicles year-round, so you'll need the shuttle's Orange (Kaibab Rim) route or an early-morning hikers' shuttle to get there.",
+      "evidence": "NPS official South Kaibab Trail distance data cross-checked against AllTrails aggregate data for the Ooh Aah Point turnaround."
+    },
+    {
+      "name": "Bright Angel Trail to 3 Mile Resthouse",
+      "trailhead": "Bright Angel Trailhead",
+      "distanceMiles": 6.2,
+      "type": "out-and-back",
+      "difficulty": "strenuous",
+      "elevationGainFeet": 2110,
+      "estimatedTimeHours": 5,
+      "why": "This pushes past the easy turnaround into a genuine strenuous day hike with over 2,000 feet of elevation change, giving experienced hikers a serious inner-canyon experience without the full commitment of Havasupai Gardens.",
+      "importantToKnow": "Climbing 2,100+ feet back to the rim in the afternoon heat is the real hazard on this hike, not the walk down; NPS explicitly discourages attempting Havasupai Gardens or the river in a single day from this trailhead, and this resthouse is a sane, honest turnaround. Water at 3 Mile Resthouse is seasonal (roughly mid-May to mid-October) — verify it's flowing before you count on it.",
+      "evidence": "NPS official Bright Angel Trail distance/elevation figures cross-checked against AllTrails and multiple guide sources for the same resthouse."
+    },
+    {
+      "name": "South Kaibab Trail to Cedar Ridge",
+      "trailhead": "South Kaibab Trailhead",
+      "distanceMiles": 3,
+      "type": "out-and-back",
+      "difficulty": "strenuous",
+      "elevationGainFeet": 1140,
+      "estimatedTimeHours": 3.5,
+      "why": "Cedar Ridge is the NPS-designated day-hike limit on this trail, and it delivers panoramic, almost aerial views of the inner canyon for a comparatively short but steep round trip.",
+      "importantToKnow": "NPS explicitly warns against continuing past Cedar Ridge as a day hike because there is no water or shade anywhere on this trail; the descent feels easy, but the same steep, sun-exposed grade has to be climbed back out, and there are pit toilets at Cedar Ridge but no water source at all.",
+      "evidence": "NPS official South Kaibab Trail distance/elevation data (trailhead and Cedar Ridge elevations) cross-checked against AllTrails aggregate figures for the same turnaround."
+    },
+    {
+      "name": "Bright Angel Trail to Havasupai Gardens",
+      "trailhead": "Bright Angel Trailhead",
+      "distanceMiles": 9,
+      "type": "out-and-back",
+      "difficulty": "strenuous",
+      "elevationGainFeet": 3060,
+      "estimatedTimeHours": 7.5,
+      "why": "Havasupai Gardens is the classic full-day Bright Angel objective, reaching a shaded oasis with reliable year-round water roughly halfway to the river, which makes it a meaningful destination without pushing to the Colorado in a single day.",
+      "importantToKnow": "This is the hike where NPS's heat warnings matter most: over 3,000 feet of climbing back to the rim, much of it exposed, in a canyon where inner temperatures can pass 100-110 degrees in summer — start at first light, expect the return climb to take noticeably longer than the descent, and do not attempt this as an add-on to a Colorado River day trip. Year-round water is available at Havasupai Gardens itself, but not on the trail below the resthouses.",
+      "evidence": "NPS official Bright Angel Trail distance/elevation page cross-checked against AllTrails and independent trail-guide aggregates for the same destination."
+    },
+    {
+      "name": "Grandview Trail to Horseshoe Mesa",
+      "trailhead": "Grandview Point, Desert View Drive",
+      "distanceMiles": 6,
+      "type": "out-and-back",
+      "difficulty": "strenuous",
+      "elevationGainFeet": 2500,
+      "estimatedTimeHours": 7,
+      "why": "Grandview is a rougher, less-traveled alternative to the corridor trails for experienced hikers who want solitude and old mining-era history (it was built to reach copper mines on the mesa) rather than the crowds of Bright Angel or South Kaibab.",
+      "importantToKnow": "This is an unmaintained, uneven trail with steep drop-offs and loose rock, explicitly recommended by NPS only for experienced desert hikers, not casual day hikers; there is no reliable drinking water on the trail or at Horseshoe Mesa, and the climb back to the 7,400-foot trailhead after 2,500 feet of descent is significantly harder than it looks from the rim.",
+      "evidence": "NPS trailhead and Horseshoe Mesa elevation/mileage data cross-checked against AllTrails aggregate figures for the same route."
+    }
+  ],
+  "thin": [
+    "No North Rim hikes are included: the North Rim was fully closed to visitors from November 2025 following the 2025 Dragon Bravo Fire and is only slated for a scaled-back, limited-services reopening in summer 2026, so trail conditions and access there could not be verified as stable enough to include with confidence.",
+    "The Rim Trail is a 13-mile network with many possible start/end combinations; only one representative paved segment is listed here rather than every possible sub-route.",
+    "Exact current-day status of specific trail sections (seasonal resthouse water flowing, any new rockfall closures) changes during the season and should be re-verified against the NPS 'Backcountry' and park alerts pages before a same-week trip."
+  ],
+  "dropped_note": "Hermit Trail to Santa Maria Spring was researched but dropped because sources disagreed meaningfully on the numbers (distance estimates ranged roughly 4.2-4.6 miles one-way and elevation gain estimates ranged from about 1,590 to 1,970 feet across different guide sites), and no clean two-source agreement could be established, so it was left out rather than guessing a number."
+}

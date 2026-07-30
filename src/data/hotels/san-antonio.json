@@ -1,0 +1,41 @@
+{
+  "city": "San Antonio",
+  "checkedOn": "2026-07-29",
+  "hotels": [
+    {
+      "name": "La Quinta Inn & Suites San Antonio Downtown",
+      "area": "Downtown",
+      "priceBand": "budget",
+      "why": "No-frills value stay a short walk from the River Walk.",
+      "bookAhead": false
+    },
+    {
+      "name": "Drury Plaza Hotel San Antonio Riverwalk",
+      "area": "Riverwalk",
+      "priceBand": "mid",
+      "why": "Free hot breakfast and evening reception, walkable to the river.",
+      "bookAhead": false
+    },
+    {
+      "name": "Hotel Contessa",
+      "area": "Riverwalk",
+      "priceBand": "mid",
+      "why": "All-suite rooms with private balconies overlooking the river.",
+      "bookAhead": false
+    },
+    {
+      "name": "Hotel Emma",
+      "area": "Pearl District",
+      "priceBand": "luxury",
+      "why": "Design-forward rooms inside a converted 1894 brewery.",
+      "bookAhead": true
+    },
+    {
+      "name": "St. Anthony, A Luxury Collection Hotel",
+      "area": "Downtown",
+      "priceBand": "luxury",
+      "why": "Historic 1909 property with old-world grandeur near the Alamo.",
+      "bookAhead": false
+    }
+  ]
+}

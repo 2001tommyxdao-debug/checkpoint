@@ -1,0 +1,107 @@
+{
+  "park": "Grand Teton National Park",
+  "states": [
+    "Wyoming"
+  ],
+  "checkedOn": "2026-07-29",
+  "overview": "Grand Teton National Park sits in Wyoming's Jackson Hole valley, where the Teton Range rises straight out of the valley floor with no foothills, right next to a chain of glacial lakes at its base. First-time visitors should know two things going in: this is serious grizzly country where bear spray and hiking in groups is standard practice, not optional gear, and several of the most popular hikes are commonly shortened by the seasonal Jenny Lake boat shuttle.",
+  "importantToKnow": [
+    "The Jenny Lake boat shuttle is a seasonal, privately operated (concessioner) service that cuts significant mileage off several popular hikes to Hidden Falls, Inspiration Point, and Cascade Canyon; it is running for the 2026 season but hours and reliability are affected by the multi-year Jenny Lake Renewal Project construction, so check jennylakeboating.com the day of your hike rather than assuming a fixed schedule.",
+    "Grand Teton is active grizzly and black bear habitat: NPS recommends hiking in groups of three or more, making noise on the trail, and carrying bear spray accessible on a belt or pack strap (not buried inside the pack); park regulations require staying at least 100 yards from bears and wolves.",
+    "Snow can linger in high basins well into summer even when lower approach trails are clear — as of a July 2026 conditions check, the approach to Amphitheater and Surprise Lakes was snow-free but the lake basins themselves still held snow, so always check the park's current backcountry trail conditions page before a high-elevation hike.",
+    "Several trails have active 2026 construction: the north segment of the Taggart Lake Trail is closed through November 15, 2026 for reconstruction (the trailhead and lake remain reachable via an alternate marked trail), and NPS/Access Fund crews spent part of summer 2026 doing rehab work on the unofficial Delta Lake route (no closure, but possible reroutes and delays).",
+    "The best season for a full range of hiking is roughly mid-May through late September, when most park roads, trails, and visitor services are open; by around November 1 most park roads and facilities close for winter and the interior Teton Park Road becomes over-snow-access only."
+  ],
+  "hikes": [
+    {
+      "name": "String Lake Loop",
+      "trailhead": "String and Leigh Lakes Trailhead, North Jenny Lake Road",
+      "distanceMiles": 3.7,
+      "type": "loop",
+      "difficulty": "easy",
+      "elevationGainFeet": 540,
+      "estimatedTimeHours": 2.5,
+      "why": "A flat, family-friendly circuit of a shallow, warm-by-Teton-standards lake with the Cathedral Group as a backdrop, and it requires no boat shuttle or fee beyond park entry. The east shore is nearly level while the west side adds a bit of ridge climbing for anyone wanting more relief.",
+      "importantToKnow": "No shuttle or permit needed; popular swimming spot in summer, and the trailhead parking lot fills early on clear days; bear spray recommended like anywhere in the park.",
+      "evidence": "NPS official trail page cross-checked against AllTrails aggregate trail data for the same loop."
+    },
+    {
+      "name": "Taggart Lake",
+      "trailhead": "Taggart Lake Trailhead, Teton Park Road",
+      "distanceMiles": 3,
+      "type": "out-and-back",
+      "difficulty": "easy",
+      "elevationGainFeet": 360,
+      "estimatedTimeHours": 1.5,
+      "why": "One of the shortest routes in the park to a genuine alpine lake with a Teton Range reflection, without needing the boat shuttle or the crowds around Jenny Lake itself. Good option for a shorter morning before or after a bigger hike elsewhere.",
+      "importantToKnow": "The north segment of this trail is closed through November 15, 2026 for reconstruction, but the trailhead, parking, and the lake are still reachable via an alternate marked trail; carry bear spray.",
+      "evidence": "NPS official trail page (last updated April 2026) cross-checked against the NPS backcountry trail conditions page (updated July 2026) confirming the partial closure and current access."
+    },
+    {
+      "name": "Jenny Lake Loop",
+      "trailhead": "South Jenny Lake or String Lake Trailhead",
+      "distanceMiles": 7.1,
+      "type": "loop",
+      "difficulty": "moderate",
+      "elevationGainFeet": 1040,
+      "estimatedTimeHours": 4,
+      "why": "A full circuit of Jenny Lake on foot, passing the turnoffs for Hidden Falls, Inspiration Point, and the mouth of Cascade Canyon without paying for the boat shuttle. Good for hikers who want the scenery of the shuttle-accessed hikes but prefer to walk the whole thing.",
+      "importantToKnow": "Dirt trail, narrow and rocky/rooty in sections on the west shore; can be shortened by combining with the boat shuttle one-way; bear spray recommended.",
+      "evidence": "NPS official trail page cross-checked against AllTrails aggregate distance and elevation data for the same loop."
+    },
+    {
+      "name": "Hidden Falls and Inspiration Point",
+      "trailhead": "Jenny Lake East Shore boat dock (via shuttle) or South Jenny Lake Trailhead on foot",
+      "distanceMiles": 1.8,
+      "type": "out-and-back",
+      "difficulty": "easy",
+      "elevationGainFeet": 550,
+      "estimatedTimeHours": 2,
+      "why": "The boat shuttle across Jenny Lake turns this into a short climb to a 100-foot waterfall and a canyon-mouth overlook, cutting roughly 4 miles round trip compared to walking the shoreline instead. It's the highest payoff-per-effort hike in the park for a first-time visitor.",
+      "importantToKnow": "The boat shuttle is a seasonal concessioner service (roughly mid-May through late September, with 2026 hours affected by Jenny Lake Renewal construction) — confirm current hours at jennylakeboating.com before planning around it; the trail is dirt with rock stairs and can hold snow into early summer; bear spray recommended.",
+      "evidence": "NPS official trail pages for Hidden Falls and Inspiration Point cross-checked against AllTrails aggregate data for the same boat-shuttle route."
+    },
+    {
+      "name": "Cascade Canyon to the Forks",
+      "trailhead": "Jenny Lake West Shore boat dock (via shuttle) or South/West shore trail on foot",
+      "distanceMiles": 9.3,
+      "type": "out-and-back",
+      "difficulty": "moderate",
+      "elevationGainFeet": 1100,
+      "estimatedTimeHours": 5,
+      "why": "A relatively flat canyon-floor walk deep into the interior of the Tetons past Hidden Falls and Inspiration Point, turning around where the trail splits toward Lake Solitude and Paintbrush Divide. It gives a genuine backcountry feel for a day hike rather than a short overlook loop.",
+      "importantToKnow": "Relies on the same seasonal Jenny Lake boat shuttle to reach a reasonable day-hike distance (skipping it adds roughly 4 miles and 400+ feet round trip); this is prime moose and grizzly habitat, so bear spray and hiking in a group of three or more is strongly recommended.",
+      "evidence": "NPS backcountry trail conditions page confirming current access cross-checked against two independent trail-guide distance and elevation write-ups."
+    },
+    {
+      "name": "Surprise and Amphitheater Lakes",
+      "trailhead": "Lupine Meadows Trailhead",
+      "distanceMiles": 9.8,
+      "type": "out-and-back",
+      "difficulty": "strenuous",
+      "elevationGainFeet": 3070,
+      "estimatedTimeHours": 6,
+      "why": "The steepest maintained day hike in the park delivers two alpine lakes back-to-back below Disappointment Peak, with no technical climbing required, just sustained elevation gain. It's the natural next step up for hikers who've done Cascade Canyon and want the full backcountry payoff.",
+      "importantToKnow": "Continuous steep switchbacks gain over 3,000 feet in under 5 miles; snow can linger in the lake basins into summer even when the lower approach is clear, so check current conditions; start early, carry bear spray, and bring layers for the exposed upper basin.",
+      "evidence": "NPS official trail page cross-checked against an independent trail-guide distance and elevation summary reporting closely matching figures."
+    },
+    {
+      "name": "Delta Lake",
+      "trailhead": "Lupine Meadows Trailhead",
+      "distanceMiles": 7.6,
+      "type": "out-and-back",
+      "difficulty": "strenuous",
+      "elevationGainFeet": 2400,
+      "estimatedTimeHours": 5,
+      "why": "One of the most photographed lake views in the park, with the Grand Teton rising directly behind the water, but it is genuinely a step up in seriousness from the other hikes on this list because there is no official maintained trail to it.",
+      "importantToKnow": "NPS explicitly labels this a 'social trail' — it is not maintained, not signed, and involves a boulder-field scramble near the end; NPS and Access Fund crews were doing rehab and rerouting work on it in summer 2026 (no closure as of this check, but expect possible detours); this is prime grizzly habitat, so bear spray and a hiking group of three or more matter here more than almost anywhere else on this list.",
+      "evidence": "NPS news release on the Delta Lake trail rehabilitation project and the NPS backcountry trail conditions page (both confirming its unmaintained status and current access) cross-checked against two independent trail-guide distance and elevation write-ups."
+    }
+  ],
+  "thin": [
+    "Trail condition and snow-status details above reflect an NPS backcountry trail conditions snapshot from around July 25, 2026 and can change week to week; reverify close to any actual visit date.",
+    "Exact daily hours for the Jenny Lake boat shuttle during the 2026 season were not fully pinned down given ongoing Jenny Lake Renewal Project construction — different sources gave slightly different windows, so treat the shuttle as running but confirm same-day hours directly.",
+    "Delta Lake's distance and elevation figures vary more across sources than an officially maintained trail would (since it is a social trail without a fixed, surveyed route); the figures used here reflect the closer-agreeing cluster of independent write-ups, not an NPS-measured number."
+  ],
+  "dropped_note": "Dropped the full Paintbrush Canyon-Cascade Canyon Loop (a real, very strenuous ~19-20 mile loop) and the standalone Lake Solitude hike (~14+ miles round trip via shuttle) because both are multi-day-caliber undertakings for most day hikers and overlap heavily with the shorter Cascade Canyon to the Forks hike already included."
+}

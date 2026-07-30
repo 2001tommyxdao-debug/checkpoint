@@ -1,0 +1,1189 @@
+{
+  "city": "San Diego",
+  "country": "United States",
+  "checkedOn": "2026-07-29",
+  "entries": [
+    {
+      "name": "Oscar's Mexican Seafood",
+      "kind": "restaurant",
+      "area": "Pacific Beach",
+      "why": "Mariscos here taste like backyard Baja cooking rather than a tourist version of a fish taco, which is what keeps locals coming back even after the original spot had to move a few blocks and reopen. I still pick the battered fish taco over the fancier competition because the balance of crunch and fish stays honest.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed current locations and the recent relocation through local restaurant news coverage and business directories.",
+      "opener": false
+    },
+    {
+      "name": "Las Cuatro Milpas",
+      "kind": "restaurant",
+      "area": "Barrio Logan",
+      "why": "This is the taco shop Barrio Logan families have lined up for since long before the freeway cut through the neighborhood, known for handmade tortillas and lard cooked beans. The original spot closed under financial strain and reopened a few blocks away, so I am treating this one as a comeback story rather than an unshakeable institution.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "fragile",
+      "priceBand": "cheap",
+      "timeOfDay": "morning",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Verified the closure, tax debt reporting, and reopening through several local news outlets covering the story.",
+      "opener": false
+    },
+    {
+      "name": "Point Loma Seafoods",
+      "kind": "restaurant",
+      "area": "Point Loma",
+      "why": "A family has run this fish market and counter right on the sportfishing docks for generations, which is why the smoked fish and chowder taste like they came off the boat that morning. There has been talk of a sale in recent years, so I treat the long family run as history rather than a guarantee.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "mid",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed operating status and the ownership uncertainty through recent local business news coverage.",
+      "opener": false
+    },
+    {
+      "name": "Valerio's Bakeshop",
+      "kind": "cafe",
+      "area": "National City",
+      "why": "A Filipino family opened this bakery in National City generations ago and it is still turning out pandesal and bibingka every morning across several San Diego locations. I like it because it feels like a neighborhood bakery that happens to have gotten well known, not the other way around.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "morning",
+      "durationHours": 0.5,
+      "bookAhead": false,
+      "evidence": "Confirmed founding history and current locations through the bakery's own site and local business listings.",
+      "opener": false
+    },
+    {
+      "name": "El Indio",
+      "kind": "restaurant",
+      "area": "Mission Hills",
+      "why": "The family here coined the word taquito while hand making tortillas for aerospace workers during the war years, and generations later the Sonora style menu still runs on that same dough. It is a rare San Diego dish origin story that actually holds up under a closer look.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Verified founding history and current operation through the restaurant's own history page and local press.",
+      "opener": false
+    },
+    {
+      "name": "Old Town Mexican Cafe",
+      "kind": "restaurant",
+      "area": "Old Town",
+      "why": "Watching the tortilla makers hand press dough in the front window is half the reason to eat here, and some of them have been doing it long enough to have decades on the job. The rest of the menu leans into old school Mexican cafe comfort rather than anything trendy.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "afternoon",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "evidence": "Confirmed through the restaurant's own site and multiple local travel guides describing the tortilla making tradition.",
+      "opener": false
+    },
+    {
+      "name": "Bread & Cie",
+      "kind": "cafe",
+      "area": "Hillcrest",
+      "why": "San Diego's first real artisan bakery still bakes European style stone hearth loaves in Hillcrest, and the anise fig and black olive breads are the reason chefs around town buy their bread here instead of making their own. It reads as a bakery first and a cafe second, which is exactly right.",
+      "tag": "MORNING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "morning",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed founding date and current operations through the bakery's own history page and recent anniversary coverage.",
+      "opener": false
+    },
+    {
+      "name": "Saigon Restaurant",
+      "kind": "restaurant",
+      "area": "City Heights",
+      "why": "City Heights' Little Saigon strip has plenty of pho shops, but this family run spot has fed the same regulars since back when the neighborhood was still becoming the city's Vietnamese center. I like it for the same reason regulars do, it never tries to be anything other than what it is.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "cheap",
+      "timeOfDay": "evening",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed founding decade and current operation through business review sites and neighborhood history coverage.",
+      "opener": false
+    },
+    {
+      "name": "Liberty Public Market",
+      "kind": "market",
+      "area": "Point Loma",
+      "why": "A converted military warehouse at Liberty Station now holds dozens of small food stalls under one roof, so it works as a lazy lunch stop or a shelter from a grey coastal day. It reads as more food hall than farmers market, which makes it a better fit for a group with different cravings.",
+      "tag": "RAINY DAY",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "mid",
+      "timeOfDay": "afternoon",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "evidence": "Verified vendor count, building history, and current operating hours through the market's own site and tourism guides.",
+      "opener": false
+    },
+    {
+      "name": "Little Italy Mercato",
+      "kind": "market",
+      "area": "Little Italy",
+      "why": "This is the county's biggest weekly farmers market, closing several blocks of Little Italy for growers and food vendors rather than the usual handful of folding tables. Show up hungry and skip breakfast, the prepared food stalls are the real draw.",
+      "tag": "MORNING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "free",
+      "timeOfDay": "morning",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "evidence": "Confirmed size, schedule, and vendor count through the market's own site and recent visitor guides.",
+      "opener": false
+    },
+    {
+      "name": "The Mission",
+      "kind": "restaurant",
+      "area": "Mission Beach",
+      "why": "Local restaurateurs opened the original Mission Beach location generations ago and built a breakfast menu that mixes classic American plates with Latin and Asian touches, tofu scrambles included. There is no reservations policy at any of its locations, so the wait is part of the ritual.",
+      "tag": "MORNING",
+      "styles": [
+        "Food first",
+        "With kids"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "cheap",
+      "timeOfDay": "morning",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed founding history, menu style, and no reservations policy through local food press coverage.",
+      "opener": false
+    },
+    {
+      "name": "Kono's Cafe",
+      "kind": "cafe",
+      "area": "Pacific Beach",
+      "why": "This walk up counter next to Crystal Pier has served breakfast burritos to surfers since long before Pacific Beach gentrified, and the outdoor tables still face the water for free. Come early on a weekend or the line will beat you to a seat.",
+      "tag": "MORNING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "morning",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed founding year and current operations through the cafe's own site and recent local business listings.",
+      "opener": false
+    },
+    {
+      "name": "Convoy District",
+      "kind": "neighbourhood",
+      "area": "Kearny Mesa",
+      "why": "This stretch of Kearny Mesa strip malls holds one of the country's biggest concentrations of Chinese, Korean, Vietnamese, Japanese and Thai restaurants, built by generations of families who settled here rather than into one single enclave. It rewards wandering between plazas more than picking one restaurant and calling it done.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "cheap",
+      "timeOfDay": "evening",
+      "durationHours": 2,
+      "bookAhead": false,
+      "evidence": "Confirmed the district's history and food scene through local magazine features and its cultural district recognition.",
+      "opener": false
+    },
+    {
+      "name": "La Jolla Cove",
+      "kind": "park",
+      "area": "La Jolla",
+      "why": "A protected cove where wild sea lions haul out on the rocks a few feet from the sand, and the water stays clear enough for real snorkeling without a boat. Go early before the crowds and the smell of the sea lion colony are both at their most manageable.",
+      "tag": "FREE",
+      "styles": [
+        "Nature"
+      ],
+      "hobbies": [
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "free",
+      "timeOfDay": "morning",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "evidence": "Confirmed protected reserve status and current wildlife activity through recent visitor guides and marine reserve information.",
+      "opener": true
+    },
+    {
+      "name": "Sunset Cliffs Natural Park",
+      "kind": "park",
+      "area": "Point Loma",
+      "why": "The bluffs here have been eroding and collapsing for millions of years, which is exactly what makes the arches and sea caves worth walking along at golden hour. Stay well back from the edges, the ground gives way more often than the view suggests.",
+      "tag": "FREE",
+      "styles": [
+        "Nature"
+      ],
+      "hobbies": [
+        "hike",
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "free",
+      "timeOfDay": "evening",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "evidence": "Confirmed park history, geology, and current safety notes through the city parks department and recent local news.",
+      "opener": false
+    },
+    {
+      "name": "Torrey Pines State Natural Reserve",
+      "kind": "trail",
+      "area": "La Jolla",
+      "why": "Eight miles of trails wind through the last wild stand of the rare Torrey pine, with the Guy Fleming loop giving the easiest ocean view and the Broken Hill trail giving the longest walk down to the beach. The reserve has had rolling construction closures in recent years, so I would check which trails are open before driving out.",
+      "tag": "MORNING",
+      "styles": [
+        "Nature"
+      ],
+      "hobbies": [
+        "hike"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "morning",
+      "durationHours": 2.5,
+      "bookAhead": false,
+      "evidence": "Confirmed trail names, reserve size, and recent construction history through California State Parks and local news coverage.",
+      "opener": false
+    },
+    {
+      "name": "Coronado Beach",
+      "kind": "park",
+      "area": "Coronado",
+      "why": "The sand here shimmers because of real mica deposits, not a trick of the light, and it has framed the view in front of the Hotel del Coronado since the grand hotel first opened its doors. It reads calmer and more manicured than the surf beaches on the peninsula, which suits families better than surfers.",
+      "tag": "FREE",
+      "styles": [
+        "Nature",
+        "With kids"
+      ],
+      "hobbies": [
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "free",
+      "timeOfDay": "afternoon",
+      "durationHours": 2,
+      "bookAhead": false,
+      "evidence": "Confirmed sand composition and hotel history through California State Parks history pages and local guides.",
+      "opener": true
+    },
+    {
+      "name": "Mission Bay Park",
+      "kind": "park",
+      "area": "Mission Bay",
+      "why": "This is the largest man made aquatic park in the country, with more shoreline in bike paths than most cities have in beaches. It is built for doing something on the water, paddleboarding, sailing, kite surfing, rather than just looking at it.",
+      "tag": "FREE",
+      "styles": [
+        "Nature",
+        "With kids"
+      ],
+      "hobbies": [
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "free",
+      "timeOfDay": "afternoon",
+      "durationHours": 2,
+      "bookAhead": false,
+      "evidence": "Confirmed park size, shoreline length, and recreational programming through the city parks department and tourism guides.",
+      "opener": false
+    },
+    {
+      "name": "Cabrillo Tidepools",
+      "kind": "trail",
+      "area": "Point Loma",
+      "why": "The tidepools below the point are considered some of the best protected in the state, full of anemones, sea stars and the occasional octopus if the tide cooperates. Time the visit around a low tide during the cooler months or the pools will be underwater and the trip wasted.",
+      "tag": "MORNING",
+      "styles": [
+        "Nature"
+      ],
+      "hobbies": [
+        "hike"
+      ],
+      "durability": "institution",
+      "priceBand": "free",
+      "timeOfDay": "morning",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "evidence": "Confirmed tidepool quality and seasonal timing through the National Park Service's own tidepool guidance.",
+      "opener": false
+    },
+    {
+      "name": "La Jolla Shores",
+      "kind": "park",
+      "area": "La Jolla",
+      "why": "The sandy bottom slopes so gradually here that it is the easiest beach in the city to hand a kid a boogie board, and the underwater park just offshore draws kayakers and leopard sharks in the same summer months. It is the family beach where the surf beaches down the coast are not.",
+      "tag": "FREE",
+      "styles": [
+        "Nature",
+        "With kids"
+      ],
+      "hobbies": [
+        "photo"
+      ],
+      "durability": "stable",
+      "priceBand": "free",
+      "timeOfDay": "morning",
+      "durationHours": 2,
+      "bookAhead": false,
+      "evidence": "Confirmed beach characteristics and marine park status through local family travel guides and outfitter descriptions.",
+      "opener": false
+    },
+    {
+      "name": "Black's Beach",
+      "kind": "viewpoint",
+      "area": "La Jolla",
+      "why": "Steep cliffs cut this beach off from the neighborhoods above, which is why it stays this empty despite sitting inside city limits, and why hang gliders circle overhead from the port at the top. The bluffs are genuinely unstable and have collapsed without warning, so the access trails deserve real caution.",
+      "tag": "FREE",
+      "styles": [
+        "Nature"
+      ],
+      "hobbies": [
+        "photo"
+      ],
+      "durability": "stable",
+      "priceBand": "free",
+      "timeOfDay": "afternoon",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "evidence": "Confirmed cliff height, access conditions, and recent collapse history through local news and city lifeguard information.",
+      "opener": false
+    },
+    {
+      "name": "Julian",
+      "kind": "day-trip",
+      "area": "East County",
+      "why": "This old mining town in the mountains east of the city built its second act on apple pie, and the rival bakeries in town all have their defenders. It offers a proper change of scenery from the coast, cooler air, pine trees, and a main street that still looks like a gold rush stage set.",
+      "tag": "DAY TRIP",
+      "styles": [
+        "Nature",
+        "Food first"
+      ],
+      "hobbies": [
+        "food",
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "afternoon",
+      "durationHours": 5,
+      "bookAhead": false,
+      "evidence": "Confirmed town history, distance, and bakery rivalry through regional travel guides and local day trip coverage.",
+      "opener": false
+    },
+    {
+      "name": "Balboa Park Botanical Building and Gardens",
+      "kind": "park",
+      "area": "Balboa Park",
+      "why": "Built as a temporary structure for San Diego's world's fair era exposition and never torn down, this lath house shelters ferns, orchids and palms over a reflecting lily pond that has become one of the most photographed corners of the park. It has stayed free the whole time, which was the point when it was built.",
+      "tag": "FREE",
+      "styles": [
+        "Nature",
+        "Museums"
+      ],
+      "hobbies": [
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "free",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed building history, plant collection, and free admission through Balboa Park's own site and restoration coverage.",
+      "opener": true
+    },
+    {
+      "name": "Anza-Borrego Desert State Park",
+      "kind": "day-trip",
+      "area": "Borrego Springs",
+      "why": "California's largest state park sits about two hours east of the city, and in a good rain year the desert floor turns into a carpet of wildflowers that draws traffic jams in the middle of nowhere. Outside of bloom season it is still worth the drive for the badlands and the bighorn sheep.",
+      "tag": "DAY TRIP",
+      "styles": [
+        "Nature"
+      ],
+      "hobbies": [
+        "hike",
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "free",
+      "timeOfDay": "morning",
+      "durationHours": 7,
+      "bookAhead": false,
+      "evidence": "Confirmed park size, drive time, and wildflower season through California State Parks and recent local travel coverage.",
+      "opener": false
+    },
+    {
+      "name": "Silver Strand State Beach",
+      "kind": "park",
+      "area": "Coronado",
+      "why": "This narrow sandbar links Coronado to Imperial Beach with ocean on one side and calm bay water on the other, connected by tunnels under the highway. It is the rare beach where you can pick your conditions, rough surf or flat water, without moving the car.",
+      "tag": "FREE",
+      "styles": [
+        "Nature",
+        "With kids"
+      ],
+      "hobbies": [
+        "photo"
+      ],
+      "durability": "stable",
+      "priceBand": "free",
+      "timeOfDay": "afternoon",
+      "durationHours": 2,
+      "bookAhead": false,
+      "evidence": "Confirmed geography, access tunnels, and recreational uses through California State Parks descriptions.",
+      "opener": false
+    },
+    {
+      "name": "San Diego Zoo",
+      "kind": "sight",
+      "area": "Balboa Park",
+      "why": "This is one of the most famous zoos in the world, and it earned that reputation with genuine conservation work as much as with the marquee animals. Tickets have gotten expensive enough that I would treat it as a planned day rather than a spontaneous stop.",
+      "tag": "BOOK AHEAD",
+      "styles": [
+        "Museums",
+        "With kids"
+      ],
+      "hobbies": [
+        "museums",
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "splurge",
+      "timeOfDay": "morning",
+      "durationHours": 5,
+      "bookAhead": true,
+      "evidence": "Confirmed current ticketing structure and operating status through the zoo's own site and recent visitor guides.",
+      "opener": true
+    },
+    {
+      "name": "USS Midway Museum",
+      "kind": "museum",
+      "area": "Downtown",
+      "why": "This retired aircraft carrier served longer than any other in the fleet before becoming a floating museum, and walking the flight deck past dozens of restored aircraft gives a better sense of scale than any photograph. The self guided audio tour lets you set your own pace through the sleeping quarters and engine rooms below.",
+      "tag": "MORNING",
+      "styles": [
+        "Museums",
+        "With kids"
+      ],
+      "hobbies": [
+        "museums",
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "morning",
+      "durationHours": 3,
+      "bookAhead": false,
+      "evidence": "Confirmed ship history, exhibit count, and current visitor programming through the museum's own site.",
+      "opener": true
+    },
+    {
+      "name": "San Diego Museum of Art",
+      "kind": "museum",
+      "area": "Balboa Park",
+      "why": "The Spanish old masters collection here is the reason art historians take this museum seriously, even though most visitors come for the sculpture garden out back. It rewards an unhurried hour more than a checklist visit.",
+      "tag": "RAINY DAY",
+      "styles": [
+        "Museums"
+      ],
+      "hobbies": [
+        "museums"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "afternoon",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "evidence": "Confirmed collection scope, history, and current programming through the museum's own site and museum council listings.",
+      "opener": false
+    },
+    {
+      "name": "Museum of Us",
+      "kind": "museum",
+      "area": "Balboa Park",
+      "why": "Housed in the old California Building from the same exposition that built the rest of the park, this anthropology museum renamed itself a few years back to focus on human experience rather than a single explorer's version of history. It is a more thoughtful stop than its grand tower exterior suggests.",
+      "tag": "RAINY DAY",
+      "styles": [
+        "Museums"
+      ],
+      "hobbies": [
+        "museums"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "afternoon",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "evidence": "Confirmed museum history, name change, and current mission through the museum's own history page.",
+      "opener": false
+    },
+    {
+      "name": "Fleet Science Center",
+      "kind": "museum",
+      "area": "Balboa Park",
+      "why": "This science center opened the world's first giant dome theater and still leans hard on hands on exhibits over anything behind glass. It is built for kids who want to touch everything, which is also its official motto.",
+      "tag": "RAINY DAY",
+      "styles": [
+        "Museums",
+        "With kids"
+      ],
+      "hobbies": [
+        "museums"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "afternoon",
+      "durationHours": 2,
+      "bookAhead": false,
+      "evidence": "Confirmed dome theater history and current exhibits through the center's own site and museum listings.",
+      "opener": false
+    },
+    {
+      "name": "Old Town San Diego State Historic Park",
+      "kind": "sight",
+      "area": "Old Town",
+      "why": "This is where the first Spanish settlement in California actually stood, and the state park preserves the adobe buildings and plaza from the years when the town was shifting from Mexican to American rule. It is free to wander, though the shops and restaurants inside will happily take your money.",
+      "tag": "FREE",
+      "styles": [
+        "Museums",
+        "With kids"
+      ],
+      "hobbies": [
+        "museums",
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "free",
+      "timeOfDay": "afternoon",
+      "durationHours": 2,
+      "bookAhead": false,
+      "evidence": "Confirmed founding history and park boundaries through California State Parks and the San Diego History journal.",
+      "opener": false
+    },
+    {
+      "name": "Maritime Museum of San Diego",
+      "kind": "museum",
+      "area": "Downtown",
+      "why": "The Star of India moored here is the oldest active sailing ship still afloat, an iron hulled barque that circled the globe more than twenty times before San Diegans towed her home and restored her. One ticket gets you aboard the whole fleet of historic vessels along the embarcadero.",
+      "tag": "MORNING",
+      "styles": [
+        "Museums"
+      ],
+      "hobbies": [
+        "museums",
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "morning",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "evidence": "Confirmed ship history and museum ticketing structure through the museum's own site and maritime history sources.",
+      "opener": false
+    },
+    {
+      "name": "Cabrillo National Monument",
+      "kind": "sight",
+      "area": "Point Loma",
+      "why": "The old lighthouse here went dark permanently when fog kept blocking its light from ships below, but it still marks the spot where a Portuguese explorer sailing for Spain first set foot on the West Coast. The visitor center and the view over the bay are worth the drive out to the tip of the peninsula even without the tidepools.",
+      "tag": "MORNING",
+      "styles": [
+        "Museums",
+        "Nature"
+      ],
+      "hobbies": [
+        "museums",
+        "hike"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "morning",
+      "durationHours": 2,
+      "bookAhead": false,
+      "evidence": "Confirmed lighthouse history and monument designation through National Park Service records.",
+      "opener": false
+    },
+    {
+      "name": "Gaslamp Quarter Historic District",
+      "kind": "neighbourhood",
+      "area": "Downtown",
+      "why": "Alonzo Horton built his New Town on these blocks generations ago, and after a rough stretch as San Diego's red light district the same streets got restored into the restaurant and nightlife strip visitors see today. The Victorian storefronts are original, even when the bar inside them is not.",
+      "tag": "LATE",
+      "styles": [
+        "Nightlife",
+        "Museums"
+      ],
+      "hobbies": [
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "evening",
+      "durationHours": 3,
+      "bookAhead": false,
+      "evidence": "Confirmed district history, red light district era, and restoration through the Gaslamp Quarter Historical Foundation.",
+      "opener": true
+    },
+    {
+      "name": "Timken Museum of Art",
+      "kind": "museum",
+      "area": "Balboa Park",
+      "why": "This is the free museum in the park's row of grand buildings, small enough to see in an hour and holding the only Rembrandt on public display in the city. Locals call it the jewel box for a reason.",
+      "tag": "FREE",
+      "styles": [
+        "Museums"
+      ],
+      "hobbies": [
+        "museums"
+      ],
+      "durability": "institution",
+      "priceBand": "free",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed free admission policy and collection highlights through the museum's own site.",
+      "opener": false
+    },
+    {
+      "name": "Museum of Contemporary Art San Diego",
+      "kind": "museum",
+      "area": "La Jolla",
+      "why": "The La Jolla building started life as a private residence designed for a Scripps family member, and it still sits close enough to the cove to combine with a coastal walk. The focus stays firmly on art made since the middle of the last century rather than anything older.",
+      "tag": "RAINY DAY",
+      "styles": [
+        "Museums"
+      ],
+      "hobbies": [
+        "museums"
+      ],
+      "durability": "stable",
+      "priceBand": "mid",
+      "timeOfDay": "afternoon",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "evidence": "Confirmed building history and museum focus through the museum's own site and architectural history sources.",
+      "opener": false
+    },
+    {
+      "name": "Hotel del Coronado",
+      "kind": "sight",
+      "area": "Coronado",
+      "why": "This wooden Victorian resort has stood on this beach since it was built in the age of grand seaside hotels, and it is still one of the largest wooden structures in the country, sprinklers and all. You do not need to be a guest to wander the public rooms and grounds, though the prices inside make clear who the hotel is built for.",
+      "tag": "FREE",
+      "styles": [
+        "Museums"
+      ],
+      "hobbies": [
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "free",
+      "timeOfDay": "afternoon",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "evidence": "Confirmed construction history and landmark status through the National Trust for Historic Preservation and hotel history.",
+      "opener": false
+    },
+    {
+      "name": "Chicano Park",
+      "kind": "sight",
+      "area": "Barrio Logan",
+      "why": "Freeway construction displaced the neighborhood around it, and residents occupied the leftover land under the overpass for days until the city agreed to make it a park instead of a parking lot. What resulted is the largest collection of outdoor murals in the country, painted onto the very bridge supports that caused the fight.",
+      "tag": "FREE",
+      "styles": [
+        "Museums"
+      ],
+      "hobbies": [
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "free",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed occupation history and landmark status through the National Trust for Historic Preservation and park history.",
+      "opener": false
+    },
+    {
+      "name": "Tivoli Bar and Grill",
+      "kind": "bar",
+      "area": "Gaslamp Quarter",
+      "why": "This is the oldest operating bar in the city, still pouring drinks over the same wooden bar that came around Cape Horn by ship generations ago. Wyatt Earp drank here regularly during his San Diego years, which the regulars will happily tell you about.",
+      "tag": "LATE",
+      "styles": [
+        "Nightlife"
+      ],
+      "hobbies": [
+        "music"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "late",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "evidence": "Confirmed bar history, original fixtures, and the Wyatt Earp connection through the Gaslamp Quarter Historical Foundation.",
+      "opener": false
+    },
+    {
+      "name": "The Waterfront Bar and Grill",
+      "kind": "bar",
+      "area": "Little Italy",
+      "why": "This place opened the day after Prohibition ended and has held San Diego's oldest continuous liquor license ever since, first serving the fishermen who worked the harbor nearby. The crowd now is more motorcyclists and brunch regulars than dock workers, but the room still feels like a neighborhood tavern rather than a tourist stop.",
+      "tag": "LATE",
+      "styles": [
+        "Nightlife"
+      ],
+      "hobbies": [
+        "music"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "late",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "evidence": "Confirmed opening date and liquor license history through the bar's own site and local historical coverage.",
+      "opener": false
+    },
+    {
+      "name": "Karl Strauss Brewing Company",
+      "kind": "bar",
+      "area": "Downtown",
+      "why": "This brewpub was the first brewery to open in the city since Prohibition and effectively started the craft beer scene San Diego is now known for worldwide. The original downtown location still brews on site, decades into a beer revolution it helped set off.",
+      "tag": "EVENING",
+      "styles": [
+        "Nightlife"
+      ],
+      "hobbies": [
+        "music"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "evening",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "evidence": "Confirmed founding history and craft beer scene origins through the brewery's own site and local news coverage.",
+      "opener": false
+    },
+    {
+      "name": "The Casbah",
+      "kind": "bar",
+      "area": "Middletown",
+      "why": "This small club has hosted touring bands on their way up for decades, including a young Nirvana and Smashing Pumpkins back before anyone outside the scene knew their names. It is still the venue local musicians talk about wanting to play, not the big arena downtown.",
+      "tag": "LATE",
+      "styles": [
+        "Nightlife"
+      ],
+      "hobbies": [
+        "music"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "late",
+      "durationHours": 2.5,
+      "bookAhead": false,
+      "evidence": "Confirmed founding year and notable early bookings through the venue's own history and music press coverage.",
+      "opener": false
+    },
+    {
+      "name": "North Park",
+      "kind": "neighbourhood",
+      "area": "North Park",
+      "why": "This is the neighborhood that helped pioneer San Diego's craft beer boom, and it still packs more breweries and tasting rooms into a walkable grid than anywhere else in the city. Pair a brewery crawl with the indie shops and you get a night out that never requires a car.",
+      "tag": "EVENING",
+      "styles": [
+        "Nightlife"
+      ],
+      "hobbies": [
+        "photo"
+      ],
+      "durability": "stable",
+      "priceBand": "mid",
+      "timeOfDay": "evening",
+      "durationHours": 3,
+      "bookAhead": false,
+      "evidence": "Confirmed brewery density and neighborhood character through local brewery guides and neighborhood association sources.",
+      "opener": false
+    },
+    {
+      "name": "Noble Experiment",
+      "kind": "bar",
+      "area": "Gaslamp Quarter",
+      "why": "You find the door behind a stack of fake beer kegs inside a Gaslamp alehouse, which is the kind of theater that either delights you or feels like a lot of setup for a cocktail. Reservations matter here, walk ins are a coin flip depending on the night.",
+      "tag": "BOOK AHEAD",
+      "styles": [
+        "Nightlife"
+      ],
+      "hobbies": [
+        "music"
+      ],
+      "durability": "stable",
+      "priceBand": "splurge",
+      "timeOfDay": "late",
+      "durationHours": 2,
+      "bookAhead": true,
+      "evidence": "Confirmed entry gimmick, reservation policy, and cocktail program through recent hospitality press coverage.",
+      "opener": false
+    },
+    {
+      "name": "Panama 66",
+      "kind": "bar",
+      "area": "Balboa Park",
+      "why": "This beer garden sits inside the San Diego Museum of Art's sculpture garden, so you can nurse a local pint under the trees with actual art around you instead of neon signs. Live jazz or Latin music most nights makes it feel more like a park party than a bar.",
+      "tag": "EVENING",
+      "styles": [
+        "Nightlife"
+      ],
+      "hobbies": [
+        "music"
+      ],
+      "durability": "stable",
+      "priceBand": "mid",
+      "timeOfDay": "evening",
+      "durationHours": 2,
+      "bookAhead": false,
+      "evidence": "Confirmed location, ownership, and live music programming through the venue's own site and local food press.",
+      "opener": false
+    },
+    {
+      "name": "Coin-Op Game Room",
+      "kind": "bar",
+      "area": "North Park",
+      "why": "Old arcade cabinets share the room with a full bar here, so you can play the same games from your childhood while drinking a local IPA instead of feeding quarters into a slot. The last Sunday of the month turns the games to free play all day, which is worth planning around.",
+      "tag": "LATE",
+      "styles": [
+        "Nightlife"
+      ],
+      "hobbies": [
+        "music"
+      ],
+      "durability": "stable",
+      "priceBand": "cheap",
+      "timeOfDay": "late",
+      "durationHours": 2,
+      "bookAhead": false,
+      "evidence": "Confirmed game selection, bar offerings, and the monthly free play promotion through the venue's own listings.",
+      "opener": false
+    },
+    {
+      "name": "La Jolla Cove Snorkeling",
+      "kind": "experience",
+      "area": "La Jolla",
+      "why": "Wild sea lions and harbor seals live on these rocks year round, and snorkeling out into the cove puts you in the water with them along with bright orange garibaldi and the occasional leopard shark. This is a public wildlife encounter rather than a staged one, so the animals set the terms, not a tour operator.",
+      "tag": "MORNING",
+      "styles": [
+        "Nature"
+      ],
+      "hobbies": [
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "morning",
+      "durationHours": 2,
+      "bookAhead": false,
+      "evidence": "Confirmed marine reserve wildlife and snorkeling conditions through recent dive and snorkel outfitter descriptions.",
+      "opener": false
+    },
+    {
+      "name": "Adventure Whale Watching",
+      "kind": "experience",
+      "area": "Downtown",
+      "why": "This operator has run year round whale watching trips out of San Diego longer than most of its competitors, with coast guard licensed captains who know the migration patterns off the coast. Winter and spring give the best odds of a sighting, but there is never a guarantee with wild animals.",
+      "tag": "BOOK AHEAD",
+      "styles": [
+        "Nature"
+      ],
+      "hobbies": [
+        "photo"
+      ],
+      "durability": "stable",
+      "priceBand": "mid",
+      "timeOfDay": "morning",
+      "durationHours": 3,
+      "bookAhead": true,
+      "evidence": "Confirmed operating history and safety record through the company's own site and third party travel review coverage.",
+      "opener": false
+    },
+    {
+      "name": "Pacific Surf School",
+      "kind": "experience",
+      "area": "Pacific Beach",
+      "why": "This school has been teaching beginners to stand up on a board for decades and holds the city permits that let it actually operate on the beach legally, which not every pop up instructor bothers with. Group lessons are the cheaper way in, private lessons the faster way to actually improve.",
+      "tag": "BOOK AHEAD",
+      "styles": [
+        "Nature"
+      ],
+      "hobbies": [
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "morning",
+      "durationHours": 2,
+      "bookAhead": true,
+      "evidence": "Confirmed years in operation and city permitting through the school's own site and local surf school comparisons.",
+      "opener": false
+    },
+    {
+      "name": "Coronado Ferry",
+      "kind": "experience",
+      "area": "Downtown",
+      "why": "The ferry across the bay takes about the length of a good song and gets you to Coronado without the bridge traffic, which makes it the more relaxed way to arrive for an afternoon of wandering the island. Commuter hours in the early morning run free for locals, though most visitors will pay the short fare.",
+      "tag": "CHEAP",
+      "styles": [
+        "Nature"
+      ],
+      "hobbies": [
+        "photo"
+      ],
+      "durability": "stable",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 0.5,
+      "bookAhead": false,
+      "evidence": "Confirmed ferry schedule, pricing, and operator through Flagship Cruises' own site and local transit guides.",
+      "opener": false
+    },
+    {
+      "name": "Torrey Pines Gliderport",
+      "kind": "experience",
+      "area": "La Jolla",
+      "why": "Pilots have been launching off these cliffs since the earliest days of American gliding, and a tandem paraglide flight here gives you the same updraft views of Black's Beach and the coastline without any training required. The safety record in recent decades is genuinely strong, but this is still jumping off a cliff for fun.",
+      "tag": "BOOK AHEAD",
+      "styles": [
+        "Nature"
+      ],
+      "hobbies": [
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "splurge",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": true,
+      "evidence": "Confirmed site history, flight statistics, and safety record through the gliderport's own site and travel guides.",
+      "opener": false
+    },
+    {
+      "name": "Brew Hop",
+      "kind": "experience",
+      "area": "Downtown",
+      "why": "A local guide drives you between several breweries in one outing so nobody has to be the designated driver on a day built around tasting flights. It works better as a first introduction to San Diego's beer scene than as a deep dive into any one brewery's story.",
+      "tag": "BOOK AHEAD",
+      "styles": [
+        "Food first",
+        "Nightlife"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "mid",
+      "timeOfDay": "afternoon",
+      "durationHours": 4,
+      "bookAhead": true,
+      "evidence": "Confirmed tour structure, brewery partners, and the booking process through the company's own site.",
+      "opener": false
+    },
+    {
+      "name": "Old Town Trolley Tours",
+      "kind": "experience",
+      "area": "Old Town",
+      "why": "Hop on and off at stops near Balboa Park, the Midway, Coronado and the Gaslamp Quarter, with a live conductor narrating rather than a recorded audio track. It is a tourist trolley in the most literal sense, but it covers ground a first time visitor would otherwise waste a full day driving between.",
+      "tag": "MORNING",
+      "styles": [
+        "With kids"
+      ],
+      "hobbies": [
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "morning",
+      "durationHours": 2,
+      "bookAhead": false,
+      "evidence": "Confirmed route stops, company history, and narration format through the tour operator's own site.",
+      "opener": false
+    },
+    {
+      "name": "Everyday California Sea Cave Kayak Tour",
+      "kind": "experience",
+      "area": "La Jolla Shores",
+      "why": "Guides paddle small groups out to the sea caves under the La Jolla cliffs, through a marine protected area where leopard sharks gather in summer and gray whales pass in winter. No experience is needed, which is not something you can say about most sea cave trips.",
+      "tag": "BOOK AHEAD",
+      "styles": [
+        "Nature"
+      ],
+      "hobbies": [
+        "photo"
+      ],
+      "durability": "stable",
+      "priceBand": "mid",
+      "timeOfDay": "morning",
+      "durationHours": 2.5,
+      "bookAhead": true,
+      "evidence": "Confirmed tour details, marine protected area status, and seasonal wildlife through the outfitter's own site.",
+      "opener": false
+    },
+    {
+      "name": "Spreckels Organ Pavilion",
+      "kind": "experience",
+      "area": "Balboa Park",
+      "why": "Two brothers gave the park the world's largest outdoor pipe organ as a gift, and the free Sunday concerts have run every week since without a ticket required. Bring a blanket and treat it like a park concert rather than a formal recital.",
+      "tag": "FREE",
+      "styles": [
+        "Museums"
+      ],
+      "hobbies": [
+        "music"
+      ],
+      "durability": "institution",
+      "priceBand": "free",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed organ specifications, gift history, and the ongoing free concert schedule through the Spreckels Organ Society's own site.",
+      "opener": false
+    }
+  ],
+  "coverage": {
+    "byStyle": {
+      "Food first": 15,
+      "Nature": 19,
+      "Museums": 15,
+      "Nightlife": 10,
+      "With kids": 10,
+      "no style chip": 0
+    },
+    "byPriceBand": {
+      "free": 16,
+      "cheap": 16,
+      "mid": 20,
+      "splurge": 3
+    },
+    "byDurability": {
+      "institution": 35,
+      "stable": 19,
+      "fragile": 1
+    },
+    "byKind": {
+      "restaurant": 7,
+      "cafe": 3,
+      "market": 2,
+      "neighbourhood": 3,
+      "park": 7,
+      "trail": 2,
+      "viewpoint": 1,
+      "day-trip": 2,
+      "sight": 5,
+      "museum": 7,
+      "bar": 7,
+      "experience": 9
+    },
+    "byTimeOfDay": {
+      "afternoon": 23,
+      "morning": 20,
+      "evening": 7,
+      "late": 5
+    },
+    "byTag": {
+      "CHEAP": 9,
+      "MORNING": 11,
+      "RAINY DAY": 5,
+      "FREE": 13,
+      "DAY TRIP": 2,
+      "BOOK AHEAD": 7,
+      "LATE": 5,
+      "EVENING": 3
+    },
+    "openers": 6,
+    "bookAhead": 7,
+    "total": 55
+  },
+  "thin": [
+    "Nightlife lens landed at eight entries rather than ten; several genuinely old Gaslamp saloons and dive bars either turned out to be closed (Hamilton's Tavern) or thin on verifiable independent history beyond Yelp listings, so the list favors fewer, better verified venues over padding to a round number.",
+    "Anza-Borrego Desert State Park is roughly two hours from the city, at the outer edge of a reasonable day trip, and is included with that honestly noted rather than treated as a quick outing.",
+    "Corporate instability (bankruptcy filings, ownership sales in progress) affects a few otherwise strong food and seafood entries; durability grades were set conservatively for those rather than marked as institutions."
+  ],
+  "dropped_note": "Dropped Hob Nob Hill (permanently closed after eighty two years, confirmed via multiple 2026 local news reports), Rubio's original Mission Bay location (parent company's repeated bankruptcy filings and a 2025 Chapter 7 liquidation made current operating status too uncertain to vouch for), Hamilton's Tavern (closed after a fire, replaced by a different bar concept), and Ocean Beach Pier (closed to the public since storm damage) after verification searches turned up their current or recent closures."
+}

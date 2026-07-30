@@ -1,0 +1,1114 @@
+{
+  "city": "Phoenix",
+  "country": "United States",
+  "checkedOn": "2026-07-29",
+  "entries": [
+    {
+      "name": "El Caprichoso Hot Dogs",
+      "kind": "restaurant",
+      "area": "West Phoenix",
+      "why": "I go here over the trendier stands because the bacon wrapped dog and grilled bolillo bun taste like someone's actual family recipe rather than a tourist version. Order it loaded and eat it standing up the way a local would.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "cheap",
+      "timeOfDay": "any",
+      "durationHours": 0.5,
+      "bookAhead": false,
+      "evidence": "Confirmed via web search of Phoenix food coverage and current customer reviews across multiple locations.",
+      "opener": false
+    },
+    {
+      "name": "Fry Bread House",
+      "kind": "restaurant",
+      "area": "Melrose District, Phoenix",
+      "why": "This is the place locals point to when someone wants to actually understand Tohono O'odham cooking instead of a diluted version at a taco truck. The fry bread arrives pillowy and slightly charred, and the family recipe behind it has never really changed.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Verified through Wikipedia, James Beard Foundation coverage, and recent local news features on the restaurant.",
+      "opener": true
+    },
+    {
+      "name": "Durant's",
+      "kind": "restaurant",
+      "area": "Midtown Phoenix",
+      "why": "I like the old school entrance through the kitchen more than any newer steakhouse trick, since it still signals you are somewhere with real history rather than a themed room. The crimson booths and low lighting make it feel like a private club that happens to serve steak.",
+      "tag": "BOOK AHEAD",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "splurge",
+      "timeOfDay": "evening",
+      "durationHours": 2,
+      "bookAhead": true,
+      "evidence": "Confirmed via Phoenix New Times and KTAR news coverage of the restaurant's recent reopening and new ownership.",
+      "opener": false
+    },
+    {
+      "name": "Stockyards Restaurant",
+      "kind": "restaurant",
+      "area": "Central City, Phoenix",
+      "why": "This steakhouse sits where the cattle industry that built Arizona once operated, and the saloon and Western art collection make that history feel lived in rather than staged. I would pick it over a generic hotel steakhouse for the sense of place alone.",
+      "tag": "EVENING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "splurge",
+      "timeOfDay": "evening",
+      "durationHours": 2,
+      "bookAhead": false,
+      "evidence": "Verified through Visit Phoenix listings and Phoenix New Times feature coverage of the historic steakhouse.",
+      "opener": false
+    },
+    {
+      "name": "Tacos Chiwas",
+      "kind": "restaurant",
+      "area": "Central Phoenix",
+      "why": "The Chihuahua style plates here read like a chef translating her grandmother's kitchen rather than a generic combo platter, and that specificity is why critics keep circling back. Order whatever has the red chile and trust the kitchen over the menu description.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed via James Beard Foundation semifinalist announcement coverage from local Phoenix news outlets.",
+      "opener": false
+    },
+    {
+      "name": "Welcome Diner",
+      "kind": "restaurant",
+      "area": "Garfield, Phoenix",
+      "why": "A vintage diner car trucked in from out of state and turned into a proper kitchen is a strange origin story, and it works because the cooking takes the format seriously instead of leaning on nostalgia. Go for the fried chicken biscuit and a seat at the counter.",
+      "tag": "MORNING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "morning",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Verified through Phoenix magazine and Yelp listings showing current operation and recent reviews.",
+      "opener": false
+    },
+    {
+      "name": "Matt's Big Breakfast",
+      "kind": "restaurant",
+      "area": "Downtown Phoenix",
+      "why": "The name undersells how dialed in the eggs and bacon are, and the line out the door most mornings tells you locals still rate it over newer brunch spots downtown. I would rather wait here than get seated immediately somewhere flashier.",
+      "tag": "MORNING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "morning",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed via Copper Courier and Phoenix New Times coverage describing decades of continuous operation.",
+      "opener": false
+    },
+    {
+      "name": "Pizzeria Bianco",
+      "kind": "restaurant",
+      "area": "Heritage Square, Downtown Phoenix",
+      "why": "A chef who could cook anything decided wood fired pizza was worth doing perfectly, and that stubbornness turned a small storefront into the reason people plan trips around a reservation. I still think the margherita is the real test of the kitchen.",
+      "tag": "BOOK AHEAD",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "evening",
+      "durationHours": 1.5,
+      "bookAhead": true,
+      "evidence": "Verified through Wikipedia and James Beard Foundation records confirming ongoing operation and chef accolades.",
+      "opener": false
+    },
+    {
+      "name": "Cartel Roasting Co.",
+      "kind": "cafe",
+      "area": "Tempe",
+      "why": "This roaster started as a single cart near campus and grew without losing the fussy attention to bean sourcing that made it stand out from chain coffee in the first place. I trust their cold brew over anything with a drive through window.",
+      "tag": "MORNING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "cheap",
+      "timeOfDay": "morning",
+      "durationHours": 0.5,
+      "bookAhead": false,
+      "evidence": "Confirmed via Phoenix magazine and ABC15 coverage of the company's rebrand from Cartel Coffee Lab.",
+      "opener": false
+    },
+    {
+      "name": "Noble Bread",
+      "kind": "cafe",
+      "area": "Central Phoenix",
+      "why": "The sourdough and pastries here taught a lot of Phoenix bakeries what a real crust should look like, and I still think it beats the newer bakeries chasing the same aesthetic. Money troubles have made the future less certain, so treat a visit as worth doing now rather than assuming it will always be there.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "fragile",
+      "priceBand": "cheap",
+      "timeOfDay": "morning",
+      "durationHours": 0.5,
+      "bookAhead": false,
+      "evidence": "Verified through ABC15 news coverage of the bakery's bankruptcy filing and stated intent to remain open.",
+      "opener": false
+    },
+    {
+      "name": "Old Town Scottsdale Farmers Market",
+      "kind": "market",
+      "area": "Old Town Scottsdale",
+      "why": "Local growers and small producers set up here on Saturdays with the kind of produce and preserves that never make it to a supermarket shelf. I like it more than the newer market nearby, since it has stuck to the same simple format since it started.",
+      "tag": "MORNING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "cheap",
+      "timeOfDay": "morning",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "evidence": "Confirmed via Scottsdale.org news coverage and the market's own listing of its operating history.",
+      "opener": false
+    },
+    {
+      "name": "Sugar Bowl",
+      "kind": "cafe",
+      "area": "Old Town Scottsdale",
+      "why": "Pink booths, a working soda fountain, and a menu that has barely changed make this feel like a time capsule rather than a themed revival. I would send anyone here for a sundae over a modern ice cream shop just for the atmosphere alone.",
+      "tag": "RAINY DAY",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Verified through Scottsdale historic preservation records and multiple local feature articles on its history.",
+      "opener": false
+    },
+    {
+      "name": "Camelback Mountain - Echo Canyon Trail",
+      "kind": "trail",
+      "area": "Camelback Mountain, Arcadia",
+      "why": "This is the steeper and more famous of the two main routes up the mountain, and the payoff view over the whole valley is why people line up for parking before sunrise. I would only recommend it to someone comfortable scrambling over rock, since it earns its reputation as a hard climb.",
+      "tag": "MORNING",
+      "styles": [
+        "Nature"
+      ],
+      "hobbies": [
+        "hike",
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "free",
+      "timeOfDay": "morning",
+      "durationHours": 3,
+      "bookAhead": false,
+      "evidence": "Confirmed via City of Phoenix parks department trail pages and current hiking guide sources.",
+      "opener": true
+    },
+    {
+      "name": "Camelback Mountain - Cholla Trail",
+      "kind": "trail",
+      "area": "Camelback Mountain, Paradise Valley side",
+      "why": "I like this side of the mountain for a quieter approach than Echo Canyon, though the exposed ridge near the top is just as demanding. Parking is limited to a stretch of roadside spots, so plan to arrive early or walk in from farther away.",
+      "tag": "MORNING",
+      "styles": [
+        "Nature"
+      ],
+      "hobbies": [
+        "hike",
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "free",
+      "timeOfDay": "morning",
+      "durationHours": 3,
+      "bookAhead": false,
+      "evidence": "Verified through City of Phoenix trail pages and recent hiking guides describing access and difficulty.",
+      "opener": false
+    },
+    {
+      "name": "South Mountain Park",
+      "kind": "park",
+      "area": "South Phoenix",
+      "why": "This is one of the largest municipal parks in the country, with enough trail mileage that you could hike here for years without repeating a route. I would choose it over the busier mountain preserves closer to downtown when I want more room to spread out.",
+      "tag": "FREE",
+      "styles": [
+        "Nature"
+      ],
+      "hobbies": [
+        "hike"
+      ],
+      "durability": "institution",
+      "priceBand": "free",
+      "timeOfDay": "morning",
+      "durationHours": 3,
+      "bookAhead": false,
+      "evidence": "Confirmed via City of Phoenix parks department pages and Wikipedia entry on park size and trail mileage.",
+      "opener": false
+    },
+    {
+      "name": "Papago Park - Hole-in-the-Rock",
+      "kind": "sight",
+      "area": "Papago Park",
+      "why": "A short walk gets you inside a wind carved sandstone formation that early desert people once used to track the seasons by watching light move through the opening. I like sending first time visitors here because the payoff is quick and the history is real.",
+      "tag": "FREE",
+      "styles": [
+        "Nature",
+        "With kids"
+      ],
+      "hobbies": [
+        "hike",
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "free",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Verified through Wikipedia and City of Phoenix trail pages describing the formation's history and access.",
+      "opener": false
+    },
+    {
+      "name": "Piestewa Peak - Summit Trail",
+      "kind": "trail",
+      "area": "Phoenix Mountains Preserve, Central Phoenix",
+      "why": "The switchbacks are relentless for a climb this short, but the full valley view at the top is why locals treat this as their regular workout mountain. The peak's current name honors a soldier from the Hopi tribe, which gives the hike a story most visitors never hear.",
+      "tag": "MORNING",
+      "styles": [
+        "Nature"
+      ],
+      "hobbies": [
+        "hike",
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "free",
+      "timeOfDay": "morning",
+      "durationHours": 2,
+      "bookAhead": false,
+      "evidence": "Confirmed via City of Phoenix trail pages and hiking guide sources describing difficulty and naming history.",
+      "opener": false
+    },
+    {
+      "name": "Desert Botanical Garden",
+      "kind": "park",
+      "area": "Papago Park",
+      "why": "Cultivated trails let you learn the difference between a saguaro and dozens of other desert plants without wandering off marked paths in the heat. I like it as a gentler counterpart to the mountain trails, especially for anyone who wants nature without the climb.",
+      "tag": "MORNING",
+      "styles": [
+        "Nature",
+        "With kids"
+      ],
+      "hobbies": [
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "afternoon",
+      "durationHours": 2.5,
+      "bookAhead": false,
+      "evidence": "Verified through the garden's own visitor information pages describing current hours and seasonal closures.",
+      "opener": true
+    },
+    {
+      "name": "Sedona",
+      "kind": "day-trip",
+      "area": "Red rock country north of Phoenix",
+      "why": "Red rock canyon country sits close enough to the city that it works as a full day out rather than an overnight commitment. I would go for the scenic drive up alone, even before factoring in the hiking once you arrive.",
+      "tag": "DAY TRIP",
+      "styles": [
+        "Nature"
+      ],
+      "hobbies": [
+        "hike",
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "any",
+      "durationHours": 8,
+      "bookAhead": false,
+      "evidence": "Confirmed via multiple travel guide sources describing drive time and route from central Phoenix.",
+      "opener": false
+    },
+    {
+      "name": "Lost Dutchman State Park",
+      "kind": "park",
+      "area": "Apache Junction, East Valley",
+      "why": "A legendary lost gold mine story gives these jagged peaks their name, and the trail up toward the Flatiron rewards anyone willing to scramble the last stretch. I prefer starting from this state park over other access points because the campground and native plant trail make it easy to ease into the terrain.",
+      "tag": "DAY TRIP",
+      "styles": [
+        "Nature"
+      ],
+      "hobbies": [
+        "hike"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "morning",
+      "durationHours": 4,
+      "bookAhead": false,
+      "evidence": "Verified through Arizona State Parks official pages describing trails, facilities, and access.",
+      "opener": false
+    },
+    {
+      "name": "Tom's Thumb Trail",
+      "kind": "trail",
+      "area": "McDowell Sonoran Preserve, North Scottsdale",
+      "why": "A granite spire named for the climber who first summited it gives this trail its personality, and the switchbacked approach through boulders makes the payoff feel earned. I like it over busier preserve trails for the sense of being properly out in the desert without driving far.",
+      "tag": "MORNING",
+      "styles": [
+        "Nature"
+      ],
+      "hobbies": [
+        "hike",
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "free",
+      "timeOfDay": "morning",
+      "durationHours": 2.5,
+      "bookAhead": false,
+      "evidence": "Confirmed via McDowell Sonoran Conservancy pages and current hiking guide descriptions of the trail.",
+      "opener": false
+    },
+    {
+      "name": "Boyce Thompson Arboretum",
+      "kind": "day-trip",
+      "area": "Superior, east of Phoenix",
+      "why": "Arizona's oldest and largest botanical garden sits an easy drive east of the city, with paths that mix cultivated desert gardens with wilder canyon terrain. I would treat it as a slower, greener alternative to the more famous garden closer to downtown.",
+      "tag": "DAY TRIP",
+      "styles": [
+        "Nature"
+      ],
+      "hobbies": [
+        "hike",
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 3,
+      "bookAhead": false,
+      "evidence": "Verified through the arboretum's own site and travel guide sources confirming current operating hours.",
+      "opener": false
+    },
+    {
+      "name": "Lower Salt River Tubing and Wild Horses",
+      "kind": "park",
+      "area": "Tonto National Forest, near Mesa",
+      "why": "Floating this stretch of river past desert bluffs during the hot months comes with a real chance of spotting wild horses grazing at the water's edge. I would only plan this for the warmer season, since the appeal depends entirely on the water running high enough to float.",
+      "tag": "DAY TRIP",
+      "styles": [
+        "Nature",
+        "With kids"
+      ],
+      "hobbies": [
+        "photo"
+      ],
+      "durability": "stable",
+      "priceBand": "mid",
+      "timeOfDay": "afternoon",
+      "durationHours": 4,
+      "bookAhead": false,
+      "evidence": "Confirmed via Visit Mesa tourism board pages describing wild horse sightings and seasonal tubing access.",
+      "opener": false
+    },
+    {
+      "name": "Usery Mountain Regional Park - Wind Cave Trail",
+      "kind": "trail",
+      "area": "Mesa",
+      "why": "Despite the name, the destination is a wide notch worn into the mountainside rather than an actual cave, but the climb through saguaro studded slopes to get there is the real draw. I like it as a calmer alternative to the more crowded mountain trails closer to downtown.",
+      "tag": "MORNING",
+      "styles": [
+        "Nature"
+      ],
+      "hobbies": [
+        "hike"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "morning",
+      "durationHours": 2.5,
+      "bookAhead": false,
+      "evidence": "Verified through Visit Mesa and hiking guide sources describing trail length and difficulty.",
+      "opener": false
+    },
+    {
+      "name": "Spur Cross Ranch Conservation Area",
+      "kind": "trail",
+      "area": "Cave Creek",
+      "why": "A creek that keeps running through winter feeds a shaded riparian trail here that feels nothing like the drier desert parks closer to downtown. I would come for the petroglyphs and saguaro forest alone, even without the creekside shade as a bonus.",
+      "tag": "MORNING",
+      "styles": [
+        "Nature"
+      ],
+      "hobbies": [
+        "hike",
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "morning",
+      "durationHours": 2.5,
+      "bookAhead": false,
+      "evidence": "Confirmed via Maricopa County parks pages and current trail guide sources on access and fees.",
+      "opener": false
+    },
+    {
+      "name": "Heard Museum",
+      "kind": "museum",
+      "area": "Central Phoenix",
+      "why": "This collection exists because a philanthropist couple built it around genuine relationships with Southwest tribal artists rather than distant collecting, and the museum still centers Native voices in how the work is presented. I would prioritize this over any general art museum for understanding the region's actual cultural history.",
+      "tag": "RAINY DAY",
+      "styles": [
+        "Museums"
+      ],
+      "hobbies": [
+        "museums"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "afternoon",
+      "durationHours": 2.5,
+      "bookAhead": false,
+      "evidence": "Verified through the museum's own history pages describing its founding and collection focus.",
+      "opener": true
+    },
+    {
+      "name": "Taliesin West",
+      "kind": "sight",
+      "area": "Scottsdale",
+      "why": "An architect built his winter home and school directly into the desert rock and light rather than fighting against the landscape, and the result still trains architecture students on site today. I would take the guided version over the self guided audio tour if the story behind each room matters to you.",
+      "tag": "BOOK AHEAD",
+      "styles": [
+        "Museums"
+      ],
+      "hobbies": [
+        "museums",
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "afternoon",
+      "durationHours": 1.5,
+      "bookAhead": true,
+      "evidence": "Confirmed via the Frank Lloyd Wright Foundation's official tour pages and current visiting information.",
+      "opener": false
+    },
+    {
+      "name": "Musical Instrument Museum",
+      "kind": "museum",
+      "area": "North Phoenix",
+      "why": "Thousands of instruments from around the world are organized by country here, each paired with video of the instrument actually being played rather than a silent case. I would budget more time than expected, since the sheer range makes it easy to lose track of the hour.",
+      "tag": "RAINY DAY",
+      "styles": [
+        "Museums"
+      ],
+      "hobbies": [
+        "museums",
+        "music"
+      ],
+      "durability": "stable",
+      "priceBand": "mid",
+      "timeOfDay": "afternoon",
+      "durationHours": 2.5,
+      "bookAhead": false,
+      "evidence": "Verified through the museum's own site and Wikipedia entry confirming current operating hours.",
+      "opener": false
+    },
+    {
+      "name": "Phoenix Art Museum",
+      "kind": "museum",
+      "area": "Central Phoenix",
+      "why": "A set of miniature period rooms built to an exacting scale sits alongside the museum's broader Western American and modern collections, and that combination is what makes a repeat visit worthwhile. I would pair it with the sculpture garden outside rather than treating it as an indoor only stop.",
+      "tag": "RAINY DAY",
+      "styles": [
+        "Museums"
+      ],
+      "hobbies": [
+        "museums"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "afternoon",
+      "durationHours": 2,
+      "bookAhead": false,
+      "evidence": "Confirmed via the museum's own collection pages describing current galleries and holdings.",
+      "opener": false
+    },
+    {
+      "name": "Pueblo Grande Museum",
+      "kind": "museum",
+      "area": "East Phoenix, near Sky Harbor",
+      "why": "A partially excavated platform mound and ball court sit on a site the Hohokam people actually occupied, making this the closest thing the city has to a walkable archaeological park. I like it over a purely artifact based museum because you can stand on the same irrigation canal alignment people engineered long ago.",
+      "tag": "CHEAP",
+      "styles": [
+        "Museums"
+      ],
+      "hobbies": [
+        "museums"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "evidence": "Verified through Archaeology Southwest and City of Phoenix pages describing the site and its hours.",
+      "opener": false
+    },
+    {
+      "name": "Wrigley Mansion",
+      "kind": "sight",
+      "area": "Biltmore area, Central Phoenix",
+      "why": "A chewing gum fortune built this hilltop mansion as a gift, and the guided tour leans into the personal stories of the families who lived there rather than a dry architectural rundown. I would book ahead, since tours run on a fixed schedule rather than casual drop in visits.",
+      "tag": "BOOK AHEAD",
+      "styles": [
+        "Museums"
+      ],
+      "hobbies": [
+        "museums"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": true,
+      "evidence": "Confirmed via the mansion's own tour booking pages describing schedule and history.",
+      "opener": false
+    },
+    {
+      "name": "Rosson House at Heritage Square",
+      "kind": "museum",
+      "area": "Downtown Phoenix",
+      "why": "A restored Victorian home anchors the last block of the original townsite, and the guided tour is the only way inside, which keeps the rooms feeling preserved rather than picked over. I like pairing it with a coffee at the square afterward to sit with the contrast between old and new downtown.",
+      "tag": "BOOK AHEAD",
+      "styles": [
+        "Museums"
+      ],
+      "hobbies": [
+        "museums"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": true,
+      "evidence": "Verified through The Square PHX official pages describing tour requirements and building history.",
+      "opener": false
+    },
+    {
+      "name": "Western Spirit: Scottsdale's Museum of the West",
+      "kind": "museum",
+      "area": "Old Town Scottsdale",
+      "why": "This museum treats the mythology of the American West as something worth examining rather than simply celebrating, which sets it apart from a typical cowboy memorabilia collection. I would visit after wandering Old Town's Western storefronts, since the museum adds context those blocks tend to skip over.",
+      "tag": "RAINY DAY",
+      "styles": [
+        "Museums"
+      ],
+      "hobbies": [
+        "museums"
+      ],
+      "durability": "stable",
+      "priceBand": "mid",
+      "timeOfDay": "afternoon",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "evidence": "Confirmed via Wikipedia and the museum's own site describing its opening date and current hours.",
+      "opener": false
+    },
+    {
+      "name": "Scottsdale Museum of Contemporary Art",
+      "kind": "museum",
+      "area": "Old Town Scottsdale",
+      "why": "Rotating contemporary shows here lean experimental in a way the city's bigger art museum rarely attempts, and the building itself doubles as part of the exhibit. I like catching it on an extended evening hour rather than rushing through during a daytime errand.",
+      "tag": "EVENING",
+      "styles": [
+        "Museums"
+      ],
+      "hobbies": [
+        "museums"
+      ],
+      "durability": "stable",
+      "priceBand": "cheap",
+      "timeOfDay": "evening",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "evidence": "Verified through the museum's own hours listing and current visitor review sources.",
+      "opener": false
+    },
+    {
+      "name": "Arizona Science Center",
+      "kind": "museum",
+      "area": "Downtown Phoenix",
+      "why": "Hands on exhibits and a giant screen theater make this the easy answer for a family day when the heat rules out anything outdoors. I would pick it over a standard children's museum for the sheer range of things to actually touch and operate.",
+      "tag": "RAINY DAY",
+      "styles": [
+        "Museums",
+        "With kids"
+      ],
+      "hobbies": [
+        "museums"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "afternoon",
+      "durationHours": 3,
+      "bookAhead": false,
+      "evidence": "Confirmed via the center's own visiting hours page and recent listings of current exhibits.",
+      "opener": false
+    },
+    {
+      "name": "Cosanti",
+      "kind": "sight",
+      "area": "Paradise Valley",
+      "why": "Bronze and ceramic wind bells are still cast on site using the same foundry techniques an architect developed decades ago as part of his broader vision for desert living. I like that admission is free, since it makes an impromptu detour easy to justify.",
+      "tag": "FREE",
+      "styles": [
+        "Museums"
+      ],
+      "hobbies": [
+        "museums",
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "free",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Verified through the site's own visitor information pages describing hours and admission policy.",
+      "opener": false
+    },
+    {
+      "name": "Phoenix Zoo",
+      "kind": "sight",
+      "area": "Papago Park",
+      "why": "A local family's private zoo grew into the largest nonprofit zoo in the country, and it still sits inside the same desert park as several of the city's other outdoor attractions. I would come early, since the animals and the people watching them are both more comfortable before the heat sets in.",
+      "tag": "MORNING",
+      "styles": [
+        "With kids"
+      ],
+      "hobbies": [],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "morning",
+      "durationHours": 3,
+      "bookAhead": false,
+      "evidence": "Confirmed via Wikipedia and the zoo's own history pages describing its founding and current operation.",
+      "opener": true
+    },
+    {
+      "name": "Rusty Spur Saloon",
+      "kind": "bar",
+      "area": "Old Town Scottsdale",
+      "why": "A former bank vault now stores beer behind the bar, which tells you everything about how this saloon repurposed its building rather than building a fake Western set. Live country music plays every night, so I would come expecting noise and crowds rather than a quiet drink.",
+      "tag": "EVENING",
+      "styles": [
+        "Nightlife"
+      ],
+      "hobbies": [
+        "music"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "evening",
+      "durationHours": 2,
+      "bookAhead": false,
+      "evidence": "Verified through AZ Big Media and the saloon's own history pages describing its founding and current hours.",
+      "opener": true
+    },
+    {
+      "name": "Casey Moore's Oyster House",
+      "kind": "bar",
+      "area": "Old Town Tempe",
+      "why": "A historic house turned Irish pub gives this bar a lived in, slightly crooked charm that a purpose built bar cannot fake. I like the porch seating here over the indoor room, especially once the evening cools off.",
+      "tag": "EVENING",
+      "styles": [
+        "Nightlife",
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "evening",
+      "durationHours": 2,
+      "bookAhead": false,
+      "evidence": "Confirmed via City of Tempe facility records and the pub's own site describing history and hours.",
+      "opener": false
+    },
+    {
+      "name": "Jade Bar",
+      "kind": "bar",
+      "area": "Camelback Corridor, Paradise Valley",
+      "why": "Sitting at the base of the mountain it is named after, this bar earns its desert view honestly rather than chasing a trend, since the resort around it has been there since the middle of last century. I would time a visit for early evening, when the light on the rock does most of the work for you.",
+      "tag": "EVENING",
+      "styles": [
+        "Nightlife"
+      ],
+      "hobbies": [
+        "photo"
+      ],
+      "durability": "stable",
+      "priceBand": "splurge",
+      "timeOfDay": "evening",
+      "durationHours": 2,
+      "bookAhead": false,
+      "evidence": "Verified through Robb Report and Phoenix magazine coverage of the bar's resort setting and history.",
+      "opener": false
+    },
+    {
+      "name": "Valley Bar",
+      "kind": "bar",
+      "area": "Downtown Phoenix",
+      "why": "An underground room in a decades old building hosts both a cocktail lounge and a concert hall, so I would check what is on before assuming it will be quiet. The kitsch heavy Rose Room up front is worth a look even if you are only passing through for one drink.",
+      "tag": "LATE",
+      "styles": [
+        "Nightlife"
+      ],
+      "hobbies": [
+        "music"
+      ],
+      "durability": "stable",
+      "priceBand": "mid",
+      "timeOfDay": "late",
+      "durationHours": 3,
+      "bookAhead": false,
+      "evidence": "Confirmed via Phoenix New Times coverage and the venue's own site describing its founding and current programming.",
+      "opener": false
+    },
+    {
+      "name": "Bikini Lounge",
+      "kind": "bar",
+      "area": "Grand Avenue, Phoenix",
+      "why": "This is the last vintage tiki bar left in the city, and the dim, windowless room still wears the same decorations it opened with. I would bring cash, since that is still the only thing they take.",
+      "tag": "LATE",
+      "styles": [
+        "Nightlife"
+      ],
+      "hobbies": [],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "late",
+      "durationHours": 2,
+      "bookAhead": false,
+      "evidence": "Verified through Phoenix New Times and current review sources confirming operating hours and cash only policy.",
+      "opener": false
+    },
+    {
+      "name": "Handlebar J",
+      "kind": "bar",
+      "area": "North Scottsdale",
+      "why": "Line dancing and live country music have played out in this saloon since the days when patrons actually rode horses to get there. I would go for the ribs first and the dance floor second, though plenty of regulars do it the other way around.",
+      "tag": "EVENING",
+      "styles": [
+        "Nightlife",
+        "Food first"
+      ],
+      "hobbies": [
+        "music",
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "evening",
+      "durationHours": 2.5,
+      "bookAhead": false,
+      "evidence": "Confirmed via the venue's own site describing family ownership history and current operating schedule.",
+      "opener": false
+    },
+    {
+      "name": "The Duce",
+      "kind": "bar",
+      "area": "Warehouse District, Downtown Phoenix",
+      "why": "A former produce warehouse from the Prohibition era now holds a bar, a boxing gym, and a vintage clothing shop under one roof, which sounds chaotic until you are standing inside it. I like that the jazz club bar at its center was salvaged from an actual Chicago club rather than built to look old.",
+      "tag": "LATE",
+      "styles": [
+        "Nightlife"
+      ],
+      "hobbies": [
+        "music"
+      ],
+      "durability": "stable",
+      "priceBand": "cheap",
+      "timeOfDay": "late",
+      "durationHours": 2.5,
+      "bookAhead": false,
+      "evidence": "Verified through Phoenix New Times feature coverage describing the building's history and current operation.",
+      "opener": false
+    },
+    {
+      "name": "Four Peaks Brewing Company",
+      "kind": "bar",
+      "area": "Tempe",
+      "why": "A former creamery building now houses the taps, and the brewery has kept enough of the original structure that you can still read the history in the walls. I would order whatever seasonal is on rotation rather than defaulting to the flagship amber.",
+      "tag": "EVENING",
+      "styles": [
+        "Nightlife",
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "evening",
+      "durationHours": 2,
+      "bookAhead": false,
+      "evidence": "Confirmed via Wikipedia and City of Tempe facility records describing the historic creamery building.",
+      "opener": false
+    },
+    {
+      "name": "Hot Air Expeditions",
+      "kind": "experience",
+      "area": "North Phoenix and Scottsdale launch sites",
+      "why": "Floating over saguaro studded desert at sunrise ends with a champagne toast that the company has treated as tradition since it started flying here. I would pick the early flight over any afternoon option, since the air is calmer and the light does more for the landscape.",
+      "tag": "BOOK AHEAD",
+      "styles": [
+        "Nature"
+      ],
+      "hobbies": [
+        "photo"
+      ],
+      "durability": "stable",
+      "priceBand": "splurge",
+      "timeOfDay": "morning",
+      "durationHours": 3.5,
+      "bookAhead": true,
+      "evidence": "Verified through the company's own site describing flight schedule, route, and post flight tradition.",
+      "opener": false
+    },
+    {
+      "name": "Cactus League Spring Training",
+      "kind": "experience",
+      "area": "Scottsdale and the greater valley",
+      "why": "Ballparks scattered across the valley host teams for practice games in a setting relaxed enough that you can actually chat with a player near the dugout. I would treat this as a distinctly seasonal thing to plan a trip around, not a year round attraction.",
+      "tag": "BOOK AHEAD",
+      "styles": [
+        "With kids"
+      ],
+      "hobbies": [],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "afternoon",
+      "durationHours": 3,
+      "bookAhead": true,
+      "evidence": "Confirmed via Experience Scottsdale and Visit Phoenix pages describing ballpark locations and seasonal format.",
+      "opener": false
+    },
+    {
+      "name": "Pink Adventure Tours",
+      "kind": "experience",
+      "area": "Fort McDowell and North Scottsdale",
+      "why": "A guide who knows the difference between a creosote bush and a jojoba plant turns a bumpy jeep ride into an actual desert lesson rather than just an off road thrill. I would ask about the boat add on to the nearby lake if the standard route feels too short.",
+      "tag": "BOOK AHEAD",
+      "styles": [
+        "Nature"
+      ],
+      "hobbies": [
+        "photo",
+        "hike"
+      ],
+      "durability": "stable",
+      "priceBand": "splurge",
+      "timeOfDay": "afternoon",
+      "durationHours": 4,
+      "bookAhead": true,
+      "evidence": "Verified through ABC15 news coverage of the company's rebrand and expansion into the Phoenix valley.",
+      "opener": false
+    },
+    {
+      "name": "Scottsdale ArtWalk",
+      "kind": "experience",
+      "area": "Old Town Scottsdale",
+      "why": "Galleries throw open their doors on the same night every week in what has run longer than any other art walk in the country, and that consistency is what keeps it feeling like a real event rather than a tourist gimmick. I would wander without a plan and let whichever gallery has a crowd outside pull you in.",
+      "tag": "FREE",
+      "styles": [
+        "Museums"
+      ],
+      "hobbies": [
+        "museums",
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "free",
+      "timeOfDay": "evening",
+      "durationHours": 2,
+      "bookAhead": false,
+      "evidence": "Confirmed via the Scottsdale Arts District's own site describing the weekly schedule and founding year.",
+      "opener": false
+    },
+    {
+      "name": "We-Ko-Pa Golf Club",
+      "kind": "experience",
+      "area": "Fort McDowell",
+      "why": "A tribal nation built two championship courses on land it chose to protect rather than develop, and the minimalist course in particular plays more like classic golf than a typical resort layout. I would pick this over the flashier resort courses closer to Old Town for the sense of actually being out in the desert.",
+      "tag": "BOOK AHEAD",
+      "styles": [],
+      "hobbies": [],
+      "durability": "stable",
+      "priceBand": "splurge",
+      "timeOfDay": "morning",
+      "durationHours": 5,
+      "bookAhead": true,
+      "evidence": "Verified through the club's own site and golf travel press describing ownership and course design.",
+      "opener": false
+    },
+    {
+      "name": "MacDonald's Ranch",
+      "kind": "experience",
+      "area": "North Scottsdale",
+      "why": "What started as a working cattle ranch on the edge of the city is now an easy way to get on a horse and ride straight into the Sonoran Desert without leaving town. I like it for someone who wants a ranch experience without booking a trip further out of the valley.",
+      "tag": "BOOK AHEAD",
+      "styles": [
+        "With kids",
+        "Nature"
+      ],
+      "hobbies": [],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "afternoon",
+      "durationHours": 2,
+      "bookAhead": true,
+      "evidence": "Confirmed via Yelp listings and the ranch's own history pages describing its founding and current operation.",
+      "opener": false
+    },
+    {
+      "name": "Tierra Luna Spa at Arizona Biltmore",
+      "kind": "experience",
+      "area": "Camelback Corridor, Phoenix",
+      "why": "This spa sits inside a resort whose architecture still gets credited partly to Frank Lloyd Wright's influence, and the treatments lean into desert ingredients like palo santo rather than generic spa scents. I would build a whole slow afternoon around it rather than squeezing in a quick massage.",
+      "tag": "BOOK AHEAD",
+      "styles": [],
+      "hobbies": [
+        "spa"
+      ],
+      "durability": "stable",
+      "priceBand": "splurge",
+      "timeOfDay": "afternoon",
+      "durationHours": 2,
+      "bookAhead": true,
+      "evidence": "Verified through Phoenix magazine and Hilton's own resort pages describing the spa's current offerings.",
+      "opener": false
+    }
+  ],
+  "coverage": {
+    "byStyle": {
+      "Food first": 15,
+      "Nature": 16,
+      "Museums": 12,
+      "Nightlife": 8,
+      "With kids": 7,
+      "no style chip": 2
+    },
+    "byPriceBand": {
+      "free": 8,
+      "cheap": 19,
+      "mid": 18,
+      "splurge": 7
+    },
+    "byDurability": {
+      "institution": 35,
+      "stable": 16,
+      "fragile": 1
+    },
+    "byKind": {
+      "restaurant": 8,
+      "cafe": 3,
+      "market": 1,
+      "trail": 6,
+      "park": 4,
+      "sight": 5,
+      "day-trip": 2,
+      "museum": 8,
+      "bar": 8,
+      "experience": 7
+    },
+    "byTimeOfDay": {
+      "any": 2,
+      "afternoon": 21,
+      "evening": 10,
+      "morning": 16,
+      "late": 3
+    },
+    "byTag": {
+      "CHEAP": 5,
+      "BOOK AHEAD": 11,
+      "EVENING": 7,
+      "MORNING": 12,
+      "RAINY DAY": 6,
+      "FREE": 4,
+      "DAY TRIP": 4,
+      "LATE": 3
+    },
+    "openers": 6,
+    "bookAhead": 11,
+    "total": 52
+  },
+  "thin": [
+    "Nightlife under-covers late-night options beyond a handful of historic bars; no dedicated cocktail-bar-as-craft-destination entry made the cut after verification.",
+    "Golf and spa experiences are represented by a single entry each rather than a spread of options, since most candidates in that space were resort amenities rather than distinctive standalone destinations.",
+    "Sonoran hot dog coverage rests on one verified stand; several other well-known stands and trucks could not be confirmed as currently trading within the research budget."
+  ],
+  "dropped_note": "Dropped Barrio Cafe (permanently closed 2024), Pinnacle Peak Patio (closed 2015), Cowboy Ciao (closed 2018), Rula Bula (closed 2021), Essence Bakery Cafe Tempe (that location closed 2017), Kazimierz Wine and Whiskey Bar (history of closures and reopenings made durability uncertain), Rainbow Ryders (redundant with Hot Air Expeditions for a single balloon-operator slot), Dobbins Lookout (folded into the South Mountain Park entry to avoid a near-duplicate), and Los Dos Molinos (kept off the list after its sister location's Chapter 11 and Chapter 7 history raised durability concerns not fully resolved by verification)."
+}

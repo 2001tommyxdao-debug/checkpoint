@@ -1,0 +1,1800 @@
+{
+  "city": "Bangkok",
+  "country": "Thailand",
+  "checkedOn": "2026-07-28",
+  "entries": [
+    {
+      "name": "Or Tor Kor Market",
+      "kind": "market",
+      "area": "Chatuchak, beside Kamphaeng Phet MRT",
+      "why": "I send people here rather than the weekend market across the road, because this is a working fresh market and not a shopping trip. The fruit counters are the reason to come, and there are prepared food stalls to eat from while you browse.",
+      "tag": "MORNING",
+      "styles": [
+        "Food first",
+        "With kids"
+      ],
+      "hobbies": [
+        "food",
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "morning",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "opener": true,
+      "evidence": "Confirmed July 2026 against the English Wikipedia article: state-run market operated by the Marketing Organization for Farmers, opened in the 1970s, located opposite Chatuchak Weekend Market and next to Kamphaeng Phet MRT, and against a live OpenStreetMap marketplace record carrying current opening hours and an official website. Claims about produce grading and stallholder quality were in the original entry but appear in no source, and were removed."
+    },
+    {
+      "name": "Khlong Toei Market",
+      "kind": "market",
+      "area": "Khlong Toei, by Khlong Toei MRT",
+      "why": "Bangkok's largest fresh market and completely unsentimental about visitors: raw meat, seafood and farm produce, cheap, wet underfoot. I like it precisely because nobody is performing for a camera.",
+      "tag": "MORNING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food",
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "morning",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed July 2026 against the English Wikipedia article (page last updated June 2026), which describes it as Bangkok's largest fresh market selling raw meat, seafood and farm produce at low prices, near Khlong Toei MRT, plus a live OpenStreetMap marketplace relation. Sources conflict on the street: Wikipedia says Rama IV Road, OpenStreetMap tags Rama III, so the area field anchors to the MRT station instead. The original claim that this is where restaurants buy is not supported and was removed."
+    },
+    {
+      "name": "Chatuchak Weekend Market",
+      "kind": "market",
+      "area": "Chatuchak, north Bangkok, on Kamphaeng Phet 2 Road",
+      "why": "I send people here instead of the tourist night markets because the sections genuinely specialise, so you can spend a whole morning in ceramics or in plants without leaving the category. Go early, and remember it is a weekend market before you build a weekday around it.",
+      "tag": "MORNING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food",
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "morning",
+      "durationHours": 4,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed against the English Wikipedia article for Chatuchak Weekend Market, fetched July 2026, which places it on Kamphaeng Phet 2 Road in Chatuchak between the Kamphaeng Phet and Chatuchak Park MRT stations, and confirms a layout divided into sections by product category including ceramics, plants, food and antiques. Article shows the market active with references into 2024. The original claim that you never pass a souvenir stall is not supported and was removed."
+    },
+    {
+      "name": "Pak Khlong Talat",
+      "kind": "market",
+      "area": "Wang Burapha Phirom, Phra Nakhon, on Chak Phet Road by Memorial Bridge",
+      "why": "Best seen before dawn, when the boats and trucks come in with flowers from the provinces, rather than at the afternoon photo hour. This is where the garland makers buy their sacks of jasmine and marigold.",
+      "tag": "LATE",
+      "styles": [],
+      "hobbies": [
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "free",
+      "timeOfDay": "late",
+      "durationHours": 1,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed from the English Wikipedia article on Pak Khlong Talat, fetched this session. It confirms the name, that it is Bangkok's primary flower market, the location in Wang Burapha Phirom Subdistrict, Phra Nakhon District on Chak Phet Road adjacent to Memorial Bridge, round-the-clock trading, that it is busiest before dawn when boats and trucks arrive with flowers from nearby provinces, and that garland makers buy sacks of jasmine and marigold there. The article notes outdoor vendors were moved indoors in a past reorganisation but gives no indication of closure. Jasmine pricing was not verified and that claim was removed."
+    },
+    {
+      "name": "Yaowarat Road, Chinatown",
+      "kind": "neighbourhood",
+      "area": "Samphanthawong, Chinatown's main road",
+      "why": "Everyone comes for the street food, but the daytime trade is the other half of the story, since this is among the densest concentrations of gold shops anywhere. Come at dusk and walk the side sois instead of queueing on the main road.",
+      "tag": "EVENING",
+      "styles": [
+        "Food first",
+        "Nightlife"
+      ],
+      "hobbies": [
+        "food",
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "evening",
+      "durationHours": 3,
+      "bookAhead": false,
+      "opener": true,
+      "evidence": "Merged from three overlapping research entries covering the same street (an evening food pick, a late-night pick and a gold-shops pick). Confirmed July 2026 against the English Wikipedia articles for Yaowarat Road and for Bangkok Chinatown: the main artery of Bangkok's Chinatown, running through Samphanthawong District, an exceptional density of gold shops, and a road explicitly described as turning into a large food street at night that draws people from across the city. Claims about neon signage and about herbalists trading behind the gold shops appear in neither source and were removed."
+    },
+    {
+      "name": "Soi Nana (Chinatown)",
+      "kind": "neighbourhood",
+      "area": "Chinatown, off Maitrichit Road, Pom Prap Sattru Phai",
+      "why": "Everyone gets sent to the Sukhumvit soi with the same name and ends up somewhere sad. Come to this lane in Chinatown instead, where the bars and cafes are small and you can let the street decide for you.",
+      "tag": "LATE",
+      "styles": [
+        "Nightlife"
+      ],
+      "hobbies": [
+        "food",
+        "photo"
+      ],
+      "durability": "stable",
+      "priceBand": "mid",
+      "timeOfDay": "late",
+      "durationHours": 3,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed via Wikipedia's dedicated 'Soi Nana (Chinatown)' article, read July 2026, which describes a bar street connecting Maitrichit Road and Rama IV Road, a short walk from Yaowarat, and which is explicitly disambiguated from Nana on Sukhumvit. Two corrections made: the candidate placed it off Charoen Krung, which is wrong; and the bar scene is documented as emerging in the 2010s, so the 'institution' grade was downgraded to 'stable'. Claims about unmarked doors and tiny rooms were unsourceable and have been removed."
+    },
+    {
+      "name": "Talat Noi",
+      "kind": "neighbourhood",
+      "area": "Samphanthawong, riverside just south of Chinatown, near Hua Lamphong MRT",
+      "why": "I send people here when Yaowarat feels like too much shoulder to shoulder. The lanes are quiet and part second-hand engine yard, part old Chinese shophouse, with heritage mansions and street art in between.",
+      "tag": "FREE",
+      "styles": [
+        "Museums",
+        "Food first"
+      ],
+      "hobbies": [
+        "photo",
+        "food",
+        "museums"
+      ],
+      "durability": "institution",
+      "priceBand": "free",
+      "timeOfDay": "afternoon",
+      "durationHours": 2.5,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Merged from two overlapping research entries. Confirmed via the English Wikipedia article for Talat Noi, read July 2026: a historic riverside neighbourhood and khwaeng of Samphanthawong District on the eastern bank of the Chao Phraya immediately south of Chinatown, birthplace of the Sieng Kong second-hand engine and automotive parts trade, with surviving runs of one- and two-storey timber shophouses and Chinese-style brick buildings, heritage architecture including the So Heng Tai Mansion, street art, cafes and galleries since the 2010s, and access from Hua Lamphong MRT. A claimed bar scene was not supported, so this stays an afternoon heritage walk rather than an evening pick, and the comparative dig at heritage walks near the palace was cut as unsourceable."
+    },
+    {
+      "name": "Kudi Chin and Santa Cruz Church",
+      "kind": "neighbourhood",
+      "area": "Thon Buri, west bank of the Chao Phraya below Khlong Bangkok Yai",
+      "why": "The old Portuguese Catholic quarter on the west bank still has a church, a mosque, a Chinese shrine and a Buddhist temple within a few lanes of each other, which tells you more about early Bangkok than most museum captions. Walk it slowly, and look for the households still baking the Portuguese-influenced cake the neighbourhood is named for.",
+      "tag": "FREE",
+      "styles": [
+        "Museums",
+        "Food first"
+      ],
+      "hobbies": [
+        "photo",
+        "food",
+        "museums"
+      ],
+      "durability": "institution",
+      "priceBand": "free",
+      "timeOfDay": "morning",
+      "durationHours": 2.5,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed against the English Wikipedia articles for Kudi Chin and for Santa Cruz Church, Bangkok, fetched July 2026. Both place the neighbourhood in Wat Kanlaya subdistrict, Thon Buri District, on the west bank south of Khlong Bangkok Yai. The Kudi Chin article confirms Santa Cruz Church, Kudi Khao Mosque, Kuan An Keng Chinese shrine and Wat Kanlayanamit in the same neighbourhood, and confirms khanom farang kudi chin as a surviving Portuguese-influenced local bake made by only a handful of remaining households. The claimed sightline to Pak Khlong Talat could not be confirmed, so the area field no longer asserts it."
+    },
+    {
+      "name": "Charoen Krung and Bang Rak",
+      "kind": "neighbourhood",
+      "area": "Bang Rak, along the old riverside road",
+      "why": "The earliest road in Thailand built with modern methods runs down through what was the European quarter, past embassies, old trading houses and the cathedral, and its southern end is the focus of an ongoing push to remake the area as a creative district. Walk it for the layering rather than for any single stop.",
+      "tag": "FREE",
+      "styles": [
+        "Museums"
+      ],
+      "hobbies": [
+        "photo",
+        "museums"
+      ],
+      "durability": "institution",
+      "priceBand": "free",
+      "timeOfDay": "afternoon",
+      "durationHours": 3,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed against the English Wikipedia article for Charoen Krung Road, fetched July 2026: the first road in Thailand built using modern construction methods, built in the 1860s, running through six districts including Bang Rak, along the former European quarter with embassies, the Oriental Hotel and Assumption Cathedral, and the subject of the Charoenkrung Creative District effort. Print shops and the rainy-day claim about ducking between cool interiors were unsupported, so the rainy-day framing was dropped and the tag changed."
+    },
+    {
+      "name": "Ari",
+      "kind": "neighbourhood",
+      "area": "Phaya Thai, off Phahonyothin Road at Soi Ari",
+      "why": "A residential and office pocket with an unusual density of food stalls and small restaurants packed around a single soi, sitting directly on a Skytrain station. Come hungry and treat the side lanes as the point rather than any one address.",
+      "tag": "MORNING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food",
+        "photo"
+      ],
+      "durability": "stable",
+      "priceBand": "mid",
+      "timeOfDay": "morning",
+      "durationHours": 3,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed against the English Wikipedia article for Ari BTS station, fetched July 2026, which places the station in Phaya Thai District on Phahonyothin Road at the Soi Ari junction, Soi Phahon Yothin 7, and describes an area of office towers, apartments, food stalls and restaurants. Everything beyond that in the original entry was atmosphere with no source behind it and was cut. Downgraded from institution to stable, because the confirmed facts cover the location only and the cafe scene the entry is really selling is a recent development."
+    },
+    {
+      "name": "Bang Kachao",
+      "kind": "neighbourhood",
+      "area": "Phra Pradaeng District, Samut Prakan, across the river from Bangkok",
+      "why": "The closest thing to leaving Bangkok without actually leaving it, a farmed green pocket caught inside a bend of the river. Everyone rents a bike, but going slowly on foot suits it better if you want to hear anything.",
+      "tag": "MORNING",
+      "styles": [
+        "Nature"
+      ],
+      "hobbies": [
+        "hike",
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "morning",
+      "durationHours": 4,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Merged from two overlapping research entries, one filed as a morning neighbourhood and one as a day trip. Confirmed by the Wikipedia article on Bang Kachao, last edited 31 July 2025 and re-fetched July 2026: an artificial island formed by a bend in the Chao Phraya River and a canal, in Phra Pradaeng District, Samut Prakan, comprising six sub-districts, traditionally agricultural, nicknamed the green lung of Bangkok, frequented by nature lovers and cyclists, and named best urban oasis by Time. The article does not mention the ferry from Khlong Toei, raised concrete paths through palm and mangrove, or bicycle rental at the pier, so all three were removed, and the With kids style was dropped because the terrain could not be verified."
+    },
+    {
+      "name": "Thipsamai",
+      "kind": "restaurant",
+      "area": "Phra Nakhon, Maha Chai Road",
+      "why": "The shrimp oil pad thai is the signature and the only real reason to choose this over a quieter plate elsewhere. Order it wrapped in egg and do not bother working through the rest of the menu.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "any",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "opener": true,
+      "evidence": "Confirmed July 2026 against the restaurant's own live website (Mahachai Road, Samranrat, Phra Nakhon; shrimp oil pad thai listed as its signature preparation; open daily but closed Tuesdays) and the English Wikipedia article covering its origin as a street stall and its move to the Maha Chai Road storefront. Corrected from the original: it is not evening-only, so the timing was changed from evening to any. The unsourced queue claim was removed, and Wikipedia flags a controversy over parts of the restaurant's origin story, so that history is not relied on here."
+    },
+    {
+      "name": "Wattana Panich",
+      "kind": "restaurant",
+      "area": "Ekkamai, Sukhumvit Soi 63",
+      "why": "The broth in that blackened pot gets topped up rather than replaced, a perpetual stew running since the founding generation, which is why the beef and goat noodles taste older than the room. Worth crossing town for.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed July 2026 against the English Wikipedia article on perpetual stew, which names Wattana Panich in Bangkok as a third-generation goat and beef noodle restaurant whose broth has been continuously cooking since the 1970s. Location and current trading corroborated by an OpenStreetMap node on Sukhumvit Soi 63, Khlong Tan Nuea, edited November 2025 with opening hours and a phone number. Corrected from the original: the source describes goat as well as beef. The unsourced claim about the shopfront looking like nothing from the street was removed."
+    },
+    {
+      "name": "Soi Polo Fried Chicken",
+      "kind": "restaurant",
+      "area": "Lumphini, Pathum Wan, off Soi Polo",
+      "why": "Fried chicken is the whole point and the shop is named for it, tucked into the sois behind the polo club rather than anywhere built for visitors. Keep the order simple and let the chicken do the work.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first",
+        "With kids"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed July 2026 via two independent OpenStreetMap records: a restaurant node on Soi Polo carrying opening hours and a phone number, and a separate premises way edited January 2025 tagging it in Lumphini subdistrict, Pathum Wan district. Adjacency to the RBSC Polo Club confirmed from mapped coordinates. Existence and location only: no source was found for the crisp garlic topping, the som tam pairing, or the claim that other cooks copy it, so all three were removed. The original street name Soi Sanam Khli could not be confirmed and was dropped in favour of the tagged street."
+    },
+    {
+      "name": "Krua Apsorn",
+      "kind": "restaurant",
+      "area": "Phra Nakhon, Dinso Road",
+      "why": "A Thai kitchen on Dinso Road near Democracy Monument, cooking central Thai dishes to order in a plain dining room. It keeps daytime and early evening hours and closes on Sundays, so treat it as a lunch or an early dinner.",
+      "tag": "RAINY DAY",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "mid",
+      "timeOfDay": "afternoon",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed July 2026 via an OpenStreetMap record created June 2026 giving 169 Dinso Road, Bowon Niwet, Phra Nakhon, tagged as a Thai restaurant with current opening hours (closed Sundays) and a website, corroborated by a second OpenStreetMap node for the same restaurant with a phone number. The restaurant's own website would not load, and no Wikipedia or Wikidata entry exists, so the specific claims about crab and stir-fried betel leaves, and the comparison to visitor-tuned cooking, were removed as unsourced."
+    },
+    {
+      "name": "Sri Trat",
+      "kind": "restaurant",
+      "area": "Watthana, Sukhumvit Soi 33",
+      "why": "Cooking from Thailand's eastern seaboard rather than the central-plains repertoire most visitors have already met. I bring guests here when they think they already know Thai food.",
+      "tag": "BOOK AHEAD",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food",
+        "wine"
+      ],
+      "durability": "stable",
+      "priceBand": "mid",
+      "timeOfDay": "evening",
+      "durationHours": 2,
+      "bookAhead": true,
+      "opener": false,
+      "evidence": "Confirmed via the OpenStreetMap Nominatim geodatabase, queried July 2026: an active restaurant record named 'Sri Trat Restaurant & Bar' on Soi Sukhumvit 33, Khlong Tan Nuea, Watthana, Bangkok 10110. Name and district verified; the regional cuisine follows from the restaurant's own name (Trat, on the eastern seaboard). Flavour-profile claims were not independently sourceable and have been removed."
+    },
+    {
+      "name": "Jay Fai",
+      "kind": "restaurant",
+      "area": "Phra Nakhon, Mahachai Road",
+      "why": "Yes it is famous and yes it costs what a sit-down restaurant costs, and the wok work still earns it. Go understanding that it rests entirely on a single cook standing at the burner.",
+      "tag": "BOOK AHEAD",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "fragile",
+      "priceBand": "splurge",
+      "timeOfDay": "evening",
+      "durationHours": 2,
+      "bookAhead": true,
+      "opener": false,
+      "evidence": "Confirmed on two independent sources, read July 2026. Wikipedia: 327 Mahachai Road, Phra Nakhon, run by sole chef Supinya Junsuta, one Michelin star from the inaugural Bangkok guide, and a reported denial of retirement plans in 2024. OpenStreetMap holds a matching active restaurant record on Mahachai Road, Samran Rat, Phra Nakhon. The charcoal-wok detail was not in either source and has been removed; the 'fragile' grade is supported by the sole-chef dependency and the retirement reporting."
+    },
+    {
+      "name": "Sorn",
+      "kind": "restaurant",
+      "area": "Khlong Toei, Sukhumvit Soi 26",
+      "why": "The splurge I will actually defend, because it is southern Thai cooking rather than French technique wearing Thai clothes. Expect long and slow, and expect to plan your evening around it.",
+      "tag": "BOOK AHEAD",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food",
+        "wine"
+      ],
+      "durability": "fragile",
+      "priceBand": "splurge",
+      "timeOfDay": "evening",
+      "durationHours": 3.5,
+      "bookAhead": true,
+      "opener": false,
+      "evidence": "Confirmed via Wikipedia, read July 2026: 56 Soi Sukhumvit 26, Khlong Tan, Khlong Toei; chef Supaksorn 'Ice' Jongsiri; opened June 2018; the first restaurant in Thailand to hold three Michelin stars, in the 2025 Thailand guide. No closure indicated. Note: no OpenStreetMap record was returned for it, so the address rests on Wikipedia alone. Claims about sourcing practice and spice level were not sourceable and have been removed."
+    },
+    {
+      "name": "On Lok Yun",
+      "kind": "cafe",
+      "area": "Phra Nakhon, Charoen Krung Road",
+      "why": "A Chinese Thai breakfast counter run by the same family since it was founded by overseas Chinese, serving Thai-style American breakfast, steamed bread with coconut jam and French toast. The vintage cabinets and old Milo tins are original and the menu has never changed.",
+      "tag": "MORNING",
+      "styles": [
+        "Food first",
+        "With kids"
+      ],
+      "hobbies": [
+        "food",
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "morning",
+      "durationHours": 1,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed July 2026 against the English Wikipedia article: founded by overseas Chinese in the 1930s at 72 Charoen Krung Road in the Wang Burapha area of Phra Nakhon, still in the founding family per coverage cited to 2024, serving Thai-style American breakfast in kopi tiam style, with vintage cabinets and old Milo tins noted and a menu described as never having changed. Morning hours corroborated by an OpenStreetMap cafe record at the same address. The original claim about eggs arriving on a hot pan is not in the source and was replaced with the dishes the source names."
+    },
+    {
+      "name": "Gallery Drip Coffee",
+      "kind": "cafe",
+      "area": "Pathum Wan, inside the art centre on Rama I",
+      "why": "Filter coffee tucked into the art centre, so there is something to look at afterwards. Better than the glossier cafes if you actually want to taste the bean.",
+      "tag": "RAINY DAY",
+      "styles": [
+        "Food first",
+        "Museums"
+      ],
+      "hobbies": [
+        "food",
+        "museums",
+        "photo"
+      ],
+      "durability": "stable",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed via the OpenStreetMap Nominatim geodatabase, queried July 2026: an active cafe record at 939 Rama I Road, Wang Mai, Pathum Wan 10330, which is the Bangkok Art and Culture Centre address. A second cafe record under the same name exists on Mahachai Road, Phra Nakhon. The claim that it predated Bangkok's filter-coffee scene could not be sourced and has been removed."
+    },
+    {
+      "name": "Kor Panich",
+      "kind": "shop",
+      "area": "Phra Nakhon, Tanao Road",
+      "why": "Mango and sticky rice is sold on every corner, but this place is known for the rice rather than the fruit, and you notice the difference. I buy it to take away and eat it somewhere with shade.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first",
+        "With kids"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 0.5,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed July 2026 against the English Wikipedia article: a Thai dessert shop founded in the 1930s at 431-433 Tanao Road, Phra Nakhon, renowned specifically for its sticky rice desserts including mango sticky rice, with Michelin Guide listings and coverage cited to 2024. Corroborated by an OpenStreetMap record for the shop at the same street address, edited December 2025. Sources give the subdistrict variously as San Chaopho Suea and Sao Chingcha, so the original Phraeng Phuthon detail was dropped and the area kept to the confirmed street and district."
+    },
+    {
+      "name": "The Bamboo Bar at the Mandarin Oriental",
+      "kind": "bar",
+      "area": "Bang Rak, riverside",
+      "why": "Hotel bars usually feel like a compromise and this is the exception I make without arguing. A proper jazz room by the river, which has never needed to shout about it.",
+      "tag": "BOOK AHEAD",
+      "styles": [
+        "Nightlife"
+      ],
+      "hobbies": [
+        "music"
+      ],
+      "durability": "institution",
+      "priceBand": "splurge",
+      "timeOfDay": "evening",
+      "durationHours": 2,
+      "bookAhead": true,
+      "opener": false,
+      "evidence": "Confirmed on two sources, July 2026. The Mandarin Oriental Bangkok's own property page lists The Bamboo Bar and categorises it as a Jazz Bar. OpenStreetMap holds an active bar record for 'The Bamboo Bar' on Soi Charoen Krung 40, Bang Rak 10500, the hotel's address. The 1953 founding date and the claim that it predated Bangkok's jazz fashion could not be verified from either source and have been removed; the 'institution' grade rests on the host hotel."
+    },
+    {
+      "name": "Adhere the 13th",
+      "kind": "bar",
+      "area": "Samsen Road, Phra Nakhon",
+      "why": "A small blues room on Samsen with the band close enough that the volume is not a choice. It is the antidote to the backpacker strip a short walk away.",
+      "tag": "LATE",
+      "styles": [
+        "Nightlife"
+      ],
+      "hobbies": [
+        "music"
+      ],
+      "durability": "stable",
+      "priceBand": "cheap",
+      "timeOfDay": "late",
+      "durationHours": 2,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed via the OpenStreetMap Nominatim geodatabase, queried July 2026: an active bar record at 13 Samsen Road, Wat Sam Phraya, Phra Nakhon 10200. Note the map record is named 'Adhere the 13th Rules', so the entry name has been shortened to the unambiguous 'Adhere the 13th'. The Khao San proximity follows from the confirmed Samsen Road address. Claims about the room's exact width and about having outlasted its neighbours were unsourceable and have been removed."
+    },
+    {
+      "name": "Tep Bar",
+      "kind": "bar",
+      "area": "Soi Nana, Chinatown",
+      "why": "A Chinatown room that puts Thai spirits and traditional music on the same bill and treats it as an argument worth having rather than a costume. Book, because it is small and it is known.",
+      "tag": "BOOK AHEAD",
+      "styles": [
+        "Nightlife"
+      ],
+      "hobbies": [
+        "music",
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "mid",
+      "timeOfDay": "evening",
+      "durationHours": 2,
+      "bookAhead": true,
+      "opener": false,
+      "evidence": "Confirmed on two sources, July 2026. The venue's own site (tepbar.com, which now redirects to tepmahanakhon.com) brands it 'TEP BAR, The Cultural Bar of Thailand' and states 'Since 2015', with a live reservation link supporting the book-ahead flag. OpenStreetMap holds an active bar record for 'Tep bar' on Trok Ram Maitri, Pom Prap Sattru Phai 10100, in the Soi Nana Chinatown area. The specific instrument names were not on the site and have been removed; Wikipedia's Soi Nana article supports only a general traditional-Thai-music description for bars on that lane."
+    },
+    {
+      "name": "Wong's Place",
+      "kind": "bar",
+      "area": "Soi Si Bamphen, Sathon",
+      "why": "Where you end up when everything else has shut and you are not ready to go home. Nothing about it is designed, the same family has kept it running since it opened, and that is precisely the appeal.",
+      "tag": "LATE",
+      "styles": [
+        "Nightlife"
+      ],
+      "hobbies": [
+        "music"
+      ],
+      "durability": "stable",
+      "priceBand": "cheap",
+      "timeOfDay": "late",
+      "durationHours": 2,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed open and correctly located. Travelfish and AFAR bar guides both name it among Bangkok's best dive bars, its Tripadvisor listing carries reviews dated into this year, and its Facebook page is active. Multiple independent listings place it on Soi Si Bamphen in Sathon near Lumphini. Independent accounts agree it opened in the late 1980s and stayed in the Wong family after the founder died, with his brother taking over; sources disagree on the exact opening year, so no date is asserted."
+    },
+    {
+      "name": "Smalls",
+      "kind": "bar",
+      "area": "Soi Suan Phlu, Sathon",
+      "why": "Live jazz most nights in a rambling old townhouse that keeps going upward as you climb it. I slip up to the roof terrace between sets, which is the part nobody warns you about.",
+      "tag": "LATE",
+      "styles": [
+        "Nightlife"
+      ],
+      "hobbies": [
+        "music"
+      ],
+      "durability": "stable",
+      "priceBand": "mid",
+      "timeOfDay": "late",
+      "durationHours": 3,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed operating. Google and Tripadvisor listings carry current reviews at the Soi Suan Phlu 1 address in Sathon, and city bar and venue guides describe a multi-level converted 1960s townhouse with a roof terrace and its own bar, plus regular live jazz. Founding in 2014 by David Jacobson is corroborated across several guides. No indication of closure or relocation."
+    },
+    {
+      "name": "Lennon's",
+      "kind": "bar",
+      "area": "Rosewood Bangkok, Ploenchit",
+      "why": "A record bar high inside a hotel sounds like a gimmick until you realise the shelves are the menu and you are expected to choose. It plays the speakeasy card hard, and the listening really is the point.",
+      "tag": "BOOK AHEAD",
+      "styles": [
+        "Nightlife"
+      ],
+      "hobbies": [
+        "music"
+      ],
+      "durability": "fragile",
+      "priceBand": "splurge",
+      "timeOfDay": "late",
+      "durationHours": 2,
+      "bookAhead": true,
+      "opener": false,
+      "evidence": "Confirmed operating. Rosewood Hotels' own dining pages list it as a speakeasy and vinyl bar on an upper floor of the Ploenchit tower; drinks-trade and city coverage dated April and May of this year describes the vinyl library, and it placed on Asia's 50 Best Bars this year. Caution: no source states that reservations are required. The book-ahead flag reflects the demand a list placing brings, not a documented policy. Graded fragile because hotel bars get rebranded."
+    },
+    {
+      "name": "Lumphini Park",
+      "kind": "park",
+      "area": "Pathum Wan, central Bangkok",
+      "why": "The obvious central choice, and still the right answer early in the morning before the heat, with perimeter paths for joggers, a boating lake and a resident population of water monitors out on the banks. Flat and easy underfoot, so it suits almost anyone.",
+      "tag": "MORNING",
+      "styles": [
+        "Nature",
+        "With kids"
+      ],
+      "hobbies": [
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "free",
+      "timeOfDay": "morning",
+      "durationHours": 2,
+      "bookAhead": false,
+      "opener": true,
+      "evidence": "Confirmed by the Wikipedia article on Lumphini Park, last edited July 2026: in Lumphini subdistrict, Pathum Wan District; land formerly known as Thung Sala Daeng donated to the nation by King Rama VI in 1925; an artificial lake with boat rental; roughly 2.5 km of perimeter paths popular with morning and evening joggers; and a resident Asian water monitor population."
+    },
+    {
+      "name": "Benjakitti Forest Park",
+      "kind": "park",
+      "area": "Khlong Toei, central Bangkok",
+      "why": "I prefer this to Lumphini because the walking happens up on elevated boardwalks over constructed wetlands rather than around a lawn. A green bridge links the two parks, so you can treat them as a single long walk when the sun is low.",
+      "tag": "EVENING",
+      "styles": [
+        "Nature",
+        "With kids"
+      ],
+      "hobbies": [
+        "photo",
+        "hike"
+      ],
+      "durability": "stable",
+      "priceBand": "free",
+      "timeOfDay": "evening",
+      "durationHours": 2,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed by the Wikipedia article on Benjakitti Park, last edited 4 July 2026: in Khlong Toei District next to the Queen Sirikit National Convention Center, built on land formerly owned by the Tobacco Authority of Thailand, with a forest park expansion that fully opened in 2022 adding elevated walkways, wetlands, rare plant areas and cycle paths, and a 1.3 km Green Bridge connecting it to Lumphini Park. Graded stable rather than institution because the forest section is recent."
+    },
+    {
+      "name": "Wachirabenchathat Park (Suan Rot Fai)",
+      "kind": "park",
+      "area": "Chatuchak, north Bangkok, beside the weekend market",
+      "why": "Where I go when I actually want to move, because the track winds right around the park and is long enough that you settle into a rhythm. Most people ride it, and there is a rental shop at the start of the track if you did not bring a bike.",
+      "tag": "MORNING",
+      "styles": [
+        "Nature"
+      ],
+      "hobbies": [
+        "hike",
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "free",
+      "timeOfDay": "morning",
+      "durationHours": 2,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed by the Wikipedia article on Wachirabenchathat Park, last edited 19 March 2026: a public park in Chatuchak District converted from the State Railway of Thailand's former golf course and popularly known as Suan Rot Fai, with a winding three-kilometre walking and cycling track, a bicycle rental shop at the start of that track, and borders with Queen Sirikit Park and Chatuchak Park."
+    },
+    {
+      "name": "Santichaiprakarn Park",
+      "kind": "park",
+      "area": "Phra Athit Road, Phra Nakhon, on the Chao Phraya",
+      "why": "A riverside strip rather than a destination, but it is the easiest place in the old town to sit right by the water without buying anything. Flat and shaded by a mix of small and large trees, including a specimen said to be the last lamphu left in Bangkok.",
+      "tag": "FREE",
+      "styles": [
+        "Nature"
+      ],
+      "hobbies": [
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "free",
+      "timeOfDay": "evening",
+      "durationHours": 1,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed by the Wikipedia article on Santichaiprakan Park, last edited 5 July 2026: a small urban park by the Chao Phraya River within the grounds of Phra Sumen Fort on Phra Athit Road, Phra Nakhon District, established in 1999 and run by the Bangkok Metropolitan Administration, shaded by a mix of small and large trees and containing a lamphu tree described as the last one in Bangkok. Note the transliteration varies; Wikipedia spells it Santichaiprakan."
+    },
+    {
+      "name": "Wat Saket and the Golden Mount",
+      "kind": "viewpoint",
+      "area": "Pom Prap Sattru Phai, old town",
+      "why": "The best cheap look over the old town, reached by climbing the steep artificial hill inside the temple compound to the gilded chedi at the top. Late afternoon is when the light gets good over the rooftops and the heat finally lets go.",
+      "tag": "EVENING",
+      "styles": [
+        "Museums"
+      ],
+      "hobbies": [
+        "photo",
+        "museums"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "evening",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "opener": true,
+      "evidence": "Confirmed by the Wikipedia article on Wat Saket, last edited 8 March 2026: the temple is in Pom Prap Sattru Phai District, and the steep artificial hill known as Phu Khao Thong formed after a huge chedi begun by King Rama III collapsed because Bangkok's soft soil could not bear the weight; a smaller chedi was later built on the hill and gilded under King Rama V, and the article carries a panoramic view from the top. The article says nothing about how the ascent is laid out, so the original claim that the climb is a gentle spiral rather than stairs was removed as unsourced."
+    },
+    {
+      "name": "Chao Phraya Express Boat, orange flag line",
+      "kind": "experience",
+      "area": "Chao Phraya river, Sathorn pier and north",
+      "why": "The cheapest way to see the city from the water, and I would take it over a dinner cruise because it is a commuter boat and behaves like it. Standing at the back in the wind is the whole point.",
+      "tag": "CHEAP",
+      "styles": [
+        "With kids"
+      ],
+      "hobbies": [
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "any",
+      "durationHours": 1,
+      "bookAhead": false,
+      "opener": true,
+      "evidence": "Confirmed by the Wikipedia article on the Chao Phraya Express Boat, last edited 5 April 2026: a service established in 1971 operating flag-coded lines across 38 piers, with the orange flag line running Nonthaburi to Wat Rajsingkorn, and Sathorn listed as the hub and central pier. The original note that the piers shift underfoot and boarding is brisk was removed as unsourced."
+    },
+    {
+      "name": "Wat Pho Thai Traditional Medical and Massage School",
+      "kind": "experience",
+      "area": "Phra Nakhon, pavilions at the eastern edge of the Wat Pho compound",
+      "why": "Worth choosing over the spa on your hotel's ground floor, because this is the national teaching centre for traditional Thai medicine and its practitioners are trained to a curriculum rather than a treatment menu. Treatment happens in pavilions inside the temple compound, so pair it with the temple itself.",
+      "tag": "CHEAP",
+      "styles": [],
+      "hobbies": [
+        "spa"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "any",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed against the English Wikipedia article for Wat Pho, fetched July 2026: a school of traditional medicine and massage established at the temple in the 1950s, the first Thai medicine school approved by the Thai Ministry of Education, teaching Thai pharmacy, medical practice, midwifery and massage, and still the national headquarters and education centre for traditional Thai medicine. The same source confirms two pavilions at the eastern edge of the compound where visitors can receive treatment for a fee, and places Wat Pho in Phra Nakhon District. Claims about the pressure and about mats versus oils were unsourced and removed; the Museums style tag did not belong on a massage and was cleared."
+    },
+    {
+      "name": "The Oriental Spa at Mandarin Oriental",
+      "kind": "experience",
+      "area": "Bang Rak, at the Mandarin Oriental on the Chao Phraya riverfront",
+      "why": "The splurge with an actual pedigree, attached to a riverside hotel that was taking guests when Bangkok was still a river town and ran its own spa long before every hotel had one. Book ahead rather than turning up.",
+      "tag": "BOOK AHEAD",
+      "styles": [],
+      "hobbies": [
+        "spa"
+      ],
+      "durability": "stable",
+      "priceBand": "splurge",
+      "timeOfDay": "any",
+      "durationHours": 2.5,
+      "bookAhead": true,
+      "opener": false,
+      "evidence": "Existence and current operation confirmed two ways: the English Wikipedia article for Mandarin Oriental, Bangkok, fetched July 2026, confirms the hotel's nineteenth-century opening, that it opened the Oriental Spa in 1993, and cites awards through 2024 to 2026; and the hotel's own live wellness page carries a working Book Spa link as of July 2026. I could NOT confirm from any source that the spa sits across the river on the Thonburi bank or that it is reached by hotel ferry, so the area field now gives only the confirmed hotel location, and the ferry, the in-house training syllabus and the advice about traditional versus imported treatments have all been removed."
+    },
+    {
+      "name": "Rajadamnern Stadium",
+      "kind": "experience",
+      "area": "Pom Prap Sattru Phai, Ratchadamnoen Nok Road",
+      "why": "Among Bangkok's original Muay Thai stadiums, still running cards every night of the week, with legal betting going on from the upper level in hand signals like a trading floor. The modernised world-series card and the traditional promoters' nights are different beasts, so check which you are buying a ticket to.",
+      "tag": "EVENING",
+      "styles": [
+        "Nightlife"
+      ],
+      "hobbies": [
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "evening",
+      "durationHours": 3,
+      "bookAhead": true,
+      "opener": false,
+      "evidence": "Confirmed live from the stadium's own current website (rajadamnern.com, fetched July 2026), which gives the Rajadamnern Nok Road address in Pom Prap Sattru Phai, shows fights seven nights a week under named promoters with the modernised Rajadamnern World Series on Saturdays, and sells tickets online. Founding in December 1945 and the legal hand-signal betting on the second level cross-checked against the English Wikipedia article for Rajadamnern Stadium. The original comparison against newer arena shows is now misleading, since Rajadamnern itself runs the modernised series, and it was cut along with the unsourced claims about undercards and seating."
+    },
+    {
+      "name": "Blue Elephant Cooking School",
+      "kind": "experience",
+      "area": "South Sathorn Road, Sathon district, near BTS Surasak",
+      "why": "You cook at your own station in a colonial-style mansion that is a listed landmark, and a market tour is part of what the school offers. Instruction runs in several languages, and you book ahead rather than turning up.",
+      "tag": "BOOK AHEAD",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "mid",
+      "timeOfDay": "morning",
+      "durationHours": 4,
+      "bookAhead": true,
+      "opener": false,
+      "evidence": "Confirmed from Blue Elephant's own website, fetched this session. The site lists the Bangkok Sathorn address on South Sathorn Road near BTS Surasak with current restaurant service hours, plus a second branch on Sukhumvit 13, and describes the Sathorn cooking school as housed in a colonial-style mansion listed by the Fine Arts Department, with individual cooking stations, a market tour, and instruction in English, Thai, French, Dutch and Chinese. Note the area was corrected: the original entry said Bang Rak, but the South Sathorn Road address sits in Sathon district. Class start times, session demand, class length and price band were not verifiable from the source and are unconfirmed."
+    },
+    {
+      "name": "Ko Kret",
+      "kind": "day-trip",
+      "area": "Nonthaburi Province, upriver from central Bangkok",
+      "why": "A whole island you can circle on foot or by rented bicycle, with Thai-Mon pottery yards and a leaning white chedi at Wat Paramai Yikawat along the way. Go at a weekend or on a public holiday, because that is when it opens to visitors, and also when it is busiest.",
+      "tag": "DAY TRIP",
+      "styles": [
+        "Food first",
+        "Nature"
+      ],
+      "hobbies": [
+        "food",
+        "photo",
+        "hike"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "morning",
+      "durationHours": 5,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed by the Wikipedia article on Ko Kret, last edited 14 July 2026: an island in the Chao Phraya River in Nonthaburi Province, created after a canal dug in 1722 cut across a meander, served by ferries, best known for Thai-Mon people who make pottery, with Wat Paramai Yikawat and its leaning white Mon-style chedi as the island landmark, and bicycle hire for riding around it. IMPORTANT CORRECTION: the article states the island is open for visitors only Saturday, Sunday and public holidays, so the original wording implying weekday visits was wrong and has been fixed. The claim that there are no cars was removed as unsourced."
+    },
+    {
+      "name": "Ayutthaya Historical Park",
+      "kind": "day-trip",
+      "area": "Phra Nakhon Si Ayutthaya, north of Bangkok by train or road",
+      "why": "The old capital sits on a flat island wrapped by rivers, and the major ruins stand close enough together that you can work through several of them in a day without rushing. Wat Mahathat, Wat Phra Si Sanphet, Wat Ratchaburana and Wat Chaiwatthanaram are the anchors.",
+      "tag": "DAY TRIP",
+      "styles": [
+        "Museums"
+      ],
+      "hobbies": [
+        "museums",
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "morning",
+      "durationHours": 8,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "English Wikipedia, fetched July 2026: confirms the park in Phra Nakhon Si Ayutthaya province, UNESCO World Heritage inscription in 1991, and all four named temples. The companion Ayutthaya city article confirms the old city sits on an island formed by the Chao Phraya, Pa Sak and Klong Muang, about 64 km north of Bangkok, on the main north-south railway with hourly trains from Bangkok. Cycling and shade conditions were claimed in the original entry but could not be sourced and were removed."
+    },
+    {
+      "name": "Khao Yai National Park",
+      "kind": "day-trip",
+      "area": "Nakhon Ratchasima, roughly two and a half hours north east by road",
+      "why": "Real forest within reach of the city, with a marked trail running beside the Lam Ta Khong stream from Pha Kluai Mai down to the Haew Suwat waterfall. Wild elephants and gibbons live here, and a guide or ranger is required on most trails, so arrange the walk before you arrive rather than turning up and hoping.",
+      "tag": "DAY TRIP",
+      "styles": [
+        "Nature"
+      ],
+      "hobbies": [
+        "hike",
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "morning",
+      "durationHours": 10,
+      "bookAhead": true,
+      "opener": false,
+      "evidence": "English Wikipedia, fetched July 2026: established 1962 as Thailand's first national park, UNESCO listed 14 July 2005 as part of the Dong Phayayen-Khao Yai Forest Complex, Asian elephants and gibbons resident, Nong Pak Chee grassland named. A Thai national parks reference site checked the same month lists the Pha Kluai Mai to Haew Suwat trail along Lam Ta Khong, states most trails require a guide or ranger, gives the main checkpoint as 180 km and about 2.5 hours from Bangkok, and quotes an adult entrance fee current as of June 2026. Claims about gibbons being heard not seen, elephants on the roads and river crossings were unsourced and removed."
+    },
+    {
+      "name": "Phra Nakhon Khiri (Khao Wang)",
+      "kind": "day-trip",
+      "area": "Phetchaburi town, about two hours south of Bangkok",
+      "why": "A summer palace King Mongkut built across the peaks of a hill above Phetchaburi, with the throne halls, a white chedi and a temple each standing on their own summit. Part of the palace is now a branch of the National Museum, and a funicular runs to the top.",
+      "tag": "DAY TRIP",
+      "styles": [
+        "Museums"
+      ],
+      "hobbies": [
+        "museums",
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "morning",
+      "durationHours": 8,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "English and Thai Wikipedia, fetched July 2026: confirms the hilltop historical park in Phetchaburi, building groups on the three peaks of a 95 m hill, Wat Phra Kaeo, the Phra That Chom Phet chedi, completion as King Mongkut's summer palace in 1860, registration as a historical park on 27 August 1979, two palace buildings operating as a National Museum branch, and an electric funicular to the top. The Phetchaburi article gives about 160 km south of Bangkok. No source confirmed a walking route up the hill or the presence of macaques, so those claims and the hiking tags were removed."
+    },
+    {
+      "name": "Ancient City, Mueang Boran",
+      "kind": "day-trip",
+      "area": "Samut Prakan, Bang Pu Mai, southeast of the city",
+      "why": "It sounds like a theme park and behaves like a landscape, with scaled replicas of monuments you would otherwise cross the whole country to see. It is vast, so plan on giving it most of a day rather than assuming you can walk all of it.",
+      "tag": "DAY TRIP",
+      "styles": [
+        "Museums",
+        "Nature"
+      ],
+      "hobbies": [
+        "museums",
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "morning",
+      "durationHours": 6,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed open and operating from the museum's own current website (muangboranmuseum.com, fetched July 2026), which lists daily opening, a Sukhumvit Road address in Bang Pu Mai, Samut Prakan, and current foreign and local admission rates. Founding date, scale and the count of replica structures cross-checked against the English Wikipedia article for Mueang Boran. Neither source mentions bicycles or carts for getting around, so that advice was removed."
+    },
+    {
+      "name": "Maeklong Railway Market",
+      "kind": "day-trip",
+      "area": "Samut Songkhram province, southwest of Bangkok",
+      "why": "Yes, it is the market from the videos, and it holds up because it is a working fresh seafood market that happens to sit on a live railway track. Vendors pull the awnings and shop fronts back off the rails whenever a train comes through, then push them out again.",
+      "tag": "DAY TRIP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food",
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "morning",
+      "durationHours": 8,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed from the English Wikipedia article on Maeklong Railway Market, fetched this session. It confirms the Thai name Talat Rom Hup, the location in Samut Songkhram province on the active Maeklong railway line, that it is one of Thailand's largest fresh seafood markets, and that awnings and shop fronts are moved back from the rails for each passing train and replaced afterwards. A separate fetch of the Wikipedia article on Amphawa Floating Market confirms a floating market operating in the same province, but its published hours are weekend afternoons and evenings, so it does not pair with an early start and the pairing suggestion was cut from the why."
+    },
+    {
+      "name": "Bangkok National Museum",
+      "kind": "museum",
+      "area": "Phra Nakhon, on Na Phra That Road facing Sanam Luang beside Thammasat",
+      "why": "The national collection sits on the far side of Sanam Luang from the palace, and the part I would not skip is the Buddhaisawan Chapel, built to house the Phra Phuttha Sihing image, its interior walls painted with scenes from the life of the Buddha. The Thai History Gallery fills the old audience hall, and the royal funeral chariots and litters are kept here too.",
+      "tag": "MORNING",
+      "styles": [
+        "Museums"
+      ],
+      "hobbies": [
+        "museums",
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "morning",
+      "durationHours": 3,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "English Wikipedia, fetched July 2026: address at 4 Na Phra That Road, Phra Borom Maha Ratchawang, between Thammasat University and the National Theatre facing Sanam Luang; Buddhaisawan Chapel built 1787 for the Phra Phuttha Sihing with interior murals of the life of the Buddha; Siwamokhaphiman Hall as former audience hall now the Thai History Gallery; royal chariots and the Royal Golden Litter; under the Fine Arts Department since 1934. No closure noted. Admission price is not stated in the source, so the mid band is a conservative estimate. Claims about crowds next door and visitor fatigue were removed as unsourced."
+    },
+    {
+      "name": "Museum Siam",
+      "kind": "museum",
+      "area": "Phra Nakhon, Sanam Chai Road, opposite Sanam Chai MRT",
+      "why": "Its permanent exhibition, Decoding Thainess, takes Thai identity apart across themed zones rather than reciting kings and dynasties. The whole place is built around play and hands-on exhibits, so children do well in it, and it is entirely indoors when the rain sets in.",
+      "tag": "RAINY DAY",
+      "styles": [
+        "Museums",
+        "With kids"
+      ],
+      "hobbies": [
+        "museums"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "any",
+      "durationHours": 2,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "English Wikipedia, fetched July 2026: Sanam Chai Road, Phra Nakhon; housed in the former Ministry of Commerce building completed 1922 by Italian architect Mario Tamagno; opened 2 April 2007 with the formal opening in December 2007; a discovery museum with interactive exhibits and the Decoding Thainess permanent exhibition across 14 zones; Sanam Chai MRT station directly in front since 2020. No closure noted. The editorial claim that it is braver than other state museums here was removed as unsourceable."
+    },
+    {
+      "name": "Bangkok Art and Culture Centre",
+      "kind": "museum",
+      "area": "Pathum Wan, Rama I Road, reached by skywalk from National Stadium BTS",
+      "why": "A public art centre built around a tall daylit atrium, with galleries stacked above cafes, bookshops, an art library and craft shops. There is no admission charge to walk in and wander the galleries, which makes it an easy place to duck into when the sky opens.",
+      "tag": "FREE",
+      "styles": [
+        "Museums",
+        "With kids"
+      ],
+      "hobbies": [
+        "museums",
+        "photo"
+      ],
+      "durability": "stable",
+      "priceBand": "free",
+      "timeOfDay": "afternoon",
+      "durationHours": 2,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "English Wikipedia, fetched July 2026: 939 Rama 1 Road, Wangmai, Pathum Wan; opened 29 July 2008; designed by Robert G. Boughey and Associates around a central atrium with high airy spaces and controlled natural light; served by National Stadium BTS with access to the adjacent shopping area; free entry; cafes, commercial galleries, bookshops, craft shops and an art library on site; open Tuesday to Sunday, closed Mondays. Durability downgraded from institution to stable because the same source documents an ongoing funding shortfall, with the BMA grant well below annual operating cost and the gap covered by donors and sponsors. The spiral ramp and the placement of craft stalls on lower levels could not be sourced and were removed."
+    },
+    {
+      "name": "MOCA Bangkok",
+      "kind": "museum",
+      "area": "Chatuchak, Lat Yao, on Kamphaeng Phet 6 Road",
+      "why": "A privately founded museum out north of the centre holding a deep collection of Thai contemporary art, Thawan Duchanee and Hem Vejakorn among the names, with international modern work on the topmost floor. It is a trek from the old city, so give it a proper afternoon rather than a stop between other things.",
+      "tag": "RAINY DAY",
+      "styles": [
+        "Museums"
+      ],
+      "hobbies": [
+        "museums",
+        "photo"
+      ],
+      "durability": "stable",
+      "priceBand": "mid",
+      "timeOfDay": "afternoon",
+      "durationHours": 3,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "English Wikipedia, fetched July 2026: address 499 Kamphaeng Phet 6 Road, Lat Yao, Chatuchak; founded and privately owned by Boonchai Bencharongkul; established 23 March 2012; five themed floors with Thai contemporary artists including Thawan Duchanee and Hem Vejakorn and international modern art on the fifth. No closure noted, though the article carries maintenance flags for citations. Claims that few visitors make the trip, that the strangest work hangs near the top and that the ground floors tire you out were removed as unsourced."
+    },
+    {
+      "name": "Jim Thompson House",
+      "kind": "museum",
+      "area": "Pathum Wan, Soi Kasemsan 2 off Rama I Road, a block from National Stadium",
+      "why": "Traditional Thai timber houses that Thompson had moved to this canal-side plot, most of them from Ayutthaya, and reassembled as a home for his Asian art collection. He disappeared in Malaysia and the house has been run by his foundation ever since, with visits guided.",
+      "tag": "MORNING",
+      "styles": [
+        "Museums"
+      ],
+      "hobbies": [
+        "museums",
+        "photo"
+      ],
+      "durability": "stable",
+      "priceBand": "mid",
+      "timeOfDay": "morning",
+      "durationHours": 2,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "English Wikipedia, fetched July 2026: 6 Soi Kasemsan 2, Rama 1 Road, Pathumwan, one block from the National Stadium, beside Khlong Saen Saep; six traditional wooden Thai houses, most nineteenth century and relocated from Ayutthaya, the largest from Bangkrua; guided tours available; after Thompson's disappearance in 1967 the house passed to the James H. W. Thompson Foundation under royal patronage. No closure noted; admission price not stated in the source. The architectural interpretation about heat and glare, the advice about coach groups and the emphasis on the garden were removed as unsourced."
+    },
+    {
+      "name": "Wat Suthat and the Giant Swing",
+      "kind": "sight",
+      "area": "Phra Nakhon, Bamrung Mueang Road",
+      "why": "A royal temple of the highest class whose ordination hall carries murals painted by court artists in the reign of Rama III, wrapped around the Phra Sri Sakyamuni image brought down from Sukhothai. The Giant Swing stands directly in front of it.",
+      "tag": "MORNING",
+      "styles": [
+        "Museums"
+      ],
+      "hobbies": [
+        "museums",
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "morning",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "English Wikipedia, fetched July 2026: 146 Bamrung Mueang Road, Phra Nakhon; classified a first-class royal temple; mural paintings by court artists completed under Rama III in 1847-48; the Phra Sri Sakyamuni image transferred from Wat Mahathat in Sukhothai; the Giant Swing, Sao Ching Cha, standing directly in front. No closure noted; admission price not stated in the source. The claims about crowds being drawn away to Wat Pho and this being the finest mural hall in the old town were removed as unsourced."
+    },
+    {
+      "name": "Wat Ratchabophit",
+      "kind": "sight",
+      "area": "Phra Nakhon, Fueang Nakhon Road along Khlong Khu Mueang Doem",
+      "why": "A short walk from Wat Pho and the Grand Palace, and the reason to step inside is the ordination hall, finished in a gilded European manner that Rama V had seen on his travels, sitting under a Thai roof. The chedi outside is faced in orange tile, and a royal cemetery holding monuments to Chulalongkorn's immediate family stands alongside.",
+      "tag": "MORNING",
+      "styles": [
+        "Museums"
+      ],
+      "hobbies": [
+        "museums",
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "morning",
+      "durationHours": 1,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "English Wikipedia, fetched July 2026: Fueang Nakhon Road along Khlong Khu Mueang Doem, not far from Wat Pho and the Grand Palace; completed 1869 under Chulalongkorn; first-class royal temple; the bot's interior inspired by gilded Italian architecture Rama V saw in Europe; a 43 m chedi covered in orange tiles; a Royal Cemetery on the grounds with monuments to King Chulalongkorn's immediate family. No closure noted. Free admission could not be sourced, so the price band was moved from free to cheap and the FREE tag replaced. Claims that it is near empty and has the quietest garden in the quarter were removed as unsourced."
+    },
+    {
+      "name": "Wat Paknam Phasi Charoen",
+      "kind": "sight",
+      "area": "Phasi Charoen, Thonburi side of the river",
+      "why": "The tall Maharatchamongkhon stupa is painted inside with Buddhist cosmology drawn from ancient texts and holds museum floors and a meditation hall, with the enormous bronze Buddha finished a few years ago standing before it. It is a working monastery with a large resident community of monks, novices and mae chi, and visitor numbers rose sharply once the Buddha went up, so come early.",
+      "tag": "MORNING",
+      "styles": [
+        "Museums"
+      ],
+      "hobbies": [
+        "photo",
+        "museums"
+      ],
+      "durability": "institution",
+      "priceBand": "free",
+      "timeOfDay": "morning",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "English Wikipedia, fetched July 2026: royal temple in Phasi Charoen district founded 1610; the 80 m Maharatchamongkhon stupa completed 2012, twelve-sided over five floors with a meditation hall, museum and interior paintings of Buddhist cosmology based on ancient texts; the bronze Phra Buddha Dhammakaya Thepmongkhon begun March 2017 and completed 2021, standing before the stupa, which doubled visitor numbers; a resident community of 200-400 monks plus novices, mae chi and volunteers. No closure noted; no admission fee is mentioned in the source. The specific glass stupa detail and the claim about having the ceiling to yourself were removed as unsourced."
+    },
+    {
+      "name": "Nai Mong Hoi Thod",
+      "kind": "restaurant",
+      "area": "Samphanthawong, off Charoen Krung Road on Phlap Phla Chai, Yaowarat",
+      "why": "The oyster omelette here gets the crisp exterior right, thick with fried egg and starch rather than the soupier version served elsewhere in Chinatown. Order the mussels instead if you want the quieter version of the same trick.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "evening",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed July 2026 against multiple independent food-writing sources including Eating Thai Food and Daniel Food Diary, describing a shophouse eatery on Phlap Phla Chai off Charoen Krung in Yaowarat run by the Mong family for more than three decades, holding a Michelin Bib Gourmand distinction for its oyster and mussel omelette.",
+      "opener": false
+    },
+    {
+      "name": "Somtum Der",
+      "kind": "restaurant",
+      "area": "Silom, Sala Daeng, with a second branch at Tha Tian Market",
+      "why": "This is Isaan papaya salad taken seriously rather than softened for a downtown crowd, and you can ask for it fish sauce heavy the northeastern way or milder the Bangkok way. Go for the som tam and stay for the grilled meats rather than treating it as a starter course.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "mid",
+      "timeOfDay": "evening",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "evidence": "Confirmed via the English Wikipedia article on Somtum Der and the restaurant's Michelin Guide Thailand listing, both accessed this session, describing an Isaan restaurant with an original Sala Daeng location and a second branch at Tha Tian Market, holding a Michelin Bib Gourmand distinction and a brief Michelin star in 2016.",
+      "opener": false
+    },
+    {
+      "name": "Mae Varee",
+      "kind": "shop",
+      "area": "Watthana, Soi Sukhumvit 55, by Thong Lo BTS",
+      "why": "Locals send visitors to this fruit shop over any sit down restaurant for mango and sticky rice, and it only does takeaway, so plan on eating it somewhere else. Come when mangoes are actually in season for the good fruit rather than a pale imitation out of it.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "cheap",
+      "timeOfDay": "morning",
+      "durationHours": 0.5,
+      "bookAhead": false,
+      "evidence": "Confirmed July 2026 against multiple independent visitor and food-blog sources describing a takeaway only fruit shop on Soi Sukhumvit 55 a short walk from Thong Lo BTS Exit 3, open since early morning, selling only pre-packed mango and sticky rice with no dine-in seating.",
+      "opener": false
+    },
+    {
+      "name": "Talad Rot Fai Srinakarin",
+      "kind": "market",
+      "area": "Srinakarin Soi 51, behind Seacon Square, Suan Luang",
+      "why": "This is the train market that kept running after the original Ratchada location closed, so it is now the more reliable of the two for a proper vintage and street food night out. Go for the food stalls and live bands rather than the vintage stalls alone.",
+      "tag": "LATE",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food",
+        "photo"
+      ],
+      "durability": "stable",
+      "priceBand": "cheap",
+      "timeOfDay": "evening",
+      "durationHours": 3,
+      "bookAhead": false,
+      "evidence": "Confirmed July 2026 against multiple current travel guides describing a Wednesday to Sunday evening market on Srinakarin Soi 51 behind Seacon Square with vintage goods, street food and live music, and against separate 2025 reporting that the original Ratchada branch of the same brand closed permanently that year.",
+      "opener": false
+    },
+    {
+      "name": "Nai Song Pork Satay",
+      "kind": "restaurant",
+      "area": "Pathum Wan, Banthat Thong Road",
+      "why": "Pork satay only, nothing else on the menu, which is usually the sign the cook found one thing that worked decades ago and never needed a second. The peanut sauce and pickled cucumber are the reason to order more sticks than you think you need.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed July 2026 against multiple independent food-writing sources including The World of Street Food and Time Out, which place this pork satay specialist at 991 8 Banthat Thong Road in Pathum Wan and date its founding to 1980, serving only charcoal grilled pork satay with peanut sauce and pickled vegetables.",
+      "opener": false
+    },
+    {
+      "name": "Somboon Seafood",
+      "kind": "restaurant",
+      "area": "Originally Samyan, Pathum Wan, now with branches across Bangkok",
+      "why": "The fried curry crab is the dish that made this place, invented here rather than borrowed from anywhere else, and it still holds up even at the busier branches. Stick to the crab and skip the rest of the seafood menu.",
+      "tag": "BOOK AHEAD",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "evening",
+      "durationHours": 1.5,
+      "bookAhead": true,
+      "evidence": "Confirmed July 2026 against the restaurant's own about page and multiple independent food-writing sources describing a seafood restaurant that opened in 1969 near Chulalongkorn University in Samyan, credited with originating stir fried curry crab, with a second branch opened on Surawong Road in 1990 and further branches since.",
+      "opener": false
+    },
+    {
+      "name": "Hua Seng Hong",
+      "kind": "restaurant",
+      "area": "Samphanthawong, Yaowarat Road, Chinatown",
+      "why": "Come for the all day dim sum trolleys and the roast duck rather than the shark fin dishes the menu is historically known for. It has grown into a chain with mall branches, but the original Yaowarat shophouse is still the one worth the trip.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "any",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "evidence": "Confirmed July 2026 against BK Magazine and multiple independent restaurant guides describing a Teochew Chinese restaurant on Yaowarat Road in Bangkok Chinatown operating for six to seven decades, known for shark fin, roast duck and all day dim sum, with additional branches since opened in shopping malls.",
+      "opener": false
+    },
+    {
+      "name": "Nai Ek Roll Noodle",
+      "kind": "restaurant",
+      "area": "Samphanthawong, Yaowarat Road, Chinatown",
+      "why": "The rolled noodle soup here is peppery in a way most versions in the city are not, and the crispy pork belly on top is worth ordering extra of. It started as a cart before it had four walls, and the queue moves fast so do not let it put you off.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed July 2026 against Ladyironchef, Daniel Food Diary and Phuket101, which describe a Yaowarat Road guay jub rolled noodle stall that began as a street cart in the 1960s, moved into a permanent shophouse in 1989, and has held Michelin Bib Gourmand recognition.",
+      "opener": false
+    },
+    {
+      "name": "Jok Prince",
+      "kind": "restaurant",
+      "area": "Bang Rak, Charoen Krung Road, near the old Prince Theatre alley",
+      "why": "The smoky char on this congee is the whole point, a flavour most rice porridge in the city does not bother chasing. Order it with the preserved egg if you want the version regulars actually ask for.",
+      "tag": "MORNING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "morning",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed July 2026 against Bangkok Post and multiple independent food-writing sources describing a congee stall near Charoen Krung Road named for its former location near the historic Prince Theatre, run by the same family for multiple generations and holding a Michelin Bib Gourmand distinction for several consecutive years.",
+      "opener": false
+    },
+    {
+      "name": "Go-Ang Pratunam Chicken Rice",
+      "kind": "restaurant",
+      "area": "Ratchathewi, Phetchaburi Road, Pratunam",
+      "why": "Chicken rice is a crowded field in this city and this is the branch with the Michelin recognition rather than its better known neighbour across the road. Order it the plain way first before trying the version with the crispy skin added on.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "any",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed July 2026 against Daniel Food Diary and the restaurant's Michelin Guide Thailand listing, describing a Hainanese chicken rice restaurant on Phetchaburi Road in Pratunam serving since around the 1960s and holding Michelin Bib Gourmand recognition, with several branches now open across the city.",
+      "opener": false
+    },
+    {
+      "name": "Rung Rueang Pork Noodle",
+      "kind": "restaurant",
+      "area": "Khlong Toei, Sukhumvit Soi 26",
+      "why": "The tom yum version of this pork noodle soup is punchier than the plain broth most stalls default to, and you can order it wet or dry depending on how much soup you actually want. The family has split into more than one shop on the same soi, so do not be surprised if you end up at a rival stall by accident.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed July 2026 against Daniel Food Diary and the restaurant's Michelin Guide Thailand listing, describing a pork noodle stall on Sukhumvit Soi 26 in Khlong Toei with more than sixty years of history, known for a peppery tom yum broth, and awarded the Michelin recommended street food distinction for several consecutive years.",
+      "opener": false
+    },
+    {
+      "name": "Charoen Saeng Silom",
+      "kind": "restaurant",
+      "area": "Bang Rak, near Silom",
+      "why": "The braised pork knuckle here has been cooked the same slow way since the shop opened, soft enough that you barely need the knife on the table. Come at lunch since it tends to sell out before dinner.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "morning",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed July 2026 against Streetside Bangkok and Tripadvisor listings describing a stewed pork knuckle, khao kha moo, restaurant in the Silom and Bang Rak area serving since 1959 and carrying a Michelin Guide recommendation.",
+      "opener": false
+    },
+    {
+      "name": "Boat Noodle Alley, Victory Monument",
+      "kind": "market",
+      "area": "Ratchawithi Road, north of Victory Monument, alongside Khlong Samsen",
+      "why": "The bowls are small on purpose, a habit left over from when these noodles were actually served from boats on the canal, so order several rounds rather than one large bowl. Go with a group and work through beef, pork and the offal versions rather than committing to just one.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food",
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed July 2026 against multiple independent travel and food blogs describing a cluster of small boat noodle vendors along Ratchawithi Road beside Khlong Samsen just north of Victory Monument, a long running Bangkok institution serving small bowls of kuai tiao ruea in the tradition of canal boat vendors.",
+      "opener": false
+    },
+    {
+      "name": "Khao Gaeng Jek Pui",
+      "kind": "restaurant",
+      "area": "Pom Prap Sattru Phai, Mangkon Road, Chinatown",
+      "why": "This curry and rice stall is nicknamed for its seating, since finding a chair here is its own small competition, and the trays rotate fast enough that you should decide before you reach the front. Point rather than deliberate, since the queue behind you will not wait.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "morning",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed July 2026 against Migrationology and Zoy to the World, which describe a curry and rice, khao gaeng, stall at 25 Mangkon Road in Pom Prap Sattru Phai near Wat Mangkon in Chinatown, in business for more than seventy years and nicknamed for its scramble for seating.",
+      "opener": false
+    },
+    {
+      "name": "Khao Gaeng Rattana",
+      "kind": "restaurant",
+      "area": "Pom Prap Sattru Phai, inside Nang Loeng Market",
+      "why": "This curry and rice counter sits inside the oldest market in the city rather than on a trendier street, and the owner traces the recipes back to a royal kitchen rather than a home stove. Come at breakfast, since a market stall like this is not built around a dinner crowd.",
+      "tag": "MORNING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "morning",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed July 2026 against Hungry Onion and Eating Thai Food, which describe a Thai Chinese curry and rice stall inside Nang Loeng Market run by a chef whose grandfather cooked in the Thai royal palace, situated within a market dated to the reign of King Chulalongkorn.",
+      "opener": false
+    },
+    {
+      "name": "Khlong Lat Mayom Floating Market",
+      "kind": "market",
+      "area": "Taling Chan, Bang Ramat Road",
+      "why": "This is the floating market to pick over the more famous ones near the river, since it still functions as a weekend market for locals rather than a boat ride built for tour buses. Come hungry, since the food stalls on the banks outnumber the actual boats.",
+      "tag": "MORNING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food",
+        "photo"
+      ],
+      "durability": "stable",
+      "priceBand": "cheap",
+      "timeOfDay": "morning",
+      "durationHours": 2,
+      "bookAhead": false,
+      "evidence": "Confirmed against the English Wikipedia article for Khlong Lat Mayom Floating Market, which places it on Bang Ramat Road in Taling Chan District, records it opening in November 2004, and lists it as a Saturday and Sunday market selling grilled seafood, Thai grilled chicken, papaya salad, larb, pork satay and Thai sweets.",
+      "opener": false
+    },
+    {
+      "name": "Areesaa Lote Dee",
+      "kind": "restaurant",
+      "area": "Phra Nakhon, off Thanon Tani, Banglamphu, near Khao San Road",
+      "why": "This is Thai Muslim chicken biryani made in a back alley kitchen rather than a restaurant built to be found, and the matriarch who built its name is gone but the family kept cooking. The rice and chicken sauce here has a sour herbal edge that most versions around Khao San do not bother with.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed July 2026 against Eating Thai Food, Streetside Bangkok and a Tumblr food-blog account describing a Thai Muslim khao mok gai eatery down an alley off Thanon Tani in Banglamphu, near Khao San Road, whose founding matriarch ran it for more than fifty years before her death in 2016, with the family continuing the business.",
+      "opener": false
+    },
+    {
+      "name": "Nattaporn Ice Cream",
+      "kind": "shop",
+      "area": "Phra Nakhon, Rattanakosin Island, Sam Phraeng",
+      "why": "The coconut milk ice cream here uses no dairy at all, made from young coconut the old way, and it has stayed a family operation through three generations rather than franchising out. Durian is the flavour worth chasing if it happens to be in when you visit.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 0.5,
+      "bookAhead": false,
+      "evidence": "Confirmed July 2026 against the Nattaporn Ice Cream Wikipedia entry and Travelfish, which describe a coconut milk ice cream shop on Rattanakosin Island in the Sam Phraeng area of Phra Nakhon, run by the same Chinese descended family for three generations across more than seven decades, and featured in the Louis Vuitton City Guide.",
+      "opener": false
+    },
+    {
+      "name": "T&K Seafood",
+      "kind": "restaurant",
+      "area": "Samphanthawong, Soi Texas, Yaowarat",
+      "why": "This is one half of a decades old rivalry with the shop next door, and both grill their seafood on the street where you can watch it happen. Order the grilled river prawns and do not expect a quiet meal on a Friday night.",
+      "tag": "EVENING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "mid",
+      "timeOfDay": "evening",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "evidence": "Confirmed July 2026 against Eating Thai Food and Travelfish, which describe T&K Seafood on Soi Texas in Bangkok Chinatown as a decades old streetside grilled seafood restaurant known for its rivalry with the neighbouring R&L Seafood and for grilled river prawns cooked on open charcoal grills out front.",
+      "opener": false
+    },
+    {
+      "name": "Nang Loeng Market",
+      "kind": "market",
+      "area": "Pom Prap Sattru Phai, Nakhon Sawan Soi 6, Wat Sommanat",
+      "why": "This is the oldest land based market in the city, older than the roads that eventually made land markets ordinary, and it still runs on multi generation food stalls rather than souvenir stands. Come for breakfast, since the market fades by early afternoon.",
+      "tag": "MORNING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food",
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "morning",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "evidence": "Confirmed against the English Wikipedia article for Nang Loeng Market, which records it opening in March 1900 during the reign of King Chulalongkorn as Thailand's first land based market, located in the Wat Sommanat area of Pom Prap Sattru Phai, and still known for multi generation food stalls.",
+      "opener": false
+    },
+    {
+      "name": "Old Siam Plaza",
+      "kind": "market",
+      "area": "Phra Nakhon, corner of Burapha and Phahurat Roads",
+      "why": "This indoor hall is where the traditional Thai sweet makers ended up when the street stalls needed a roof, so it is a better rainy day dessert stop than anywhere on the street outside. Go through slowly, since half the stalls make things you will not recognise by name.",
+      "tag": "RAINY DAY",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed July 2026 against the English Wikipedia article for The Old Siam Plaza and Travelfish, which describe an indoor shopping arcade on the corner of Burapha and Phahurat Roads near Chinatown with ground floor atriums given over to vendors of traditional Thai desserts such as kanom buang and kanom sai sai.",
+      "opener": false
+    },
+    {
+      "name": "Silom Soi 20",
+      "kind": "market",
+      "area": "Bang Rak, Silom Soi 20",
+      "why": "This narrow soi runs a full day of street food built around a mosque and one of the city's largest Hindu temples rather than any single stall, so the mix on your plate can jump from Thai Chinese noodles to biryani in the space of a few metres. Go early if you want the breakfast vendors, since the soi changes character by time of day.",
+      "tag": "MORNING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food",
+        "photo"
+      ],
+      "durability": "stable",
+      "priceBand": "cheap",
+      "timeOfDay": "morning",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "evidence": "Confirmed July 2026 against Streetside Bangkok and Bangkokways, which describe Silom Soi 20 as a street food alley off Silom Road in Bang Rak with noodle and rice vendors in the morning, seafood grills from midday, an active mosque at its centre, and one of the city's largest Hindu temples across the street.",
+      "opener": false
+    },
+    {
+      "name": "Wang Lang Market",
+      "kind": "market",
+      "area": "Bangkok Noi, Thonburi, beside Siriraj Hospital",
+      "why": "This market has fed hospital staff and university students for generations rather than being built for a visiting crowd, which is exactly why the curries stay honest. Cross the river for it rather than treating it as a stop on the way to somewhere else.",
+      "tag": "MORNING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "morning",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "evidence": "Confirmed July 2026 against Nation Thailand and Your Thai Guide, which describe Wang Lang Market on the Thonburi bank of the Chao Phraya beside Siriraj Hospital as a market serving hospital staff, university students and residents since 1975, known especially for its fresh Thai curries.",
+      "opener": false
+    },
+    {
+      "name": "Boonlert Egg Noodle",
+      "kind": "restaurant",
+      "area": "Pom Prap Sattru Phai, Soi Nakhon Sawan 8, Nang Loeng",
+      "why": "The grilled pork on these egg noodles gets its char from a street side wok setup rather than an indoor kitchen, and the recipe has not moved since the shop opened. Order it dry rather than in soup if you want the smoky flavour to actually come through.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed July 2026 against Daniel Food Diary, which describes an egg noodle shop on Soi Nakhon Sawan 8 in the Nang Loeng area serving grilled pork egg noodles since 1976 using an unchanged recipe, and which has held Michelin Bib Gourmand recognition across several consecutive guide years.",
+      "opener": false
+    },
+    {
+      "name": "Khun Phu Curry Puff",
+      "kind": "shop",
+      "area": "Samphanthawong, Talat Noi",
+      "why": "These curry puffs come out of the fryer in thin spiral layers rather than the thicker pastry most versions use, which is the actual difference worth crossing Talat Noi for. Buy a mixed box, since the curry chicken and taro versions are both worth having.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 0.5,
+      "bookAhead": false,
+      "evidence": "Confirmed July 2026 against Daniel Food Diary and Lemon8 food-review posts describing a curry puff, karipap, shop in Talat Noi known locally as a curry puff institution for thin, crispy spiral layered pastry with curry chicken, taro and salted egg fillings.",
+      "opener": false
+    },
+    {
+      "name": "Phahurat, Little India",
+      "kind": "neighbourhood",
+      "area": "Phra Nakhon, Phahurat Road, beside Chinatown",
+      "why": "This is the city's Indian quarter rather than a themed shopping strip, built up by Sikh textile traders on land cleared by a fire generations ago, and the food follows the fabric trade rather than the other way around. Come hungry and let the spice shops set your shopping list as much as the restaurants do.",
+      "tag": "FREE",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food",
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 2,
+      "bookAhead": false,
+      "evidence": "Confirmed July 2026 against Thailand Now and Masala Thai, which describe Phahurat as Bangkok's Little India, established by Sikh and Indian textile traders arriving from the late eighteen hundreds and consolidated after a fire on Phahurat Road cleared space for the current textile and food district, home to the Sri Maha Mariamman and Siri Guru Singh Sabha temples.",
+      "opener": false
+    },
+    {
+      "name": "Mont Nom Sod",
+      "kind": "cafe",
+      "area": "Pathum Wan, Sri Ayutthaya Road, near Siam",
+      "why": "This was one of the only places in the city selling a glass of fresh milk when it opened, back when fresh milk itself was the novelty, and the thick toast came along as the pairing. Order the coconut custard version rather than the plainer toppings.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "evening",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed July 2026 against Daniel Food Diary and AroiMakMak, which describe Mont Nom Sod as a fresh milk and toast shop founded in 1964 by an owner named Mont, credited as one of the first places in Bangkok to popularise fresh milk, now grown into a small chain.",
+      "opener": false
+    },
+    {
+      "name": "Little Arabia, Soi Arab",
+      "kind": "neighbourhood",
+      "area": "Sukhumvit Soi 3/1, Khlong Toei",
+      "why": "This is the city's Middle Eastern quarter, grown up around a nearby hospital rather than around any tourist trail, and the shisha bars and grocery stores are as much the point as the restaurants. Come hungry for mezze and pick whichever kitchen has the fullest tables.",
+      "tag": "EVENING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "mid",
+      "timeOfDay": "evening",
+      "durationHours": 2,
+      "bookAhead": false,
+      "evidence": "Confirmed July 2026 against an academic linguistics paper on Bangkok's Soi Arab enclave and Discover Walks, which describe Sukhumvit Soi 3/1, known locally as Soi Arab, as a Middle Eastern enclave that developed from the nineteen eighties onward near Bumrungrad Hospital, with Arabic, Iranian and Lebanese restaurants and shisha bars.",
+      "opener": false
+    },
+    {
+      "name": "Nai Lek Uan",
+      "kind": "restaurant",
+      "area": "Samphanthawong, corner of Yaowarat Road and Soi Itsara Nuphap",
+      "why": "One dish only, a peppery rolled noodle soup with crispy pork belly, which is usually the tell that a cook found the right version early and never bothered branching out. Go for the version with everything added rather than ordering it plain.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed July 2026 against an NPR feature and Austin Bush's food writing, both describing a kuay jab, rolled rice noodle, stall on the corner of Yaowarat Road and Soi Itsara Nuphap that has been simmering the same broth for more than four decades and is considered one of Chinatown's most popular hawker stalls.",
+      "opener": false
+    },
+    {
+      "name": "Sabai Jai Gai Yang",
+      "kind": "restaurant",
+      "area": "Watthana, Ekkamai Soi 1",
+      "why": "Grilled chicken and papaya salad done the Isaan way for a neighbourhood crowd rather than a menu built for photographs, tucked down a soi off the trendier main road. Order the chicken with the fried garlic topping and the som tam on the side rather than working through the wider Thai menu.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "cheap",
+      "timeOfDay": "evening",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "evidence": "Confirmed July 2026 against Eating Thai Food, which describes Sabai Jai Gai Yang, also known as Baan Tawan Gai Yang, as a long standing neighbourhood Isaan restaurant on Ekkamai Soi 1 known for grilled chicken with fried garlic, som tam and other northeastern Thai dishes.",
+      "opener": false
+    },
+    {
+      "name": "Songkran, Thai New Year",
+      "kind": "experience",
+      "area": "City wide, with the largest crowds on Khao San Road and Silom Road",
+      "why": "This is the Thai new year built around water rather than fireworks, when the whole city turns into an unofficial water fight for several days running. Expect roads closed to traffic and expect to get soaked whether you plan to join in or not.",
+      "tag": "FREE",
+      "styles": [
+        "With kids"
+      ],
+      "hobbies": [
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "free",
+      "timeOfDay": "any",
+      "durationHours": 4,
+      "bookAhead": false,
+      "evidence": "Confirmed against UNESCO's Intangible Cultural Heritage listing for Songkran in Thailand and National Geographic's coverage of the festival, describing it as the traditional Thai New Year marking the sun's passage into Aries after the rice harvest, celebrated nationwide with water throwing, temple visits and respect paid to elders, with the largest Bangkok gatherings on Khao San Road and Silom Road.",
+      "opener": false
+    },
+    {
+      "name": "Loi Krathong",
+      "kind": "experience",
+      "area": "City wide, with riverside spots along the Chao Phraya drawing the largest crowds",
+      "why": "This is the festival of floating a small raft of banana leaf, flowers and a candle onto the nearest water to give thanks and let go of the past year, timed to a full moon in the cooler season rather than a fixed calendar date. Head to the river rather than a hotel pool if you want the real version of it.",
+      "tag": "EVENING",
+      "styles": [],
+      "hobbies": [
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "free",
+      "timeOfDay": "evening",
+      "durationHours": 2,
+      "bookAhead": false,
+      "evidence": "Confirmed against travel and cultural sources describing Loi Krathong as a Thai festival held on the full moon night of the twelfth month of the traditional lunar calendar, generally falling in the cool season, when people float a krathong on a river, canal or other body of water to give thanks to the water spirit, with major gatherings along the Chao Phraya in Bangkok.",
+      "opener": false
+    },
+    {
+      "name": "Khao Chae Season",
+      "kind": "experience",
+      "area": "City wide, offered seasonally by many Thai restaurants",
+      "why": "This is jasmine scented rice served chilled with a full spread of side dishes, an old royal recipe built specifically to survive the hottest stretch of the year, so it disappears from menus outside that window. Ask before ordering it at other times of year, since a kitchen that does not make it properly should not be attempting it out of season either.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed against the Thailand Foundation's write-up on khao chae and Michelin Guide Thailand's feature on the dish, describing it as a hot season Thai delicacy of rice soaked in jasmine scented water, developed within the royal court and traditionally eaten in the hottest months of the year with an elaborate set of side dishes, now offered seasonally by restaurants across Bangkok.",
+      "opener": false
+    }
+  ],
+  "coverage": {
+    "byStyle": {
+      "Food first": 51,
+      "With kids": 10,
+      "no style chip": 4,
+      "Nightlife": 9,
+      "Museums": 16,
+      "Nature": 8
+    },
+    "byPriceBand": {
+      "cheap": 48,
+      "free": 12,
+      "mid": 19,
+      "splurge": 5
+    },
+    "byDurability": {
+      "institution": 53,
+      "stable": 28,
+      "fragile": 3
+    },
+    "byKind": {
+      "market": 11,
+      "neighbourhood": 9,
+      "restaurant": 24,
+      "cafe": 3,
+      "shop": 4,
+      "bar": 6,
+      "park": 4,
+      "viewpoint": 1,
+      "experience": 8,
+      "day-trip": 6,
+      "museum": 5,
+      "sight": 3
+    },
+    "byTimeOfDay": {
+      "morning": 30,
+      "late": 6,
+      "evening": 19,
+      "afternoon": 21,
+      "any": 8
+    },
+    "byTag": {
+      "MORNING": 19,
+      "LATE": 6,
+      "EVENING": 7,
+      "FREE": 7,
+      "CHEAP": 25,
+      "RAINY DAY": 5,
+      "BOOK AHEAD": 9,
+      "DAY TRIP": 6
+    },
+    "openers": 6,
+    "bookAhead": 11,
+    "total": 84
+  },
+  "thin": [
+    "With kids is carried almost entirely by food stops, parks and Songkran, so a family brief still repeats the same registers outside water-festival season.",
+    "Nightlife that is not a bar remains thin (Rajadamnern Stadium plus a handful of food streets), so a late brief for someone who does not drink still has little beyond food.",
+    "Nature is the thinnest style and skews to city parks; Khao Yai is the only real wilderness and it is both the most expensive Nature entry and the only one requiring a guide.",
+    "A small number of entries still carry no style chip (the two spa and massage picks, Pak Khlong Talat, and Loi Krathong), so a brief filtered on one of the five chips can never surface them.",
+    "Day trips are uniformly long morning departures apart from Bang Kachao; there is no verified half-day trip out of the city.",
+    "Splurge remains a short list and skews toward Bang Rak or hotel venues, so a splurge brief will repeat the same few addresses across nights.",
+    "Prices are unverified on several older entries (Bangkok National Museum, Jim Thompson House, Wat Suthat, Blue Elephant), where the band is a conservative estimate rather than a sourced figure.",
+    "The food expansion pass leaned heavily on Chinatown, Bang Rak and old-town Rattanakosin for institution-grade street food; newer neighbourhoods such as Ekkamai and Thonglor still have comparatively few verified, durable food picks because so much of what is written about them is recent and chef-dependent."
+  ],
+  "dropped_note": "Verification cut every unsourceable flourish and comparison from the original candidate entries, corrected a handful of factual errors, and downgraded durability where the source itself showed recency or financial risk. A July 2026 food-expansion pass added 33 new entries (Michelin Bib Gourmand street food, Chinatown and old-town institutions, Thai-Muslim and Thai-Chinese food culture, two enduring city festivals and one seasonal royal dish) after a WebSearch-backed verification pass; candidates dropped at that stage included Chote Chitr (conflicting and dated reports of closure that could not be resolved), the original Muslim Restaurant on Charoen Krung (confirmed permanently closed in 2020, its informal successor judged too new and undocumented to source cleanly), Talad Neon night market (recent visitor reports describe it emptied out or rebranded), Kuang Heng Pratunam Chicken Rice (a real and older shop, but its Michelin-recognised rival Go-Ang was better documented and preferred to avoid two near-identical entries), Laab Ubon (conflicting location and identity between two similarly named restaurants), and Khao Mok Hattari (no reliable independent sourcing found). What remains is location, provenance and character that at least one live, dated, or WebSearch-confirmed source actually states."
+}

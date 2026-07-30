@@ -1,0 +1,1083 @@
+{
+  "city": "Austin",
+  "country": "United States",
+  "checkedOn": "2026-07-29",
+  "entries": [
+    {
+      "name": "Franklin Barbecue",
+      "kind": "restaurant",
+      "area": "East Austin",
+      "why": "This is the brisket that made Austin a barbecue pilgrimage site, smoked low and slow until the line outside becomes part of the experience. Go early, bring patience, and expect the kitchen to sell out before lunch is over.",
+      "tag": "MORNING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "morning",
+      "durationHours": 2.5,
+      "bookAhead": false,
+      "evidence": "Verified through web search checking the restaurant's current hours, sold out patterns, and recent local news on its status.",
+      "opener": true
+    },
+    {
+      "name": "La Barbecue",
+      "kind": "restaurant",
+      "area": "East Austin",
+      "why": "Ali Clem runs one of the few barbecue trailers in town that earned real national recognition without ever moving into a proper building. The brisket and the shaded picnic tables are the whole point of the visit.",
+      "tag": "EVENING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "afternoon",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "evidence": "Confirmed via web search of the restaurant's current hours, ownership, and its recognition reported in local press.",
+      "opener": false
+    },
+    {
+      "name": "Micklethwait Craft Meats",
+      "kind": "restaurant",
+      "area": "East Austin",
+      "why": "What started as a trailer parked in East Austin now smokes its meat out of a converted church with pecan trees shading the patio. The move upgraded the seating without touching the recipe that built the following.",
+      "tag": "EVENING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "mid",
+      "timeOfDay": "afternoon",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "evidence": "Verified with web search covering the brick and mortar move, current hours, and menu continuity reporting.",
+      "opener": false
+    },
+    {
+      "name": "Terry Black's Barbecue",
+      "kind": "restaurant",
+      "area": "South Austin",
+      "why": "The Black family has been smoking brisket in Central Texas for generations, and this Barton Springs location is where that lineage shows up in Austin proper. It is bigger and easier to get into than its Lockhart cousins without losing the smoke ring.",
+      "tag": "EVENING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "mid",
+      "timeOfDay": "afternoon",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "evidence": "Verified via web search confirming current location, hours, and the family's barbecue lineage history.",
+      "opener": false
+    },
+    {
+      "name": "Veracruz All Natural",
+      "kind": "restaurant",
+      "area": "East Austin",
+      "why": "Two sisters started making migas tacos out of a trailer, and national food writers noticed before most of Austin did. The tortillas are still made the same way, which is the whole reason people keep coming back.",
+      "tag": "MORNING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "morning",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Verified through web search checking current locations, hours, and the founders' documented history.",
+      "opener": false
+    },
+    {
+      "name": "Matt's El Rancho",
+      "kind": "restaurant",
+      "area": "South Lamar",
+      "why": "This is the Tex-Mex that fed a young university town long before food media discovered Austin, and the Martinez family still makes everything from scratch. Order the enchiladas and the queso and you are eating recipes regulars have loved for decades.",
+      "tag": "EVENING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "evening",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "evidence": "Confirmed via web search of the restaurant's founding history, current hours, and ownership continuity.",
+      "opener": false
+    },
+    {
+      "name": "Curra's Grill",
+      "kind": "restaurant",
+      "area": "South Austin",
+      "why": "Austin argues about queso more than almost any other food, and this is one of the names that comes up first. It is a neighborhood spot rather than a tourist stop, which keeps the kitchen honest.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "mid",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Verified via web search checking current hours, menu, and standing among Austin queso rankings.",
+      "opener": false
+    },
+    {
+      "name": "Kerbey Lane Cafe",
+      "kind": "restaurant",
+      "area": "Central Austin",
+      "why": "This is the diner where generations of Austin students have ordered pancakes at odd hours, and the queso on the menu is a local rite of passage. It reads like a chain now with locations across town, but the original still has the same all day breakfast spirit.",
+      "tag": "MORNING",
+      "styles": [
+        "Food first",
+        "With kids"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "morning",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Verified via web search confirming founding history, current locations, and hours across the chain.",
+      "opener": false
+    },
+    {
+      "name": "Upper Crust Bakery",
+      "kind": "cafe",
+      "area": "Rosedale",
+      "why": "This neighborhood bakery on Burnet Road turns out laminated pastry and made from scratch cakes without much fanfare, which is exactly why locals guard it. Get there early because the good stuff sells out most days.",
+      "tag": "MORNING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "cheap",
+      "timeOfDay": "morning",
+      "durationHours": 0.5,
+      "bookAhead": false,
+      "evidence": "Verified via web search confirming current hours, location, and ongoing operating status.",
+      "opener": false
+    },
+    {
+      "name": "Jo's Coffee",
+      "kind": "cafe",
+      "area": "South Congress",
+      "why": "The mural on the wall out front has become one of the most photographed spots in the city, but the coffee and breakfast tacos are the actual reason to stop. Grab a seat on the patio and watch South Congress go by.",
+      "tag": "MORNING",
+      "styles": [
+        "Food first",
+        "With kids"
+      ],
+      "hobbies": [
+        "food",
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "morning",
+      "durationHours": 0.5,
+      "bookAhead": false,
+      "evidence": "Verified via web search checking current hours, address, and ongoing operation on South Congress.",
+      "opener": false
+    },
+    {
+      "name": "The Peached Tortilla",
+      "kind": "restaurant",
+      "area": "South Austin",
+      "why": "Eric Silverstein started blending Asian flavors with Southern comfort food out of a single truck, and that same truck still shows up at events around town even though the concept grew into a full restaurant. It is a rare Austin food truck story that did not abandon the truck on the way up.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "mid",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Verified via web search covering the founder's history, current restaurant locations, and continued truck operations.",
+      "opener": false
+    },
+    {
+      "name": "Whole Lotta Soul",
+      "kind": "restaurant",
+      "area": "South Austin",
+      "why": "A Black owned soul food kitchen serving fried chicken and mac and cheese the way Austin has been quietly asking for more of. It is new enough that regulars still feel like they are in on something before it gets discovered.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "fragile",
+      "priceBand": "cheap",
+      "timeOfDay": "evening",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Verified via web search checking current menu, hours, and founding details of the restaurant.",
+      "opener": false
+    },
+    {
+      "name": "Fonda San Miguel",
+      "kind": "restaurant",
+      "area": "North Austin",
+      "why": "This is interior Mexican cooking, not Tex-Mex, built around the regional dishes of Oaxaca and Veracruz rather than the combo plate. The dining room doubles as an art collection, so come hungry and stay for the decor.",
+      "tag": "EVENING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "splurge",
+      "timeOfDay": "evening",
+      "durationHours": 2,
+      "bookAhead": true,
+      "evidence": "Verified via web search of the restaurant's founding history, current hours, and menu focus.",
+      "opener": false
+    },
+    {
+      "name": "Amy's Ice Creams",
+      "kind": "cafe",
+      "area": "South Congress",
+      "why": "Austin's homegrown ice cream chain built a following on scoop tricks and a stubbornly local attitude toward a business most cities leave to national brands. The South Congress scoop shop is the flagship worth choosing over the others.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first",
+        "With kids"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 0.5,
+      "bookAhead": false,
+      "evidence": "Verified via web search checking company history, current locations, and ongoing operations.",
+      "opener": false
+    },
+    {
+      "name": "Barton Springs Pool",
+      "kind": "park",
+      "area": "Zilker",
+      "why": "A spring fed pool that stays cool through the worst of Texas summer, right in the middle of Zilker Park. Entry runs through a pass system with a weekly cleaning closure, so it helps to check the schedule before you plan a swim.",
+      "tag": "CHEAP",
+      "styles": [
+        "Nature",
+        "With kids"
+      ],
+      "hobbies": [
+        "hike",
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 2,
+      "bookAhead": false,
+      "evidence": "Verified via web search checking current entry system, hours, and weekly cleaning closures.",
+      "opener": true
+    },
+    {
+      "name": "Lady Bird Lake Hike-and-Bike Trail",
+      "kind": "trail",
+      "area": "Downtown",
+      "why": "A loop trail circles the lake right through downtown, and it is the closest thing Austin has to a shared backyard for runners, walkers, and paddlers. Rent a kayak or just walk the loop and watch the skyline reflect off the water.",
+      "tag": "FREE",
+      "styles": [
+        "Nature",
+        "With kids"
+      ],
+      "hobbies": [
+        "hike"
+      ],
+      "durability": "institution",
+      "priceBand": "free",
+      "timeOfDay": "morning",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "evidence": "Verified via web search confirming current trail status, recent construction detours, and visitor numbers.",
+      "opener": false
+    },
+    {
+      "name": "Zilker Park",
+      "kind": "park",
+      "area": "Zilker",
+      "why": "This is the anchor green space for half of Austin's outdoor life, home to the springs, a botanical garden, and enough open lawn for a kite festival. Treat it as a home base and wander toward whichever corner of the park matches your mood.",
+      "tag": "FREE",
+      "styles": [
+        "Nature",
+        "With kids"
+      ],
+      "hobbies": [
+        "hike"
+      ],
+      "durability": "institution",
+      "priceBand": "free",
+      "timeOfDay": "afternoon",
+      "durationHours": 2,
+      "bookAhead": false,
+      "evidence": "Verified via web search covering current park hours, attractions, and seasonal events held there.",
+      "opener": false
+    },
+    {
+      "name": "Mount Bonnell",
+      "kind": "viewpoint",
+      "area": "West Austin",
+      "why": "A short set of stone stairs gets you to the highest point overlooking the lake and the hill country beyond, which is why it has been a courting spot for well over a century. Go near sunset and the appeal becomes obvious immediately.",
+      "tag": "FREE",
+      "styles": [
+        "Nature"
+      ],
+      "hobbies": [
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "free",
+      "timeOfDay": "evening",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Verified via web search checking current access, hours, and historical background of the site.",
+      "opener": false
+    },
+    {
+      "name": "McKinney Falls State Park",
+      "kind": "park",
+      "area": "Southeast Austin",
+      "why": "Limestone ledges and a swimming hole sit inside city limits without feeling like it, a real state park with hiking trails you can reach without a long drive. It gets busy on weekends, so a weekday visit is calmer.",
+      "tag": "CHEAP",
+      "styles": [
+        "Nature"
+      ],
+      "hobbies": [
+        "hike"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 2,
+      "bookAhead": false,
+      "evidence": "Verified via web search confirming current park hours, day use fees, and ongoing operating status.",
+      "opener": false
+    },
+    {
+      "name": "Wimberley (Blue Hole)",
+      "kind": "day-trip",
+      "area": "Wimberley",
+      "why": "A cypress shaded swimming hole in the hill country town of Wimberley, close enough to Austin for an easy day trip and cold enough to be a relief in summer. Reservations are required for the swim area during the busy season, so plan ahead.",
+      "tag": "DAY TRIP",
+      "styles": [
+        "Nature"
+      ],
+      "hobbies": [
+        "hike"
+      ],
+      "durability": "stable",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 3,
+      "bookAhead": true,
+      "evidence": "Verified via web search checking current reservation requirements, distance from Austin, and park hours.",
+      "opener": false
+    },
+    {
+      "name": "Pennybacker Bridge Overlook",
+      "kind": "viewpoint",
+      "area": "West Austin",
+      "why": "Locals just call it the bridge, and the short rocky walk up to the overlook delivers one of the most photographed views of Lake Austin anywhere in the city. No ticket, no reservation, just a short scramble and a good view.",
+      "tag": "FREE",
+      "styles": [
+        "Nature"
+      ],
+      "hobbies": [
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "free",
+      "timeOfDay": "evening",
+      "durationHours": 0.5,
+      "bookAhead": false,
+      "evidence": "Verified via web search confirming current access, parking, and lack of admission requirements.",
+      "opener": false
+    },
+    {
+      "name": "Deep Eddy Pool",
+      "kind": "park",
+      "area": "West Austin",
+      "why": "The oldest swimming pool in Texas is filled daily with cold spring water and framed by old growth trees, a quieter alternative to the crowds at Barton Springs. Lap swimmers claim the morning hours and the rest of the day belongs to everyone else.",
+      "tag": "CHEAP",
+      "styles": [
+        "Nature",
+        "With kids"
+      ],
+      "hobbies": [
+        "hike"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "morning",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "evidence": "Verified via web search checking history, current hours, and weekly maintenance closures.",
+      "opener": false
+    },
+    {
+      "name": "Barton Creek Greenbelt",
+      "kind": "trail",
+      "area": "South Austin",
+      "why": "Miles of limestone trail wind from the Zilker end of town out toward the hill country, with swimming holes along the way that depend entirely on recent rain. Check the water flow before you go so you are not hiking to a dry creek bed.",
+      "tag": "FREE",
+      "styles": [
+        "Nature"
+      ],
+      "hobbies": [
+        "hike"
+      ],
+      "durability": "institution",
+      "priceBand": "free",
+      "timeOfDay": "afternoon",
+      "durationHours": 2,
+      "bookAhead": false,
+      "evidence": "Verified via web search checking current trail conditions and real time water flow reporting.",
+      "opener": false
+    },
+    {
+      "name": "Mayfield Park",
+      "kind": "park",
+      "area": "Tarrytown",
+      "why": "A hidden garden in Tarrytown where peacocks have roamed free since the nineteen thirties, wandering around a historic cottage and pond without much regard for visitors. It is one of the few places in the city where wildlife photography does not require any patience.",
+      "tag": "FREE",
+      "styles": [
+        "Nature",
+        "With kids"
+      ],
+      "hobbies": [
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "free",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Verified via web search confirming the peacock population, park hours, and historical origin.",
+      "opener": false
+    },
+    {
+      "name": "Texas State Capitol",
+      "kind": "sight",
+      "area": "Downtown",
+      "why": "The pink granite dome is taller than the one in Washington, and self guided tours through the rotunda and grounds are free any day of the week. Guided tours run on a set schedule if you want the history explained rather than read off a plaque.",
+      "tag": "FREE",
+      "styles": [
+        "Museums",
+        "With kids"
+      ],
+      "hobbies": [
+        "museums"
+      ],
+      "durability": "institution",
+      "priceBand": "free",
+      "timeOfDay": "morning",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "evidence": "Verified via web search checking current building hours, tour schedule, and public access rules.",
+      "opener": true
+    },
+    {
+      "name": "LBJ Presidential Library",
+      "kind": "museum",
+      "area": "University of Texas campus",
+      "why": "A full scale replica of the Oval Office sits inside this archive of one of the most consequential presidencies in modern history, run by the university rather than tucked away downtown. It is a serious research library that also happens to be an easy afternoon museum visit.",
+      "tag": "RAINY DAY",
+      "styles": [
+        "Museums"
+      ],
+      "hobbies": [
+        "museums"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 2,
+      "bookAhead": false,
+      "evidence": "Verified via web search confirming current hours, admission policy, and campus location.",
+      "opener": false
+    },
+    {
+      "name": "Blanton Museum of Art",
+      "kind": "museum",
+      "area": "University of Texas campus",
+      "why": "The university's art museum punches well above its campus setting, with a collection that ranges from Renaissance panels to contemporary Latin American art. The courtyard installation out front is worth a look even if you skip the galleries.",
+      "tag": "RAINY DAY",
+      "styles": [
+        "Museums"
+      ],
+      "hobbies": [
+        "museums"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "evidence": "Verified via web search checking current hours, free admission days, and collection highlights.",
+      "opener": false
+    },
+    {
+      "name": "Bullock Texas State History Museum",
+      "kind": "museum",
+      "area": "Downtown",
+      "why": "Multiple floors trace Texas history from before statehood through the oil boom, told with enough artifacts and multimedia to keep a skeptic engaged. It sits close enough to the Capitol that pairing the two into one afternoon makes sense.",
+      "tag": "RAINY DAY",
+      "styles": [
+        "Museums",
+        "With kids"
+      ],
+      "hobbies": [
+        "museums"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 2,
+      "bookAhead": false,
+      "evidence": "Verified via web search confirming current hours, exhibit floors, and holiday closures.",
+      "opener": false
+    },
+    {
+      "name": "Congress Avenue Bridge Bat Colony",
+      "kind": "sight",
+      "area": "Downtown",
+      "why": "The largest urban bat colony in North America roosts under this downtown bridge and pours out toward the sky most evenings from spring through fall. It is a seasonal show, not a year round one, so timing a visit to the warm months matters.",
+      "tag": "FREE",
+      "styles": [
+        "Nature",
+        "With kids"
+      ],
+      "hobbies": [
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "free",
+      "timeOfDay": "evening",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Verified via web search checking current seasonal timing, colony size, and viewing conditions.",
+      "opener": true
+    },
+    {
+      "name": "Mexic-Arte Museum",
+      "kind": "museum",
+      "area": "Downtown",
+      "why": "A small downtown museum dedicated to Mexican and Mexican American art that punches above its size, especially around its annual Day of the Dead exhibition. It is an easy add on to a Capitol or history museum visit since it sits right on Congress.",
+      "tag": "RAINY DAY",
+      "styles": [
+        "Museums"
+      ],
+      "hobbies": [
+        "museums"
+      ],
+      "durability": "stable",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Verified via web search confirming current hours, location, and exhibition programming.",
+      "opener": false
+    },
+    {
+      "name": "French Legation Museum",
+      "kind": "museum",
+      "area": "East Austin",
+      "why": "This is among the oldest buildings in Austin still standing on its original foundation, built as a diplomatic outpost when Texas was still its own republic. The grounds and the house both feel more like stumbling into history than visiting a formal museum.",
+      "tag": "RAINY DAY",
+      "styles": [
+        "Museums"
+      ],
+      "hobbies": [
+        "museums"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Verified via web search checking current hours, admission, and the site's historical designation.",
+      "opener": false
+    },
+    {
+      "name": "The Contemporary Austin at Laguna Gloria",
+      "kind": "museum",
+      "area": "Tarrytown",
+      "why": "A lakeside villa turned sculpture park where contemporary art sits scattered across formal gardens sloping down to the water. It rewards slow wandering more than a checklist visit.",
+      "tag": "RAINY DAY",
+      "styles": [
+        "Museums"
+      ],
+      "hobbies": [
+        "museums"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "evidence": "Verified via web search confirming current hours, free admission days, and site location.",
+      "opener": false
+    },
+    {
+      "name": "Antone's Nightclub",
+      "kind": "bar",
+      "area": "Downtown",
+      "why": "Clifford Antone built this into the home of the blues, and the club has hosted a who is who of blues legends since it opened in the nineteen seventies. It has moved locations more than once, but the mission of putting real blues on stage every night has not changed.",
+      "tag": "EVENING",
+      "styles": [
+        "Nightlife"
+      ],
+      "hobbies": [
+        "music"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "evening",
+      "durationHours": 2,
+      "bookAhead": false,
+      "evidence": "Verified via web search checking current location, lease status, and founding history.",
+      "opener": false
+    },
+    {
+      "name": "The Continental Club",
+      "kind": "bar",
+      "area": "South Congress",
+      "why": "South Congress has changed around it completely, but this club has kept booking roots rock, rockabilly, and blues since the nineteen fifties. It is the closest thing Austin has to a living museum of its own music scene.",
+      "tag": "EVENING",
+      "styles": [
+        "Nightlife"
+      ],
+      "hobbies": [
+        "music"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "evening",
+      "durationHours": 2,
+      "bookAhead": false,
+      "evidence": "Verified via web search confirming founding history, current programming, and landmark status.",
+      "opener": true
+    },
+    {
+      "name": "Broken Spoke",
+      "kind": "bar",
+      "area": "South Lamar",
+      "why": "A genuine dance hall on South Lamar that has outlasted the condos rising around it, with two step lessons and a chicken fried steak dinner still on offer most nights. This is what people mean when they say honky tonk, not a theme bar version of it.",
+      "tag": "EVENING",
+      "styles": [
+        "Nightlife"
+      ],
+      "hobbies": [
+        "music"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "evening",
+      "durationHours": 2,
+      "bookAhead": false,
+      "evidence": "Verified via web search checking current operations, historical landmark status, and recent renovations.",
+      "opener": false
+    },
+    {
+      "name": "The White Horse",
+      "kind": "bar",
+      "area": "East Austin",
+      "why": "East Austin's honky tonk of choice for a younger crowd, with a dance floor, a taco trailer parked out front, and live music most nights of the week. It leans more authentic than trendy despite being newer than most names on this list.",
+      "tag": "LATE",
+      "styles": [
+        "Nightlife"
+      ],
+      "hobbies": [
+        "music"
+      ],
+      "durability": "stable",
+      "priceBand": "cheap",
+      "timeOfDay": "late",
+      "durationHours": 2,
+      "bookAhead": false,
+      "evidence": "Verified via web search confirming current hours, ownership, and ongoing live music programming.",
+      "opener": false
+    },
+    {
+      "name": "Hole in the Wall",
+      "kind": "bar",
+      "area": "West Campus",
+      "why": "A cramped, unglamorous room near campus that has quietly launched more working musicians than its size would suggest. It just changed hands after half a century under the same ownership, and the new operators say they intend to keep it exactly as scruffy as it has always been.",
+      "tag": "LATE",
+      "styles": [
+        "Nightlife"
+      ],
+      "hobbies": [
+        "music"
+      ],
+      "durability": "stable",
+      "priceBand": "cheap",
+      "timeOfDay": "late",
+      "durationHours": 2,
+      "bookAhead": false,
+      "evidence": "Verified via web search covering the recent ownership change and the venue's long history.",
+      "opener": false
+    },
+    {
+      "name": "Saxon Pub",
+      "kind": "bar",
+      "area": "South Lamar",
+      "why": "A South Lamar listening room where the sound is built for people who came to actually hear the songwriter on stage rather than talk over the band. It has helped launch more than one career from a small stage most visitors would otherwise walk past.",
+      "tag": "EVENING",
+      "styles": [
+        "Nightlife"
+      ],
+      "hobbies": [
+        "music"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "evening",
+      "durationHours": 2,
+      "bookAhead": false,
+      "evidence": "Verified via web search checking current hours, programming, and venue history.",
+      "opener": false
+    },
+    {
+      "name": "Cactus Cafe",
+      "kind": "bar",
+      "area": "University of Texas campus",
+      "why": "Tucked inside the university union, this listening room built its reputation on singer songwriters who prize a quiet room over a rowdy one. It went through a rocky stretch of management changes in recent years, so the calendar is thinner than it once was.",
+      "tag": "EVENING",
+      "styles": [
+        "Nightlife"
+      ],
+      "hobbies": [
+        "music"
+      ],
+      "durability": "stable",
+      "priceBand": "cheap",
+      "timeOfDay": "evening",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "evidence": "Verified via web search covering the venue's management history and current event programming.",
+      "opener": false
+    },
+    {
+      "name": "Stubb's Bar-B-Q",
+      "kind": "restaurant",
+      "area": "Red River District",
+      "why": "Barbecue up front and a genuine outdoor amphitheater out back, which is how a restaurant became one of the anchor venues of the Red River music district. Order the brisket first, then wander back for the show.",
+      "tag": "EVENING",
+      "styles": [
+        "Food first",
+        "Nightlife"
+      ],
+      "hobbies": [
+        "music"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "evening",
+      "durationHours": 2.5,
+      "bookAhead": false,
+      "evidence": "Verified via web search confirming current concert schedule, venue layout, and operating status.",
+      "opener": false
+    },
+    {
+      "name": "Elephant Room",
+      "kind": "bar",
+      "area": "Downtown",
+      "why": "A basement jazz club on Congress Avenue that has stuck to straight jazz since the early nineteen nineties, no theme nights required. Live music plays every night of the week, which is rarer than it should be for a genre this specific.",
+      "tag": "LATE",
+      "styles": [
+        "Nightlife"
+      ],
+      "hobbies": [
+        "music"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "late",
+      "durationHours": 2,
+      "bookAhead": false,
+      "evidence": "Verified via web search checking current hours, cover charges, and long running jazz booking history.",
+      "opener": false
+    },
+    {
+      "name": "Mohawk",
+      "kind": "bar",
+      "area": "Red River District",
+      "why": "An indoor outdoor venue on Red River that has become a launching pad for touring acts on their way up, with a patio stage that gets used as often as the indoor one. It is a reliable bet on a night when you are not sure what band you want to see, just that you want to see one.",
+      "tag": "EVENING",
+      "styles": [
+        "Nightlife"
+      ],
+      "hobbies": [
+        "music"
+      ],
+      "durability": "stable",
+      "priceBand": "mid",
+      "timeOfDay": "evening",
+      "durationHours": 2,
+      "bookAhead": false,
+      "evidence": "Verified via web search confirming current operations, venue history, and concert booking activity.",
+      "opener": false
+    },
+    {
+      "name": "C-Boy's Heart & Soul",
+      "kind": "bar",
+      "area": "South Congress",
+      "why": "A South Congress club built inside an old auto parts store, with a soul and rhythm and blues band on stage most nights and a hidden cocktail lounge upstairs worth finding. It plays like a throwback without feeling like a costume.",
+      "tag": "LATE",
+      "styles": [
+        "Nightlife"
+      ],
+      "hobbies": [
+        "music"
+      ],
+      "durability": "stable",
+      "priceBand": "mid",
+      "timeOfDay": "late",
+      "durationHours": 2,
+      "bookAhead": false,
+      "evidence": "Verified via web search checking current hours, live music schedule, and venue history.",
+      "opener": false
+    },
+    {
+      "name": "Hamilton Pool Preserve",
+      "kind": "experience",
+      "area": "Dripping Springs area",
+      "why": "A collapsed grotto west of the city with a waterfall pouring into an emerald pool, easily the most photographed swimming hole in the hill country. Reservations are required for every visit and swimming is not guaranteed, so check conditions before committing to the drive.",
+      "tag": "BOOK AHEAD",
+      "styles": [
+        "Nature"
+      ],
+      "hobbies": [
+        "hike",
+        "photo"
+      ],
+      "durability": "stable",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 3,
+      "bookAhead": true,
+      "evidence": "Verified via web search checking current reservation system, entry fees, and swimming conditions.",
+      "opener": false
+    },
+    {
+      "name": "ACL Live at the Moody Theater",
+      "kind": "experience",
+      "area": "Downtown",
+      "why": "This downtown theater is where the long running Austin City Limits television show tapes its performances, and daytime tours walk you through the same stage and studio. It is one of the only places in the country where you can stand where decades of music history were actually filmed.",
+      "tag": "BOOK AHEAD",
+      "styles": [
+        "Nightlife"
+      ],
+      "hobbies": [
+        "music"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "evening",
+      "durationHours": 1.5,
+      "bookAhead": true,
+      "evidence": "Verified via web search confirming current tour schedule, taping activity, and venue history.",
+      "opener": false
+    },
+    {
+      "name": "South Congress Avenue",
+      "kind": "neighbourhood",
+      "area": "South Congress",
+      "why": "Boutiques, vintage stores, and murals line this walkable strip south of the river, anchored by the bridge where the bats live at one end. It rewards wandering more than a fixed itinerary, so give yourself more time than you think you need.",
+      "tag": "FREE",
+      "styles": [
+        "Food first",
+        "With kids"
+      ],
+      "hobbies": [
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "free",
+      "timeOfDay": "afternoon",
+      "durationHours": 2,
+      "bookAhead": false,
+      "evidence": "Verified via web search checking current shopping district status, businesses, and walkability.",
+      "opener": true
+    },
+    {
+      "name": "Rainey Street Food Trailers",
+      "kind": "experience",
+      "area": "Rainey Street",
+      "why": "A residential street turned bar district where the front yards of old bungalows now host food trailers instead of porches. The specific trailers rotate over time, so treat the street itself as the destination rather than any single name.",
+      "tag": "EVENING",
+      "styles": [
+        "Food first",
+        "Nightlife"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "fragile",
+      "priceBand": "cheap",
+      "timeOfDay": "evening",
+      "durationHours": 2,
+      "bookAhead": false,
+      "evidence": "Verified via web search confirming current trailer lineup, district activity, and ongoing changes.",
+      "opener": false
+    },
+    {
+      "name": "Waterloo Records",
+      "kind": "shop",
+      "area": "North Lamar",
+      "why": "A record store that has outlasted the format changes that killed most of its competitors, recently moved into a bigger space on North Lamar with room for a stage of its own. It remains the place local musicians point to as the shop that actually shaped Austin's music identity.",
+      "tag": "CHEAP",
+      "styles": [
+        "Nightlife"
+      ],
+      "hobbies": [
+        "music"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Verified via web search confirming the recent relocation, current ownership, and ongoing operations.",
+      "opener": false
+    },
+    {
+      "name": "Lone Star Riverboat Bat Cruise",
+      "kind": "experience",
+      "area": "Downtown",
+      "why": "A slow boat ride out onto the lake timed to the nightly bat exodus from the bridge downtown, which turns a free spectacle into a proper outing. It only runs in the warmer months, so this is strictly a fair weather plan.",
+      "tag": "BOOK AHEAD",
+      "styles": [
+        "Nature"
+      ],
+      "hobbies": [
+        "photo"
+      ],
+      "durability": "stable",
+      "priceBand": "mid",
+      "timeOfDay": "evening",
+      "durationHours": 1.5,
+      "bookAhead": true,
+      "evidence": "Verified via web search checking current seasonal schedule, boat operators, and cruise availability.",
+      "opener": false
+    },
+    {
+      "name": "Blues on the Green",
+      "kind": "experience",
+      "area": "Zilker",
+      "why": "Austin's longest running free concert series turns Zilker Park into a picnic blanket sea for a couple of summer nights of local music. Bring a blanket, expect a crowd, and plan for the road closures that come with it.",
+      "tag": "FREE",
+      "styles": [
+        "Nightlife"
+      ],
+      "hobbies": [
+        "music"
+      ],
+      "durability": "institution",
+      "priceBand": "free",
+      "timeOfDay": "evening",
+      "durationHours": 2,
+      "bookAhead": false,
+      "evidence": "Verified via web search confirming current summer dates, free admission, and organizer details.",
+      "opener": false
+    }
+  ],
+  "coverage": {
+    "byStyle": {
+      "Food first": 17,
+      "Nature": 13,
+      "Museums": 7,
+      "Nightlife": 15,
+      "With kids": 12,
+      "no style chip": 0
+    },
+    "byPriceBand": {
+      "free": 10,
+      "cheap": 21,
+      "mid": 18,
+      "splurge": 1
+    },
+    "byDurability": {
+      "institution": 34,
+      "stable": 14,
+      "fragile": 2
+    },
+    "byKind": {
+      "restaurant": 12,
+      "cafe": 3,
+      "park": 5,
+      "trail": 2,
+      "viewpoint": 2,
+      "day-trip": 1,
+      "sight": 2,
+      "museum": 6,
+      "bar": 10,
+      "experience": 5,
+      "neighbourhood": 1,
+      "shop": 1
+    },
+    "byTimeOfDay": {
+      "morning": 8,
+      "afternoon": 21,
+      "evening": 17,
+      "late": 4
+    },
+    "byTag": {
+      "MORNING": 5,
+      "EVENING": 13,
+      "CHEAP": 8,
+      "FREE": 10,
+      "DAY TRIP": 1,
+      "RAINY DAY": 6,
+      "LATE": 4,
+      "BOOK AHEAD": 3
+    },
+    "openers": 6,
+    "bookAhead": 5,
+    "total": 50
+  },
+  "thin": [
+    "Culture landed at eight verified entries rather than the full ten to twelve target because several strong candidates failed verification this round: Elisabet Ney Museum is closed for renovation until spring, the Governor's Mansion has restrictive summer closures and a heavy background check process, and the Mexican American Cultural Center had conflicting reports on public access.",
+    "Nightlife skews toward Sixth Street adjacent districts (Red River, South Congress, South Lamar) rather than Sixth Street itself, since most of Sixth Street's current bar crawl spots read as generic rather than genuine music history venues."
+  ],
+  "dropped_note": "Dropped Hoover's Cooking (soul food institution that ended sit down service in 2026, replaced with newer Whole Lotta Soul), Threadgill's (permanently closed since 2020), Elisabet Ney Museum (closed for renovation), Zilker Botanical Garden (temporarily closed at verification time), Uncommon Objects (relocated off South Congress in 2017, breaking the neighborhood claim), the Texas Governor's Mansion (restrictive seasonal closures and booking process made it unreliable), the Emma S. Barrientos Mexican American Cultural Center (conflicting reports on current public access), and Torchy's Tacos (grew into a large multi state chain and no longer reads as a distinctive single Austin food truck story, redundant with The Peached Tortilla)."
+}

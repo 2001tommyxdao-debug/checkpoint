@@ -1,0 +1,75 @@
+{
+  "city": "Osaka",
+  "checkedOn": "2026-07-29",
+  "hotels": [
+    {
+      "name": "Osaka Marriott Miyako Hotel",
+      "area": "Tennoji",
+      "priceBand": "luxury",
+      "why": "Occupies the top floors of the Abeno Harukas tower, some of the best hotel views in Japan.",
+      "bookAhead": false
+    },
+    {
+      "name": "Swissotel Nankai Osaka",
+      "area": "Namba (Minami)",
+      "priceBand": "luxury",
+      "why": "Towers directly over Nankai Namba Station, right in the heart of the Minami action.",
+      "bookAhead": false
+    },
+    {
+      "name": "W Osaka",
+      "area": "Shinsaibashi",
+      "priceBand": "mid",
+      "why": "Design-forward newer build in the strong-value Shinsaibashi shopping district.",
+      "bookAhead": false
+    },
+    {
+      "name": "The Boly Osaka",
+      "area": "Kita, along the Tosabori River",
+      "priceBand": "mid",
+      "why": "Riverside boutique in Kita with stylish rooms and friendly service at a good price.",
+      "bookAhead": false
+    },
+    {
+      "name": "Hotel Resol Trinity",
+      "area": "Central Osaka",
+      "priceBand": "budget",
+      "why": "Well-regarded budget pick with clean, modern rooms in a central location.",
+      "bookAhead": false
+    },
+    {
+      "name": "Hotel Cargo Shinsaibashi",
+      "area": "Shinsaibashi / Dotombori",
+      "priceBand": "budget",
+      "why": "Sub-$50-a-night rates within walking distance of Dotombori's neon strip.",
+      "bookAhead": false
+    },
+    {
+      "name": "The St. Regis Osaka",
+      "area": "city centre",
+      "priceBand": "mid",
+      "why": "Butler service at the lowest points price of any Japan St. Regis tier.",
+      "bookAhead": false,
+      "priceEstimate": "$500-700/night (award-chart estimate, not live)",
+      "source": "marriott loyalty program award chart"
+    },
+    {
+      "name": "Conrad Osaka",
+      "area": "city centre",
+      "priceBand": "luxury",
+      "why": "Best Hilton Japan redemption - use a free night cert or 5th-night-free on peak spring dates.",
+      "bookAhead": true,
+      "priceEstimate": "$420/night (award-chart estimate, not live)",
+      "source": "hilton loyalty program award chart"
+    },
+    {
+      "name": "Comfort Hotel Osaka Shinsaibashi",
+      "area": "city centre",
+      "priceBand": "budget",
+      "why": "Cheaper than Tokyo after the 2026 revaluation - burn small Choice balances on Namba event weekends.",
+      "bookAhead": false,
+      "priceEstimate": "$110/night (award-chart estimate, not live)",
+      "source": "choice loyalty program award chart"
+    }
+  ]
+}

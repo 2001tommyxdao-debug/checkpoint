@@ -1,0 +1,75 @@
+{
+  "city": "Bangkok",
+  "checkedOn": "2026-07-29",
+  "hotels": [
+    {
+      "name": "Mandarin Oriental Bangkok",
+      "area": "Riverside",
+      "priceBand": "luxury",
+      "why": "145-year-old riverside icon with legendary service and colonial elegance; the top-tier river rooms sell out fast.",
+      "bookAhead": true
+    },
+    {
+      "name": "The Peninsula Bangkok",
+      "area": "Riverside",
+      "priceBand": "luxury",
+      "why": "Sweeping Chao Phraya views from an iconic three-story lobby.",
+      "bookAhead": false
+    },
+    {
+      "name": "Millennium Hilton Bangkok",
+      "area": "Riverside",
+      "priceBand": "mid",
+      "why": "Riverside position with a rooftop bar at a mid-luxury price point.",
+      "bookAhead": false
+    },
+    {
+      "name": "Avani+ Riverside Bangkok",
+      "area": "Riverside",
+      "priceBand": "mid",
+      "why": "Full-service spa and pool without the flagship-hotel price tag.",
+      "bookAhead": false
+    },
+    {
+      "name": "S31 Hotel Sukhumvit",
+      "area": "Sukhumvit Soi 31",
+      "priceBand": "budget",
+      "why": "Spacious rooms by Bangkok standards, close to BTS Asok.",
+      "bookAhead": false
+    },
+    {
+      "name": "ibis Bangkok Riverside",
+      "area": "Riverside",
+      "priceBand": "budget",
+      "why": "River-view rooms plus a free shuttle boat to the BTS — rare value at this price.",
+      "bookAhead": false
+    },
+    {
+      "name": "Waldorf Astoria Bangkok",
+      "area": "city centre",
+      "priceBand": "luxury",
+      "why": "Best Hilton in Thailand - redeem Dec to Feb high season, otherwise pay cash and keep the points.",
+      "bookAhead": true,
+      "priceEstimate": "$400/night (award-chart estimate, not live)",
+      "source": "hilton loyalty program award chart"
+    },
+    {
+      "name": "Park Hyatt Bangkok",
+      "area": "city centre",
+      "priceBand": "luxury",
+      "why": "Cat 6 above Central Embassy - reliably 1.5c+; peak Dec and Jan pricing still beats cash.",
+      "bookAhead": true,
+      "priceEstimate": "$350/night (award-chart estimate, not live)",
+      "source": "hyatt loyalty program award chart"
+    },
+    {
+      "name": "Ramada Plaza Bangkok Sukhumvit 11",
+      "area": "city centre",
+      "priceBand": "budget",
+      "why": "Pure value floor - use for cheap positioning nights, not worth points in low season.",
+      "bookAhead": false,
+      "priceEstimate": "$85/night (award-chart estimate, not live)",
+      "source": "wyndham loyalty program award chart"
+    }
+  ]
+}

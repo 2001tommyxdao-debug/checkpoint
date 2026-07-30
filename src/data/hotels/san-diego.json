@@ -1,0 +1,48 @@
+{
+  "city": "San Diego",
+  "checkedOn": "2026-07-29",
+  "hotels": [
+    {
+      "name": "Mission Bay Resort",
+      "area": "Mission Bay",
+      "priceBand": "budget",
+      "why": "Waterfront budget option with bike and kayak rentals on site.",
+      "bookAhead": false
+    },
+    {
+      "name": "DoubleTree by Hilton Hotel San Diego - Hotel Circle",
+      "area": "Hotel Circle/Mission Valley",
+      "priceBand": "budget",
+      "why": "Reliable value pick with an outdoor pool and easy freeway access.",
+      "bookAhead": false
+    },
+    {
+      "name": "The Westin San Diego Gaslamp Quarter",
+      "area": "Gaslamp Quarter",
+      "priceBand": "mid",
+      "why": "Central high-rise steps from nightlife and the convention center.",
+      "bookAhead": false
+    },
+    {
+      "name": "Hilton San Diego Gaslamp Quarter",
+      "area": "Gaslamp Quarter",
+      "priceBand": "mid",
+      "why": "Walkable to Petco Park with dependable business-traveler amenities.",
+      "bookAhead": false
+    },
+    {
+      "name": "Hotel del Coronado",
+      "area": "Coronado",
+      "priceBand": "luxury",
+      "why": "Iconic Victorian beachfront resort dating to 1888.",
+      "bookAhead": true
+    },
+    {
+      "name": "Rancho Valencia Resort & Spa",
+      "area": "Rancho Santa Fe",
+      "priceBand": "luxury",
+      "why": "Secluded Mediterranean-style resort with a renowned spa.",
+      "bookAhead": false
+    }
+  ]
+}

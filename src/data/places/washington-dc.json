@@ -1,0 +1,1106 @@
+{
+  "city": "Washington, D.C.",
+  "country": "United States",
+  "checkedOn": "2026-07-29",
+  "entries": [
+    {
+      "name": "Dukem Ethiopian Restaurant",
+      "kind": "restaurant",
+      "area": "U Street Corridor, Washington, D.C.",
+      "why": "This is the anchor of the cluster of Ethiopian spots along U Street, serving injera piled with stews the way the city's huge Ethiopian community actually eats at home. Go family style with a group and eat with your hands, since that is the whole point of the format.",
+      "tag": "EVENING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "evening",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "evidence": "Confirmed through current restaurant listings and reviews showing active nightly service on U Street.",
+      "opener": true
+    },
+    {
+      "name": "Ben's Chili Bowl",
+      "kind": "restaurant",
+      "area": "U Street Corridor, Washington, D.C.",
+      "why": "The half smoke smothered in chili is the reason this counter survived the neighbourhood's worst years and became a stop for presidents and jazz legends alike. Order it the classic way with mustard and onions rather than any newer menu add on.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed through the restaurant's own history, Smithsonian and press coverage, and current daily hours listings.",
+      "opener": true
+    },
+    {
+      "name": "Florida Avenue Grill",
+      "kind": "restaurant",
+      "area": "Shaw, Washington, D.C.",
+      "why": "This soul food counter predates its more famous U Street neighbours and still serves the collard greens and fried chicken that earned it a spot in the Smithsonian's own food exhibit. Go for a weekday lunch when the counter stools are easiest to grab.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed through the restaurant's own site, food writing on its founding era, and current listings showing regular service."
+    },
+    {
+      "name": "Martin's Tavern",
+      "kind": "restaurant",
+      "area": "Georgetown, Washington, D.C.",
+      "why": "Four generations of the same family have run this Georgetown tavern, and the wooden booth where a young senator proposed to his future wife is still marked and bookable. Sit in the front room for the full old school feel rather than the quieter back tables.",
+      "tag": "RAINY DAY",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "evening",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "evidence": "Confirmed through the restaurant's own site, Wikipedia history, and current hours across multiple listings."
+    },
+    {
+      "name": "Market Lunch",
+      "kind": "restaurant",
+      "area": "Eastern Market, Capitol Hill, Washington, D.C.",
+      "why": "The blueberry buckwheat pancakes at this South Hall counter are the reason Capitol Hill families line up before the market even feels awake. Go on a weekend morning and expect to eat standing up at the shared tables.",
+      "tag": "MORNING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "morning",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed through the vendor's own site and current market hours listings showing the stall still trading."
+    },
+    {
+      "name": "Baked and Wired",
+      "kind": "cafe",
+      "area": "Georgetown, Washington, D.C.",
+      "why": "This is the unpretentious answer to the cupcake shop lines a few blocks over, a real bakery counter with strong coffee and cakes made in small batches out back. Grab something to go and eat it along the canal rather than fighting for a table inside.",
+      "tag": "MORNING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "cheap",
+      "timeOfDay": "morning",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed through the bakery's own site and current listings showing daily hours and ongoing operation."
+    },
+    {
+      "name": "El Rinconcito Cafe",
+      "kind": "restaurant",
+      "area": "near Logan Circle, Washington, D.C.",
+      "why": "Salvadoran families have been coming to this counter for pupusas and fried yuca since long before the neighbourhood around it gentrified, and the recipes still taste like someone's actual grandmother made them. Order the pupusas revueltas and a horchata and settle in.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed through current restaurant listings, a dedicated food newsletter profile, and active reviews across platforms."
+    },
+    {
+      "name": "Call Your Mother",
+      "kind": "cafe",
+      "area": "multiple neighbourhoods, Washington, D.C.",
+      "why": "This home grown bagel shop turned a wood fired bagel into a genuine local obsession, and the lines outside its little pink storefronts prove it. Go early on a weekend or expect a real wait.",
+      "tag": "MORNING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "cheap",
+      "timeOfDay": "morning",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed through the company's own site listing active locations and current hours across the city."
+    },
+    {
+      "name": "Maine Avenue Fish Market",
+      "kind": "market",
+      "area": "The Wharf, Washington, D.C.",
+      "why": "This floating dock of seafood stalls has been trading longer than any other open air fish market still running in the country, well before the glossy Wharf development grew up around it. Walk the barges for a raw oyster or a crab cake and eat it standing at the rail.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed through a historical marker record, Wikipedia, and current listings showing active floating vendors."
+    },
+    {
+      "name": "Jimmy T's Place",
+      "kind": "restaurant",
+      "area": "Capitol Hill, Washington, D.C.",
+      "why": "This cash only diner has been feeding Capitol Hill its eggs and hash browns since long before the neighbourhood filled with staffers, and it still looks the part inside. Bring cash, since that is the only thing they take.",
+      "tag": "MORNING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "morning",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed through current restaurant reviews and listings describing continuous operation and posted hours."
+    },
+    {
+      "name": "Tryst",
+      "kind": "cafe",
+      "area": "Adams Morgan, Washington, D.C.",
+      "why": "This is the neighbourhood's living room, a coffeehouse that turns into a bar as the day goes on and never really empties out. Grab a worn armchair with a laptop in the morning or a cocktail with friends after dark.",
+      "tag": "LATE",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "any",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "evidence": "Confirmed through the cafe's own site and current listings showing daily hours and continued operation.",
+      "opener": false
+    },
+    {
+      "name": "Ice Cream Jubilee",
+      "kind": "shop",
+      "area": "Navy Yard, Washington, D.C.",
+      "why": "A local lawyer turned ice cream maker built this shop on unconventional small batch flavours instead of the usual vanilla and chocolate, and it has become the Navy Yard's actual dessert stop before or after a ballgame. Try one of the stranger flavours rather than playing it safe.",
+      "tag": "EVENING",
+      "styles": [
+        "Food first",
+        "With kids"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "cheap",
+      "timeOfDay": "evening",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed through the shop's own site and current listings showing active hours at its Navy Yard location."
+    },
+    {
+      "name": "Lauriol Plaza",
+      "kind": "restaurant",
+      "area": "near Dupont Circle and Adams Morgan, Washington, D.C.",
+      "why": "This sprawling Latin American restaurant has anchored its corner of the neighbourhood since long before the surrounding block took its current shape, and the rooftop margaritas are still the draw. Go with a group and expect a wait on weekend nights.",
+      "tag": "EVENING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "evening",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "evidence": "Confirmed through the restaurant's own site, a Washington Blade feature on its longevity, and current listings."
+    },
+    {
+      "name": "Zenebech",
+      "kind": "restaurant",
+      "area": "Adams Morgan, Washington, D.C.",
+      "why": "This family run kitchen started as an injera bakery before it became a full restaurant, and the kitfo and lentil combinations still taste homemade rather than restaurant polished. It has moved neighbourhoods before, so treat it as a find rather than a sure thing.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "fragile",
+      "priceBand": "cheap",
+      "timeOfDay": "evening",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed through current restaurant listings and reviews showing posted hours and an active Adams Morgan location."
+    },
+    {
+      "name": "Tidal Basin",
+      "kind": "park",
+      "area": "National Mall, Washington, D.C.",
+      "why": "The ring of cherry trees around this basin is the single most photographed thing in the city each spring, though the actual bloom shifts with the weather every year rather than landing on a fixed date. Come early in the morning even outside bloom season, since the water and monument reflections make the walk worth it regardless.",
+      "tag": "FREE",
+      "styles": [
+        "Nature"
+      ],
+      "hobbies": [
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "free",
+      "timeOfDay": "morning",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "evidence": "Confirmed through National Park Service visitor information and current seasonal bloom watch reporting.",
+      "opener": true
+    },
+    {
+      "name": "Rock Creek Park",
+      "kind": "park",
+      "area": "Northwest Washington, D.C.",
+      "why": "This is the country's oldest urban national park, a genuine forest valley cutting through the middle of the city with far more trail mileage than most visitors expect. Pick one of the ridge trails rather than the paved creek path if you actually want quiet.",
+      "tag": "FREE",
+      "styles": [
+        "Nature"
+      ],
+      "hobbies": [
+        "hike"
+      ],
+      "durability": "institution",
+      "priceBand": "free",
+      "timeOfDay": "morning",
+      "durationHours": 2,
+      "bookAhead": false,
+      "evidence": "Confirmed through National Park Service trail information and current park visitor guidance."
+    },
+    {
+      "name": "C and O Canal Towpath",
+      "kind": "trail",
+      "area": "Georgetown, Washington, D.C.",
+      "why": "The first stretch of this old mule towpath runs right along Georgetown's edge, a flat quiet ribbon that most visitors a block away never notice. Walk or rent a bike and go as far as feels good, since the towpath just keeps running toward Maryland.",
+      "tag": "FREE",
+      "styles": [
+        "Nature"
+      ],
+      "hobbies": [
+        "hike"
+      ],
+      "durability": "institution",
+      "priceBand": "free",
+      "timeOfDay": "afternoon",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "evidence": "Confirmed through National Park Service and canal trust information describing the towpath's current public access."
+    },
+    {
+      "name": "Great Falls Park",
+      "kind": "day-trip",
+      "area": "Virginia side of the Potomac, near McLean",
+      "why": "The Potomac turns genuinely violent here, dropping through a narrow rock gorge close enough to the overlooks that the noise alone is worth the short drive out of the city. Stick to the marked overlooks unless you actually know the rocks, since the river here is more dangerous than it looks.",
+      "tag": "DAY TRIP",
+      "styles": [
+        "Nature"
+      ],
+      "hobbies": [
+        "hike",
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 3,
+      "bookAhead": false,
+      "evidence": "Confirmed through National Park Service park information and current travel guides describing driving distance and hours."
+    },
+    {
+      "name": "Kenilworth Park and Aquatic Gardens",
+      "kind": "park",
+      "area": "Anacostia, Washington, D.C.",
+      "why": "This is the last tidal wetland left in the city, and for a few weeks each summer its ponds fill with lotus flowers grown from seeds said to be centuries old. It sits well off the usual tourist path, so go and expect to mostly have the boardwalks to yourself.",
+      "tag": "FREE",
+      "styles": [
+        "Nature"
+      ],
+      "hobbies": [
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "free",
+      "timeOfDay": "morning",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed through National Park Service visitor pages describing free admission and current bloom timing."
+    },
+    {
+      "name": "Theodore Roosevelt Island",
+      "kind": "park",
+      "area": "Potomac River, near Rosslyn",
+      "why": "A short footbridge gets you from the parkway straight into swampy wooded trails built as a living memorial rather than a marble one, with a bronze statue of the president standing alone in a clearing. It floods easily after rain, so check conditions before you plan a long loop.",
+      "tag": "FREE",
+      "styles": [
+        "Nature"
+      ],
+      "hobbies": [
+        "hike"
+      ],
+      "durability": "institution",
+      "priceBand": "free",
+      "timeOfDay": "morning",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "evidence": "Confirmed through National Park Service memorial information describing trails and current public access."
+    },
+    {
+      "name": "Meridian Hill Park",
+      "kind": "park",
+      "area": "Columbia Heights, Washington, D.C.",
+      "why": "The cascading fountain running down the hillside here is the longest of its kind in the country, but the real draw is the Sunday afternoon drum circle that has been going since the nineteen sixties. Come for the drumming rather than the quiet, since this park is at its best when it is loud.",
+      "tag": "FREE",
+      "styles": [
+        "Nature"
+      ],
+      "hobbies": [
+        "music",
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "free",
+      "timeOfDay": "afternoon",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "evidence": "Confirmed through National Historic Landmark designation records and current reporting on the ongoing Sunday drum circle."
+    },
+    {
+      "name": "National Arboretum",
+      "kind": "park",
+      "area": "Northeast Washington, D.C.",
+      "why": "Two dozen salvaged Corinthian columns from an earlier version of the Capitol building now stand alone in a meadow here, an odd and genuinely striking sight most visitors never hear about. Pair it with the bonsai collection nearby, since both sit inside the same free grounds.",
+      "tag": "FREE",
+      "styles": [
+        "Nature"
+      ],
+      "hobbies": [
+        "photo",
+        "hike"
+      ],
+      "durability": "institution",
+      "priceBand": "free",
+      "timeOfDay": "afternoon",
+      "durationHours": 2,
+      "bookAhead": false,
+      "evidence": "Confirmed through the arboretum's federal visitor information describing free admission and the relocated columns."
+    },
+    {
+      "name": "National Mall",
+      "kind": "park",
+      "area": "between the Capitol and the Lincoln Memorial, Washington, D.C.",
+      "why": "This is the long green lawn that ties every monument and museum together, and on a clear day it fills with kite flyers, football games, and people just lying in the grass between museum visits. Treat it as a park in its own right rather than just the space you cross between stops.",
+      "tag": "FREE",
+      "styles": [
+        "Nature",
+        "With kids"
+      ],
+      "hobbies": [
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "free",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed through National Park Service visitor information describing the Mall as public parkland with free access."
+    },
+    {
+      "name": "National Air and Space Museum",
+      "kind": "museum",
+      "area": "National Mall, Washington, D.C.",
+      "why": "This is the museum most kids beg to see first, packed with actual flown spacecraft and aircraft rather than replicas, and it remains completely free like every other Smithsonian on the Mall. Reserve a timed entry pass ahead, since walk up lines can be long.",
+      "tag": "FREE",
+      "styles": [
+        "Museums",
+        "With kids"
+      ],
+      "hobbies": [
+        "museums"
+      ],
+      "durability": "institution",
+      "priceBand": "free",
+      "timeOfDay": "morning",
+      "durationHours": 2.5,
+      "bookAhead": true,
+      "evidence": "Confirmed through the museum's own visitor site listing current hours, free admission, and timed entry requirements.",
+      "opener": true
+    },
+    {
+      "name": "National Museum of Natural History",
+      "kind": "museum",
+      "area": "National Mall, Washington, D.C.",
+      "why": "The dinosaur hall and the Hope Diamond both live under this one roof, and it remains free to walk in without a reservation most days. Go early if you want the fossil hall before the school groups arrive.",
+      "tag": "FREE",
+      "styles": [
+        "Museums",
+        "With kids"
+      ],
+      "hobbies": [
+        "museums"
+      ],
+      "durability": "institution",
+      "priceBand": "free",
+      "timeOfDay": "morning",
+      "durationHours": 2,
+      "bookAhead": false,
+      "evidence": "Confirmed through the museum's own visitor site listing current hours and free admission policy."
+    },
+    {
+      "name": "National Museum of African American History and Culture",
+      "kind": "museum",
+      "area": "National Mall, Washington, D.C.",
+      "why": "This museum tells the full arc of the story from the slave trade through the civil rights movement and beyond, and the lower level history galleries alone are worth setting aside real time for. Book a timed entry pass well ahead, since same day passes disappear within minutes of release.",
+      "tag": "BOOK AHEAD",
+      "styles": [
+        "Museums"
+      ],
+      "hobbies": [
+        "museums"
+      ],
+      "durability": "institution",
+      "priceBand": "free",
+      "timeOfDay": "morning",
+      "durationHours": 3,
+      "bookAhead": true,
+      "evidence": "Confirmed through the museum's own visitor site describing the timed entry pass system and free admission.",
+      "opener": true
+    },
+    {
+      "name": "National Portrait Gallery",
+      "kind": "museum",
+      "area": "Penn Quarter, Washington, D.C.",
+      "why": "Every president looks back at you from a wall here, but the real reason to linger is the glass covered courtyard in the middle of the building, one of the most pleasant quiet spaces in the city. It stays open later than most other Smithsonian buildings, so it is a good pick for an evening visit.",
+      "tag": "FREE",
+      "styles": [
+        "Museums"
+      ],
+      "hobbies": [
+        "museums"
+      ],
+      "durability": "institution",
+      "priceBand": "free",
+      "timeOfDay": "evening",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "evidence": "Confirmed through the museum's own visitor site listing current extended hours and free admission."
+    },
+    {
+      "name": "Hirshhorn Museum",
+      "kind": "museum",
+      "area": "National Mall, Washington, D.C.",
+      "why": "This is the Smithsonian's modern and contemporary art building, a round concrete drum that stands out from the classical museums around it on the Mall. The sculpture garden is being redone, so check ahead if that part is the reason you are going.",
+      "tag": "FREE",
+      "styles": [
+        "Museums"
+      ],
+      "hobbies": [
+        "museums"
+      ],
+      "durability": "institution",
+      "priceBand": "free",
+      "timeOfDay": "afternoon",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "evidence": "Confirmed through the museum's own visitor site listing current hours and the sculpture garden renovation status."
+    },
+    {
+      "name": "National Archives Museum",
+      "kind": "museum",
+      "area": "Penn Quarter, Washington, D.C.",
+      "why": "The actual Declaration of Independence, Constitution, and Bill of Rights sit in the rotunda here, faded but genuinely original rather than facsimiles. Buy a timed entry ticket ahead to skip the line that forms most mornings.",
+      "tag": "BOOK AHEAD",
+      "styles": [
+        "Museums"
+      ],
+      "hobbies": [
+        "museums"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "morning",
+      "durationHours": 1.5,
+      "bookAhead": true,
+      "evidence": "Confirmed through the National Archives' own visitor site describing timed entry tickets and rotunda displays."
+    },
+    {
+      "name": "Library of Congress",
+      "kind": "sight",
+      "area": "Capitol Hill, Washington, D.C.",
+      "why": "The Thomas Jefferson Building is the ornate one, all painted ceilings and gold leaf, and somehow it is still free to walk through with a reserved pass. The reading room view from the gallery above is the single best photo op in the building.",
+      "tag": "BOOK AHEAD",
+      "styles": [
+        "Museums"
+      ],
+      "hobbies": [
+        "museums",
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "free",
+      "timeOfDay": "morning",
+      "durationHours": 1.5,
+      "bookAhead": true,
+      "evidence": "Confirmed through the Library of Congress's own visitor site describing free entry and timed pass requirements."
+    },
+    {
+      "name": "Lincoln Memorial",
+      "kind": "sight",
+      "area": "National Mall, Washington, D.C.",
+      "why": "The seated statue and the view down the reflecting pool toward the Capitol are the image most people already have of this city before they ever visit. Come after dark if you can, since the marble lit up at night with almost no crowd is a different experience entirely.",
+      "tag": "FREE",
+      "styles": [
+        "Museums"
+      ],
+      "hobbies": [
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "free",
+      "timeOfDay": "late",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed through National Park Service visitor information describing free around the clock public access."
+    },
+    {
+      "name": "Jefferson Memorial",
+      "kind": "sight",
+      "area": "Tidal Basin, Washington, D.C.",
+      "why": "This domed memorial sits right across the water from the Lincoln Memorial and gets a fraction of the crowd, especially at night when the columns light up against the dark basin. Combine it with a walk around the water rather than treating it as a quick stop.",
+      "tag": "FREE",
+      "styles": [
+        "Museums"
+      ],
+      "hobbies": [
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "free",
+      "timeOfDay": "late",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed through National Park Service visitor information describing free around the clock public access."
+    },
+    {
+      "name": "Vietnam Veterans Memorial",
+      "kind": "sight",
+      "area": "National Mall, Washington, D.C.",
+      "why": "The black granite wall carved with every name of the dead and missing is quieter and heavier than almost anything else on the Mall, and people still leave letters and small objects at its base. Walk the wall slowly rather than rushing past it toward the Lincoln Memorial next door.",
+      "tag": "FREE",
+      "styles": [
+        "Museums"
+      ],
+      "hobbies": [
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "free",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed through National Park Service visitor information describing the memorial's design and free public access."
+    },
+    {
+      "name": "Ford's Theatre",
+      "kind": "museum",
+      "area": "Penn Quarter, Washington, D.C.",
+      "why": "This is the actual theatre where a president was shot, and the ticket also gets you into the house across the street where he died and the museum tracing the manhunt afterward. Book ahead, since same day tickets are not reliable.",
+      "tag": "BOOK AHEAD",
+      "styles": [
+        "Museums"
+      ],
+      "hobbies": [
+        "museums"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 2,
+      "bookAhead": true,
+      "evidence": "Confirmed through the theatre's own visitor site describing current ticketing and included sites."
+    },
+    {
+      "name": "U.S. Capitol",
+      "kind": "sight",
+      "area": "Capitol Hill, Washington, D.C.",
+      "why": "A free guided tour gets you into the Rotunda and Statuary Hall under that famous dome, and it is worth booking ahead through your representative's office or online rather than showing up and hoping. Arrive well before your slot, since security alone eats real time.",
+      "tag": "BOOK AHEAD",
+      "styles": [
+        "Museums"
+      ],
+      "hobbies": [
+        "museums"
+      ],
+      "durability": "institution",
+      "priceBand": "free",
+      "timeOfDay": "morning",
+      "durationHours": 1.5,
+      "bookAhead": true,
+      "evidence": "Confirmed through the Capitol Visitor Center's own site describing free tours and reservation procedure."
+    },
+    {
+      "name": "National Gallery of Art",
+      "kind": "museum",
+      "area": "National Mall, Washington, D.C.",
+      "why": "Between the classical West Building and the modern East Building, this is the deepest art collection on the Mall and it never charges a cent to walk in. The connecting underground concourse has a good cafe if you need a break between the two halves.",
+      "tag": "FREE",
+      "styles": [
+        "Museums"
+      ],
+      "hobbies": [
+        "museums"
+      ],
+      "durability": "institution",
+      "priceBand": "free",
+      "timeOfDay": "afternoon",
+      "durationHours": 2,
+      "bookAhead": false,
+      "evidence": "Confirmed through the gallery's own visitor site listing current hours and free admission policy."
+    },
+    {
+      "name": "National Museum of American History",
+      "kind": "museum",
+      "area": "National Mall, Washington, D.C.",
+      "why": "The actual flag that inspired the national anthem hangs here alongside a genuinely eclectic mix of everyday American objects, from lunch counters to pop culture artifacts. It pairs easily with the Natural History building right next door, since neither one needs a ticket.",
+      "tag": "FREE",
+      "styles": [
+        "Museums",
+        "With kids"
+      ],
+      "hobbies": [
+        "museums"
+      ],
+      "durability": "institution",
+      "priceBand": "free",
+      "timeOfDay": "afternoon",
+      "durationHours": 2,
+      "bookAhead": false,
+      "evidence": "Confirmed through the museum's own visitor site listing current hours and free admission policy."
+    },
+    {
+      "name": "9:30 Club",
+      "kind": "bar",
+      "area": "U Street Corridor, Washington, D.C.",
+      "why": "This is the room that broke touring acts long before they were famous, and it still books a genuinely wide mix of national touring artists most nights of the week. Check the calendar and buy ahead, since popular shows do sell out.",
+      "tag": "BOOK AHEAD",
+      "styles": [
+        "Nightlife"
+      ],
+      "hobbies": [
+        "music"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "late",
+      "durationHours": 3,
+      "bookAhead": true,
+      "evidence": "Confirmed through the venue's own history page and current concert listings across multiple ticketing platforms."
+    },
+    {
+      "name": "Madam's Organ",
+      "kind": "bar",
+      "area": "Adams Morgan, Washington, D.C.",
+      "why": "Live blues and bluegrass happen here most nights of the week under a room full of taxidermy and instruments, and it has anchored this stretch of Adams Morgan for three decades. Go for the music rather than the food, since the band is the actual reason people come.",
+      "tag": "EVENING",
+      "styles": [
+        "Nightlife"
+      ],
+      "hobbies": [
+        "music"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "evening",
+      "durationHours": 2,
+      "bookAhead": false,
+      "evidence": "Confirmed through current venue listings and reviews describing nightly live music and continued operation."
+    },
+    {
+      "name": "Blues Alley",
+      "kind": "bar",
+      "area": "Georgetown, Washington, D.C.",
+      "why": "This carriage house club calls itself the oldest continuing jazz supper club in the country, and the list of players who have stood on its small stage backs that up. Reserve a table ahead, since seating is genuinely limited.",
+      "tag": "BOOK AHEAD",
+      "styles": [
+        "Nightlife"
+      ],
+      "hobbies": [
+        "music"
+      ],
+      "durability": "institution",
+      "priceBand": "splurge",
+      "timeOfDay": "evening",
+      "durationHours": 2,
+      "bookAhead": true,
+      "evidence": "Confirmed through the club's own site and jazz history sources describing continuous operation since its founding."
+    },
+    {
+      "name": "Howard Theatre",
+      "kind": "bar",
+      "area": "Shaw, Washington, D.C.",
+      "why": "Go go bands built part of their sound in this room after it reopened following the riots that scarred the neighbourhood for a generation, and a renovated version of the theatre now books everything from go go to indie rock. Check the calendar ahead, since the lineup swings genre to genre night by night.",
+      "tag": "BOOK AHEAD",
+      "styles": [
+        "Nightlife"
+      ],
+      "hobbies": [
+        "music"
+      ],
+      "durability": "stable",
+      "priceBand": "mid",
+      "timeOfDay": "evening",
+      "durationHours": 2,
+      "bookAhead": true,
+      "evidence": "Confirmed through historical accounts of the theatre's renovation and current concert listings across ticketing platforms."
+    },
+    {
+      "name": "Wonderland Ballroom",
+      "kind": "bar",
+      "area": "Columbia Heights, Washington, D.C.",
+      "why": "This two floor bar has anchored its corner of Columbia Heights for more than two decades without ever really changing its unpretentious rooftop and patio feel. Go for a weekend brunch or just show up on a weeknight, since it rarely feels like it needs a plan.",
+      "tag": "EVENING",
+      "styles": [
+        "Nightlife"
+      ],
+      "hobbies": [
+        "music"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "evening",
+      "durationHours": 2,
+      "bookAhead": false,
+      "evidence": "Confirmed through current venue listings and press coverage of the bar's recent anniversary and continued operation."
+    },
+    {
+      "name": "Dacha Beer Garden",
+      "kind": "bar",
+      "area": "Shaw, Washington, D.C.",
+      "why": "This is an actual outdoor beer garden with picnic tables and German brews rather than a rooftop bar pretending to be one, and it runs year round rain or shine. Go on a weekend afternoon when the patio is at its fullest and liveliest.",
+      "tag": "EVENING",
+      "styles": [
+        "Nightlife"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "mid",
+      "timeOfDay": "evening",
+      "durationHours": 2,
+      "bookAhead": false,
+      "evidence": "Confirmed through the beer garden's own site listing current hours and continued operation in Shaw."
+    },
+    {
+      "name": "Raven Grill",
+      "kind": "bar",
+      "area": "Mount Pleasant, Washington, D.C.",
+      "why": "This cash only dive has held the same liquor license and the same battered booths since just after Prohibition ended, making it the longest continuously operating bar in the city. Bring cash and lower your expectations for anything beyond a cold can of beer.",
+      "tag": "CHEAP",
+      "styles": [
+        "Nightlife"
+      ],
+      "hobbies": [],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "late",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "evidence": "Confirmed through neighbourhood history reporting and current listings describing continuous operation since the nineteen thirties."
+    },
+    {
+      "name": "Little Miss Whiskey's Golden Dollar",
+      "kind": "bar",
+      "area": "H Street Corridor, Washington, D.C.",
+      "why": "This H Street bar leans into a slightly haunted carnival look, with a jukebox and a back patio that fills up on weekend nights without any cover charge. Go for the atmosphere rather than a quiet conversation, since it gets loud fast.",
+      "tag": "LATE",
+      "styles": [
+        "Nightlife"
+      ],
+      "hobbies": [],
+      "durability": "stable",
+      "priceBand": "cheap",
+      "timeOfDay": "late",
+      "durationHours": 2,
+      "bookAhead": false,
+      "evidence": "Confirmed through current venue listings showing posted hours and continued operation on H Street."
+    },
+    {
+      "name": "The Pug",
+      "kind": "bar",
+      "area": "H Street Corridor, Washington, D.C.",
+      "why": "One of the first bars to open on this stretch of H Street back when the corridor was still mostly boarded up storefronts, this boxing themed dive still refuses to run drink specials or gimmicks. Go for a straightforward beer rather than a cocktail list, since that has never been the point here.",
+      "tag": "LATE",
+      "styles": [
+        "Nightlife"
+      ],
+      "hobbies": [],
+      "durability": "stable",
+      "priceBand": "cheap",
+      "timeOfDay": "late",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "evidence": "Confirmed through current venue listings and neighbourhood history describing its role in H Street's early revival."
+    },
+    {
+      "name": "Tidal Basin Paddle Boats",
+      "kind": "experience",
+      "area": "Tidal Basin, Washington, D.C.",
+      "why": "Pedaling a slow swan boat past the cherry trees and the Jefferson Memorial is the single most photographed thing to do on the water here, though the season and the weather both decide whether it happens on any given day. Reserve online ahead during the spring bloom, since walk up lines get long fast.",
+      "tag": "BOOK AHEAD",
+      "styles": [
+        "Nature",
+        "With kids"
+      ],
+      "hobbies": [
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": true,
+      "evidence": "Confirmed through the boathouse operator's own site listing current rates and seasonal reservation system."
+    },
+    {
+      "name": "Monuments at Night Bike Tour",
+      "kind": "experience",
+      "area": "National Mall, Washington, D.C.",
+      "why": "Seeing the marble monuments lit up after the daytime crowds have gone home changes how they feel entirely, and doing it by bike covers far more ground than walking would in the same evening. Book ahead with one of the established tour operators, since bikes and guides are both limited.",
+      "tag": "BOOK AHEAD",
+      "styles": [
+        "Nightlife"
+      ],
+      "hobbies": [
+        "photo"
+      ],
+      "durability": "stable",
+      "priceBand": "mid",
+      "timeOfDay": "late",
+      "durationHours": 2.5,
+      "bookAhead": true,
+      "evidence": "Confirmed through current tour operator listings describing the evening route and ongoing seasonal availability."
+    },
+    {
+      "name": "International Spy Museum",
+      "kind": "museum",
+      "area": "Penn Quarter, Washington, D.C.",
+      "why": "This private museum leans all the way into its theme, with real espionage artifacts and interactive exhibits that make it one of the more genuinely hands on museums in the city. Buy timed tickets ahead, since it is not one of the free Smithsonian buildings nearby.",
+      "tag": "BOOK AHEAD",
+      "styles": [
+        "Museums",
+        "With kids"
+      ],
+      "hobbies": [
+        "museums"
+      ],
+      "durability": "institution",
+      "priceBand": "splurge",
+      "timeOfDay": "afternoon",
+      "durationHours": 2,
+      "bookAhead": true,
+      "evidence": "Confirmed through the museum's own visitor site describing current ticketing and exhibit offerings."
+    },
+    {
+      "name": "Eastern Market Flea Market",
+      "kind": "market",
+      "area": "Capitol Hill, Washington, D.C.",
+      "why": "Antiques, art, and a genuine flea market crowd take over the street outside Eastern Market every weekend, spilling well past the food stalls inside. Go with cash and time to browse slowly, since haggling is part of the culture here.",
+      "tag": "MORNING",
+      "styles": [
+        "With kids"
+      ],
+      "hobbies": [
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "morning",
+      "durationHours": 2,
+      "bookAhead": false,
+      "evidence": "Confirmed through the market's own site listing current weekend hours and decades of continuous operation.",
+      "opener": true
+    },
+    {
+      "name": "Little Ethiopia Food Tour",
+      "kind": "experience",
+      "area": "U Street and Shaw, Washington, D.C.",
+      "why": "A local guide walks you through several stops in one of the largest Ethiopian communities outside the country itself, explaining the food and the neighbourhood's history between bites. Book ahead, since group size is limited on most departures.",
+      "tag": "BOOK AHEAD",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "mid",
+      "timeOfDay": "afternoon",
+      "durationHours": 2.5,
+      "bookAhead": true,
+      "evidence": "Confirmed through the tour operator's own site describing the route, stops, and current booking availability."
+    },
+    {
+      "name": "Historic Georgetown Walking Tour",
+      "kind": "experience",
+      "area": "Georgetown, Washington, D.C.",
+      "why": "A guide walks the canal, the old stone house, and the townhouses where a young senator and his wife once lived, filling in the stories the plaques never quite tell. Book the daytime version if history interests you more than ghost stories.",
+      "tag": "BOOK AHEAD",
+      "styles": [
+        "Museums"
+      ],
+      "hobbies": [
+        "museums",
+        "photo"
+      ],
+      "durability": "stable",
+      "priceBand": "mid",
+      "timeOfDay": "morning",
+      "durationHours": 2,
+      "bookAhead": true,
+      "evidence": "Confirmed through the tour operator's own site describing the current route and daily departure schedule."
+    },
+    {
+      "name": "Key Bridge Boathouse Kayak Rental",
+      "kind": "experience",
+      "area": "Georgetown waterfront, Washington, D.C.",
+      "why": "Renting a kayak here puts you right on the Potomac under the bridge with a view of Georgetown and the Kennedy Center that most visitors only ever see from a car window. No experience is required, and the staff hand out life jackets and a short safety briefing before you push off.",
+      "tag": "CHEAP",
+      "styles": [
+        "Nature"
+      ],
+      "hobbies": [
+        "photo"
+      ],
+      "durability": "stable",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "evidence": "Confirmed through the boathouse operator's own site listing current rental rates and hours."
+    },
+    {
+      "name": "Capitol Hill Walking Tour",
+      "kind": "experience",
+      "area": "Capitol Hill, Washington, D.C.",
+      "why": "A guide strings together the Capitol grounds, the Supreme Court, and the Library of Congress into one afternoon, which makes far more sense of the neighbourhood than visiting each building cold. Book ahead if you want guaranteed entry into the Capitol itself rather than just the outside story.",
+      "tag": "BOOK AHEAD",
+      "styles": [
+        "Museums"
+      ],
+      "hobbies": [
+        "museums"
+      ],
+      "durability": "stable",
+      "priceBand": "mid",
+      "timeOfDay": "morning",
+      "durationHours": 3,
+      "bookAhead": true,
+      "evidence": "Confirmed through tour operator listings describing the current route, included sites, and booking process."
+    }
+  ],
+  "coverage": {
+    "byStyle": {
+      "Food first": 15,
+      "Nature": 11,
+      "Museums": 17,
+      "Nightlife": 10,
+      "With kids": 8,
+      "no style chip": 0
+    },
+    "byPriceBand": {
+      "mid": 12,
+      "cheap": 20,
+      "free": 20,
+      "splurge": 2
+    },
+    "byDurability": {
+      "institution": 41,
+      "stable": 12,
+      "fragile": 1
+    },
+    "byKind": {
+      "restaurant": 9,
+      "cafe": 3,
+      "market": 2,
+      "shop": 1,
+      "park": 7,
+      "trail": 1,
+      "day-trip": 1,
+      "museum": 10,
+      "sight": 5,
+      "bar": 9,
+      "experience": 6
+    },
+    "byTimeOfDay": {
+      "evening": 11,
+      "afternoon": 18,
+      "morning": 17,
+      "any": 1,
+      "late": 7
+    },
+    "byTag": {
+      "EVENING": 6,
+      "CHEAP": 7,
+      "RAINY DAY": 1,
+      "MORNING": 5,
+      "LATE": 3,
+      "FREE": 17,
+      "DAY TRIP": 1,
+      "BOOK AHEAD": 14
+    },
+    "openers": 6,
+    "bookAhead": 15,
+    "total": 54
+  },
+  "thin": [
+    "Nightlife beyond U Street, Adams Morgan, and H Street dive bars is thin; a distinct currently open Georgetown late night bar beyond Blues Alley did not surface a well documented pick this round.",
+    "Day trip variety is limited to Great Falls; other realistic day trips such as Annapolis or Harpers Ferry were not independently verified this round, so they are left out rather than guessed at.",
+    "Kid focused evening activities are thin outside the Spy Museum and Air and Space Museum, since most of the free Smithsonian buildings close by early evening."
+  ],
+  "dropped_note": "Dropped Full Kee after confirming its Chinatown location closed for a hotel redevelopment, Etete and Amsterdam Falafelshop after confirming both permanently closed, Bohemian Caverns and Rock and Roll Hotel after confirming both closed as music venues, and Right Proper Brewing's Shaw taproom after finding recent reporting that it is moving out of that space."
+}

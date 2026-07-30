@@ -1,0 +1,48 @@
+{
+  "city": "Chicago",
+  "checkedOn": "2026-07-29",
+  "hotels": [
+    {
+      "name": "The Peninsula Chicago",
+      "area": "Streeterville / Magnificent Mile",
+      "priceBand": "luxury",
+      "why": "Top-rated luxury near Millennium Park with polished, attentive service.",
+      "bookAhead": false
+    },
+    {
+      "name": "Viceroy Chicago",
+      "area": "Gold Coast",
+      "priceBand": "luxury",
+      "why": "Indulgent but approachable, historic building with a stylish rooftop.",
+      "bookAhead": false
+    },
+    {
+      "name": "The Langham Chicago",
+      "area": "River North",
+      "priceBand": "luxury",
+      "why": "Housed in a Mies van der Rohe-designed tower on the river, a design landmark in itself.",
+      "bookAhead": false
+    },
+    {
+      "name": "Hotel EMC2",
+      "area": "Streeterville",
+      "priceBand": "mid",
+      "why": "Science-and-curiosity-themed boutique with playful, well-priced rooms.",
+      "bookAhead": false
+    },
+    {
+      "name": "Freehand Chicago",
+      "area": "River North",
+      "priceBand": "budget",
+      "why": "Hip hostel-hotel hybrid with a lively lobby bar in the gallery district.",
+      "bookAhead": false
+    },
+    {
+      "name": "Ohio House Motel",
+      "area": "River North",
+      "priceBand": "budget",
+      "why": "Classic retro motel operating since 1960, a cheap and cheerful downtown-adjacent base.",
+      "bookAhead": false
+    }
+  ]
+}

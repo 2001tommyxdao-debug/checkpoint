@@ -1,0 +1,48 @@
+{
+  "city": "Miami",
+  "checkedOn": "2026-07-29",
+  "hotels": [
+    {
+      "name": "Faena Hotel Miami Beach",
+      "area": "Mid-Beach",
+      "priceBand": "luxury",
+      "why": "Gold-clad, maximalist icon with Damien Hirst and Jeff Koons art throughout the property.",
+      "bookAhead": true
+    },
+    {
+      "name": "The Ritz-Carlton Key Biscayne",
+      "area": "Key Biscayne",
+      "priceBand": "luxury",
+      "why": "Secluded resort feel with a relaxed atmosphere, away from South Beach's crowds and nightlife.",
+      "bookAhead": false
+    },
+    {
+      "name": "EAST Miami",
+      "area": "Brickell",
+      "priceBand": "mid",
+      "why": "Modern tower inside Brickell City Centre, convenient for skyline views and business travel.",
+      "bookAhead": false
+    },
+    {
+      "name": "The Betsy - South Beach",
+      "area": "South Beach",
+      "priceBand": "mid",
+      "why": "Colonial-revival boutique on Ocean Drive with a literary bent, calmer than the neighboring clubs.",
+      "bookAhead": false
+    },
+    {
+      "name": "Room Mate Waldorf Towers",
+      "area": "South Beach",
+      "priceBand": "budget",
+      "why": "Art Deco tower steps from the beach at rates well under the busiest Ocean Drive block.",
+      "bookAhead": false
+    },
+    {
+      "name": "Hampton Inn & Suites Miami-Airport South",
+      "area": "near Miami Airport",
+      "priceBand": "budget",
+      "why": "Reliable budget base with free breakfast and shuttle for early flights or a first/last night.",
+      "bookAhead": false
+    }
+  ]
+}

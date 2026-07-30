@@ -1,0 +1,48 @@
+{
+  "city": "San Francisco",
+  "checkedOn": "2026-07-29",
+  "hotels": [
+    {
+      "name": "HI San Francisco Downtown Hostel",
+      "area": "Union Square/Tenderloin edge",
+      "priceBand": "budget",
+      "why": "Dorm and private rooms a few blocks from Union Square shopping.",
+      "bookAhead": false
+    },
+    {
+      "name": "The Mosser Hotel",
+      "area": "SoMa/Union Square",
+      "priceBand": "budget",
+      "why": "Victorian-building budget boutique close to Moscone Center.",
+      "bookAhead": false
+    },
+    {
+      "name": "Hotel Riu Plaza Fisherman's Wharf",
+      "area": "Fisherman's Wharf",
+      "priceBand": "mid",
+      "why": "Modern high-rise near the bay, popular with families.",
+      "bookAhead": false
+    },
+    {
+      "name": "Argonaut Hotel",
+      "area": "Fisherman's Wharf",
+      "priceBand": "mid",
+      "why": "Nautical-themed boutique housed in a converted 1908 cannery.",
+      "bookAhead": false
+    },
+    {
+      "name": "Taj Campton Place",
+      "area": "Union Square",
+      "priceBand": "luxury",
+      "why": "Century-old elegant hotel with Michelin-starred dining downstairs.",
+      "bookAhead": false
+    },
+    {
+      "name": "Four Seasons Hotel San Francisco",
+      "area": "SoMa",
+      "priceBand": "luxury",
+      "why": "Skyline and bay views with top-tier service near Yerba Buena Gardens.",
+      "bookAhead": true
+    }
+  ]
+}

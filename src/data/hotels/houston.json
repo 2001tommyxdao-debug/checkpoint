@@ -1,0 +1,41 @@
+{
+  "city": "Houston",
+  "checkedOn": "2026-07-29",
+  "hotels": [
+    {
+      "name": "The Post Oak Hotel",
+      "area": "Uptown",
+      "priceBand": "luxury",
+      "why": "Five-star service with a full spa, Houston's most over-the-top address.",
+      "bookAhead": false
+    },
+    {
+      "name": "Hotel ZaZa Houston Museum District",
+      "area": "Museum District",
+      "priceBand": "luxury",
+      "why": "Flamboyant boutique glam near the museums and Hermann Park.",
+      "bookAhead": false
+    },
+    {
+      "name": "Royal Sonesta Houston Galleria",
+      "area": "Galleria",
+      "priceBand": "mid",
+      "why": "Sophisticated 4-star right in the middle of the shopping district.",
+      "bookAhead": false
+    },
+    {
+      "name": "Hotel Daphne",
+      "area": "The Heights",
+      "priceBand": "mid",
+      "why": "Boutique feel matching The Heights' easygoing, local-first energy.",
+      "bookAhead": false
+    },
+    {
+      "name": "Wanderstay Boutique Hotel",
+      "area": "Montrose",
+      "priceBand": "budget",
+      "why": "10-room boutique with a modern, millennial-friendly aesthetic and a fraction of the price of Houston's towers.",
+      "bookAhead": false
+    }
+  ]
+}

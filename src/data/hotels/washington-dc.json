@@ -1,0 +1,48 @@
+{
+  "city": "Washington, D.C.",
+  "checkedOn": "2026-07-29",
+  "hotels": [
+    {
+      "name": "Hotel Harrington",
+      "area": "Downtown/Penn Quarter",
+      "priceBand": "budget",
+      "why": "D.C.'s oldest continuously operating hotel, a no-frills value pick near the Mall.",
+      "bookAhead": false
+    },
+    {
+      "name": "Washington Plaza Hotel",
+      "area": "Logan Circle",
+      "priceBand": "mid",
+      "why": "Spacious rooms and an outdoor pool near the 14th Street corridor.",
+      "bookAhead": false
+    },
+    {
+      "name": "The Hamilton Hotel",
+      "area": "Downtown",
+      "priceBand": "mid",
+      "why": "Historic building blending modern style a few blocks from the White House.",
+      "bookAhead": false
+    },
+    {
+      "name": "Hay-Adams",
+      "area": "Near the White House",
+      "priceBand": "luxury",
+      "why": "Unobstructed North Lawn views from the rooftop Off the Record bar.",
+      "bookAhead": true
+    },
+    {
+      "name": "The Jefferson",
+      "area": "Downtown/Dupont Circle",
+      "priceBand": "luxury",
+      "why": "Quietly excellent, understated elegance with a deep historical pedigree.",
+      "bookAhead": false
+    },
+    {
+      "name": "Park Hyatt Washington DC",
+      "area": "West End",
+      "priceBand": "luxury",
+      "why": "Elegant rooms and top-rated views near Georgetown.",
+      "bookAhead": false
+    }
+  ]
+}

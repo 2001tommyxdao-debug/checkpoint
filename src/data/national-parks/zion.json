@@ -1,0 +1,108 @@
+{
+  "park": "Zion National Park",
+  "states": [
+    "Utah"
+  ],
+  "checkedOn": "2026-07-29",
+  "overview": "Zion is a narrow, red-rock canyon carved by the Virgin River, and its most famous hikes are also its most consequence-heavy: a chain-assisted exposed ridge with a real fall-fatality history and a river-wading slot canyon with a real flash-flood death history. First-time visitors should know the main canyon runs on a mandatory shuttle for most of the year and that summer heat on the canyon floor is intense even though the park sits at elevation.",
+  "importantToKnow": [
+    "Zion Canyon Scenic Drive is closed to private vehicles during shuttle season, which runs roughly early March through late November 2026; visitors park at the Visitor Center or in Springdale and ride the free shuttle, with private vehicles only allowed on the Scenic Drive in the off-season (roughly early January-early March and late November-December).",
+    "Angels Landing requires a separate, mandatory permit won through a lottery on Recreation.gov (seasonal lottery months ahead, plus a day-before lottery) on top of standard park entry; the park issues over 200,000 of these permits a year and enforces the requirement at Scout Lookout.",
+    "The Narrows is a river-wading hike through a slot canyon with a real flash-flood death history; the park closes it whenever the Virgin River's flow exceeds 150 cubic feet per second or the National Weather Service issues a flash flood warning, and closures happen with little notice during monsoon season (a closure occurred as recently as July 18, 2026).",
+    "As of mid-2026 there is also a standing water-quality advisory for harmful cyanobacteria in the North Fork of the Virgin River, so hikers doing the Narrows or river-adjacent trails should avoid submerging in or swallowing river water and keep pets out.",
+    "Summer canyon-floor temperatures regularly reach the high 90s to around 100F with little shade on most trails, while higher plateaus and Kolob Canyons run noticeably cooler; heat-related illness is common, so early starts and extra water matter.",
+    "Late September through late October is generally considered the best overall window (mild temperatures, thinner crowds, more predictable trail access), with May also cited as a comfortable, lower-storm-risk month in summer."
+  ],
+  "hikes": [
+    {
+      "name": "Angels Landing",
+      "trailhead": "Grotto Trailhead",
+      "distanceMiles": 5.4,
+      "type": "out-and-back",
+      "difficulty": "strenuous",
+      "elevationGainFeet": 1488,
+      "estimatedTimeHours": 4,
+      "why": "This is Zion's signature hike for a reason: a narrow sandstone fin with sheer drop-offs on both sides and sweeping canyon views from the summit. It's included over easier alternatives specifically because the permit and exposure framing matters more here than almost anywhere else in the park system.",
+      "importantToKnow": "A separate mandatory permit (won via seasonal or day-before lottery on Recreation.gov) is required beyond Scout Lookout; the final half-mile follows a narrow, chain-assisted ridge with exposed drop-offs of up to 1,000 feet, and the trail has a real history of fall fatalities, so it is not appropriate for anyone uncomfortable with heights or exposed scrambling. The chain section was briefly closed for structural repairs in June 2026 and has since reopened.",
+      "evidence": "NPS official trail and news pages (distance, elevation gain, and permit requirement) cross-checked against AllTrails aggregate data, which reports a somewhat higher elevation-gain figure likely due to differing measurement methodology."
+    },
+    {
+      "name": "The Narrows (Bottom-Up to Big Spring)",
+      "trailhead": "Temple of Sinawava",
+      "distanceMiles": 9.4,
+      "type": "out-and-back",
+      "difficulty": "strenuous",
+      "elevationGainFeet": 334,
+      "estimatedTimeHours": 7,
+      "why": "This is the bottom-up, no-permit version of Zion's other marquee hike: walking in the Virgin River itself between thousand-foot slot canyon walls. It's chosen over the top-down version (which requires a wilderness permit and a shuttle to the trailhead outside the park) because it's achievable as a single day hike for most fit visitors.",
+      "importantToKnow": "No permit is needed for this day-hike version, but this is a genuine flash-flood hazard zone: the park closes the Narrows whenever Virgin River flow exceeds 150 CFS or a flash flood warning is issued, and floods have killed hikers here with little warning even under clear skies overhead. Sturdy footwear with ankle support (or a canyoneering shoe/gear rental) is strongly recommended for the unstable, slippery riverbed, and hikers should check the current flood forecast the morning of the hike.",
+      "evidence": "NPS official 'From the Bottom Up' trail page and flash-flood safety page cross-checked against AllTrails and multiple hiking-guide sites; sources agree closely on distance but diverge more on elevation gain, likely because up-and-down riverbed elevation change is measured differently between the net NPS figure and cumulative-gain trackers."
+    },
+    {
+      "name": "Riverside Walk",
+      "trailhead": "Temple of Sinawava",
+      "distanceMiles": 2.2,
+      "type": "out-and-back",
+      "difficulty": "easy",
+      "elevationGainFeet": 57,
+      "estimatedTimeHours": 1.5,
+      "why": "A paved, nearly flat riverside path that gives non-hikers and families the canyon's narrowing walls and river scenery without any technical difficulty. It's also the approach trail to The Narrows, so it doubles as a good turnaround option for anyone unsure about wading further.",
+      "importantToKnow": "No permit needed beyond park entry; the pavement is irregular in spots with minor drop-offs near the river, and pets are not allowed on this trail.",
+      "evidence": "NPS official trail page cross-checked against AllTrails aggregate data and independent hiking guidebooks, which report closely matching distance and elevation figures."
+    },
+    {
+      "name": "Pa'rus Trail",
+      "trailhead": "Zion Canyon Visitor Center",
+      "distanceMiles": 3.5,
+      "type": "out-and-back",
+      "difficulty": "easy",
+      "elevationGainFeet": 50,
+      "estimatedTimeHours": 1.5,
+      "why": "The only paved, wheelchair- and stroller-friendly trail in the park that also allows bikes and leashed pets, following the Virgin River between the Visitor Center and Canyon Junction. It's the easiest way to see the canyon's iconic peaks without needing the shuttle at all.",
+      "importantToKnow": "No permit needed beyond park entry; flat and paved the entire way, and it is the only Zion trail where dogs are permitted.",
+      "evidence": "NPS official park information sheet cross-checked against AllTrails aggregate data and hiking guidebooks, which show only minor rounding differences in distance."
+    },
+    {
+      "name": "Emerald Pools Trail (Lower to Upper)",
+      "trailhead": "Zion Lodge / Grotto Trailhead",
+      "distanceMiles": 2.4,
+      "type": "out-and-back",
+      "difficulty": "moderate",
+      "elevationGainFeet": 350,
+      "estimatedTimeHours": 2,
+      "why": "A tiered hike to a series of pools and seasonal waterfalls that lets hikers choose their own difficulty ceiling: Lower and Middle Pools are an easy family walk, while continuing to the Upper Pool adds a steeper, moderately strenuous stretch with better payoff views.",
+      "importantToKnow": "No permit needed beyond park entry; this trail complex has a history of multi-year closures from landslides and rockfall (most recently reopening fully in 2020) and a river-crossing bridge near Zion Lodge has been closed in the past, so current access sometimes routes through the Kayenta Trail from the Grotto instead — check the NPS trail-access page the day of your hike.",
+      "evidence": "NPS official Lower, Middle, and Upper Emerald Pools trail pages cross-checked against AllTrails aggregate data and independent hiking guidebooks for the combined distance and elevation gain."
+    },
+    {
+      "name": "Watchman Trail",
+      "trailhead": "Watchman Trailhead (near Zion Canyon Visitor Center)",
+      "distanceMiles": 3.3,
+      "type": "out-and-back",
+      "difficulty": "moderate",
+      "elevationGainFeet": 368,
+      "estimatedTimeHours": 2,
+      "why": "A steady, switchbacking climb to a plateau overlook of the Watchman peak, Springdale, and the lower canyon — a good moderate option for visitors who want a real climb without Angels Landing's exposure or permit requirement. It's also walkable directly from the Visitor Center without needing the shuttle.",
+      "importantToKnow": "No permit needed beyond park entry; the trail has no shade for most of its length and gets very hot in summer afternoons, so an early start is recommended.",
+      "evidence": "NPS official trail page cross-checked against AllTrails and independent trail-logging sites, which report a somewhat higher elevation-gain total, likely depending on whether the optional summit-plateau loop is included."
+    },
+    {
+      "name": "Canyon Overlook Trail",
+      "trailhead": "Canyon Overlook Trailhead, east side of the Zion-Mt. Carmel Tunnel",
+      "distanceMiles": 1,
+      "type": "out-and-back",
+      "difficulty": "moderate",
+      "elevationGainFeet": 163,
+      "estimatedTimeHours": 1,
+      "why": "A short trail with an outsized payoff: sandstone steps and a bit of exposed rock lead to a panoramic overlook of lower Zion Canyon, making it one of the best view-to-effort ratios in the park. It's a good pick for visitors short on time or hiking with kids who still want real canyon views.",
+      "importantToKnow": "No permit needed beyond park entry; some sections run close to unguarded drop-offs and involve short rock scrambling, so it's not ideal for those uncomfortable with heights, and parking at the small trailhead lot fills quickly.",
+      "evidence": "NPS official trail page cross-checked against AllTrails aggregate data and multiple hiking guidebooks, which report closely matching distance and a comparable elevation-gain range."
+    }
+  ],
+  "thin": [
+    "Elevation-gain figures for The Narrows and Watchman Trail vary more between sources than for other hikes in this file (likely due to different measurement methodologies for river-bed and summit-loop elevation change); the NPS official figure was used as the primary number in both cases.",
+    "Current bridge/trail-routing status for the Emerald Pools complex near Zion Lodge could not be pinned to a specific 2026 date; the note about possible rerouting via the Kayenta Trail should be treated as a heads-up to check the day of the hike rather than a confirmed permanent condition.",
+    "Shuttle season start/end dates shift slightly year to year based on park announcements; the dates here reflect the 2026 operating plan as published but should be reconfirmed close to any visit."
+  ],
+  "dropped_note": "Observation Point (which has a complex, still-evolving reroute history after 2019 rockfall) and Hidden Canyon (which has separate permit/closure considerations) were left out rather than guessed at, since verifying their current routing and permit status would have needed more source-checking than time allowed; the seven hikes included here all had two-source agreement on core stats and confirmed current access."
+}

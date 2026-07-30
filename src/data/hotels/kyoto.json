@@ -1,0 +1,93 @@
+{
+  "city": "Kyoto",
+  "checkedOn": "2026-07-29",
+  "hotels": [
+    {
+      "name": "Aman Kyoto",
+      "area": "Northern hills (Takao)",
+      "priceBand": "luxury",
+      "why": "Secluded garden retreat outside the city center; one of the hardest reservations in Japan.",
+      "bookAhead": true
+    },
+    {
+      "name": "Tawaraya",
+      "area": "Nakagyo",
+      "priceBand": "luxury",
+      "why": "300-year-old ryokan widely considered one of Japan's most legendary traditional inns.",
+      "bookAhead": true
+    },
+    {
+      "name": "Four Seasons Hotel Kyoto",
+      "area": "Higashiyama",
+      "priceBand": "luxury",
+      "why": "Pond-garden estate a short walk from Kyoto's temple district.",
+      "bookAhead": false
+    },
+    {
+      "name": "Dusit Thani Kyoto",
+      "area": "Near Kyoto Station",
+      "priceBand": "mid",
+      "why": "First Dusit property in Japan, spacious rooms at relatively approachable luxury rates.",
+      "bookAhead": false
+    },
+    {
+      "name": "ASAI Kyoto",
+      "area": "Midway Kyoto Station to downtown",
+      "priceBand": "budget",
+      "why": "Compact, design-forward rooms priced well below $100 with a central location.",
+      "bookAhead": false
+    },
+    {
+      "name": "Momoyama Ryokan",
+      "area": "Fushimi",
+      "priceBand": "budget",
+      "why": "Small family-run inn near Fushimi Inari Shrine.",
+      "bookAhead": false
+    },
+    {
+      "name": "The Ritz-Carlton, Kyoto",
+      "area": "city centre",
+      "priceBand": "luxury",
+      "why": "The best Marriott redemption in Japan. Sakura and foliage cash rates crater the math in your favor.",
+      "bookAhead": true,
+      "priceEstimate": "$1,500-2,500/night (award-chart estimate, not live)",
+      "source": "marriott loyalty program award chart"
+    },
+    {
+      "name": "Moxy Kyoto Nijo",
+      "area": "city centre",
+      "priceBand": "budget",
+      "why": "Value play near Nijo Castle; in sakura season cash triples and this becomes 1c+.",
+      "bookAhead": false,
+      "priceEstimate": "$200-300/night (award-chart estimate, not live)",
+      "source": "marriott loyalty program award chart"
+    },
+    {
+      "name": "Park Hyatt Kyoto",
+      "area": "city centre",
+      "priceBand": "luxury",
+      "why": "Ryokan-scale 70-room hideaway below Kiyomizu-dera; the most requested Hyatt award on earth and still 35k in low season.",
+      "bookAhead": true,
+      "priceEstimate": "$1,700/night (award-chart estimate, not live)",
+      "source": "hyatt loyalty program award chart"
+    },
+    {
+      "name": "Hyatt Place Kyoto",
+      "area": "city centre",
+      "priceBand": "budget",
+      "why": "Cat 3 value floor - redeem in peak sakura and autumn weeks when Kyoto cash rates triple.",
+      "bookAhead": false,
+      "priceEstimate": "$220/night (award-chart estimate, not live)",
+      "source": "hyatt loyalty program award chart"
+    },
+    {
+      "name": "Six Senses Kyoto",
+      "area": "city centre",
+      "priceBand": "luxury",
+      "why": "IHG's flagship Japan luxury play - stack the 4th-night-free benefit to drop effective cost ~25%.",
+      "bookAhead": true,
+      "priceEstimate": "$1,000/night (award-chart estimate, not live)",
+      "source": "ihg loyalty program award chart"
+    }
+  ]
+}

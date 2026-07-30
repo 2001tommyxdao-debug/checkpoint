@@ -1,0 +1,106 @@
+{
+  "park": "Arches National Park",
+  "states": [
+    "Utah"
+  ],
+  "checkedOn": "2026-07-29",
+  "overview": "Arches protects the highest concentration of natural sandstone arches in the world, packed into a small, easily-driven loop near Moab, Utah, which makes it one of the most accessible red-rock parks for a first-time visitor. Most of the marquee hikes are short by national-park standards, but they run across exposed slickrock with essentially no shade, so timing a visit around the cooler hours and cooler seasons matters more here than the mileage numbers suggest.",
+  "importantToKnow": [
+    "Arches used a mandatory timed-entry vehicle reservation system in recent years, but as of a February 18, 2026 NPS announcement it will not require timed-entry reservations for the 2026 season; visitors can enter at any time during operating hours, though NPS still recommends arriving before 8am or after 3pm to avoid congestion, and the park says it will reintroduce traffic-management measures if conditions warrant, so this could change again.",
+    "Summer (June-August) regularly brings 90-100+F days with almost no natural shade on the park's slickrock trails, including Delicate Arch and Devils Garden; NPS explicitly warns that midday heat makes strenuous hiking dangerous and recommends early starts and extra water.",
+    "Spring (April-May) and fall (September-October) are the most comfortable hiking windows, with daytime highs typically in the 60s-80s F, and are generally considered the best overall times to visit; late-summer monsoon storms (July-September) can also bring sudden, localized flash flooding in washes and canyon sections across the park.",
+    "The separate Fiery Furnace area (a maze-like slickrock canyon not included among the hikes below) requires its own permit or ranger-guided reservation year-round, on top of standard park entry, and is easy to get lost in without one.",
+    "Natural arches are not permanent: Wall Arch, once one of the park's larger arches, collapsed overnight in August 2008, and a section of Landscape Arch fell in 1991; the arches included in this file have no current reports of instability, but erosion is an ongoing, unpredictable process here."
+  ],
+  "hikes": [
+    {
+      "name": "Delicate Arch",
+      "trailhead": "Wolfe Ranch",
+      "distanceMiles": 3,
+      "type": "out-and-back",
+      "difficulty": "strenuous",
+      "elevationGainFeet": 480,
+      "estimatedTimeHours": 2.5,
+      "why": "This is the park's single most iconic feature and the hike most first-time visitors are actually asking about when they say they want to see 'the arch.' It's included instead of the easier roadside viewpoint alternative because standing under the freestanding arch itself is a genuinely different experience from viewing it from a distance.",
+      "importantToKnow": "The trail climbs steadily up open slickrock with no shade and a real drop-off along a rock ledge near the arch; NPS notes rangers frequently rescue hikers who underestimated the difficulty, especially in summer heat, and the small Wolfe Ranch parking lot fills early on busy days.",
+      "evidence": "NPS official Delicate Arch trail page (distance, elevation gain, trailhead) cross-checked against AllTrails aggregate data, which reports a slightly longer distance and higher elevation figure, likely from GPS-tracked variance rather than a different route."
+    },
+    {
+      "name": "Balanced Rock",
+      "trailhead": "Balanced Rock Trailhead (main park road, about 9.2 miles from the entrance)",
+      "distanceMiles": 0.3,
+      "type": "loop",
+      "difficulty": "easy",
+      "elevationGainFeet": 42,
+      "estimatedTimeHours": 0.5,
+      "why": "A five-minute, mostly paved loop around one of the park's most recognizable roadside formations, useful as a quick leg-stretch or an option for visitors with limited mobility or time. It's a lower-commitment alternative to Park Avenue for a first easy stop.",
+      "importantToKnow": "The first stretch is flat and paved, but the rest of the loop has slopes and uneven, rocky ground around the formation; there is no shade.",
+      "evidence": "NPS official Balanced Rock page confirms the 0.3-mile roundtrip distance, cross-checked against AllTrails aggregate data for elevation gain and estimated time."
+    },
+    {
+      "name": "Park Avenue",
+      "trailhead": "Park Avenue Viewpoint",
+      "distanceMiles": 1.8,
+      "type": "out-and-back",
+      "difficulty": "moderate",
+      "elevationGainFeet": 322,
+      "estimatedTimeHours": 1,
+      "why": "Usually one of the first stops inside the park, this walk drops hikers down among towering rock fins that most visitors otherwise only see from the road above, for very little added time. It's a good moderate warm-up before tackling a longer hike later in the day.",
+      "importantToKnow": "The paved viewpoint section is wheelchair accessible, but continuing down into the wash involves a long flight of stairs and walking on sand and uneven rock, which is why NPS rates the full roundtrip as moderate rather than easy.",
+      "evidence": "NPS official Park Avenue trailhead page cross-checked against AllTrails aggregate data; both agree closely on the 1.8-mile distance, with only a minor difference in the elevation-gain figure."
+    },
+    {
+      "name": "Windows Section",
+      "trailhead": "The Windows Section Trailhead",
+      "distanceMiles": 1,
+      "type": "loop",
+      "difficulty": "easy",
+      "elevationGainFeet": 99,
+      "estimatedTimeHours": 0.75,
+      "why": "One trailhead, one short walk, three big arches (North Window, South Window, and Turret Arch), making it the most arch-per-mile hike in the park. It's a better use of limited time than driving to each viewpoint separately.",
+      "importantToKnow": "The main gravel loop is easy and well-marked, but there is an optional longer primitive-trail return with minimal markers that is easy to lose track of; there is no shade at the trailhead or along the route.",
+      "evidence": "NPS official Windows Section trailhead page cross-checked against AllTrails aggregate data for the Windows Loop trail, which reports a shorter individual-segment distance consistent with the same overall route."
+    },
+    {
+      "name": "Double Arch",
+      "trailhead": "The Windows Section Trailhead (Double Arch parking area)",
+      "distanceMiles": 0.6,
+      "type": "out-and-back",
+      "difficulty": "easy",
+      "elevationGainFeet": 30,
+      "estimatedTimeHours": 0.4,
+      "why": "The tallest arch in the park and a short, flat walk from the same parking area as the Windows loop, so it pairs naturally with that hike rather than requiring a separate stop. It rewards very little walking with one of the park's most dramatic formations.",
+      "importantToKnow": "The trail is flat and easy up to the base of the arch, but scrambling further underneath or around it is optional and gets steeper and less stable; no shade along the route.",
+      "evidence": "NPS official Double Arch trail page cross-checked against AllTrails aggregate data; both sources agree closely on the 0.6-mile roundtrip distance."
+    },
+    {
+      "name": "Landscape Arch",
+      "trailhead": "Devils Garden Trailhead",
+      "distanceMiles": 1.8,
+      "type": "out-and-back",
+      "difficulty": "easy",
+      "elevationGainFeet": 40,
+      "estimatedTimeHours": 0.75,
+      "why": "A flat, hard-packed walk to the longest natural arch in North America, chosen over continuing further into Devils Garden for visitors who want the single best payoff without the scrambling that starts past this point. It also works as a turnaround option if the full Devils Garden trail looks too strenuous once underway.",
+      "importantToKnow": "The trail is mostly flat and barrier-free, but the final stretch just before the arch has a steeper, sandier slope; dogs are not permitted on this trail, and there is no shade.",
+      "evidence": "NPS official Landscape Arch trail page cross-checked against AllTrails aggregate data; both agree closely on distance and estimated time, though AllTrails reports a notably higher elevation-gain figure, likely from GPS noise on the largely flat terrain."
+    },
+    {
+      "name": "Devils Garden to Double O Arch",
+      "trailhead": "Devils Garden Trailhead",
+      "distanceMiles": 4,
+      "type": "out-and-back",
+      "difficulty": "strenuous",
+      "elevationGainFeet": 275,
+      "estimatedTimeHours": 2.5,
+      "why": "This extends past Landscape Arch to Double O Arch for hikers who want a real, varied day hike rather than a short stroll, passing several additional named arches along the way. It's the more achievable strenuous option compared to continuing onto the full primitive loop past Double O Arch, which adds narrow ledges and route-finding.",
+      "importantToKnow": "Past Landscape Arch the trail turns rougher and steeper, with short scrambles over slickrock and less shade or trail marking than the first mile; NPS rates this segment strenuous, and it should not be confused with the easy walk to Landscape Arch alone.",
+      "evidence": "NPS official Devils Garden trailhead page cross-checked against AllTrails aggregate data; both sources report closely matching roundtrip distance and elevation gain to Double O Arch."
+    }
+  ],
+  "thin": [
+    "Estimated hiking times for the shorter Windows Section, Double Arch, and Landscape Arch hikes were interpolated from NPS-published ranges (e.g. 30-60 minutes) rather than a single precise NPS figure, since NPS publishes time as a range rather than a point estimate for these trails.",
+    "Elevation-gain figures for Landscape Arch and Delicate Arch vary more between NPS and AllTrails than for the other hikes in this file; the NPS official figure was used as the primary number in both cases, with the discrepancy noted per-hike above."
+  ],
+  "dropped_note": "Fiery Furnace was deliberately left out even though it is currently accessible, because it requires its own separate permit or ranger-guided reservation (distinct from general park entry), lacks a fixed, marked trail, and its maze-like route made verifying a single stable distance/elevation figure unreliable; it is mentioned only as a park-level note above rather than as a hike entry."
+}

@@ -1,0 +1,1963 @@
+{
+  "city": "Ho Chi Minh City",
+  "country": "Vietnam",
+  "checkedOn": "2026-07-29",
+  "entries": [
+    {
+      "name": "Bến Thành Market",
+      "kind": "market",
+      "area": "District 1, city centre, at the Le Loi and Ham Nghi intersection",
+      "why": "Come for the food stalls rather than the souvenir aisles, which are where the hard selling lives. Go early, before the heat and the crowds arrive.",
+      "tag": "MORNING",
+      "styles": [
+        "Food first",
+        "With kids"
+      ],
+      "hobbies": [
+        "food",
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "morning",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "opener": true,
+      "evidence": "Confirmed open and operating daily in District 1 at the Le Loi/Ham Nghi intersection by multiple current HCMC travel guides updated for this year; French-colonial construction and the food-stall section are consistently documented. The claim that it functions as a morning restaurant-supply market was not supported and has been removed."
+    },
+    {
+      "name": "Bình Tây Market",
+      "kind": "market",
+      "area": "Thap Muoi street, Chợ Lớn, formerly District 6",
+      "why": "Come here rather than the central market if you want to browse without being sold to, since the trade is wholesale and the vendors are stocking shops rather than courting tourists. The courtyard building is worth the trip on its own.",
+      "tag": "MORNING",
+      "styles": [
+        "Food first",
+        "With kids"
+      ],
+      "hobbies": [
+        "food",
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "morning",
+      "durationHours": 2,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Merged from two research passes. Confirmed at 57A Tháp Mười in the former District 6, Chợ Lớn, operating daily from early morning, by current travel guides, 2026-dated listings and a Vietnam Airlines destination page; founded in the colonial era by the merchant Quách Đàm, restored, and still one of the city's main wholesale hubs. Some guides report a Sunday closure, so check before a Sunday visit. The courtyard food-stall claim could not be confirmed and was removed."
+    },
+    {
+      "name": "Hồ Thị Kỳ Flower Market and Food Street",
+      "kind": "market",
+      "area": "Hồ Thị Kỳ street, formerly District 10, near Le Hong Phong",
+      "why": "Vietnamese Cambodian families resettled this alley and the cooking still shows it, which you will not get in the tourist food streets. The flowers move through in the small hours and the grills run from the afternoon deep into the night, so pick your version of it.",
+      "tag": "LATE",
+      "styles": [
+        "Food first",
+        "Nightlife"
+      ],
+      "hobbies": [
+        "food",
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "late",
+      "durationHours": 2,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Merged from two research passes covering the same site. Confirmed as a wholesale flower market trading around the clock with heaviest activity in the small hours, and an adjoining food alley opening in the afternoon and running late, by Vietnam News and VietnamNet reporting, current Vietnamese tourism guides and 2026 review listings. Cambodian dishes such as bún num bo choc are documented as brought by Vietnamese returnees from Cambodia; the specific attribution to flight from the Khmer Rouge was not confirmed and has been softened."
+    },
+    {
+      "name": "Vĩnh Khánh Street",
+      "kind": "neighbourhood",
+      "area": "District 4, across the canal from District 1, between Ben Van Don and Ton Dan",
+      "why": "A whole street of snail and shellfish joints, which is why I name the street and not one shopfront. Individual places rotate, the strip does not, so pick the busiest and you cannot go far wrong.",
+      "tag": "LATE",
+      "styles": [
+        "Food first",
+        "Nightlife"
+      ],
+      "hobbies": [
+        "food",
+        "photo"
+      ],
+      "durability": "stable",
+      "priceBand": "cheap",
+      "timeOfDay": "late",
+      "durationHours": 2.5,
+      "bookAhead": false,
+      "opener": true,
+      "evidence": "Merged from three research passes. Confirmed as the city's ốc (snail and shellfish) eating street in District 4 by Saigoneer reporting, Rusty Compass, Vinpearl, independent food writers and District 4 local guides, with recent video documentation of it trading at night; the best-known stall, Ốc Oanh, carries a recent MICHELIN Bib Gourmand listing. Durability held at stable rather than institution: it was formally designated a food street only recently, and the fullest reporting on the strip dates from 2016 to 2018."
+    },
+    {
+      "name": "Bánh Mì Hòa Mã",
+      "kind": "cafe",
+      "area": "Cao Thắng, District 3",
+      "why": "Served in a sizzling skillet with the bread on the side rather than wrapped as a sandwich. Come hungry and early, because it stops when the morning does.",
+      "tag": "MORNING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "morning",
+      "durationHours": 0.75,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed at 53 Cao Thắng, District 3, trading since the late nineteen fifties, by Thanh Niên reporting, Saigoneer and current food guides; the skillet service with bread on the side and the breakfast-only morning hours are documented. The claim about predating the wrapped sandwich is contested and was removed."
+    },
+    {
+      "name": "Bánh Mì Huỳnh Hoa",
+      "kind": "shop",
+      "area": "Lê Thị Riêng, District 1",
+      "why": "Absurdly overloaded with cold cuts and pâté, and yes there is always a queue, but the sandwich justifies it in a way most famous ones do not. Get it to go and eat it standing up.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "cheap",
+      "timeOfDay": "any",
+      "durationHours": 0.5,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed at 26 Lê Thị Riêng, District 1, still trading, by a review platform listing updated within the past month plus Tripadvisor and food-media coverage; operating since the late nineteen eighties, and the heavy cold-cut and pâté filling and the habitual queue are consistently reported."
+    },
+    {
+      "name": "Như Lan",
+      "kind": "shop",
+      "area": "Hàm Nghi, District 1",
+      "why": "Bakery, deli counter and canteen at once, so it is where I go when the group wants different things and nobody wants to argue. The bread comes out of its own kitchen, which is the whole difference.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "cheap",
+      "timeOfDay": "any",
+      "durationHours": 1,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed at 64-66-68 Hàm Nghi, District 1, by the business's own contact page and official account, plus Thanh Niên coverage of the founder and regional food writing; family bakery since the late nineteen sixties, baking its own bread and running a deli and hot-food counter alongside."
+    },
+    {
+      "name": "Phở Hòa Pasteur",
+      "kind": "restaurant",
+      "area": "Pasteur, District 3",
+      "why": "The convenient one if you are staying central, and it has held its standard long enough that I stopped resenting its fame. Southern-style, with the herb plate that comes alongside.",
+      "tag": "MORNING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "morning",
+      "durationHours": 1,
+      "bookAhead": false,
+      "opener": true,
+      "evidence": "Confirmed at 260C Pasteur, District 3, with a current Michelin Guide Bib Gourmand entry and recent Vietnamese press coverage; trading since the late nineteen sixties, southern-style broth with a wide range of beef cuts. The specific mention of quẩy was unconfirmed and removed."
+    },
+    {
+      "name": "Cơm Tấm Ba Ghiền",
+      "kind": "restaurant",
+      "area": "Đặng Văn Ngữ, Phú Nhuận",
+      "why": "The grilled pork chop arrives comically large and charcoal-smoky, big enough to cover the plate it comes on. Worth leaving the centre for, which most visitors never do.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed at 84 Đặng Văn Ngữ, Phú Nhuận, by a Michelin Guide listing carried into the current Vietnam guide and by VnExpress, Thanh Niên and Dân Trí reporting; family business since the mid nineteen nineties, known for an outsized charcoal-grilled rib. The claim that it is the benchmark other broken-rice shops are judged against was editorial and removed."
+    },
+    {
+      "name": "Bánh Xèo 46A",
+      "kind": "restaurant",
+      "area": "Đinh Công Tráng, Tân Định, District 1",
+      "why": "Crisp turmeric crepes cooked to order with prawn, and the pleasure is in wrapping them properly in the herbs and greens before you dip. Order conservatively, they are richer than they look.",
+      "tag": "EVENING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "evening",
+      "durationHours": 1.25,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed at 46A Đinh Công Tráng, Tân Định Ward, District 1 (the original entry misspelled the street as Đinh Công Trạng) via a Michelin Bib Gourmand listing in consecutive recent years and the restaurant's own Facebook notice of reopening after Lunar New Year this year, so it is currently trading. Generations of family operation are documented. Unverified seating-layout advice was removed."
+    },
+    {
+      "name": "Chèo Leo",
+      "kind": "cafe",
+      "area": "Alley off Nguyễn Thiện Thuật, District 3",
+      "why": "Coffee still brewed in cloth filters and kept hot in clay pots over charcoal, a method almost everywhere else abandoned for machines. Sit down in the alley and let it be slow.",
+      "tag": "MORNING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food",
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "morning",
+      "durationHours": 1,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed in an alley off Nguyễn Thiện Thuật, District 3, by Vietnamese press coverage describing it as one of Saigon's oldest surviving cafes, founded in the late nineteen thirties and now run by the founder's daughters, still using cloth-filter coffee kept warm in clay pots. The claimed New York Times coverage could not be verified and has been dropped from the evidence."
+    },
+    {
+      "name": "Hủ Tiếu Nam Vang Nhân Quán",
+      "kind": "restaurant",
+      "area": "District 3, branches on Cách Mạng Tháng 8 and Nguyễn Thị Minh Khai",
+      "why": "A long-running Phnom Penh style noodle house where the broth is simmered from bones and the bowl arrives loaded with pork, offal and shrimp. A better use of a morning than another bowl of phở.",
+      "tag": "MORNING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "cheap",
+      "timeOfDay": "morning",
+      "durationHours": 1,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed via the restaurant's own site and Facebook page plus Vietnamese food-guide roundups and Foody/riviu listings: operating since the early nineties, District 3 addresses at Cách Mạng Tháng 8 and Nguyễn Thị Minh Khai."
+    },
+    {
+      "name": "Cục Gạch Quán",
+      "kind": "restaurant",
+      "area": "Đặng Tất, Tân Định, District 1",
+      "why": "Vietnamese home cooking served in old French villas with a fish pond and a garden, and the menu changes from day to day rather than sitting still. Braises and stir-fried vegetables are the register, not restaurant showpieces.",
+      "tag": "BOOK AHEAD",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "mid",
+      "timeOfDay": "evening",
+      "durationHours": 2,
+      "bookAhead": true,
+      "opener": false,
+      "evidence": "Confirmed on the MICHELIN Guide site as a current Bib Gourmand entry in the Vietnam selection, address Đặng Tất, Tân Định; villa setting and daily-changing home-style menu corroborated by independent review coverage."
+    },
+    {
+      "name": "Anan Saigon",
+      "kind": "restaurant",
+      "area": "Tôn Thất Đạm market street, District 1",
+      "why": "The splurge I actually defend, because the cooking argues with Vietnamese street dishes instead of just plating them prettily, and it sits on a working old-market lane rather than hiding from one. Chef-led, so it is worth checking what it has become before you commit.",
+      "tag": "BOOK AHEAD",
+      "styles": [
+        "Food first",
+        "Nightlife"
+      ],
+      "hobbies": [
+        "food",
+        "wine"
+      ],
+      "durability": "stable",
+      "priceBand": "splurge",
+      "timeOfDay": "evening",
+      "durationHours": 2.5,
+      "bookAhead": true,
+      "opener": false,
+      "evidence": "Confirmed on the MICHELIN Guide site: one star, retained in the current Vietnam selection, plus a Michelin editorial profile of chef Peter Cuong Franklin; address on Tôn Thất Đạm at the Chợ Cũ old market confirmed by the restaurant's own site."
+    },
+    {
+      "name": "Bui Vien Walking Street",
+      "kind": "neighbourhood",
+      "area": "Pham Ngu Lao, District 1",
+      "why": "I send people here knowing they might hate it, because the loud version of Saigon is worth seeing before you decide you want the quiet one. It is closed to traffic on weekend evenings, which is when to walk it end to end and then move on.",
+      "tag": "LATE",
+      "styles": [
+        "Nightlife"
+      ],
+      "hobbies": [
+        "food",
+        "music",
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "late",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed by current Tripadvisor listings and multiple travel guides as the city's backpacker nightlife street in Pham Ngu Lao; weekend-evening pedestrianisation window confirmed by guide coverage. A public street, not a business."
+    },
+    {
+      "name": "Ton That Dam Street",
+      "kind": "neighbourhood",
+      "area": "District 1, at the Chợ Cũ old market",
+      "why": "This is where I go when I want a good drink without committing to a venue, because the old apartment block partway along the street hides cafes and bars up narrow stairs. You can change your mind between floors.",
+      "tag": "EVENING",
+      "styles": [
+        "Nightlife",
+        "Food first"
+      ],
+      "hobbies": [
+        "food",
+        "music",
+        "photo"
+      ],
+      "durability": "stable",
+      "priceBand": "mid",
+      "timeOfDay": "evening",
+      "durationHours": 2.5,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed by Vietnam Coracle's guide to the cafe apartment at Ton That Dam and by Saigoneer's history of the street's Chợ Cũ, plus current listings for bars inside the building. Note the old street market itself has been progressively cleared, so treat the bars, not the market, as the draw."
+    },
+    {
+      "name": "Saigon Japan Town, Le Thanh Ton and Thai Van Lung alleys",
+      "kind": "neighbourhood",
+      "area": "Ben Nghe, District 1",
+      "why": "The lantern-lit alleys off Le Thanh Ton and Thai Van Lung are my answer when someone wants a drink and a conversation rather than a scene. A resident Japanese community keeps the izakayas honest, and nobody minds if you eat late and slowly.",
+      "tag": "LATE",
+      "styles": [
+        "Nightlife",
+        "Food first"
+      ],
+      "hobbies": [
+        "food",
+        "music"
+      ],
+      "durability": "stable",
+      "priceBand": "mid",
+      "timeOfDay": "late",
+      "durationHours": 2.5,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed by TheSmartLocal Vietnam's Japan Town guide, Vietcetera's izakaya roundup and VinWonders' destination page: a Japanese enclave clustered in the lanes between Le Thanh Ton and Thai Van Lung in District 1. Downgraded from institution, since the enclave took its current form only in the last decade or so."
+    },
+    {
+      "name": "Thao Dien",
+      "kind": "neighbourhood",
+      "area": "Thao Dien, An Khanh ward in Thu Duc, across the Saigon River from the centre",
+      "why": "Across the river the drinking gets taken more seriously, so this is where I point people who want cocktails, wine or craft beer and a conversation instead of a dance floor. The lanes run down to the river and the pace drops the moment you cross, so come for an evening rather than a dart over and back.",
+      "tag": "EVENING",
+      "styles": [
+        "Nightlife",
+        "Food first",
+        "Nature"
+      ],
+      "hobbies": [
+        "food",
+        "wine",
+        "music",
+        "photo"
+      ],
+      "durability": "stable",
+      "priceBand": "mid",
+      "timeOfDay": "evening",
+      "durationHours": 3,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Merged from two research passes. Confirmed by an English Wikipedia entry and current neighbourhood guides (Living in Vietnam, Hive Life, local Thao Dien guides): a riverside area with a long-established international presence, wine bars, speakeasies and craft beer taprooms. The area label District 2 was corrected, since District 2 was dissolved into Thu Duc in 2021 and Thao Dien was folded into An Khanh ward in the 2025 reorganisation, so signage and addresses may not say Thao Dien. Durability held at stable, since this is a recently developed scene; references to studios and a spa tag were removed as unverified."
+    },
+    {
+      "name": "Acoustic Bar - Ngo Thoi Nhiem",
+      "kind": "bar",
+      "area": "District 3, down a lane off Ngo Thoi Nhiem",
+      "why": "A long-established live music room where house bands and guest singers work through Vietnamese and international sets most nights of the week. Turn up well before the band starts if you care about seeing the stage, and expect it loud and smoky.",
+      "tag": "EVENING",
+      "styles": [
+        "Nightlife"
+      ],
+      "hobbies": [
+        "music"
+      ],
+      "durability": "stable",
+      "priceBand": "mid",
+      "timeOfDay": "evening",
+      "durationHours": 2.5,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed by the venue's active Facebook page, current Tripadvisor and Trip.com listings and 2026 Saigon live-music roundups: address on Ngo Thoi Nhiem in District 3, open evenings with live sets later in the night, trading since the late two-thousands. Reviews are the source for the noise and cigarette smoke."
+    },
+    {
+      "name": "Yoko Cafe",
+      "kind": "bar",
+      "area": "Nguyen Thi Dieu, District 3",
+      "why": "A small evening music venue where local and visiting bands play sets in the middle of the night rather than background sound. There is usually a cover, so treat it as going to a gig rather than dropping in for a drink.",
+      "tag": "EVENING",
+      "styles": [
+        "Nightlife"
+      ],
+      "hobbies": [
+        "music"
+      ],
+      "durability": "stable",
+      "priceBand": "mid",
+      "timeOfDay": "evening",
+      "durationHours": 2.5,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed by current Tripadvisor and local listing pages, an active Instagram account, and a Frommers nightlife entry: address on Nguyen Thi Dieu in District 3, evening opening with live bands most nights and a cover charge. Its founding date could not be verified, so no age claim is made."
+    },
+    {
+      "name": "Carmen Bar",
+      "kind": "bar",
+      "area": "Ly Tu Trong, Ben Nghe, District 1",
+      "why": "A Spanish-styled room given over to live Latin music, with a house band and rotating singers working the same stage night after night. Go for the room and the singers rather than the drinks list, and go before midnight because that is when it stops.",
+      "tag": "EVENING",
+      "styles": [
+        "Nightlife"
+      ],
+      "hobbies": [
+        "music",
+        "wine"
+      ],
+      "durability": "stable",
+      "priceBand": "mid",
+      "timeOfDay": "evening",
+      "durationHours": 2,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed by current Tripadvisor reviews, Foursquare and Saigon bar guides: Ly Tu Trong address in Ben Nghe ward, District 1, live Latin house band nightly from late evening until around midnight, in operation for over two decades. The 'cellar' description could not be verified and was removed."
+    },
+    {
+      "name": "Saigon Saigon Rooftop Bar",
+      "kind": "bar",
+      "area": "Lam Son Square, District 1, on the upper floor of the Caravelle hotel",
+      "why": "Of all the rooftops selling a view, this is the one with a live band every night and a long history behind it rather than a bottle service menu. Open-air tables and a breezy verandah, and it was drawing people up here long before the taller terraces existed.",
+      "tag": "EVENING",
+      "styles": [
+        "Nightlife"
+      ],
+      "hobbies": [
+        "music",
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "splurge",
+      "timeOfDay": "evening",
+      "durationHours": 2,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed on the Caravelle hotel's own bar pages, which describe nightly live music and the bar's decades-long history, and on Tripadvisor and rooftop-bar guide listings carrying reviews into 2026. Address confirmed as Lam Son Square."
+    },
+    {
+      "name": "Layla - Eatery & Bar",
+      "kind": "bar",
+      "area": "Dong Du Street, Ben Nghe, District 1",
+      "why": "Upstairs in a classic late-colonial building, with a very long bar, creative cocktails and food that holds its own alongside them. Windows look out through old trees toward the historic buildings on Dong Khoi, which makes it a good landing spot after wandering the streets below.",
+      "tag": "EVENING",
+      "styles": [
+        "Nightlife",
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "mid",
+      "timeOfDay": "evening",
+      "durationHours": 2,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Address corrected: Rusty Compass and multiple listing sites place it on the second floor at 63 Dong Du, Ben Nghe, District 1, NOT Ton That Dam as originally claimed. Opening at the end of 2016 confirmed by Rusty Compass. Still trading: Tripadvisor carries a review from February 2026, and current opening hours are listed."
+    },
+    {
+      "name": "Drinking & Healing",
+      "kind": "bar",
+      "area": "Ho Tung Mau, Nguyen Thai Binh, District 1",
+      "why": "A cocktail bar upstairs in an old colonial house, all exposed brick, dim light and a towering back bar. The gimmick of prescriptions and healer bartenders wears off quickly, the technique behind the drinks does not, and there is a serious list of barrel-aged and locally sourced work behind it.",
+      "tag": "BOOK AHEAD",
+      "styles": [
+        "Nightlife"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "splurge",
+      "timeOfDay": "late",
+      "durationHours": 2,
+      "bookAhead": true,
+      "opener": false,
+      "evidence": "Address confirmed by the World's 50 Best Discovery listing as 25 Ho Tung Mau, Nguyen Thai Binh Ward, District 1. Opened September 2018 per Saigoneer, and named on the Asia's 50 Best Bars extended list in 2024 per VnExpress International. Durability upgraded from fragile to stable on the strength of that run."
+    },
+    {
+      "name": "Tao Dan Park",
+      "kind": "park",
+      "area": "District 1, immediately beside the Independence Palace grounds",
+      "why": "Get there at first light and you will find residents doing tai chi and stretching under the old canopy before the heat arrives. It is a flat, easy walk, fine for grandparents and strollers alike, and the one stretch of the day when this part of the centre belongs to the people who live in it.",
+      "tag": "MORNING",
+      "styles": [
+        "Nature",
+        "With kids"
+      ],
+      "hobbies": [
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "free",
+      "timeOfDay": "morning",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Merged from two research passes, which conflicted. Confirmed by an English Wikipedia entry, VietnamNet and current city guides: a large public park in District 1 beside the Independence/Reunification Palace, with century-old trees forming a layered canopy and used for group tai chi and morning exercise. The songbird-cage gathering was removed from the pitch: the later pass found the bird cafe that drew cage owners has relocated out of the park to a cafe across the street because of metro construction. The claim that the big trees are tamarinds was also dropped as unsourced."
+    },
+    {
+      "name": "Saigon Zoo and Botanical Garden (Thao Cam Vien)",
+      "kind": "park",
+      "area": "District 1, main gate on Nguyen Binh Khiem where Le Duan ends, beside the History Museum",
+      "why": "Come for the colonial-era botanical collection as much as the animals, since it was laid out as a botanical garden under the French administration and still holds thousands of trees and plants. Wide flat avenues under enormous canopy make it a genuinely shaded walk once the heat lands.",
+      "tag": "MORNING",
+      "styles": [
+        "Nature",
+        "With kids"
+      ],
+      "hobbies": [
+        "photo",
+        "museums"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "morning",
+      "durationHours": 2.5,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed by Wikipedia and multiple travel guides: commissioned in 1864 under the French administration, opened to the public in 1869, botanical garden directed by Jean Baptiste Louis Pierre. Current 2026 guide pages list daily opening hours, so it is operating. Address refined to the Nguyen Binh Khiem main gate. The judgement that the enclosures are grim, and the superlative about the shadiest walk in the centre, were both removed as unsourced."
+    },
+    {
+      "name": "Nhieu Loc-Thi Nghe Canal walking path",
+      "kind": "trail",
+      "area": "Follows Truong Sa and Hoang Sa streets along both banks, through District 1, District 3, Phu Nhuan and Binh Thanh",
+      "why": "Tree-lined roads run down both banks of the cleaned-up canal, with landscaped pedestrian paths that locals use for strolling and exercise. Flat pavement the whole way, and best after sundown when the heat drops and the exercise crowd appears.",
+      "tag": "EVENING",
+      "styles": [
+        "Nature"
+      ],
+      "hobbies": [
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "free",
+      "timeOfDay": "evening",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed by Wikipedia and Vietnamese state media (VietnamPlus, vietnam.vn) describing the restored canal, the tree-lined Truong Sa and Hoang Sa roads on either bank, and the pedestrian walkway used for relaxation and exercise. A pedestrian bridge opened in July 2024. The claim that this is the city's only uninterrupted walking line, and the claim about the Phu Nhuan stretch specifically, were both removed as unsourced."
+    },
+    {
+      "name": "Bach Dang Wharf Park",
+      "kind": "park",
+      "area": "District 1 riverfront, adjoining Me Linh Park and its Tran Hung Dao statue",
+      "why": "I point people here instead of a rooftop bar for the river view, because it costs nothing and the breeze is real. A renovated riverside promenade with broad walkways, lawns and a playground, lit at night, and short and flat enough for prams.",
+      "tag": "FREE",
+      "styles": [
+        "Nature",
+        "With kids"
+      ],
+      "hobbies": [
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "free",
+      "timeOfDay": "evening",
+      "durationHours": 1,
+      "bookAhead": false,
+      "opener": true,
+      "evidence": "Confirmed by Vietnamese state outlets (Nhan Dan, Tuoi Tre News, SGGP) reporting the March 2022 inauguration of the renovated Bach Dang Wharf and Me Linh Park, including the walkways, green space, playground and night lighting. The claim about families filling it after dinner was removed as unsourced."
+    },
+    {
+      "name": "Saigon Waterbus from Bach Dang",
+      "kind": "experience",
+      "area": "Bach Dang wharf in District 1 upriver to Thu Duc, calling at Thu Thiem, Binh An, Thanh Da, Hiep Binh Chanh and Linh Dong",
+      "why": "A cheap scheduled river service rather than a dinner cruise, which makes it the most straightforward way to see the city from the water. There is no walking beyond the jetty, so it suits tired legs and restless kids.",
+      "tag": "CHEAP",
+      "styles": [
+        "Nature",
+        "With kids"
+      ],
+      "hobbies": [
+        "photo"
+      ],
+      "durability": "stable",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed by the Vietnam National Authority of Tourism site and independent guides (Vietnam Coracle, BestPrice), which list the current route, all stops and the flat per-trip fare, with extra weekend sailings; Tripadvisor carries 2026 reviews. The characterisation of it as a working commuter boat was removed, since sources describe it as primarily a leisure and sightseeing service."
+    },
+    {
+      "name": "Can Gio Mangrove Biosphere Reserve",
+      "kind": "day-trip",
+      "area": "Can Gio, southeast of the centre via the Binh Khanh river ferry",
+      "why": "The obvious day trip is the tunnels, but this one gets you onto water and into mangrove instead of a queue, and it is the nearest thing to wilderness you can reach and still sleep at home. The ferry crossing is half the pleasure, there are monkeys, and sun over open water is punishing, so go early and cover up.",
+      "tag": "DAY TRIP",
+      "styles": [
+        "Nature",
+        "With kids"
+      ],
+      "hobbies": [
+        "hike",
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "morning",
+      "durationHours": 8.5,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Merged from two research passes. Confirmed by an English Wikipedia entry and current tour listings as a UNESCO-recognised biosphere reserve developed for eco-tourism, southeast of central Ho Chi Minh City (direction corrected from south), reached by bus, car or motorbike via the Binh Khanh ferry, with monkey islands as a visitor attraction. bookAhead corrected to false, since independent access is documented. The Vam Sat area, its watchtower, the boardwalk-and-boat itinerary and the claim about macaques raiding unzipped bags were all removed as unverified."
+    },
+    {
+      "name": "Ba Den Mountain (Nui Ba Den)",
+      "kind": "day-trip",
+      "area": "Tay Ninh province, northwest of the city, roughly a couple of hours by road",
+      "why": "The one real mountain within reach of the delta flatlands, and a Buddhist pilgrimage site of real significance, with shrines part-way up and pagodas at the summit. A cable car runs to the top, and the spring festival draws pilgrims in large numbers.",
+      "tag": "DAY TRIP",
+      "styles": [
+        "Nature"
+      ],
+      "hobbies": [
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "morning",
+      "durationHours": 10,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed by Wikipedia: the tallest peak in southern Vietnam at 996m, in Tay Ninh province about 96km northwest of Ho Chi Minh City, with a cable car to the summit pagodas, a shrine part-way up and an annual spring pilgrimage festival. IMPORTANT: the same source records that all land routes to the summit were suspended on safety grounds, and reopening could not be confirmed, so the recommendation to walk the pilgrim path and the hiking hobby tag were removed."
+    },
+    {
+      "name": "Chua Chan Mountain (Nui Chua Chan)",
+      "kind": "trail",
+      "area": "Xuan Loc, Dong Nai province, a little over two hours east",
+      "why": "The power-pole route follows a line of utility poles up a steep, rocky trail with tree cover in stretches, and the pagoda route is the gentler alternative if the scramble does not appeal. Both end at the Buu Quang pagoda area near the summit.",
+      "tag": "DAY TRIP",
+      "styles": [
+        "Nature"
+      ],
+      "hobbies": [
+        "hike",
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "morning",
+      "durationHours": 9,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed via a Vietnam News travel feature on Chua Chan in Xuan Loc, Dong Nai, plus AllTrails trail pages with recent hiker reviews and multiple current Vietnamese trekking guides describing the electric-pole route and the pagoda route; checked 2026."
+    },
+    {
+      "name": "Buu Long Tourist Area",
+      "kind": "day-trip",
+      "area": "Huynh Van Nghe street, Buu Long ward, Bien Hoa, Dong Nai, roughly an hour northeast",
+      "why": "An old bluestone quarry that flooded into a startlingly green lake, close enough to the city to work as a short day out. Paths lead around the water and up to the pagoda on the hill, and there are boats on the lake for anyone who would rather not walk.",
+      "tag": "DAY TRIP",
+      "styles": [
+        "Nature",
+        "With kids"
+      ],
+      "hobbies": [
+        "hike",
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "morning",
+      "durationHours": 5,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed via Vietnamese tourism portals and provincial travel guides giving the Huynh Van Nghe Street, Buu Long Ward, Bien Hoa address, the Long An lake quarrying history and current opening days; checked 2026."
+    },
+    {
+      "name": "Landmark 81 SkyView",
+      "kind": "viewpoint",
+      "area": "Binh Thanh, on the river at Vinhomes Central Park",
+      "why": "The observation floors near the top of Vietnam's tallest building include a semi-open terrace where you step outside and feel the wind rather than squint through glass. The riverside park at the base is a pleasant way to arrive on foot.",
+      "tag": "EVENING",
+      "styles": [
+        "Nightlife"
+      ],
+      "hobbies": [
+        "photo"
+      ],
+      "durability": "stable",
+      "priceBand": "splurge",
+      "timeOfDay": "evening",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed via live ticketing listings (Klook, Traveloka, Headout) and current visitor guides describing the upper observation floors and the semi-open SkyTouch terrace, with daily operating hours listed for 2026."
+    },
+    {
+      "name": "Ho Chi Minh City Museum of Fine Arts",
+      "kind": "museum",
+      "area": "Pho Duc Chinh, District 1, a few blocks from Ben Thanh Market",
+      "why": "A former villa of the Hua family, built for a Chinese-Vietnamese merchant dynasty and now hung with the lacquer and silk work that is the real reason to come. I send people here rather than to the war museums when they want Vietnam rather than the war, and the building is as much the point as the art inside it.",
+      "tag": "MORNING",
+      "styles": [
+        "Museums"
+      ],
+      "hobbies": [
+        "museums",
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "morning",
+      "durationHours": 2,
+      "bookAhead": false,
+      "opener": true,
+      "evidence": "Confirmed via Wikipedia and several current Vietnamese travel guides giving the Pho Duc Chinh address in central District 1, the Hui-Bon-Hoa villa origin and the lacquer, silk and traditional print collections; checked 2026."
+    },
+    {
+      "name": "Museum of Vietnamese History",
+      "kind": "museum",
+      "area": "District 1, inside the zoo and botanical garden grounds",
+      "why": "The Champa sculpture rooms are the quiet highlight, tucked among galleries running from prehistory to the pre-colonial dynasties. A water puppet theatre operates in the grounds, though check the posted show times before counting on it.",
+      "tag": "RAINY DAY",
+      "styles": [
+        "Museums",
+        "With kids"
+      ],
+      "hobbies": [
+        "museums",
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 2,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed via Tripadvisor listings with reviews dated into 2026 plus current Vietnamese and international guides describing the museum's location inside the zoo and botanical gardens, its Champa galleries and the on-site water puppet theatre with scheduled show times."
+    },
+    {
+      "name": "Independence Palace",
+      "kind": "sight",
+      "area": "District 1, at the top of the Le Duan axis",
+      "why": "Move through the grand reception rooms and get down to the basement, where the command bunker, war maps, telephones and radio sets are laid out as they were left. The basement is part of the standard ticket rather than an add-on.",
+      "tag": "RAINY DAY",
+      "styles": [
+        "Museums",
+        "With kids"
+      ],
+      "hobbies": [
+        "museums",
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "morning",
+      "durationHours": 2,
+      "bookAhead": false,
+      "opener": true,
+      "evidence": "Confirmed via current visitor guides and ticketing pages stating that standard admission covers both the state rooms and the basement command and communications bunker; guides dated 2025 and 2026."
+    },
+    {
+      "name": "Museum of Ho Chi Minh City",
+      "kind": "museum",
+      "area": "Ly Tu Trong, central District 1",
+      "why": "A French neoclassical palace, once the Cochinchina governor's residence and later Ngo Dinh Diem's refuge, which is a better reason to visit than the displays. A secret air-raid bunker and escape tunnel beneath the building have been reopened to visitors.",
+      "tag": "CHEAP",
+      "styles": [
+        "Museums"
+      ],
+      "hobbies": [
+        "museums",
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed via Wikipedia plus Vietnamese news reports (VnExpress, VietnamNet, Dan Tri) including an April 2026 piece on the mansion's secret bunker reopening to visitors, and the Ly Tu Trong address."
+    },
+    {
+      "name": "Thien Hau Temple",
+      "kind": "sight",
+      "area": "Nguyen Trai, Cho Lon, formerly District 5",
+      "why": "Come when the coil incense is smouldering overhead and the smoke pools under the roof, because that is when the porcelain figures along the roof ridge read best. They are whole dioramas of a Chinese city rendered in miniature.",
+      "tag": "FREE",
+      "styles": [
+        "Museums"
+      ],
+      "hobbies": [
+        "photo",
+        "museums"
+      ],
+      "durability": "institution",
+      "priceBand": "free",
+      "timeOfDay": "morning",
+      "durationHours": 1,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed via Wikipedia (Thien Hau Temple, Cholon / Tue Thanh Guildhall) and current Vietnamese guide pages including Vietnam Airlines, describing the Nguyen Trai location, the hanging incense coils and the porcelain roof dioramas; checked 2026."
+    },
+    {
+      "name": "Cha Tam Church",
+      "kind": "sight",
+      "area": "Hoc Lac, Cho Lon, formerly District 5",
+      "why": "Gothic bones dressed in red lanterns and Chinese latticework, built as the first church for Cho Lon's Chinese Catholic parish and still serving it. Formally the Church of Saint Francis Xavier, though nobody calls it that.",
+      "tag": "FREE",
+      "styles": [
+        "Museums"
+      ],
+      "hobbies": [
+        "photo",
+        "museums"
+      ],
+      "durability": "institution",
+      "priceBand": "free",
+      "timeOfDay": "morning",
+      "durationHours": 1,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed via multiple current Vietnamese heritage and travel guides giving the Hoc Lac Street address at the Tran Hung Dao B intersection, the Saint Francis Xavier dedication, the Chinese Catholic parish origin and ongoing parish activity; checked 2026."
+    },
+    {
+      "name": "Jade Emperor Pagoda",
+      "kind": "sight",
+      "area": "Mai Thi Luu, Da Kao, District 1",
+      "why": "Dark, wooden and thick with smoke, and the hall of the hells off the main chamber, with its carved panels of the punishments awaiting the wicked, is the room people still talk about afterwards. There is a turtle pond in the grounds, and cover your shoulders and knees before you go in.",
+      "tag": "FREE",
+      "styles": [
+        "Museums"
+      ],
+      "hobbies": [
+        "photo",
+        "museums"
+      ],
+      "durability": "institution",
+      "priceBand": "free",
+      "timeOfDay": "morning",
+      "durationHours": 1,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed via Wikipedia, Lonely Planet and several current guides giving the Mai Thi Luu address in Da Kao, free admission, daily opening hours, the Hall of the Ten Hells and the turtle pond; checked 2026."
+    },
+    {
+      "name": "Mariamman Temple",
+      "kind": "sight",
+      "area": "Truong Dinh, District 1, near Ben Thanh Market",
+      "why": "A Tamil temple founded by South Indian traders who settled near the market, with a carved tower over the gate that most people walk straight past. Shoes off and shoulders covered before you go in.",
+      "tag": "FREE",
+      "styles": [
+        "Museums"
+      ],
+      "hobbies": [
+        "photo",
+        "museums"
+      ],
+      "durability": "institution",
+      "priceBand": "free",
+      "timeOfDay": "evening",
+      "durationHours": 1,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed via Wikipedia plus current guides and an Outlook Traveller feature on the temple's Tamil Chettiar founding, giving the Truong Dinh address in District 1, free admission and daily morning-to-evening hours; checked 2026."
+    },
+    {
+      "name": "Galerie Quynh",
+      "kind": "museum",
+      "area": "Nguyen Van Thu, Tan Dinh ward (formerly Da Kao), central Ho Chi Minh City",
+      "why": "One of the city's longest-running contemporary art galleries and a reliable place to see what Vietnamese artists are actually making now. Shows rotate, so arrive curious rather than hunting a particular work.",
+      "tag": "FREE",
+      "styles": [
+        "Museums"
+      ],
+      "hobbies": [
+        "museums"
+      ],
+      "durability": "stable",
+      "priceBand": "free",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed by fetching the gallery's own website, which lists the Nguyen Van Thu, Tan Dinh Ward address and a group exhibition running July to September 2026, so the space is demonstrably active."
+    },
+    {
+      "name": "FITO Museum (Museum of Traditional Vietnamese Medicine)",
+      "kind": "museum",
+      "area": "Hoang Du Khuong street, Hoa Hung ward, formerly District 10",
+      "why": "Herb drawers, grinding tools and reconstructed apothecary rooms fill a warren of small display rooms over several floors. It is indoors, quiet and slower than it sounds, which makes it a reasonable retreat from a wet afternoon.",
+      "tag": "RAINY DAY",
+      "styles": [
+        "Museums",
+        "With kids"
+      ],
+      "hobbies": [
+        "museums"
+      ],
+      "durability": "stable",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed open at 41 Hoang Du Khuong (Hoa Hung ward, formerly District 10) with daily opening and a modest ticket price, via current Vietnamese tourism guides and travel-press listings carrying 2026 information. Claims about a guided-only walkthrough, a tea served at the end, and a timber building were not confirmed and have been removed."
+    },
+    {
+      "name": "Cao Dai Holy See",
+      "kind": "day-trip",
+      "area": "Tay Ninh, roughly a half day out to the northwest",
+      "why": "The most extraordinary religious building in the south, all pastel colour and the divine eye, and nothing in the city comes close. Time your arrival for the midday service and stay up in the visitors gallery where you are asked to remain, dressed modestly and quiet.",
+      "tag": "DAY TRIP",
+      "styles": [
+        "Museums"
+      ],
+      "hobbies": [
+        "photo",
+        "museums"
+      ],
+      "durability": "institution",
+      "priceBand": "free",
+      "timeOfDay": "morning",
+      "durationHours": 9,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed by multiple current day-trip operators and destination guides: the seat of the Cao Dai faith in Tay Ninh, northwest of the city, free to enter, four ceremonies daily with the midday one the standard day-trip target, and visitors directed to the upper gallery with modest dress and no flash. Reference to dragons on the columns was removed as unverified."
+    },
+    {
+      "name": "Cho Lon (Chinatown)",
+      "kind": "neighbourhood",
+      "area": "Cho Lon ward, formerly Districts 5 and 6, west of the centre",
+      "why": "I send people here when they have already done the downtown loop and want a city that is not performing for them. The herbal shops, assembly halls and wholesale lanes are a working Chinese quarter, not a heritage display.",
+      "tag": "MORNING",
+      "styles": [
+        "Food first",
+        "Museums"
+      ],
+      "hobbies": [
+        "food",
+        "photo",
+        "museums"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "morning",
+      "durationHours": 4,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed by current destination guides and an English Wikipedia entry: Cho Lon is Vietnam's largest Chinatown, spanning the former Districts 5 and 6 (merged into Cho Lon and Binh Tay wards in the 2025 administrative reform). Landmarks confirmed by name include Nghia An Hoi Quan and the Hai Thuong Lan Ong herbal street. A historic district, not a business."
+    },
+    {
+      "name": "Tan Dinh Market",
+      "kind": "market",
+      "area": "Hai Ba Trung, Tan Dinh, District 1",
+      "why": "This is where I go for fabric, because the bolts are stacked deep and the customers are mostly residents buying cloth, shoes and food rather than souvenirs. The pink church a short walk up the same street makes it an easy pairing.",
+      "tag": "MORNING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food",
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "morning",
+      "durationHours": 2,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed by current shopping and destination guides plus 2026 review listings: a public market on Hai Ba Trung in Tan Dinh, known for fabric wholesalers and ao dai cloth, with the pink Tan Dinh Church on the same street nearby. The original claim that the church is directly across the road, and a claim about gentler haggling, were both removed as unverified."
+    },
+    {
+      "name": "Le Cong Kieu antique street",
+      "kind": "shop",
+      "area": "Le Cong Kieu street, District 1",
+      "why": "A short strip of dusty shops selling antiques, old military odds and ends and general bric-a-brac, where nobody hurries you along. Assume a good deal is reproduction, and expect a quieter street than it once was, with food stalls filling some of the shopfronts.",
+      "tag": "CHEAP",
+      "styles": [
+        "Museums"
+      ],
+      "hobbies": [
+        "photo",
+        "museums"
+      ],
+      "durability": "stable",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed still trading by Rusty Compass and current review listings for Le Cong Kieu street in District 1. The same reviews report shops closing and being replaced by food stalls, so durability was downgraded from institution to stable. The locator 'beside the fine arts museum', the specific goods list, and the French-period dating were all removed as unverified. Tag changed from FREE to CHEAP to match the price band."
+    },
+    {
+      "name": "A O Show at the Saigon Opera House",
+      "kind": "experience",
+      "area": "District 1, Lam Son Square",
+      "why": "Bamboo props, acrobatics and live folk instrumentation staged inside the colonial-era opera house, telling a village-to-city story with no language barrier. Book ahead, since it is a ticketed run in a small house.",
+      "tag": "BOOK AHEAD",
+      "styles": [
+        "Museums",
+        "Nightlife"
+      ],
+      "hobbies": [
+        "music"
+      ],
+      "durability": "stable",
+      "priceBand": "mid",
+      "timeOfDay": "evening",
+      "durationHours": 1,
+      "bookAhead": true,
+      "opener": false,
+      "evidence": "Confirmed on Lune Production's own site (luneproduction.com/ao-show), which lists the show at the Saigon Opera House with a performance date current as of today. Venue address 07 Cong Truong Lam Son, District 1, and roughly one-hour running time confirmed via current ticketing listings (Viator, Trip.com); ticket range about VND 630,000-1,470,000 supports a mid, not splurge, band."
+    },
+    {
+      "name": "Atelier de Zeynep",
+      "kind": "experience",
+      "area": "Thao Dien, An Khanh ward in Thu Duc (former District 2)",
+      "why": "A one-person ceramics studio run by a Franco-Turkish ceramist, offering wheel throwing, hand building and ceramic painting in a small-group setting. Because it is a single owner's studio, treat it as the entry most likely to have moved.",
+      "tag": "BOOK AHEAD",
+      "styles": [
+        "Museums"
+      ],
+      "hobbies": [
+        "museums"
+      ],
+      "durability": "fragile",
+      "priceBand": "mid",
+      "timeOfDay": "afternoon",
+      "durationHours": 2,
+      "bookAhead": true,
+      "opener": false,
+      "evidence": "Confirmed on the studio's own live website (atelierdezeynep.com), which is taking bookings and lists Thao Dien as the location, the instructor as Zeynep Nguyen, and three two-hour workshops (hand building, wheel throwing, ceramic painting). Active Facebook/Instagram business presence as Atelier de Zeynep - Saigon Ceramic Studio corroborates."
+    },
+    {
+      "name": "Phở Lệ",
+      "kind": "restaurant",
+      "area": "Nguyen Trai street, Cho Lon, formerly District 5",
+      "why": "This is where I go when I want pho that tips toward the Chinese Cholon palette rather than the northern original, clear broth with a rounder sweetness. It has carried a Michelin nod without changing what made it worth queueing for in the first place.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "morning",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Vietnamese food outlets and Michelin Guide coverage confirm the address, founding era, and continued daily service.",
+      "opener": false
+    },
+    {
+      "name": "Phở Dậu",
+      "kind": "restaurant",
+      "area": "Alley off Nam Ky Khoi Nghia, District 3",
+      "why": "Tucked down an alley off Nam Ky Khoi Nghia, this is a bowl built the northern way, and it is the rare Saigon pho counter that refuses to put bean sprouts on the table. I like it precisely because it does not try to be anything but what it has always been.",
+      "tag": "MORNING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "morning",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Several long running Vietnamese lifestyle and food outlets document the alley location and multi decade history.",
+      "opener": false
+    },
+    {
+      "name": "Hủ Tiếu Mỹ Tho Thanh Xuân",
+      "kind": "restaurant",
+      "area": "Ton That Thiep, District 1",
+      "why": "The hu tieu on offer here comes dry, My Tho style, and it has been served from the same corner shophouse for three generations. Skip it if you only know the Nam Vang version, this one plays by different rules.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "morning",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Multiple Vietnamese food journalism sites confirm the Ton That Thiep address and generational ownership.",
+      "opener": false
+    },
+    {
+      "name": "Cơm Tấm Kiều Giang",
+      "kind": "restaurant",
+      "area": "Tran Quang Khai, Tan Dinh, District 1",
+      "why": "Three generations in, this is broken rice done at a scale the family run corners cannot match, with a grilled pork chop that gets top billing for good reason. I like it for the room to actually sit down, which is not a given with this dish.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Food review platforms and local press describe the Tran Quang Khai address and multigenerational ownership.",
+      "opener": false
+    },
+    {
+      "name": "Bánh Mì 37 Nguyễn Trãi",
+      "kind": "shop",
+      "area": "Alley off Nguyen Trai, Ben Thanh, District 1",
+      "why": "This cart skips the usual pate and cold cuts and grills its pork meatballs to order, which is the whole reason a magazine once called it out among the best street food anywhere. It only runs in the evening until the meat is gone, so turning up early matters more than usual.",
+      "tag": "EVENING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "cheap",
+      "timeOfDay": "evening",
+      "durationHours": 0.5,
+      "bookAhead": false,
+      "evidence": "International travel journalism and Vietnamese press both document the alley cart and its grilled pork filling.",
+      "opener": false
+    },
+    {
+      "name": "Ốc Đào 2",
+      "kind": "restaurant",
+      "area": "Vinh Khanh street, District 4",
+      "why": "Vinh Khanh street already gets the credit for snail alley as a whole, but this is the specific address regulars name when pressed, with a tamarind stir fry that earns its reputation. Go for the range of shellfish rather than any single dish.",
+      "tag": "EVENING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "cheap",
+      "timeOfDay": "evening",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "evidence": "Vietnamese food guides and delivery platform reviews confirm the address and menu range on Vinh Khanh street.",
+      "opener": false
+    },
+    {
+      "name": "Cà Phê Vợt Phan Đình Phùng",
+      "kind": "cafe",
+      "area": "Phan Dinh Phung, Phu Nhuan",
+      "why": "Coffee here is still pulled through a cloth sock filter the way it was when the current owner's grandfather opened the stall, and it tastes lighter than the phin version because of it. A recent mention in an American newspaper has not changed the plastic stools or the price.",
+      "tag": "MORNING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "morning",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Vietnamese press and international newspaper coverage confirm the address, filtering method, and family ownership.",
+      "opener": false
+    },
+    {
+      "name": "Bánh Xèo Mười Xiềm",
+      "kind": "restaurant",
+      "area": "Nguyen Trai, Pham Ngu Lao, District 1",
+      "why": "This is the sizzling crepe done thin the way the owner insists on, hand ground rice batter over a wood mortar rather than shortcuts. It has only been at this address a bit over a decade, so treat it as a strong newer name rather than an old guard one.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "mid",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Vietnamese food outlets confirm the Nguyen Trai address, preparation method, and roughly a decade of operation.",
+      "opener": false
+    },
+    {
+      "name": "Cà Phê Brodard",
+      "kind": "cafe",
+      "area": "Dong Khoi, Ben Nghe, District 1",
+      "why": "Of the trio of French era cafes that once defined this corner of Dong Khoi, Brodard is the one still pouring coffee under its own name while Givral and La Pagode are gone. It has been renovated since its heyday, so come for the continuity of the address rather than a time capsule.",
+      "tag": "RAINY DAY",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Vietnamese heritage and lifestyle press document the founding year, address, and survival of the Brodard name.",
+      "opener": false
+    },
+    {
+      "name": "Hủ Tiếu Sa Tế Tô Ký",
+      "kind": "restaurant",
+      "area": "Go Cong street, Cho Lon, formerly District 5",
+      "why": "This is hu tieu built around a thick sa te sauce and deer meat, a Cho Lon specialty that has almost nothing in common with the clear broth version most visitors learn first. The family recipe is close to a century old and the shop has never needed to change it.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Vietnamese newspapers and food blogs confirm the Go Cong address and the near century old family recipe.",
+      "opener": false
+    },
+    {
+      "name": "Hủ Tiếu và Bánh Bao Cả Cần",
+      "kind": "shop",
+      "area": "Nguyen Tri Phuong area, Cho Lon, formerly District 5",
+      "why": "The Ca Can name became shorthand for a specific style of steamed bun in the early nineteen seventies, faintly golden rather than bleached white, and it is still made that way. Order the bun on its own merits rather than treating it as a side to the noodle soup.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "morning",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Vietnamese culinary history sites and newspapers document the origin story and decades of continuous production.",
+      "opener": false
+    },
+    {
+      "name": "Chè Hà Ký",
+      "kind": "cafe",
+      "area": "Chau Van Liem, Cho Lon, formerly District 5",
+      "why": "The dessert menu here runs to dozens of options in the Chinese style, egg tea and ginkgo che among the ones locals actually order rather than the tourist favourites. Three decades in the same Cho Lon shophouse is not nothing for a dessert counter.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Vietnamese food outlets confirm the Chau Van Liem address, menu, and three decades of operation.",
+      "opener": false
+    },
+    {
+      "name": "Bánh Khọt Cô Ba Vũng Tàu",
+      "kind": "restaurant",
+      "area": "Cao Thang, District 3",
+      "why": "The name gives away the origin, a Vung Tau style mini pancake rather than the Saigon version, crisped in individual clay wells. It grew out of a market stall into an actual restaurant, so expect real seating rather than a plastic stool operation.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "mid",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Vietnamese food guides confirm both District 3 addresses and the market stall origin story.",
+      "opener": false
+    },
+    {
+      "name": "Nhà Hàng Ái Huê",
+      "kind": "restaurant",
+      "area": "Tran Hung Dao, Cho Lon, formerly District 5",
+      "why": "This has been serving Cantonese roast duck and dim sum trolleys to Cho Lon for over seven decades, which is longer than almost any other Chinese restaurant in the city has managed. Go for the roast meats rather than trying to sample everything on the menu.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "afternoon",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "evidence": "Vietnamese restaurant press and local business directories confirm both Tran Hung Dao addresses and the founding era.",
+      "opener": false
+    },
+    {
+      "name": "Gỏi Khô Bò Cô Sáu",
+      "kind": "shop",
+      "area": "Near Le Van Tam park, Da Kao, District 1",
+      "why": "This is a papaya and dried beef lung salad sold from a cart against a park wall, unchanged for half a century and still with nowhere to sit but the curb. It is the kind of snack Saigon residents grew up on rather than something built for visitors.",
+      "tag": "EVENING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "evening",
+      "durationHours": 0.5,
+      "bookAhead": false,
+      "evidence": "Multiple Vietnamese newspapers and travel sites document the cart, its half century tenure, and the park location.",
+      "opener": false
+    },
+    {
+      "name": "Phá Lấu Cô Oanh",
+      "kind": "restaurant",
+      "area": "Xom Chieu, District 4",
+      "why": "Braised organs the Saigon way, learned from the owner's mother and sold from the same market corner for two decades now. It is worth crossing the neighbourhood for the boiled and grilled versions side by side rather than picking just one.",
+      "tag": "EVENING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Vietnamese food outlets confirm the Xom Chieu market address and two decades under the same owner.",
+      "opener": false
+    },
+    {
+      "name": "Bánh Mì Cẩm Hường",
+      "kind": "shop",
+      "area": "Nguyen Than Hien, District 4",
+      "why": "The filling here is cartilage rib and pickled mustard greens rather than the usual cold cuts, a neighbourhood specialty that has been running for over four decades. It only opens in the late afternoon, so this is not a breakfast option.",
+      "tag": "EVENING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "evening",
+      "durationHours": 0.5,
+      "bookAhead": false,
+      "evidence": "Vietnamese food journalism confirms the Nguyen Than Hien address and four decades of continuous operation.",
+      "opener": false
+    },
+    {
+      "name": "Cơm Gà Xối Mỡ Lão Hương Thân",
+      "kind": "restaurant",
+      "area": "Tran Phu, Cho Lon, formerly District 5",
+      "why": "The chicken here gets ladled with hot oil until the skin turns properly crackling, a Cho Lon technique distinct from roast or poached chicken rice elsewhere in the city. It has held the same Tran Phu address for decades under the same family.",
+      "tag": "EVENING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "cheap",
+      "timeOfDay": "evening",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Multiple Vietnamese restaurant review sites confirm the Tran Phu address and long family ownership.",
+      "opener": false
+    },
+    {
+      "name": "Phố Sủi Cảo Hà Tôn Quyền",
+      "kind": "neighbourhood",
+      "area": "Ha Ton Quyen street, on the District 5 and District 11 border, Cho Lon",
+      "why": "This stretch of street has been the address for Hoa community wonton dumplings for as long as most residents can remember, dumplings fried or in broth from shopfronts lined up one after another. Come in the evening when the street actually fills up rather than in the afternoon lull.",
+      "tag": "EVENING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "cheap",
+      "timeOfDay": "evening",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "evidence": "Vietnamese travel and food press describe the street, its Hoa community origins, and the cluster of dumpling shops.",
+      "opener": false
+    },
+    {
+      "name": "Bò Kho Gánh",
+      "kind": "restaurant",
+      "area": "Ngo Gia Tu apartments, formerly District 10",
+      "why": "Michelin handed this a Bib Gourmand nod despite it being a beef stew counter tucked under an old apartment block, no frills beyond a good baguette on the side. It has only been at it a bit over a decade, so this is a newer name building toward institution status rather than one already there.",
+      "tag": "MORNING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "cheap",
+      "timeOfDay": "morning",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Vietnamese press and the Michelin Guide confirm the Ngo Gia Tu apartment address and Bib Gourmand recognition.",
+      "opener": false
+    },
+    {
+      "name": "Cháo Lòng Bà Út (Cô Giang)",
+      "kind": "restaurant",
+      "area": "Co Giang, District 1",
+      "why": "The rice porridge here is still cooked in an aluminum basin rather than a pot, a detail that has stuck for three generations on this same stretch of Co Giang street. It sells out most days by late morning, so this is not a lunch plan.",
+      "tag": "MORNING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "morning",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Multiple Vietnamese newspapers document the eighty plus year history, the basin cooking method, and the address.",
+      "opener": false
+    },
+    {
+      "name": "Chè Kỳ Đồng",
+      "kind": "cafe",
+      "area": "Ky Dong, District 3",
+      "why": "Same address, same family, close to four decades of classic Vietnamese che rather than the trendier versions that come and go elsewhere. The lotus seed and mung bean versions are the ones worth prioritising.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Vietnamese lifestyle press confirms the Ky Dong address and nearly four decades under the same ownership.",
+      "opener": false
+    },
+    {
+      "name": "Bún Mắm Phượng",
+      "kind": "restaurant",
+      "area": "Nguyen Thien Thuat, District 3",
+      "why": "This is fermented fish broth noodle soup done in the Mekong Delta style, tucked into a food alley rather than sitting on a main road. Order it if you want the funk turned up rather than tempered for wider tastes.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Vietnamese food guides confirm the Nguyen Thien Thuat address and the Mekong Delta style preparation.",
+      "opener": false
+    },
+    {
+      "name": "Bánh Cuốn Tây Hồ",
+      "kind": "restaurant",
+      "area": "Dinh Tien Hoang, Da Kao, District 1",
+      "why": "The steamed rice rolls here follow the southern style, thin skinned rather than thick, and the shop has held the same Da Kao corner for half a century. This is a straightforward breakfast rather than a destination meal, and that is the appeal.",
+      "tag": "MORNING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "morning",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Vietnamese food journalism confirms the Dinh Tien Hoang address and roughly half a century of operation.",
+      "opener": false
+    },
+    {
+      "name": "Cơm Tấm Thuận Kiều",
+      "kind": "restaurant",
+      "area": "Thuan Kieu, Cho Lon, formerly District 5",
+      "why": "This brand predates the current com tam boom by decades, tracing back to before reunification, and it is arguably the reason so many other broken rice counters exist at all. I prefer the original Thuan Kieu address over the newer branches for the sense of where the dish actually comes from.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Vietnamese business and lifestyle press confirm the pre reunification origin and the Thuan Kieu address.",
+      "opener": false
+    },
+    {
+      "name": "Bún Thịt Nướng Bà Thêm",
+      "kind": "restaurant",
+      "area": "Alley 88, Nguyen Hue, District 1",
+      "why": "No sign marks this one, just a numbered alley under an old apartment block on Nguyen Hue, and the grilled pork noodle recipe has not changed since the owner arrived from the north decades ago. Finding it is half the point.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Vietnamese newspapers document the unmarked alley location and over half a century of continuous operation.",
+      "opener": false
+    },
+    {
+      "name": "Vịt Quay Vĩnh Phong",
+      "kind": "restaurant",
+      "area": "Phan Van Tri, Cho Lon, formerly District 5",
+      "why": "Peking style roast duck done the Cho Lon way, crisp skinned and sold whole or by the piece, from a shop that has anchored this stretch of Phan Van Tri for well over four decades. Order ahead if you want a whole bird rather than showing up and hoping.",
+      "tag": "BOOK AHEAD",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": true,
+      "evidence": "Vietnamese food outlets confirm the Phan Van Tri address and over four decades of continuous roasting.",
+      "opener": false
+    },
+    {
+      "name": "Kem Bạch Đằng",
+      "kind": "cafe",
+      "area": "Le Loi, District 1",
+      "why": "Coconut ice cream served in the shell has been the order here since the early eighties, and it remains the reason people say a Saigon trip is not complete without it. Come for the coconut version rather than anything more elaborate on the menu.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Vietnamese lifestyle press confirms the Le Loi address and continuous operation since the early nineteen eighties.",
+      "opener": false
+    },
+    {
+      "name": "Chè Hiển Khánh",
+      "kind": "cafe",
+      "area": "Nguyen Dinh Chieu, District 3",
+      "why": "This che shop opened in the mid sixties with a sister branch in Da Kao that has since closed, leaving this address as the only one left standing. The lotus seed and jasmine water versions are the classic order.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Vietnamese newspapers confirm the founding year, the closed Da Kao branch, and the surviving Nguyen Dinh Chieu address.",
+      "opener": false
+    },
+    {
+      "name": "Mì Vịt Tiềm Thiêm Huy",
+      "kind": "restaurant",
+      "area": "Nguyen Trai, Cho Lon, formerly District 5",
+      "why": "Braised duck over egg noodles in a broth perfumed with medicinal herbs, a Cho Lon specialty that has held this Nguyen Trai address for half a century. Late night is when this street earns its reputation, so do not expect an early evening crowd.",
+      "tag": "LATE",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "late",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Vietnamese food guides confirm the Nguyen Trai address and roughly half a century of continuous operation.",
+      "opener": false
+    },
+    {
+      "name": "Hải Ký Mì Gia",
+      "kind": "restaurant",
+      "area": "Nguyen Trai, Cho Lon, formerly District 5",
+      "why": "A second, slightly younger name on the same stretch of Nguyen Trai doing the same braised duck noodle soup, open since the mid seventies. I would not choose between this and its neighbour up the block, just try both on different visits.",
+      "tag": "LATE",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "evening",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Vietnamese food outlets confirm the Nguyen Trai address and the founding year in the mid nineteen seventies.",
+      "opener": false
+    },
+    {
+      "name": "Bún Riêu Nguyễn Cảnh Chân",
+      "kind": "restaurant",
+      "area": "Nguyen Canh Chan, Cau Kho, District 1",
+      "why": "Crab paste noodle soup made by the same family for three generations in a lane off Nguyen Canh Chan, closer to a home kitchen than a restaurant. This is the version to compare against the more famous market stall version elsewhere in the district.",
+      "tag": "MORNING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "morning",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Vietnamese food press confirms the Nguyen Canh Chan lane address and three generations of family ownership.",
+      "opener": false
+    },
+    {
+      "name": "Bún Riêu Gánh Chợ Bến Thành",
+      "kind": "restaurant",
+      "area": "Le Thanh Ton, Ben Thanh, District 1",
+      "why": "This is the market stall version of crab paste noodle soup, four decades running beside Ben Thanh market with actors and returning expatriates among its regulars. It has changed premises at least once but kept the name and the recipe.",
+      "tag": "MORNING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "morning",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Vietnamese newspapers confirm the four decade history, the address change, and the Le Thanh Ton location.",
+      "opener": false
+    },
+    {
+      "name": "Bò Né Thanh Tuyền",
+      "kind": "restaurant",
+      "area": "Nguyen Truong To, Xom Chieu, District 4",
+      "why": "Sizzling beef and eggs on a hot plate, a French colonial leftover turned breakfast staple, served here only in the morning for the past two decades. It draws as many foreign regulars as local ones, which says something about how well it has aged.",
+      "tag": "MORNING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "cheap",
+      "timeOfDay": "morning",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Vietnamese and English language food outlets confirm the Nguyen Truong To address and two decades of morning service.",
+      "opener": false
+    },
+    {
+      "name": "Xôi Lá Sen",
+      "kind": "shop",
+      "area": "Ngo Thi Thu Minh, Tan Binh",
+      "why": "Sticky rice wrapped in fresh lotus leaf, a northern presentation that has been selling out within a couple of hours every morning since the late seventies. Turn up early or there will be nothing left to buy.",
+      "tag": "MORNING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "morning",
+      "durationHours": 0.5,
+      "bookAhead": false,
+      "evidence": "Vietnamese lifestyle press confirms the founding year and the short daily selling window at the Tan Binh address.",
+      "opener": false
+    },
+    {
+      "name": "Súp Cua Nhà Thờ Đức Bà",
+      "kind": "shop",
+      "area": "Nguyen Du, near Notre Dame Cathedral, District 1",
+      "why": "No sign, no name, just a soup cart that has parked itself near the cathedral for about three decades and become a fixture by word of mouth alone. Crab and quail egg soup is not a dish that usually gets a cult following, but this cart has one.",
+      "tag": "EVENING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "evening",
+      "durationHours": 0.5,
+      "bookAhead": false,
+      "evidence": "Vietnamese newspapers confirm the unmarked cart, its cathedral adjacent location, and roughly three decades of operation.",
+      "opener": false
+    },
+    {
+      "name": "Nem Nướng D'ran",
+      "kind": "restaurant",
+      "area": "Pham Van Chieu, Go Vap",
+      "why": "Grilled pork skewers done in the Da Lat highland style rather than the Nha Trang version more commonly found around the city, made from a recipe now three generations deep. It has sat in the same Go Vap address since the late sixties.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Vietnamese food press confirms the Pham Van Chieu address, the founding year, and the family recipe lineage.",
+      "opener": false
+    },
+    {
+      "name": "Nước Sâm Hồng Phong",
+      "kind": "shop",
+      "area": "Corner of Le Hong Phong and Nguyen Trai, Cho Lon, formerly District 5",
+      "why": "This corner stall pours herbal cooling drinks the way Cho Lon has always done it, sugar cane and grass jelly and chrysanthemum rather than a sit down menu. Two decades on the same corner is a fair run for a drinks stall with no seating to speak of.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 0.5,
+      "bookAhead": false,
+      "evidence": "Vietnamese food outlets confirm the corner address and roughly two decades of continuous operation.",
+      "opener": false
+    },
+    {
+      "name": "Phố Heo Quay Tạ Uyên",
+      "kind": "neighbourhood",
+      "area": "Ta Uyen street, on the District 5 and District 11 border, Cho Lon",
+      "why": "This is the street to go to for whole roast pig, char siu, and roast duck hanging in shopfront windows, a Hoa community tradition rather than a single named shop. Buy by the piece rather than committing to a whole animal on a first visit.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Vietnamese food and travel press document the street and its generations old Hoa roasting tradition.",
+      "opener": false
+    },
+    {
+      "name": "Bánh Cuốn Chợ Bàn Cờ",
+      "kind": "restaurant",
+      "area": "Alley off Nguyen Thien Thuat, District 3",
+      "why": "The rice rolls here are made to order by a shop that has stood in the same alley off Nguyen Thien Thuat for close to three decades, run by a woman who still chats with regulars over the steamer. It sits within the same lane as several other market era food stalls worth working through.",
+      "tag": "MORNING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "cheap",
+      "timeOfDay": "morning",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Vietnamese food review platforms confirm the alley address and close to three decades of continuous operation.",
+      "opener": false
+    },
+    {
+      "name": "Đường Hoa Nguyễn Huệ",
+      "kind": "experience",
+      "area": "Nguyen Hue walking street, District 1",
+      "why": "For about a week around Lunar New Year, the length of Nguyen Hue walking street turns into a flower and light installation that the whole city turns out for, a tradition that traces back to an older flower market on the same street. Go in the evening for the lighting and expect serious crowds rather than a quiet stroll.",
+      "tag": "FREE",
+      "styles": [
+        "With kids"
+      ],
+      "hobbies": [
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "free",
+      "timeOfDay": "evening",
+      "durationHours": 2,
+      "bookAhead": false,
+      "evidence": "Vietnamese state and lifestyle press confirm the annual Tet timing, the walking street location, and the decades long tradition.",
+      "opener": false
+    },
+    {
+      "name": "Phố Lồng Đèn Lương Nhữ Học",
+      "kind": "neighbourhood",
+      "area": "Luong Nhu Hoc street, Cho Lon, formerly District 5",
+      "why": "In the weeks before Mid Autumn, this short stretch of Cho Lon fills with lantern shops and shoppers taking photos among the lion dance heads, a tradition the local Hoa community has kept going for half a century. Visit on a weekday evening if crowds are not your thing, weekends get genuinely packed.",
+      "tag": "EVENING",
+      "styles": [
+        "With kids"
+      ],
+      "hobbies": [
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "free",
+      "timeOfDay": "evening",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "evidence": "Vietnamese press and travel outlets confirm the street, its half century tradition, and the seasonal lantern trade.",
+      "opener": false
+    }
+  ],
+  "coverage": {
+    "byStyle": {
+      "Food first": 60,
+      "With kids": 13,
+      "Nightlife": 15,
+      "Nature": 10,
+      "Museums": 15
+    },
+    "byPriceBand": {
+      "cheap": 57,
+      "mid": 20,
+      "splurge": 4,
+      "free": 11
+    },
+    "byDurability": {
+      "institution": 56,
+      "stable": 35,
+      "fragile": 1
+    },
+    "byKind": {
+      "market": 4,
+      "neighbourhood": 9,
+      "cafe": 8,
+      "shop": 10,
+      "restaurant": 31,
+      "bar": 6,
+      "park": 3,
+      "trail": 2,
+      "experience": 4,
+      "day-trip": 4,
+      "viewpoint": 1,
+      "museum": 5,
+      "sight": 5
+    },
+    "byTimeOfDay": {
+      "morning": 33,
+      "late": 6,
+      "any": 2,
+      "afternoon": 26,
+      "evening": 25
+    },
+    "byTag": {
+      "MORNING": 21,
+      "LATE": 6,
+      "CHEAP": 24,
+      "EVENING": 19,
+      "BOOK AHEAD": 6,
+      "FREE": 7,
+      "DAY TRIP": 5,
+      "RAINY DAY": 4
+    }
+  },
+  "thin": [
+    "Rainy-day coverage grew slightly with the addition of a historic indoor cafe, but it is still only four entries and remains weighted toward museums and cafes rather than a full wet-day itinerary.",
+    "The two new seasonal entries (the Tet flower street and the Cho Lon lantern season) give an evening With kids option, but both are lunar-calendar dependent and neither is verifiable as currently running, so a same-day With kids after dark brief still leans on them without a firm date.",
+    "The splurge band is unchanged at four entries and every one is a bar, a chef restaurant or a paid viewpoint; the food expansion pass deliberately stayed cheap and mid-priced street food, so there is still no splurge entry that serves Nature or With kids.",
+    "Only one fragile entry, so the low-permanence tier is effectively untested; likewise only one viewpoint, which leaves that kind carried by a single ticketed venue.",
+    "Late-night food options are now stronger in Cho Lon (two duck-noodle institutions), but still nothing verified for a late brief east of the river or outside the central districts plus District 4.",
+    "Nature depends heavily on day trips out of the city; inside the city there are only three parks and two walkable trail entries, unchanged by this pass.",
+    "The new food entries lean heavily on District 1, District 3 and Cho Lon institutions from Vietnamese-language food journalism; western districts (Binh Thanh, Tan Binh, Go Vap) and the newer Thu Duc side of the river remain thin for street food specifically."
+  ],
+  "dropped_note": "Verification merged six duplicated places across the research lenses and stripped the unverifiable colour from the survivors, including a relocated bird-cage gathering at Tao Dan, a misspelled street and a wrong address, a suspended summit trail at Ba Den, and several origin stories, superlatives and itinerary details that no current source would support. A later food-expansion pass researched roughly fifty additional Cholon and citywide food candidates and dropped about a fifth of them: a Cholon Cantonese seafood restaurant that no source could confirm still exists, a beef-seven-dish institution whose current address conflicts across sources after several relocations, a claypot rice restaurant with multiple same-named branches and no single verifiable address, a banh canh shop with no evidence of tenure beyond vague reviewer praise, a scenic cafe wrongly assumed to specialise in iced milk coffee, several banh mi chao and bun thit nuong stalls that only turned up in generic top-ten lists without a confirmable address or age, and one xoi shop that on closer check turned out to be a Hanoi institution rather than a Saigon one."
+}

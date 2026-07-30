@@ -1,0 +1,66 @@
+{
+  "city": "Shanghai",
+  "checkedOn": "2026-07-29",
+  "hotels": [
+    {
+      "name": "Campanile Shanghai Bund",
+      "area": "Near the Bund",
+      "priceBand": "budget",
+      "why": "Simple, well-located budget chain within walking distance of the Bund.",
+      "bookAhead": false
+    },
+    {
+      "name": "Novotel Shanghai Clover",
+      "area": "Pudong",
+      "priceBand": "mid",
+      "why": "Good-value pick near Disneyland with a free shuttle bus.",
+      "bookAhead": false
+    },
+    {
+      "name": "Hotel Indigo Shanghai on the Bund",
+      "area": "The Bund",
+      "priceBand": "mid",
+      "why": "Boutique riverside property with skyline views for a mid-tier price.",
+      "bookAhead": false
+    },
+    {
+      "name": "Fairmont Peace Hotel",
+      "area": "The Bund",
+      "priceBand": "luxury",
+      "why": "Historic 1929 Art Deco landmark blending old Shanghai glamour with modern comfort.",
+      "bookAhead": true
+    },
+    {
+      "name": "The Peninsula Shanghai",
+      "area": "The Bund",
+      "priceBand": "luxury",
+      "why": "Grand Art Deco rooms and a rooftop bar overlooking the Pudong skyline.",
+      "bookAhead": false
+    },
+    {
+      "name": "Capella Shanghai, Jian Ye Li",
+      "area": "Former French Concession",
+      "priceBand": "luxury",
+      "why": "Intimate luxury inside restored lilong lane houses.",
+      "bookAhead": false
+    },
+    {
+      "name": "Park Hyatt Shanghai",
+      "area": "city centre",
+      "priceBand": "luxury",
+      "why": "Floors 79-93 of the SWFC - redeem on peak Bund-view dates, avoid low season when cash dips to $250.",
+      "bookAhead": true,
+      "priceEstimate": "$400/night (award-chart estimate, not live)",
+      "source": "hyatt loyalty program award chart"
+    },
+    {
+      "name": "InterContinental Shanghai Wonderland",
+      "area": "city centre",
+      "priceBand": "luxury",
+      "why": "The quarry hotel - book an underwater room on points; 4th night free makes a 4-night stay strong.",
+      "bookAhead": true,
+      "priceEstimate": "$400/night (award-chart estimate, not live)",
+      "source": "ihg loyalty program award chart"
+    }
+  ]
+}

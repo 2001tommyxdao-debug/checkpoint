@@ -1,0 +1,1659 @@
+{
+  "city": "Miami",
+  "country": "United States",
+  "checkedOn": "2026-07-29",
+  "entries": [
+    {
+      "name": "Versailles",
+      "kind": "restaurant",
+      "area": "Little Havana",
+      "why": "This is the anchor restaurant of Little Havana, the place every Cuban owned kitchen in the neighbourhood gets measured against for its croquetas and cafecito. Go for the classic ropa vieja rather than the tourist trail combo platter if you want the dish regulars actually order.",
+      "tag": "MORNING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed via independent restaurant press coverage and current review platforms showing decades of continuous operation in Little Havana.",
+      "opener": true
+    },
+    {
+      "name": "Los Pinareños Fruteria",
+      "kind": "market",
+      "area": "Little Havana",
+      "why": "This cash only fruit stand on Calle Ocho survived a fire that levelled the original building and still runs as a family operation rather than a curated tourist stop. Step up to the walk up window for a guarapo or a cafecito rather than treating the stand as a photo backdrop.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food",
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "morning",
+      "durationHours": 0.5,
+      "bookAhead": false,
+      "evidence": "Confirmed via independent Miami food journalism and current local coverage describing the family run stand on Calle Ocho.",
+      "opener": false
+    },
+    {
+      "name": "Joe's Stone Crab",
+      "kind": "restaurant",
+      "area": "South of Fifth, Miami Beach",
+      "why": "A visiting scientist once brought a strange crustacean to this kitchen and the resulting dish turned a lunch counter into the reason people plan trips around stone crab season. Claws run only part of the year, so ask what is actually being served before you build a whole evening around them.",
+      "tag": "BOOK AHEAD",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "splurge",
+      "timeOfDay": "evening",
+      "durationHours": 1.5,
+      "bookAhead": true,
+      "evidence": "Confirmed via the restaurant's own history pages and independent press coverage of its founding and stone crab sourcing.",
+      "opener": true
+    },
+    {
+      "name": "Chef Creole",
+      "kind": "restaurant",
+      "area": "Little Haiti",
+      "why": "This open air shack with a palm frond roof has quietly become the standard for Haitian seafood in a neighbourhood with real depth of options. Order the griot or the conch rather than expecting a polished sit down room.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed via independent Miami dining critics and current listings describing the open air Little Haiti location.",
+      "opener": false
+    },
+    {
+      "name": "Yambo",
+      "kind": "restaurant",
+      "area": "Little Havana",
+      "why": "A Nicaraguan family built this into a steam table institution long before Little Havana's Cuban identity made outsiders forget how many other Latin American communities call this stretch of the city home. Order the carne asada or the vigoron rather than assuming every plate here is Cuban.",
+      "tag": "LATE",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "cheap",
+      "timeOfDay": "late",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed via current business listings and community reporting describing decades of continuous Nicaraguan family ownership.",
+      "opener": false
+    },
+    {
+      "name": "Fireman Derek's Bake Shop",
+      "kind": "cafe",
+      "area": "Wynwood",
+      "why": "A former firefighter turned his childhood recipe into the pie that keeps winning local best of polls, and the Wynwood shop is where that reputation actually got built rather than a later cash in location. Get a slice to go rather than expecting table service.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 0.5,
+      "bookAhead": false,
+      "evidence": "Confirmed via independent Miami press naming it best key lime pie and current listings showing the original Wynwood shop still trading.",
+      "opener": false
+    },
+    {
+      "name": "El Palacio de los Jugos",
+      "kind": "market",
+      "area": "Flagami",
+      "why": "Part produce stand, part juice bar, part cafeteria, this place has fed generations of Cuban Miami without ever bothering to look polished. Get a fresh squeezed batido and a plate of chicharrones rather than treating it as a quick photo stop.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "morning",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed via long running local food journalism and current listings describing multiple decades in Miami's Cuban community.",
+      "opener": false
+    },
+    {
+      "name": "Coyo Taco",
+      "kind": "restaurant",
+      "area": "Wynwood",
+      "why": "This taco counter helped build Wynwood's food identity back when the neighbourhood had almost nothing else to eat, and it has kept its late night crowd even as flashier neighbours have come and gone around it. Order at the counter and grab a stool rather than expecting a hostess to seat you.",
+      "tag": "LATE",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "cheap",
+      "timeOfDay": "late",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed via independent Miami press coverage tracing its decade plus run as one of Wynwood's original food tenants.",
+      "opener": false
+    },
+    {
+      "name": "Enriqueta's Sandwich Shop",
+      "kind": "cafe",
+      "area": "Edgewater, bordering Wynwood",
+      "why": "An all female kitchen has run this counter through the entire condo boom that swallowed the blocks around it, serving construction workers and gallery owners the same Cuban sandwich off the same steam table. Come for a cafecito and a sandwich rather than a sit down brunch.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "morning",
+      "durationHours": 0.5,
+      "bookAhead": false,
+      "evidence": "Confirmed via independent restaurant criticism describing its long family run history at the edge of Wynwood and Edgewater.",
+      "opener": false
+    },
+    {
+      "name": "Islas Canarias",
+      "kind": "restaurant",
+      "area": "Little Havana",
+      "why": "A family from the Canary Islands built this into one of the deeper Cuban bakery kitchens in the city, and the croquetas and pastries still draw multigenerational Miami families rather than just visitors chasing a famous name. Come early for the bakery case before the best trays sell out.",
+      "tag": "MORNING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "morning",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed via independent Miami dining coverage describing the family ownership spanning multiple decades.",
+      "opener": false
+    },
+    {
+      "name": "Everglades National Park",
+      "kind": "day-trip",
+      "area": "Homestead gateway, Everglades",
+      "why": "This is the rare national park where the main event is a slow moving river of grass rather than a dramatic peak, and the wildlife viewing rewards patience over ambition. Pick one entrance, Homestead, Shark Valley, or the Gulf Coast side, and plan your day around that access point rather than trying to see all three.",
+      "tag": "DAY TRIP",
+      "styles": [
+        "Nature"
+      ],
+      "hobbies": [
+        "hike",
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "morning",
+      "durationHours": 6,
+      "bookAhead": false,
+      "evidence": "Confirmed via the National Park Service's own current visitor information and entrance access pages.",
+      "opener": true
+    },
+    {
+      "name": "Bill Baggs Cape Florida State Park",
+      "kind": "park",
+      "area": "Key Biscayne",
+      "why": "The old lighthouse at the tip of Key Biscayne survived a Seminole era attack and still anchors a state park that manages to feel remote despite sitting a short drive from downtown. Climb the tower on a guided tour if the schedule lines up rather than assuming it runs whenever you show up.",
+      "tag": "MORNING",
+      "styles": [
+        "Nature"
+      ],
+      "hobbies": [
+        "hike",
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "morning",
+      "durationHours": 2,
+      "bookAhead": false,
+      "evidence": "Confirmed via Florida State Parks official pages describing current lighthouse tour days and park amenities.",
+      "opener": false
+    },
+    {
+      "name": "Matheson Hammock Park",
+      "kind": "park",
+      "area": "Coral Gables",
+      "why": "The manmade atoll pool here gets flushed by the tide instead of a chlorine system, which is why local families treat it as the safe swimming option rather than the open bay right next to it. Go on a weekday if you want the sand to yourself rather than sharing it with half of Coral Gables.",
+      "tag": "MORNING",
+      "styles": [
+        "Nature"
+      ],
+      "hobbies": [
+        "hike"
+      ],
+      "durability": "stable",
+      "priceBand": "cheap",
+      "timeOfDay": "morning",
+      "durationHours": 2,
+      "bookAhead": false,
+      "evidence": "Confirmed via Miami Dade County parks reporting on the atoll pool's storm damage repair and reopening.",
+      "opener": false
+    },
+    {
+      "name": "Oleta River State Park",
+      "kind": "park",
+      "area": "North Miami",
+      "why": "This is the rare state park built around mountain bike trails rather than a beach, though it keeps a sandy swimming stretch and kayak launch for anyone who wants the water instead. The park caps capacity on busy weekends, so a call to the ranger station ahead of time saves a wasted drive.",
+      "tag": "MORNING",
+      "styles": [
+        "Nature"
+      ],
+      "hobbies": [
+        "hike"
+      ],
+      "durability": "stable",
+      "priceBand": "cheap",
+      "timeOfDay": "morning",
+      "durationHours": 2,
+      "bookAhead": false,
+      "evidence": "Confirmed via Florida State Parks current trail information and county facility pages describing capacity limits.",
+      "opener": false
+    },
+    {
+      "name": "Biscayne National Park",
+      "kind": "day-trip",
+      "area": "Homestead gateway, Biscayne Bay",
+      "why": "Almost the entire park is open water, so the only real way to see it is a guided boat, paddle, or snorkel trip out of the visitor center rather than a solo drive to a scenic overlook. Book the outfitter that actually operates inside the park rather than a generic Miami boat tour that never leaves the marina.",
+      "tag": "DAY TRIP",
+      "styles": [
+        "Nature"
+      ],
+      "hobbies": [
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "morning",
+      "durationHours": 5,
+      "bookAhead": true,
+      "evidence": "Confirmed via the National Park Service's own visitor pages naming the sole authorized onsite tour outfitter.",
+      "opener": false
+    },
+    {
+      "name": "Crandon Park",
+      "kind": "park",
+      "area": "Key Biscayne",
+      "why": "The county gave this stretch of Key Biscayne a full mile of quiet beach plus a nature center and marina, which keeps it feeling like a neighbourhood park even though visitors from across the city show up on weekends. Arrive before midday if a calm morning matters more to you than a busy afternoon scene.",
+      "tag": "MORNING",
+      "styles": [
+        "Nature"
+      ],
+      "hobbies": [
+        "hike"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "morning",
+      "durationHours": 2,
+      "bookAhead": false,
+      "evidence": "Confirmed via Miami Dade County parks pages and current beach water quality reporting for the site.",
+      "opener": false
+    },
+    {
+      "name": "Haulover Beach Park",
+      "kind": "park",
+      "area": "Sunny Isles border",
+      "why": "This county beach quietly splits into a family stretch and a long standing clothing optional section, so it is worth knowing which part you are walking toward before you set up a blanket. Rent a bike at the north end rather than fighting for beach parking on a weekend.",
+      "tag": "MORNING",
+      "styles": [
+        "Nature"
+      ],
+      "hobbies": [
+        "hike"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "morning",
+      "durationHours": 2,
+      "bookAhead": false,
+      "evidence": "Confirmed via Miami Dade County parks pages and current beach condition reporting for the site.",
+      "opener": false
+    },
+    {
+      "name": "Fairchild Tropical Botanic Garden",
+      "kind": "sight",
+      "area": "Coral Gables",
+      "why": "This is a serious tropical plant collection with rare palms and cycads rather than a manicured municipal garden, and it rewards a slow walk more than a quick lap. Bring water and time your visit away from the middle of the day if the heat is not your friend.",
+      "tag": "MORNING",
+      "styles": [
+        "Nature"
+      ],
+      "hobbies": [
+        "hike",
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "morning",
+      "durationHours": 2,
+      "bookAhead": false,
+      "evidence": "Confirmed via the garden's own current visitor information and independent travel press describing its collections.",
+      "opener": false
+    },
+    {
+      "name": "Deering Estate",
+      "kind": "sight",
+      "area": "Palmetto Bay",
+      "why": "A wealthy industrialist's old bayfront property now works as a nature preserve with mangrove boardwalks and hiking trails wrapped around the historic buildings rather than the buildings being the whole point. Check what parts of the house are open before you go, since restoration work has closed sections in recent years.",
+      "tag": "MORNING",
+      "styles": [
+        "Nature"
+      ],
+      "hobbies": [
+        "hike",
+        "photo"
+      ],
+      "durability": "stable",
+      "priceBand": "mid",
+      "timeOfDay": "morning",
+      "durationHours": 2,
+      "bookAhead": false,
+      "evidence": "Confirmed via Miami Dade County parks pages describing current grounds access and ongoing restoration status.",
+      "opener": false
+    },
+    {
+      "name": "Vizcaya Museum and Gardens",
+      "kind": "museum",
+      "area": "Coconut Grove",
+      "why": "An industrialist built a fake Italian villa on Biscayne Bay and filled it with genuine antiques, which is a stranger and more interesting story than the wedding photo backdrop it has become. Walk the formal gardens down to the water rather than only touring the furnished rooms.",
+      "tag": "MORNING",
+      "styles": [
+        "Museums"
+      ],
+      "hobbies": [
+        "museums",
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "morning",
+      "durationHours": 2,
+      "bookAhead": false,
+      "evidence": "Confirmed via the museum's own current hours pages and independent travel press coverage.",
+      "opener": true
+    },
+    {
+      "name": "Perez Art Museum Miami",
+      "kind": "museum",
+      "area": "Downtown, Museum Park",
+      "why": "This bayfront museum swapped a stuffier old name for a donor's and used the fresh funding to build a genuinely strong contemporary collection rather than coasting on the waterfront view alone. Check what is currently installed before you go, since the collection rotates more than a typical encyclopedic museum.",
+      "tag": "RAINY DAY",
+      "styles": [
+        "Museums"
+      ],
+      "hobbies": [
+        "museums"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "afternoon",
+      "durationHours": 2,
+      "bookAhead": false,
+      "evidence": "Confirmed via the museum's own current hours pages and independent arts press coverage.",
+      "opener": false
+    },
+    {
+      "name": "Wynwood Walls",
+      "kind": "sight",
+      "area": "Wynwood",
+      "why": "A property developer turned a cluster of warehouse walls into an open air street art museum, and it now runs a timed entry system rather than the free wander it used to be. Go early in the day if you want the murals without a crowd blocking every good angle.",
+      "tag": "MORNING",
+      "styles": [
+        "Museums"
+      ],
+      "hobbies": [
+        "photo",
+        "museums"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "morning",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "evidence": "Confirmed via the venue's own current ticketing pages and independent travel press describing the entry system.",
+      "opener": true
+    },
+    {
+      "name": "Freedom Tower",
+      "kind": "museum",
+      "area": "Downtown Miami",
+      "why": "This building spent decades as a newspaper headquarters and then as the processing center for Cuban refugees before Miami Dade College turned it back into a public museum after a long renovation. Call ahead if you want a guided tour rather than just wandering the galleries on your own.",
+      "tag": "RAINY DAY",
+      "styles": [
+        "Museums"
+      ],
+      "hobbies": [
+        "museums"
+      ],
+      "durability": "stable",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 1.5,
+      "bookAhead": true,
+      "evidence": "Confirmed via Miami Dade College's own current visitor pages and independent press covering its recent reopening.",
+      "opener": false
+    },
+    {
+      "name": "HistoryMiami Museum",
+      "kind": "museum",
+      "area": "Downtown Miami",
+      "why": "This is the place that actually explains how Miami went from a mangrove swamp to the city on the postcards, using photographs and artifacts rather than gift shop nostalgia. Set aside real time for the permanent collection rather than treating it as a quick lobby stop.",
+      "tag": "RAINY DAY",
+      "styles": [
+        "Museums"
+      ],
+      "hobbies": [
+        "museums"
+      ],
+      "durability": "stable",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "evidence": "Confirmed via the museum's own current hours pages and independent travel guides describing its collection.",
+      "opener": false
+    },
+    {
+      "name": "Calle Ocho",
+      "kind": "neighbourhood",
+      "area": "Little Havana",
+      "why": "This working street has been the heart of Cuban Miami for generations, and the rooster sculptures and walk of fame stars are worth noticing along the way rather than the whole reason to come. Wander block to block on foot rather than trying to drive and park at every stop.",
+      "tag": "MORNING",
+      "styles": [
+        "Museums"
+      ],
+      "hobbies": [
+        "photo",
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "free",
+      "timeOfDay": "morning",
+      "durationHours": 2,
+      "bookAhead": false,
+      "evidence": "Confirmed via independent Miami tourism coverage and local guides describing the corridor's long running Cuban identity.",
+      "opener": false
+    },
+    {
+      "name": "The Bass",
+      "kind": "museum",
+      "area": "Miami Beach",
+      "why": "A former library and customs house on Miami Beach now runs a genuinely ambitious contemporary art program rather than trading on its historic architecture alone. Check the current exhibition before you go, since the museum leans toward large scale rotating shows rather than a fixed permanent collection.",
+      "tag": "RAINY DAY",
+      "styles": [
+        "Museums"
+      ],
+      "hobbies": [
+        "museums"
+      ],
+      "durability": "stable",
+      "priceBand": "mid",
+      "timeOfDay": "afternoon",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "evidence": "Confirmed via the museum's own current hours pages and independent arts press coverage.",
+      "opener": false
+    },
+    {
+      "name": "Little Haiti Cultural Complex",
+      "kind": "sight",
+      "area": "Little Haiti",
+      "why": "This is a working arts and community center with a real theater and dance classes rather than a static exhibit, so what you find depends on what is actually programmed that week. Ask about the Caribbean Marketplace building specifically, since parts of the complex have needed repair work in recent years.",
+      "tag": "RAINY DAY",
+      "styles": [
+        "Museums"
+      ],
+      "hobbies": [
+        "museums",
+        "music"
+      ],
+      "durability": "fragile",
+      "priceBand": "free",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed via local public radio reporting and county arts pages describing current programming and repairs.",
+      "opener": false
+    },
+    {
+      "name": "Ball & Chain",
+      "kind": "bar",
+      "area": "Little Havana",
+      "why": "Touring jazz musicians once played this Calle Ocho address back when it ran with a gambling problem attached, and the current owners rebuilt that legacy into a nightly live salsa and Cuban music room. Go for the music program rather than expecting the exact original room from decades past.",
+      "tag": "EVENING",
+      "styles": [
+        "Nightlife"
+      ],
+      "hobbies": [
+        "music"
+      ],
+      "durability": "stable",
+      "priceBand": "mid",
+      "timeOfDay": "evening",
+      "durationHours": 2,
+      "bookAhead": false,
+      "evidence": "Confirmed via independent Miami press tracing its jazz era history through to its current live music reopening.",
+      "opener": false
+    },
+    {
+      "name": "Mac's Club Deuce",
+      "kind": "bar",
+      "area": "South Beach, Miami Beach",
+      "why": "This is the dive bar that outlasted every glossy South Beach club fad around it, still running on a jukebox, a pool table, and a bartender who has seen everything twice. Come for the unpretentious crowd rather than expecting a curated cocktail list.",
+      "tag": "LATE",
+      "styles": [
+        "Nightlife"
+      ],
+      "hobbies": [],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "late",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "evidence": "Confirmed via independent Miami press and travel writers describing its continuous run as the beach's oldest bar.",
+      "opener": false
+    },
+    {
+      "name": "Blackbird Ordinary",
+      "kind": "bar",
+      "area": "Brickell",
+      "why": "This Brickell cocktail bar has reinvented its own look more than once over the years but kept the open glass roof and the serious drink program that made its name in the first place. Go on a night with live music booked rather than assuming every visit includes a band.",
+      "tag": "EVENING",
+      "styles": [
+        "Nightlife"
+      ],
+      "hobbies": [
+        "music"
+      ],
+      "durability": "fragile",
+      "priceBand": "mid",
+      "timeOfDay": "evening",
+      "durationHours": 2,
+      "bookAhead": false,
+      "evidence": "Confirmed via independent Miami nightlife coverage describing its history and multiple renovations since opening.",
+      "opener": false
+    },
+    {
+      "name": "Coopertown Airboats",
+      "kind": "experience",
+      "area": "Tamiami Trail, Everglades",
+      "why": "Brothers from Missouri started giving curious motorists rides on a frogging boat and their descendants still run the same stretch of the Tamiami Trail today. Reviews on the roadside animal enclosures are mixed, so go for the airboat ride through the sawgrass rather than the roadside attraction part.",
+      "tag": "DAY TRIP",
+      "styles": [
+        "Nature"
+      ],
+      "hobbies": [
+        "photo"
+      ],
+      "durability": "fragile",
+      "priceBand": "mid",
+      "timeOfDay": "morning",
+      "durationHours": 1,
+      "bookAhead": true,
+      "evidence": "Confirmed via the operator's own history pages and independent travel review platforms describing current operations.",
+      "opener": false
+    },
+    {
+      "name": "Maximo Gomez Park",
+      "kind": "park",
+      "area": "Little Havana",
+      "why": "Everyone calls this Domino Park, and it has stayed a real gathering spot for older Cuban men playing dominoes rather than turning into a staged photo opportunity for visitors. Watch from the fence line rather than expecting to just sit down at a table yourself.",
+      "tag": "MORNING",
+      "styles": [],
+      "hobbies": [
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "free",
+      "timeOfDay": "morning",
+      "durationHours": 0.5,
+      "bookAhead": false,
+      "evidence": "Confirmed via public radio reporting and current county park listings describing its ongoing daily use.",
+      "opener": true
+    },
+    {
+      "name": "Wynwood Art Walk",
+      "kind": "experience",
+      "area": "Wynwood",
+      "why": "The neighbourhood's galleries and murals open their doors together once a month, turning a normal gallery crawl into a genuine street party with food trucks and live music. Check the current date before you plan around it, since it moves with the calendar rather than sitting on a fixed day.",
+      "tag": "EVENING",
+      "styles": [
+        "Museums"
+      ],
+      "hobbies": [
+        "photo",
+        "museums"
+      ],
+      "durability": "fragile",
+      "priceBand": "free",
+      "timeOfDay": "evening",
+      "durationHours": 2,
+      "bookAhead": false,
+      "evidence": "Confirmed via the Wynwood Business Improvement District's own current event pages listing upcoming dates.",
+      "opener": false
+    },
+    {
+      "name": "Island Queen Cruises, Millionaire's Row",
+      "kind": "experience",
+      "area": "Bayside, Downtown Miami",
+      "why": "This narrated boat trip out of Bayside has been pointing tourists toward the mansions of Fisher Island and Star Island for years, which makes it a gentler introduction to the bay than booking a private charter. Sit on the open deck side rather than the covered seats if the skyline photos matter to you.",
+      "tag": "MORNING",
+      "styles": [
+        "Nature"
+      ],
+      "hobbies": [
+        "photo"
+      ],
+      "durability": "stable",
+      "priceBand": "mid",
+      "timeOfDay": "morning",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "evidence": "Confirmed via the operator's own current tour pages and independent travel booking platforms.",
+      "opener": false
+    },
+    {
+      "name": "Zoo Miami",
+      "kind": "sight",
+      "area": "Southwest Miami Dade",
+      "why": "This county run zoo spreads its collection across enough acreage that it feels more like a walk through several climates than a lap around cages, which is worth knowing before you plan how much time to give it. Wear real shoes and bring water rather than treating it like an hour long stop.",
+      "tag": "MORNING",
+      "styles": [
+        "With kids"
+      ],
+      "hobbies": [
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "morning",
+      "durationHours": 3,
+      "bookAhead": false,
+      "evidence": "Confirmed via the zoo's own current visitor information pages and independent travel guides.",
+      "opener": false
+    },
+    {
+      "name": "Jungle Island",
+      "kind": "sight",
+      "area": "Watson Island",
+      "why": "This wildlife park traces its lineage back to the original Parrot Jungle attraction before it relocated to its current island site, and it now leans harder into rides and events than a pure animal park. Check what is actually running the day you go, since the lineup of attractions shifts more than an established zoo's does.",
+      "tag": "MORNING",
+      "styles": [
+        "With kids"
+      ],
+      "hobbies": [
+        "photo"
+      ],
+      "durability": "fragile",
+      "priceBand": "splurge",
+      "timeOfDay": "morning",
+      "durationHours": 3,
+      "bookAhead": false,
+      "evidence": "Confirmed via the park's own current visitor pages and independent travel coverage of its history and relocation.",
+      "opener": false
+    },
+    {
+      "name": "El Titan de Bronze",
+      "kind": "experience",
+      "area": "Little Havana",
+      "why": "This Calle Ocho cigar factory still hand rolls everything sold at the counter, and the owner is known for walking visitors through the process rather than just ringing up a sale. Go for the demonstration rather than expecting a formal tour with a set schedule.",
+      "tag": "RAINY DAY",
+      "styles": [],
+      "hobbies": [
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "afternoon",
+      "durationHours": 0.5,
+      "bookAhead": false,
+      "evidence": "Confirmed via independent cigar trade press and current business listings describing decades of continuous operation.",
+      "opener": false
+    },
+    {
+      "name": "La Carreta",
+      "kind": "restaurant",
+      "area": "Little Havana",
+      "why": "I go here when I want the country style side of Cuban cooking, the guajiro dishes that the same family serves in a plainer register than their more famous Versailles across the street. It runs late enough to work as a post midnight stop after a night out in the neighborhood.",
+      "tag": "LATE",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "any",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed through the restaurant group's own history page and multiple independent Miami food guides describing continuous operation on Calle Ocho since the nineteen seventies.",
+      "opener": false
+    },
+    {
+      "name": "El Exquisito",
+      "kind": "restaurant",
+      "area": "Little Havana",
+      "why": "This started as a sixteen seat counter next to the Tower Theater and grew without losing the ventanita out front, which is still where I get empanadas and coffee to go. It sits a short walk from the theater, so it pairs naturally with a movie night on Calle Ocho.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "any",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Verified via current restaurant guides and news coverage describing family ownership and continuous operation since the nineteen seventies.",
+      "opener": false
+    },
+    {
+      "name": "El Rey de las Fritas",
+      "kind": "restaurant",
+      "area": "Little Havana",
+      "why": "A frita is Miami's own answer to the hamburger, a spiced beef patty under shoestring potatoes, and this family has been making theirs since they arrived from Cuba. I pick this over a generic Cuban sandwich spot when I want something that only really exists here.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed through the restaurant's own history page and multiple restaurant guides describing continuous operation on Calle Ocho for decades.",
+      "opener": false
+    },
+    {
+      "name": "Sanguich de Miami",
+      "kind": "restaurant",
+      "area": "Little Havana",
+      "why": "They cure their own ham and brine their own pickles, which is more effort than most places put into a Cuban sandwich, and it shows in the medianoche specifically. I treat this as the modern answer to the question of where the best version of the sandwich actually is right now.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "fragile",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Verified through multiple food publications and a Michelin Guide Bib Gourmand listing describing the shop's scratch made ingredients and Little Havana location.",
+      "opener": false
+    },
+    {
+      "name": "Havana Harry's",
+      "kind": "restaurant",
+      "area": "Coral Gables",
+      "why": "This is where I send people who want a sit down Cuban dinner without the tourist crush of Calle Ocho, since it has quietly built its own following near Miracle Mile. It has picked up Michelin Guide mentions without changing much about what it actually serves.",
+      "tag": "EVENING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "mid",
+      "timeOfDay": "evening",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "evidence": "Confirmed via news coverage and the restaurant's own materials describing continuous operation in Coral Gables and recent Michelin Guide recognition.",
+      "opener": false
+    },
+    {
+      "name": "Sergio's",
+      "kind": "restaurant",
+      "area": "Coral Gables",
+      "why": "A third generation is now running what began as a Cuban sandwich counter on Bird Road, and the croquetas are the reason regulars keep coming back across several Miami locations. I think of it as the reliable version of Cuban comfort food when Versailles feels like too much of a scene.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "any",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Verified through interviews with the current owner and news retrospectives describing the family business marking its fiftieth year in operation.",
+      "opener": false
+    },
+    {
+      "name": "Puerto Sagua",
+      "kind": "restaurant",
+      "area": "South Beach, Miami Beach",
+      "why": "This diner opened when Ocean Drive was still a rundown stretch, long before the Art Deco hotels turned it into a scene, and the retro wood paneling has not tried to catch up. I go for the no frills ropa vieja and flan rather than anything on the trendier blocks nearby.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "any",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed via the restaurant's own history materials and multiple Miami Beach dining guides describing continuous operation since the early nineteen sixties.",
+      "opener": false
+    },
+    {
+      "name": "El Nuevo Siglo",
+      "kind": "market",
+      "area": "Little Havana",
+      "why": "It is a Cuban and Argentine grocery first, with a lunch counter tucked inside serving vaca frita and a churrasco steak big enough to share. I use it when I want a real Little Havana grocery run rather than a restaurant reservation.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Verified through multiple current Little Havana food guides describing the grocery, bakery, and lunch counter operating together on Calle Ocho.",
+      "opener": false
+    },
+    {
+      "name": "La Camaronera",
+      "kind": "market",
+      "area": "Little Havana",
+      "why": "A family of Cuban fishermen has run this fish market and standing room fry counter since the sixties, and the fried grouper sandwich earned it a spot on a national best restaurants list a couple years back. I go for the camarones fritos rather than anything with table service.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed through the Wikipedia entry, multiple food publications, and its inclusion on a national list of best restaurants describing continuous operation since the nineteen sixties.",
+      "opener": false
+    },
+    {
+      "name": "Luis Galindo's Latin American Cafeteria",
+      "kind": "restaurant",
+      "area": "West Miami",
+      "why": "The original Cuban sandwich empire on this corner was built by a Chicago sandwich counter transplant, and this location carries the family name and the recipes forward. I treat it as the working class answer to the more famous sandwich shops closer to the tourist strip.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Verified through food history writeups describing the Galindo family's Cuban sandwich business and its current West Miami location.",
+      "opener": false
+    },
+    {
+      "name": "Azucar Ice Cream Company",
+      "kind": "cafe",
+      "area": "Little Havana",
+      "why": "The Abuela Maria flavor mixes guava and cream cheese into vanilla, which tells you everything about the approach here, and they buy their mamey from the fruit stand down the block. I go here after a Calle Ocho lunch rather than to a chain ice cream counter.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed through the shop's own about page and multiple Little Havana food guides describing its Calle Ocho storefront and Cuban inspired flavors.",
+      "opener": false
+    },
+    {
+      "name": "Vicky Bakery",
+      "kind": "cafe",
+      "area": "Hialeah",
+      "why": "Two Cuban exiles who met working in a Havana bakery started this from a single Hialeah storefront, and the pastelito recipe has not changed even as the business grew into a regional chain. I stop in for a guava and cheese pastry rather than a full sit down breakfast.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "morning",
+      "durationHours": 0.5,
+      "bookAhead": false,
+      "evidence": "Verified through the bakery's own history page and multiple news features describing its founding by Cuban exiles and growth into a multi location chain.",
+      "opener": false
+    },
+    {
+      "name": "Madroño",
+      "kind": "restaurant",
+      "area": "Sweetwater",
+      "why": "Sweetwater is the center of Miami's Nicaraguan community, and this is the white tablecloth version of that country's home cooking rather than a fritanga stand. I choose it when I want to understand what Nicaraguan food actually is instead of grabbing a quick empanada.",
+      "tag": "EVENING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "mid",
+      "timeOfDay": "evening",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "evidence": "Confirmed through regional food publications describing the restaurant's founding in Sweetwater and its standing among the city's Nicaraguan restaurants.",
+      "opener": false
+    },
+    {
+      "name": "Los Ranchos Steakhouse",
+      "kind": "restaurant",
+      "area": "Kendall",
+      "why": "Nicaraguan steakhouses were doing churrasco and chimichurri here before Brazilian rodizio chains ever showed up, and this family business was one of the first. Some of its old locations have closed over the years, so I check current hours before making plans around it.",
+      "tag": "EVENING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "evening",
+      "durationHours": 1.5,
+      "bookAhead": true,
+      "evidence": "Confirmed through current restaurant listings and reviews showing the Kendall location actively operating, alongside coverage noting other locations of the chain have closed.",
+      "opener": false
+    },
+    {
+      "name": "El Novillo",
+      "kind": "restaurant",
+      "area": "South Miami, Bird Road",
+      "why": "A Nicaraguan family turned a home into a steakhouse decades ago, and the churrasco with homemade chimichurri is still the reason to go rather than the more famous Los Ranchos across town. I pick whichever location is closer on a given night since the family runs more than one now.",
+      "tag": "EVENING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "evening",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "evidence": "Confirmed through the restaurant's own about page and current listings showing continuous operation since the nineteen eighties across its Bird Road and Miami Lakes locations.",
+      "opener": false
+    },
+    {
+      "name": "Naomi's Garden",
+      "kind": "restaurant",
+      "area": "Little Haiti",
+      "why": "An Israeli immigrant family started this as a commissary kitchen decades ago and it grew into a steam counter with a garden out back where I would rather eat than at the counter itself. I go for the snapper and legume over the more famous Chef Creole down the street.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed via interviews with the founding family and multiple current Little Haiti restaurant guides describing the business and its garden seating area.",
+      "opener": false
+    },
+    {
+      "name": "Piman Bouk",
+      "kind": "restaurant",
+      "area": "Little Haiti",
+      "why": "It is a small, cash only counter with plastic tables and low ceilings, and the griot is the reason people put up with the lack of frills. I treat it as a backup to the bigger Little Haiti kitchens when I want something rougher around the edges.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "fragile",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed via current restaurant review sites and neighborhood dining guides describing the small Little Haiti storefront and its griot and goat stew menu.",
+      "opener": false
+    },
+    {
+      "name": "Roasters 'n Toasters",
+      "kind": "restaurant",
+      "area": "Miami Beach",
+      "why": "This is a proper New York style Jewish deli, smoked fish platters and matzah ball soup included, transplanted decades ago into a city better known for Cuban counters than corned beef. I go here specifically when I want that kind of breakfast rather than a ventanita coffee.",
+      "tag": "MORNING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "morning",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed through multiple current restaurant reviews describing the deli's decades long history and its several Miami area locations.",
+      "opener": false
+    },
+    {
+      "name": "Zak the Baker",
+      "kind": "cafe",
+      "area": "Wynwood",
+      "why": "A kosher bakery that grew into a full deli in the same Wynwood block, which is not a combination you find twice in this city. I come for the sourdough and the corned beef rather than the trendier restaurants that opened up around it later.",
+      "tag": "MORNING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "mid",
+      "timeOfDay": "morning",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Verified through Michelin Guide listings and news features describing the bakery's founding and its later expansion into a kosher deli in Wynwood.",
+      "opener": false
+    },
+    {
+      "name": "CVI.CHE 105",
+      "kind": "restaurant",
+      "area": "Downtown Miami",
+      "why": "A small Cuban restaurant on this corner was rebuilt from the ground up into what is now one of the city's best known Peruvian kitchens. I order around the ceviche selection rather than treating it like a general Latin American menu.",
+      "tag": "EVENING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "mid",
+      "timeOfDay": "evening",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "evidence": "Confirmed through the restaurant's own history page and multiple current dining guides describing its Downtown Miami location and Peruvian menu.",
+      "opener": false
+    },
+    {
+      "name": "El Chalan",
+      "kind": "restaurant",
+      "area": "Bird Road, Miami",
+      "why": "A family has run this one since the nineteen eighties, which makes it one of the older Peruvian kitchens in a city where that cuisine mostly arrived more recently. I go for the lomo saltado over the newer, flashier ceviche bars downtown.",
+      "tag": "EVENING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "evening",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "evidence": "Confirmed through current restaurant listings and reviews describing continuous family ownership since the nineteen eighties across its Bird Road and Miami Beach locations.",
+      "opener": false
+    },
+    {
+      "name": "Doggi's Arepa Bar",
+      "kind": "restaurant",
+      "area": "Miami Shores",
+      "why": "Two brothers started this as a hot dog cart before their mother's arepa recipes took over the menu, and it has since grown into several storefronts around the county. I choose whichever location is nearest rather than treating any single one as the original.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed through news features describing the founders' background and current restaurant listings across several Miami area locations.",
+      "opener": false
+    },
+    {
+      "name": "Monty's Raw Bar",
+      "kind": "restaurant",
+      "area": "Coconut Grove",
+      "why": "This waterfront raw bar has been pulling boats up to its dock since the late sixties, and it serves stone crab claws sourced from Florida Keys fishermen, switching to a New England supplier during the crab's own off season. I like it for the marina setting as much as for an alternative to the more famous Joe's across the bay.",
+      "tag": "EVENING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "evening",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "evidence": "Confirmed through the restaurant's own history page and news retrospectives describing continuous operation on the Coconut Grove waterfront since the late nineteen sixties.",
+      "opener": false
+    },
+    {
+      "name": "Garcia's Seafood Grille & Fish Market",
+      "kind": "restaurant",
+      "area": "Miami River, Downtown Miami",
+      "why": "Cuban brothers who fled a confiscated business started this as a fish market on the river before adding a restaurant a decade later, and the same family still runs it. I go for a fresh fish sandwich with the working river as the view rather than for polish.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed through news features on the founding family describing continuous operation on the Miami River since the nineteen sixties.",
+      "opener": false
+    },
+    {
+      "name": "Robert Is Here",
+      "kind": "market",
+      "area": "Homestead",
+      "why": "A farmer put his six year old son on a roadside stand to sell surplus cucumbers, and the sign his father painted became the name of what is now a sprawling tropical fruit stand with a petting zoo attached. I stop here on the way back from the Everglades rather than treating it as a destination on its own.",
+      "tag": "DAY TRIP",
+      "styles": [
+        "Food first",
+        "With kids"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed through the stand's own history page and multiple travel publications describing its origin story and continuous operation in Homestead.",
+      "opener": false
+    },
+    {
+      "name": "Panther Coffee",
+      "kind": "cafe",
+      "area": "Wynwood",
+      "why": "A husband and wife team opened this roastery just as Wynwood Walls was taking shape, and it became the specialty coffee scene here before Miami really had one. I go to the original Wynwood roastery rather than one of the newer branches when I want the version that started it.",
+      "tag": "MORNING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "cheap",
+      "timeOfDay": "morning",
+      "durationHours": 0.5,
+      "bookAhead": false,
+      "evidence": "Confirmed through founder interviews and coffee industry publications describing the roastery's founding location in Wynwood and its expansion since then.",
+      "opener": false
+    },
+    {
+      "name": "Jackson Soul Food",
+      "kind": "restaurant",
+      "area": "Overtown",
+      "why": "A family opened a cafe here back when Overtown was known as the Harlem of the South, and their descendants are still serving the same soul food recipes generations later. I think of this as a way to taste the neighborhood's history rather than just another lunch stop downtown.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed through news features on the founding family describing continuous operation in Overtown across multiple generations.",
+      "opener": false
+    },
+    {
+      "name": "11th Street Diner",
+      "kind": "restaurant",
+      "area": "South Beach, Miami Beach",
+      "why": "This stainless steel Art Deco diner car was built up north and later dismantled and shipped down to be rebuilt on Washington Avenue, which is a stranger origin story than most of the restaurants around it. I go for classic diner breakfast rather than the trendier brunch spots nearby.",
+      "tag": "LATE",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "any",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed through the diner's own history materials and current restaurant listings describing its relocation from Pennsylvania and rebuild in Miami Beach.",
+      "opener": false
+    },
+    {
+      "name": "Knaus Berry Farm",
+      "kind": "market",
+      "area": "Redland, Homestead",
+      "why": "A farming family has baked cinnamon rolls here since the fifties, and the whole operation only runs for part of the year before closing down through the hottest and stormiest months. New owners took over recently after a longtime owner's death, so I would call ahead before driving out for the rolls and the strawberry shake.",
+      "tag": "DAY TRIP",
+      "styles": [
+        "Food first",
+        "With kids"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "cheap",
+      "timeOfDay": "morning",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed through recent news coverage of the ownership change and reopening, along with travel guides describing its seasonal Redland operating schedule.",
+      "opener": false
+    },
+    {
+      "name": "Taquerias El Mexicano",
+      "kind": "restaurant",
+      "area": "Little Havana",
+      "why": "Cousins from Chicago's Mexican neighborhoods built this as a taco counter inside Little Havana decades ago, and it reopened a couple years back after a code violation shut it down for a stretch. I go for the tacos precisely because the setting is Cuban Miami rather than a Mexican neighborhood.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed through news coverage of its founding, its closure over a building code violation, and its more recent reopening on Calle Ocho.",
+      "opener": false
+    },
+    {
+      "name": "Red Rooster Overtown",
+      "kind": "restaurant",
+      "area": "Overtown",
+      "why": "A well known chef opened this in a historic Black neighborhood specifically to cook toward its own food traditions rather than import a concept wholesale. I treat it as a newer addition to the neighborhood, worth checking current hours on before a visit given how young it still is.",
+      "tag": "EVENING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "fragile",
+      "priceBand": "mid",
+      "timeOfDay": "evening",
+      "durationHours": 1.5,
+      "bookAhead": true,
+      "evidence": "Confirmed through news features on the opening and current restaurant listings showing the Overtown location actively operating.",
+      "opener": false
+    },
+    {
+      "name": "Casa Juancho",
+      "kind": "restaurant",
+      "area": "Little Havana",
+      "why": "The same family behind Versailles and La Carreta built this one around paella and a nightly live band instead of counter service Cuban food. I book ahead here specifically because the dining room and music draw a steady crowd rather than because the food is delicate.",
+      "tag": "BOOK AHEAD",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food",
+        "music"
+      ],
+      "durability": "institution",
+      "priceBand": "splurge",
+      "timeOfDay": "evening",
+      "durationHours": 2,
+      "bookAhead": true,
+      "evidence": "Confirmed through current restaurant listings and dining guides describing its long running Little Havana location, live music, and paella menu.",
+      "opener": false
+    },
+    {
+      "name": "Cafe La Trova",
+      "kind": "restaurant",
+      "area": "Little Havana",
+      "why": "A well known Miami chef and a veteran bartender paired up on this one, and it earned Michelin recognition for the cocktail program as much as the Cuban menu. I go for the mix of live music and classic drinks rather than expecting a quiet dinner.",
+      "tag": "EVENING",
+      "styles": [
+        "Food first",
+        "Nightlife"
+      ],
+      "hobbies": [
+        "food",
+        "music"
+      ],
+      "durability": "fragile",
+      "priceBand": "mid",
+      "timeOfDay": "evening",
+      "durationHours": 2,
+      "bookAhead": true,
+      "evidence": "Confirmed through Michelin Guide listings and news coverage describing the founding chefs and the Little Havana location opened in recent years.",
+      "opener": false
+    },
+    {
+      "name": "Ms. Cheezious",
+      "kind": "restaurant",
+      "area": "Little River, MiMo",
+      "why": "This started as a food truck during an art fair and grew into a proper grilled cheese shop, though it recently had to relocate after its old building sold out from under it. I check the current address before going, since the storefront has moved more than once.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed through news coverage of the food truck's founding and its recent relocation after the sale of its longtime MiMo building.",
+      "opener": false
+    },
+    {
+      "name": "Old's Havana",
+      "kind": "restaurant",
+      "area": "Little Havana",
+      "why": "This one leans into a pre revolution Havana mood with mojitos and live music rather than trying to be a quiet family diner, which sets it apart from the older ventanitas nearby. I treat it as the livelier, younger option on the same stretch of Calle Ocho.",
+      "tag": "EVENING",
+      "styles": [
+        "Food first",
+        "Nightlife"
+      ],
+      "hobbies": [
+        "food",
+        "music"
+      ],
+      "durability": "fragile",
+      "priceBand": "mid",
+      "timeOfDay": "evening",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "evidence": "Confirmed through current restaurant listings and reviews describing its Calle Ocho location, cocktail program, and live music.",
+      "opener": false
+    },
+    {
+      "name": "Jamaica Kitchen",
+      "kind": "restaurant",
+      "area": "Kendall",
+      "why": "It is a Chinese Jamaican kitchen tucked into a strip mall, a combination that reflects a real migration history rather than a novelty, and the same patty chef has been at it for decades. I go for the oxtail and patties rather than expecting any atmosphere beyond a few outdoor tables.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed through current restaurant reviews describing the kitchen's Chinese Jamaican menu, its Kendall strip mall location, and its multi decade run.",
+      "opener": false
+    },
+    {
+      "name": "Gilbert's Bakery",
+      "kind": "cafe",
+      "area": "Westchester",
+      "why": "A baker trained in the United States and Europe built this into a Cuban bakery chain across several Miami neighborhoods, and the pastry case is the reason to stop rather than the coffee counter. I grab something here on the way through Westchester rather than making a special trip.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "morning",
+      "durationHours": 0.5,
+      "bookAhead": false,
+      "evidence": "Confirmed through the bakery's own about page and current restaurant listings describing its founding and several current Miami locations.",
+      "opener": false
+    },
+    {
+      "name": "Morro Castle",
+      "kind": "restaurant",
+      "area": "Hialeah",
+      "why": "This family cafeteria has been serving palomilla steak and moro rice out of the same Hialeah spot since the sixties, quietly outlasting its old Little Havana sister location. I go for the price and the routine of it rather than for anything fancy.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "any",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed through current restaurant listings and news coverage describing the Hialeah cafeteria's founding and its closed original Little Havana location.",
+      "opener": false
+    },
+    {
+      "name": "Ariete",
+      "kind": "restaurant",
+      "area": "Coconut Grove",
+      "why": "A Miami born chef built this around his own take on Cuban American cooking, and it has held onto a Michelin star for several years running rather than fading after the opening buzz. I book ahead here since the dining room is small and the reputation now draws well past the neighborhood.",
+      "tag": "BOOK AHEAD",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "splurge",
+      "timeOfDay": "evening",
+      "durationHours": 2,
+      "bookAhead": true,
+      "evidence": "Confirmed through Michelin Guide listings and news coverage describing the chef, the Coconut Grove location, and the restaurant marking a decade in operation.",
+      "opener": false
+    },
+    {
+      "name": "Latin Cafe 2000",
+      "kind": "restaurant",
+      "area": "Le Jeune, Miami",
+      "why": "This one set out to be a bigger, more polished version of the small Cuban cafeterias scattered around the county, and it has since spread to a handful of locations while a few older ones have closed. I check which branch is open before planning around it, since the chain has thinned out a little over the years.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed through the chain's own history page and current restaurant listings showing several active Miami area locations alongside at least one closed one.",
+      "opener": false
+    },
+    {
+      "name": "Calle Ocho Festival",
+      "kind": "experience",
+      "area": "Little Havana",
+      "why": "A neighborhood Kiwanis club started this as a way to ease ethnic tensions and it grew into the country's largest Hispanic street festival, spanning many blocks of Calle Ocho once a year. I treat it as a once a year immersion in the neighborhood's music and food rather than something to build a whole trip around, since the exact weekend moves year to year.",
+      "tag": "FREE",
+      "styles": [
+        "Food first",
+        "Nightlife"
+      ],
+      "hobbies": [
+        "food",
+        "music"
+      ],
+      "durability": "institution",
+      "priceBand": "free",
+      "timeOfDay": "afternoon",
+      "durationHours": 3,
+      "bookAhead": false,
+      "evidence": "Confirmed through festival history sources and multiple current news retrospectives describing its founding by the Kiwanis Club of Little Havana and its continued annual run.",
+      "opener": false
+    },
+    {
+      "name": "Stone Crab Season",
+      "kind": "experience",
+      "area": "Miami-wide, sourced from Florida Keys and Biscayne Bay waters",
+      "why": "Florida regulates this harvest so fishermen take only one claw per crab and return it alive to regrow the limb, which is a genuinely sustainable way to eat something this good. I think of it as a good months and closed months rhythm rather than a single place, since the fishery shuts down across the warmer, stormier stretch of the year before claws start showing up on menus again.",
+      "tag": "EVENING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "splurge",
+      "timeOfDay": "evening",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "evidence": "Confirmed through Florida Fish and Wildlife Conservation Commission season announcements and multiple seafood industry sources describing the regulated annual harvest window.",
+      "opener": false
+    }
+  ],
+  "coverage": {
+    "byStyle": {
+      "Food first": 52,
+      "Nature": 11,
+      "Museums": 9,
+      "Nightlife": 6,
+      "no style chip": 2,
+      "With kids": 4
+    },
+    "byPriceBand": {
+      "free": 5,
+      "cheap": 43,
+      "mid": 26,
+      "splurge": 5
+    },
+    "byDurability": {
+      "institution": 41,
+      "stable": 28,
+      "fragile": 10
+    },
+    "byKind": {
+      "restaurant": 37,
+      "market": 6,
+      "cafe": 7,
+      "day-trip": 2,
+      "park": 6,
+      "sight": 6,
+      "museum": 5,
+      "neighbourhood": 1,
+      "bar": 3,
+      "experience": 6
+    },
+    "byTimeOfDay": {
+      "afternoon": 26,
+      "morning": 27,
+      "evening": 17,
+      "late": 3,
+      "any": 6
+    },
+    "byTag": {
+      "MORNING": 19,
+      "CHEAP": 26,
+      "BOOK AHEAD": 3,
+      "LATE": 5,
+      "DAY TRIP": 5,
+      "RAINY DAY": 6,
+      "EVENING": 14,
+      "FREE": 1
+    },
+    "openers": 6,
+    "bookAhead": 9,
+    "total": 79
+  },
+  "thin": [
+    "This expansion pass pushed hard on food, adding forty new food and drink entries plus two durable seasonal traditions, which is why Food first coverage now leads every other style by a wide margin.",
+    "Nightlife still lands relatively thin since this pass stayed focused on food research rather than revisiting bars and clubs, so that category is unchanged from the previous pass.",
+    "A handful of leads were dropped rather than shipped on faith, including several currently closed restaurants and a couple of ambiguous or unverifiable addresses, which kept the final count honest rather than padded to a round number."
+  ],
+  "dropped_note": "Dropped Alabama Jack's (its Card Sound Road location turned out to sit in Key Largo, Monroe County, not Miami-Dade, matching the same Keys-not-Miami issue flagged in the prior pass), Doce Provisions (Little Havana Cuban-American spot that closed after eight years), La Moon (Colombian late-night hot dog spot near Calle Ocho, confirmed closed), Time Out Market Miami (the Miami Beach food hall shut down after its operator's lease ended), News Cafe (its current Ocean Drive location operates on the ground floor of a hotel, which violates the no-hotel-restaurants rule), Scotty's Landing (Coconut Grove waterfront shack, demolished for a redevelopment project), Phuc Yea (its MiMo District space sits inside a building that operated for decades as a hotel, too close to the no-hotel-restaurants line to keep), Big Fish (former Miami River seafood restaurant, confirmed closed), El Arepazo's Brickell area location (confirmed closed, and the surviving flagship sits in Doral rather than Miami proper), Casa Nicaraguense de Empanadas (could not confirm this was a real distinct Nicaraguan institution rather than a mixed-up listing), and Fritay (could not confirm a genuine Little Haiti location for this name). Also passed on El Aguila as a Nicaraguan steakhouse pick since no Miami location could be verified for that name."
+}

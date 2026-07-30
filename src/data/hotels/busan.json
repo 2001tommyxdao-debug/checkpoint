@@ -1,0 +1,66 @@
+{
+  "city": "Busan",
+  "checkedOn": "2026-07-29",
+  "hotels": [
+    {
+      "name": "Signiel Busan",
+      "area": "Haeundae (LCT)",
+      "priceBand": "luxury",
+      "why": "Sky-high modern tower with panoramic sea views; top floors are in constant demand.",
+      "bookAhead": true
+    },
+    {
+      "name": "Park Hyatt Busan",
+      "area": "Haeundae",
+      "priceBand": "luxury",
+      "why": "Widely considered Busan's top luxury stay, popular for special occasions.",
+      "bookAhead": false
+    },
+    {
+      "name": "Lotte Hotel Busan",
+      "area": "Seomyeon",
+      "priceBand": "luxury",
+      "why": "Golf and spa-focused luxury away from the beach crowds, downtown.",
+      "bookAhead": false
+    },
+    {
+      "name": "Shilla Stay Busan Haeundae",
+      "area": "Haeundae",
+      "priceBand": "mid",
+      "why": "Business-friendly modern rooms an easy walk from the beach.",
+      "bookAhead": false
+    },
+    {
+      "name": "Baymond Hotel Haeundae",
+      "area": "Haeundae",
+      "priceBand": "budget",
+      "why": "Budget standout with an ocean-view rooftop pool and the closest beach access in its price range.",
+      "bookAhead": false
+    },
+    {
+      "name": "Toyoko Inn Busan Station",
+      "area": "Busan Station",
+      "priceBand": "budget",
+      "why": "Reliable no-frills chain hotel right by the train station for easy transit connections.",
+      "bookAhead": false
+    },
+    {
+      "name": "Westin Josun Busan",
+      "area": "city centre",
+      "priceBand": "mid",
+      "why": "Beachfront on Haeundae; summer cash surges while points stay flat.",
+      "bookAhead": false,
+      "priceEstimate": "$250-350/night (award-chart estimate, not live)",
+      "source": "marriott loyalty program award chart"
+    },
+    {
+      "name": "Hilton Busan",
+      "area": "city centre",
+      "priceBand": "luxury",
+      "why": "Ananti Cove cliffside - redeem July and August peak when cash blows past $500.",
+      "bookAhead": true,
+      "priceEstimate": "$400/night (award-chart estimate, not live)",
+      "source": "hilton loyalty program award chart"
+    }
+  ]
+}

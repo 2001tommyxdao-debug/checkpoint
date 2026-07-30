@@ -1,0 +1,57 @@
+{
+  "city": "Hanoi",
+  "checkedOn": "2026-07-29",
+  "hotels": [
+    {
+      "name": "Capella Hanoi",
+      "area": "French Quarter",
+      "priceBand": "luxury",
+      "why": "Small, design-forward 5-star with a jazz club and Michelin-caliber dining; limited rooms sell out fast.",
+      "bookAhead": true
+    },
+    {
+      "name": "Sofitel Legend Metropole Hanoi",
+      "area": "French Quarter",
+      "priceBand": "luxury",
+      "why": "Colonial-era icon with a wartime bomb-shelter museum and old-world elegance.",
+      "bookAhead": false
+    },
+    {
+      "name": "La Storia",
+      "area": "Old Quarter",
+      "priceBand": "mid",
+      "why": "Comfortable 3-star with spacious, well-decorated rooms right in the Old Quarter.",
+      "bookAhead": false
+    },
+    {
+      "name": "Scent Premium Hotel",
+      "area": "Old Quarter",
+      "priceBand": "mid",
+      "why": "Central Old Quarter base with modern amenities and strong value.",
+      "bookAhead": false
+    },
+    {
+      "name": "Chi Hotel",
+      "area": "Old Quarter",
+      "priceBand": "budget",
+      "why": "Boutique budget pick with a rooftop Sky Bar over the old streets.",
+      "bookAhead": false
+    },
+    {
+      "name": "Bonjour D'An Nam Home",
+      "area": "Old Quarter",
+      "priceBand": "budget",
+      "why": "Boutique character at hostel-level pricing.",
+      "bookAhead": false
+    },
+    {
+      "name": "InterContinental Hanoi Westlake",
+      "area": "city centre",
+      "priceBand": "mid",
+      "why": "Overwater pavilions on Tay Ho - redeem in autumn peak; cash is often better off-season.",
+      "bookAhead": false,
+      "priceEstimate": "$150/night (award-chart estimate, not live)",
+      "source": "ihg loyalty program award chart"
+    }
+  ]
+}

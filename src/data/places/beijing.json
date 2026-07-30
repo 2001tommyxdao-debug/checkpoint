@@ -1,0 +1,1736 @@
+{
+  "city": "Beijing",
+  "country": "China",
+  "checkedOn": "2026-07-29",
+  "entries": [
+    {
+      "name": "Forbidden City",
+      "kind": "museum",
+      "area": "Dongcheng, central axis behind Tiananmen",
+      "why": "The Hall of Supreme Harmony is the one everyone photographs, but the Treasure Gallery in the eastern flank is where the crowds thin out and the jewelry and ceremonial objects actually reward a slow look. Go early and work from east to west against the tour group flow.",
+      "tag": "MORNING",
+      "styles": [
+        "Museums"
+      ],
+      "hobbies": [
+        "museums",
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "morning",
+      "durationHours": 3,
+      "bookAhead": true,
+      "opener": true,
+      "evidence": "Confirmed current opening arrangements and gallery layout through official Beijing tourism and Palace Museum coverage."
+    },
+    {
+      "name": "Great Wall at Mutianyu",
+      "kind": "day-trip",
+      "area": "Huairou district, north of central Beijing",
+      "why": "This is the restored, cable car served section, built for crowds rather than solitude, and it is the right choice if you want a clear photograph of the wall snaking over the ridgeline without a scramble. Go on a weekday morning if you can, since tour buses arrive by midday.",
+      "tag": "DAY TRIP",
+      "styles": [
+        "Nature"
+      ],
+      "hobbies": [
+        "hike",
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "morning",
+      "durationHours": 5,
+      "bookAhead": false,
+      "opener": true,
+      "evidence": "Verified current access and restoration status through the wall's official visitor information channel."
+    },
+    {
+      "name": "Great Wall at Jiankou",
+      "kind": "trail",
+      "area": "Huairou district, northwest of Mutianyu",
+      "why": "The wild counterpoint to Mutianyu, unrestored and genuinely steep in places, with no railings and no ticket booth controlling who comes and goes. This one is for confident hikers only, ideally with a local guide, since the drops are real and the path is not maintained.",
+      "tag": "DAY TRIP",
+      "styles": [
+        "Nature"
+      ],
+      "hobbies": [
+        "hike",
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "free",
+      "timeOfDay": "morning",
+      "durationHours": 6,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Verified current unrestored status and safety considerations through recent hiking guides and access reporting."
+    },
+    {
+      "name": "Beihai Park",
+      "kind": "park",
+      "area": "Xicheng, north of the Forbidden City",
+      "why": "An imperial garden built around a lake centuries before Beihai opened to the public, with the White Dagoba on Jade Islet as the anchor you can see from most of the park. Rent a rowboat if the weather holds, since the lake is the actual point of the place.",
+      "tag": "MORNING",
+      "styles": [
+        "Nature"
+      ],
+      "hobbies": [
+        "photo",
+        "hike"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "morning",
+      "durationHours": 2,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed current opening hours and layout through Beijing municipal tourism sources and encyclopedic references."
+    },
+    {
+      "name": "Jingshan Park",
+      "kind": "viewpoint",
+      "area": "Xicheng and Dongcheng border, directly north of the Forbidden City",
+      "why": "Walk up the central pavilion for the view of the Forbidden City roofline that every postcard uses, then notice nobody else has bothered to look east toward the Bell and Drum Towers from the same spot. The climb is short enough for anyone reasonably mobile.",
+      "tag": "MORNING",
+      "styles": [
+        "Nature"
+      ],
+      "hobbies": [
+        "photo",
+        "hike"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "morning",
+      "durationHours": 1,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed current access and viewpoint details through Beijing tourism guides and historical references."
+    },
+    {
+      "name": "Temple of Heaven Park",
+      "kind": "park",
+      "area": "Chongwen, south central Beijing",
+      "why": "Skip the ticketed temple complex for this one and just come at dawn for the actual local life, retirees doing tai chi, singing opera to themselves, and playing cards under the cypress trees. The temple buildings are worth seeing separately, but the park itself is the better daily habit.",
+      "tag": "MORNING",
+      "styles": [
+        "Nature",
+        "With kids"
+      ],
+      "hobbies": [
+        "photo",
+        "hike"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "morning",
+      "durationHours": 2,
+      "bookAhead": false,
+      "opener": true,
+      "evidence": "Confirmed current morning exercise culture and park access through multiple recent visitor accounts and guides."
+    },
+    {
+      "name": "Temple of Heaven",
+      "kind": "sight",
+      "area": "Chongwen, south central Beijing",
+      "why": "The Hall of Prayer for Good Harvests is the round building that ends up on every guidebook cover, built without a single nail holding the roof together. Time your visit for a weekday morning before the tour groups fill the surrounding plaza.",
+      "tag": "MORNING",
+      "styles": [
+        "Museums"
+      ],
+      "hobbies": [
+        "museums",
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "morning",
+      "durationHours": 2,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed current visiting hours and structure through official Beijing tourism and heritage sources."
+    },
+    {
+      "name": "Summer Palace grounds",
+      "kind": "park",
+      "area": "Haidian, northwest Beijing",
+      "why": "Kunming Lake and Longevity Hill make this the imperial garden built for pleasure rather than ceremony, and walking the long covered corridor along the water is worth doing slowly. It sits far enough from the center that it makes sense to pair with nothing else that day.",
+      "tag": "DAY TRIP",
+      "styles": [
+        "Nature"
+      ],
+      "hobbies": [
+        "photo",
+        "hike"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "afternoon",
+      "durationHours": 4,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed current year round access and UNESCO status through official Beijing tourism sources."
+    },
+    {
+      "name": "Fragrant Hills Park",
+      "kind": "park",
+      "area": "Haidian, western foothills",
+      "why": "Beijing's autumn leaf pilgrimage happens here, when the sumac and maple on the hillside turn the whole park red for a few weeks. Outside that window it is simply a quiet forested hike with a temple partway up, without the crowds.",
+      "tag": "DAY TRIP",
+      "styles": [
+        "Nature"
+      ],
+      "hobbies": [
+        "hike",
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 3,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed current seasonal programming and park status through Beijing municipal tourism sources."
+    },
+    {
+      "name": "Olympic Forest Park",
+      "kind": "park",
+      "area": "Chaoyang, north Beijing near the Bird's Nest",
+      "why": "The largest park in the city, built for the games and then handed over to joggers and cyclists for free, with enough distance between the north and south sections that you can actually lose the crowds. Come for a long walk rather than a quick photo stop.",
+      "tag": "FREE",
+      "styles": [
+        "Nature"
+      ],
+      "hobbies": [
+        "hike",
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "free",
+      "timeOfDay": "any",
+      "durationHours": 2,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed current free public access and size through municipal tourism sources and encyclopedic references."
+    },
+    {
+      "name": "Houhai and Shichahai hutong walk",
+      "kind": "neighbourhood",
+      "area": "Xicheng, around the lakes northwest of the Forbidden City",
+      "why": "The lakeside path around Houhai and Qianhai is still the easiest way to see hutong life without a tour guide, past the Silver Ingot Bridge and into the narrower lanes on either side. Come in the late afternoon when the light on the water is better than at night.",
+      "tag": "FREE",
+      "styles": [
+        "Nature"
+      ],
+      "hobbies": [
+        "photo",
+        "hike"
+      ],
+      "durability": "institution",
+      "priceBand": "free",
+      "timeOfDay": "afternoon",
+      "durationHours": 2,
+      "bookAhead": false,
+      "opener": true,
+      "evidence": "Confirmed current condition and public access through recent visitor guides and local tourism sources."
+    },
+    {
+      "name": "Ditan Park",
+      "kind": "park",
+      "area": "Dongcheng, north of the Lama Temple",
+      "why": "Quieter and less photographed than Tiantan, this is the matching altar where emperors made sacrifices to the earth rather than the sky, and it stays open around the clock. The Spring Festival temple fair here is the loud version of the place, the rest of the year it is just a good walk.",
+      "tag": "FREE",
+      "styles": [
+        "Nature"
+      ],
+      "hobbies": [
+        "hike",
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "any",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed current continuous access and temple fair tradition through Beijing tourism references."
+    },
+    {
+      "name": "Lama Temple",
+      "kind": "sight",
+      "area": "Dongcheng, north of the Confucius Temple",
+      "why": "A former imperial residence converted into Beijing's most active Tibetan Buddhist temple, still busy with actual worshippers burning incense rather than only tour groups. The giant sandalwood Buddha in the back hall is the reason most people make the trip.",
+      "tag": "MORNING",
+      "styles": [
+        "Museums"
+      ],
+      "hobbies": [
+        "museums",
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "morning",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed current opening hours and active worship status through Beijing tourism and travel guide sources."
+    },
+    {
+      "name": "National Museum of China",
+      "kind": "museum",
+      "area": "Dongcheng, east side of Tiananmen Square",
+      "why": "The Ancient China galleries are the ones worth the walk, an enormous chronological run through bronzes, jade, and ceramics that easily outlasts most people's patience. Go for the permanent collection rather than the special exhibitions, which rotate and vary in quality.",
+      "tag": "FREE",
+      "styles": [
+        "Museums"
+      ],
+      "hobbies": [
+        "museums"
+      ],
+      "durability": "institution",
+      "priceBand": "free",
+      "timeOfDay": "afternoon",
+      "durationHours": 3,
+      "bookAhead": true,
+      "opener": false,
+      "evidence": "Confirmed current free admission and exhibition schedule through the museum's own listings."
+    },
+    {
+      "name": "Capital Museum",
+      "kind": "museum",
+      "area": "Xicheng, west of the second ring road",
+      "why": "This is the museum for Beijing itself rather than all of China, with a folk custom exhibition that does more to explain how the city actually lived than any palace tour. Much less crowded than the National Museum, which makes it the better rainy afternoon choice.",
+      "tag": "RAINY DAY",
+      "styles": [
+        "Museums"
+      ],
+      "hobbies": [
+        "museums"
+      ],
+      "durability": "institution",
+      "priceBand": "free",
+      "timeOfDay": "afternoon",
+      "durationHours": 2,
+      "bookAhead": true,
+      "opener": false,
+      "evidence": "Confirmed current free admission and exhibition lineup through official Beijing museum listings."
+    },
+    {
+      "name": "White Cloud Temple",
+      "kind": "sight",
+      "area": "Xicheng, west of Guang'anmen",
+      "why": "The headquarters of Chinese Taoism and still home to resident monks, which makes it feel considerably more lived in than most restored temple complexes. The spring temple fair here draws crowds, but on an ordinary day it is calm enough to just sit and watch the chanting.",
+      "tag": "MORNING",
+      "styles": [
+        "Museums"
+      ],
+      "hobbies": [
+        "museums",
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "morning",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed current active worship status and visiting hours through heritage and travel guide sources."
+    },
+    {
+      "name": "798 Art District",
+      "kind": "neighbourhood",
+      "area": "Chaoyang, northeast Beijing",
+      "why": "A former munitions factory turned into the city's protected gallery district, which has survived the waves of closures that hit other creative quarters because the government now backs it rather than threatening it. Wander without an itinerary, since the interesting galleries change from one visit to the next.",
+      "tag": "FREE",
+      "styles": [
+        "Museums"
+      ],
+      "hobbies": [
+        "museums",
+        "photo"
+      ],
+      "durability": "stable",
+      "priceBand": "free",
+      "timeOfDay": "afternoon",
+      "durationHours": 3,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed current protected status and continued programming through recent art season coverage."
+    },
+    {
+      "name": "Nanluoguxiang hutong district",
+      "kind": "neighbourhood",
+      "area": "Dongcheng, between Gulou and the Forbidden City",
+      "why": "The most commercialized of Beijing's old hutongs, which is exactly why it survives, lined with shops and snack stalls rather than boarded up like quieter lanes hit harder by redevelopment. Come early on a weekday if you want any sense of the residential alleys running off the main strip.",
+      "tag": "FREE",
+      "styles": [
+        "Nature",
+        "With kids"
+      ],
+      "hobbies": [
+        "photo"
+      ],
+      "durability": "stable",
+      "priceBand": "free",
+      "timeOfDay": "afternoon",
+      "durationHours": 2,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed current commercialized status and visitor volume through recent hutong guides."
+    },
+    {
+      "name": "Wudaoying Hutong",
+      "kind": "neighbourhood",
+      "area": "Dongcheng, near the Lama Temple",
+      "why": "A quieter alternative to Nanluoguxiang, with independent coffee shops and small galleries tucked into old courtyard buildings rather than souvenir stalls. It is still commercial, just at a smaller and calmer scale.",
+      "tag": "FREE",
+      "styles": [
+        "Nature"
+      ],
+      "hobbies": [
+        "photo"
+      ],
+      "durability": "stable",
+      "priceBand": "free",
+      "timeOfDay": "afternoon",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed current shop mix and preserved courtyard character through recent local guides."
+    },
+    {
+      "name": "Yandai Xiejie",
+      "kind": "neighbourhood",
+      "area": "Xicheng, connecting Houhai to the Drum Tower",
+      "why": "One of the oldest lanes in the city, redeveloped ahead of the tourist wave but still narrow and crooked in the way a genuine hutong should be. The pipe shops near the eastern end are the closest thing left to its original trade.",
+      "tag": "FREE",
+      "styles": [
+        "Nature"
+      ],
+      "hobbies": [
+        "photo"
+      ],
+      "durability": "stable",
+      "priceBand": "free",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed current shop composition and tourist redevelopment history through local tourism references."
+    },
+    {
+      "name": "Confucius Temple and Imperial College",
+      "kind": "sight",
+      "area": "Dongcheng, Guozijian Street",
+      "why": "The old imperial examination halls sit right next to the temple, which makes this the rare site where you can see both the religious and bureaucratic sides of old Beijing in one ticket. The ritual music performed on the hour in the memorial hall is short but worth timing your visit around.",
+      "tag": "MORNING",
+      "styles": [
+        "Museums"
+      ],
+      "hobbies": [
+        "museums",
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "morning",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed current opening days and ritual music programming through official listings."
+    },
+    {
+      "name": "Drum and Bell Towers",
+      "kind": "sight",
+      "area": "Dongcheng, north end of the central axis",
+      "why": "Climb the steep stairs of the Drum Tower for the scheduled drum performance, then look north to the Bell Tower, which still gets rung on set occasions the way it has for generations. The view between the two over grey hutong rooftops is the real reason to come.",
+      "tag": "MORNING",
+      "styles": [
+        "Museums"
+      ],
+      "hobbies": [
+        "museums",
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "morning",
+      "durationHours": 1,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed current performance schedule and bell ringing tradition through Beijing tourism sources."
+    },
+    {
+      "name": "Prince Gong's Mansion",
+      "kind": "sight",
+      "area": "Xicheng, near Shichahai",
+      "why": "The only Qing dynasty prince's mansion open to the public, with gardens and a private opera stage that give a better sense of how the aristocracy actually lived than the Forbidden City does. It gets busy midday, so an early visit is worth the earlier alarm.",
+      "tag": "MORNING",
+      "styles": [
+        "Museums"
+      ],
+      "hobbies": [
+        "museums",
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "morning",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed current opening days and public access through official Beijing tourism listings."
+    },
+    {
+      "name": "Beijing Ancient Observatory",
+      "kind": "museum",
+      "area": "Dongcheng, near Jianguomen",
+      "why": "A working watchtower turned into one of the oldest royal observatories anywhere, with the original bronze astronomical instruments still standing on the platform. It is small enough to see properly in under an hour, which makes it an easy add to a day already built around the Forbidden City.",
+      "tag": "RAINY DAY",
+      "styles": [
+        "Museums"
+      ],
+      "hobbies": [
+        "museums"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed current opening days and instrument display through heritage and museum sources."
+    },
+    {
+      "name": "Quanjude",
+      "kind": "restaurant",
+      "area": "Qianmen, Dongcheng",
+      "why": "The most famous name in Peking duck anywhere, which comes with the trade off of feeling more like a factory than a restaurant on a busy night. Go for the history and the ritual carving at the table, not for the idea that it is still the best duck in the city.",
+      "tag": "EVENING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "evening",
+      "durationHours": 1.5,
+      "bookAhead": true,
+      "opener": true,
+      "evidence": "Confirmed current operation and visitor sentiment through recent travel guides and forum reviews."
+    },
+    {
+      "name": "Bianyifang",
+      "kind": "restaurant",
+      "area": "Xianyukou hutong, Qianmen",
+      "why": "The older of Beijing's two duck dynasties, using a closed oven method that predates the open fire style Quanjude is known for. The original branch on Xianyukou is noticeably more atmospheric than the newer outposts around the city.",
+      "tag": "EVENING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "evening",
+      "durationHours": 1.5,
+      "bookAhead": true,
+      "opener": false,
+      "evidence": "Confirmed current branch operations and closed oven method through encyclopedic and heritage brand sources."
+    },
+    {
+      "name": "Donglaishun",
+      "kind": "restaurant",
+      "area": "Wangfujing, Dongcheng",
+      "why": "Instant boiled mutton hotpot in the halal Hui style, done in a plain copper pot rather than anything spiced or dressed up. The technique is recognized as intangible cultural heritage, though the restaurant itself has moved and rebuilt more than once since its founding.",
+      "tag": "EVENING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "evening",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed current operating branches and heritage brand status through official Beijing government listings."
+    },
+    {
+      "name": "Niujie",
+      "kind": "neighbourhood",
+      "area": "Xicheng, southwest Beijing",
+      "why": "The historic center of Beijing's Hui Muslim community, built around the city's oldest mosque, with halal butchers and bakeries lining the street rather than tourist stalls. This is where to go for food that has nothing to do with Peking duck.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food",
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "any",
+      "durationHours": 2,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed current halal food scene and mosque status through recent neighborhood guides and community reporting."
+    },
+    {
+      "name": "Daoxiangcun",
+      "kind": "shop",
+      "area": "Multiple branches, originally Qianmen",
+      "why": "The old Beijing pastry brand that Lu Xun wrote about repeatedly, still selling the mooncakes and savory pastries that made it famous rather than reinventing itself as a cafe chain. Pick up a small box rather than trying to choose one thing, since half the point is variety.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "any",
+      "durationHours": 0.5,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed current wide branch network and heritage brand status through official cultural and city sources."
+    },
+    {
+      "name": "Ghost Street",
+      "kind": "neighbourhood",
+      "area": "Dongzhimen Inner Street, Dongcheng",
+      "why": "A single street of red lanterns and round the clock restaurants built for late dinners of spicy crayfish and skewers rather than any quiet meal. It thins out on weeknights compared to its old reputation, but it is still the place locals actually go after midnight.",
+      "tag": "LATE",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "mid",
+      "timeOfDay": "late",
+      "durationHours": 2,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed current restaurant density and late night operation through recent visitor accounts and travel guides."
+    },
+    {
+      "name": "Haiwanju",
+      "kind": "restaurant",
+      "area": "Zengguang Road area, Beijing",
+      "why": "Hand rolled noodles under a fried bean sauce, the plain daily dish Beijing actually eats rather than the banquet food tourists chase. The old school service and decor are as much the point as the noodles themselves.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed current operation and reputation through recent food guides covering Beijing zhajiangmian institutions."
+    },
+    {
+      "name": "Baodu Feng",
+      "kind": "restaurant",
+      "area": "Branches around Dashilan and Ghost Street",
+      "why": "Water boiled tripe served with a sesame sauce, a Qing dynasty snack that has split into two family lineages still trading under variations of the same name. Order it small to start, since the texture is not for everyone.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 0.5,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed current branch operations and family lineage history through heritage brand and city government sources."
+    },
+    {
+      "name": "Yaoji Chaogan",
+      "kind": "restaurant",
+      "area": "Near the Drum Tower, Gulou",
+      "why": "Stir fried liver and pork intestine in a starchy gravy, a breakfast shop that grew into a queue worthy destination without changing the menu much. Go at an odd hour if you want to avoid standing in line with everyone else who read the same recommendation.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "cheap",
+      "timeOfDay": "morning",
+      "durationHours": 0.5,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed current queue and popularity through recent restaurant reviews near the Drum Tower."
+    },
+    {
+      "name": "Jubaoyuan",
+      "kind": "restaurant",
+      "area": "Niujie, Xicheng",
+      "why": "Halal mutton hotpot on Ox Street, hand sliced rather than machine cut, with a queue that forms daily regardless of season. This is the hotpot to choose if Donglaishun feels too polished.",
+      "tag": "EVENING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "evening",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed current daily queue and halal certification through recent restaurant reviews and food guides."
+    },
+    {
+      "name": "Duyichu",
+      "kind": "restaurant",
+      "area": "Qianmen Street, Dongcheng",
+      "why": "Steamed dumplings with thin wrappers and a filling that made the shop's name after an emperor supposedly praised it for staying open when nowhere else was. It has stayed in the same stretch of Qianmen since long before roast duck became the tourist headline dish.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed current location and centuries old founding legend through heritage brand and city documentation."
+    },
+    {
+      "name": "Kaorouji",
+      "kind": "restaurant",
+      "area": "Shichahai, near Silver Ingot Bridge",
+      "why": "Grilled lamb and beef in the halal style that predates the skewer stalls now associated with Beijing barbecue, cooked at a low grill you can stand around rather than sit apart from. It shares the old rivalry title of the north's best roast meat with a counterpart across town.",
+      "tag": "EVENING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "evening",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed current Shichahai location and Qing dynasty founding through heritage brand and city tourism sources."
+    },
+    {
+      "name": "Zhang Yiyuan",
+      "kind": "shop",
+      "area": "Multiple branches, originally Dashilan",
+      "why": "A jasmine tea brand old enough to be recognized as a national heritage business, still selling the same style of scented green tea that made old Beijing loyal to it. A small tin travels better than almost anything else you could bring home from this list.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "any",
+      "durationHours": 0.5,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed current chain operations and heritage brand recognition through official Beijing government listings."
+    },
+    {
+      "name": "Great Leap Brewing Original",
+      "kind": "bar",
+      "area": "Doujiao Hutong, Dongcheng",
+      "why": "Beijing's first craft brewery, and the original hutong taproom still trades on nostalgia even though the actual brewing now happens elsewhere. It set the template every craft beer bar in the city has copied since.",
+      "tag": "EVENING",
+      "styles": [
+        "Nightlife"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "mid",
+      "timeOfDay": "evening",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed current operation of the original taproom through recent bar guides and visitor reports."
+    },
+    {
+      "name": "Sanlitun bar district",
+      "kind": "neighbourhood",
+      "area": "Chaoyang, east of the Workers Stadium",
+      "why": "The default answer for a modern night out, dense with cocktail bars and clubs around Taikoo Li, though the strip has traded some of its old rowdiness for cafes and shopping in daylight hours. Come here rather than a hutong bar if you want a proper late crowd on a weeknight.",
+      "tag": "LATE",
+      "styles": [
+        "Nightlife"
+      ],
+      "hobbies": [
+        "music"
+      ],
+      "durability": "stable",
+      "priceBand": "mid",
+      "timeOfDay": "late",
+      "durationHours": 3,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed current bar density and character shift through recent nightlife guides and local reporting."
+    },
+    {
+      "name": "Gulou nightlife district",
+      "kind": "neighbourhood",
+      "area": "Around the Drum and Bell Towers, Dongcheng",
+      "why": "The scrappier, cheaper alternative to Sanlitun, with small bars tucked into converted courtyard houses and a lineup that leans toward live music over bottle service. Expect a quiet Tuesday and a genuinely lively weekend, since the crowd here is more local than international.",
+      "tag": "LATE",
+      "styles": [
+        "Nightlife"
+      ],
+      "hobbies": [
+        "music"
+      ],
+      "durability": "stable",
+      "priceBand": "cheap",
+      "timeOfDay": "late",
+      "durationHours": 3,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed current bar cluster and pricing through recent nightlife guides covering the Drum Tower area."
+    },
+    {
+      "name": "Slow Boat Brewery Sanlitun",
+      "kind": "bar",
+      "area": "Sanlitun, Chaoyang",
+      "why": "The brewery's original hutong taproom got bricked up in the redevelopment wave, so this larger Sanlitun brewpub is now the only place to get the same beer on tap. Come for dinner and a flight rather than expecting the old hutong atmosphere.",
+      "tag": "EVENING",
+      "styles": [
+        "Nightlife"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "mid",
+      "timeOfDay": "evening",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed current Sanlitun operation and history of the closed original taproom through brewery reporting."
+    },
+    {
+      "name": "Mao Mao Chong",
+      "kind": "bar",
+      "area": "Banchang Hutong, near Nanluoguxiang",
+      "why": "A speakeasy style cocktail bar tucked into an old courtyard house, run long enough that regulars still call it a hutong institution even after a couple of moves. The infused cocktails and wood fired pizza are the reason people keep finding it despite the address changes.",
+      "tag": "EVENING",
+      "styles": [
+        "Nightlife"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "mid",
+      "timeOfDay": "evening",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed current address and a recent favorable review through a major restaurant review platform."
+    },
+    {
+      "name": "Modernista",
+      "kind": "bar",
+      "area": "Baochao Hutong, Dongcheng",
+      "why": "A small live music bar with a rotating lineup running from jazz to rock, the kind of single room hutong venue that lives or dies on whoever is behind the bar that year. Check what is playing before you go, since the appeal depends entirely on the night's lineup.",
+      "tag": "LATE",
+      "styles": [
+        "Nightlife"
+      ],
+      "hobbies": [
+        "music"
+      ],
+      "durability": "fragile",
+      "priceBand": "mid",
+      "timeOfDay": "late",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed current operation and live music schedule through the venue's own social media activity."
+    },
+    {
+      "name": "DDC Dusk Dawn Club",
+      "kind": "bar",
+      "area": "Ritan, Chaoyang",
+      "why": "A live venue with a strong rock and folk booking history that closed once already and rebuilt itself across town in Ritan rather than disappearing. That history is worth knowing before you assume any small Beijing live venue is permanent.",
+      "tag": "LATE",
+      "styles": [
+        "Nightlife"
+      ],
+      "hobbies": [
+        "music"
+      ],
+      "durability": "fragile",
+      "priceBand": "mid",
+      "timeOfDay": "late",
+      "durationHours": 2,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed current Ritan location and booking calendar through the venue's ticketing partner listings."
+    },
+    {
+      "name": "Huguang Guild Hall",
+      "kind": "experience",
+      "area": "Xicheng, near Hufang Bridge",
+      "why": "A centuries old guild theatre where the great names of Peking Opera once performed, now restored and still staging opera in the same hall alongside a small backstage museum. This is the more historic choice over the newer teahouse style venues built purely for tourists.",
+      "tag": "BOOK AHEAD",
+      "styles": [
+        "Museums"
+      ],
+      "hobbies": [
+        "music",
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "evening",
+      "durationHours": 2,
+      "bookAhead": true,
+      "opener": false,
+      "evidence": "Confirmed current performance schedule and theatre restoration through official venue and heritage sources."
+    },
+    {
+      "name": "Shichahai rickshaw tour",
+      "kind": "experience",
+      "area": "Starting near Silver Ingot Bridge, Shichahai",
+      "why": "Drivers who double as informal guides pedal a fixed loop through the lanes around Houhai, with stops at a courtyard home built into most routes. Agree the price and the stops before you get in, since this is a trade that runs on haggling.",
+      "tag": "BOOK AHEAD",
+      "styles": [
+        "Nature",
+        "With kids"
+      ],
+      "hobbies": [
+        "photo",
+        "hike"
+      ],
+      "durability": "stable",
+      "priceBand": "mid",
+      "timeOfDay": "afternoon",
+      "durationHours": 1.5,
+      "bookAhead": true,
+      "opener": false,
+      "evidence": "Confirmed current operation and pricing structure through recent hutong tour guides and operator listings."
+    },
+    {
+      "name": "Ritan Park tai chi gathering",
+      "kind": "experience",
+      "area": "Ritan Park, Chaoyang",
+      "why": "Arrive at the central path north of the south gate in the early morning and you will find the same tai chi groups, dancers, and badminton players that have gathered here for years. Nobody minds an outsider watching quietly from the edge.",
+      "tag": "MORNING",
+      "styles": [
+        "Nature"
+      ],
+      "hobbies": [
+        "hike",
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "free",
+      "timeOfDay": "morning",
+      "durationHours": 1,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed current daily gathering activity through recent visitor accounts of the park's morning routine."
+    },
+    {
+      "name": "Panjiayuan Antique Market",
+      "kind": "market",
+      "area": "Chaoyang, south of the third ring road",
+      "why": "The largest antique and curio market in the country, best treated as a hunt through genuine junk and fakes side by side rather than a place to trust any seller's story. Weekend mornings are when the actual stallholders show up, weekdays are thinner and more of a showroom.",
+      "tag": "MORNING",
+      "styles": [
+        "With kids"
+      ],
+      "hobbies": [
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "morning",
+      "durationHours": 2,
+      "bookAhead": false,
+      "opener": true,
+      "evidence": "Confirmed current weekend and weekday schedule through recent market visitor guides."
+    },
+    {
+      "name": "Maliandao Tea Market",
+      "kind": "market",
+      "area": "Xicheng, southwest Beijing",
+      "why": "A single street of over a thousand tea vendors, where a sit down tasting with a seller is the normal way to shop rather than a staged tourist add on. Bring a willingness to sit for longer than you planned, since the good sellers will not rush you.",
+      "tag": "RAINY DAY",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "afternoon",
+      "durationHours": 2,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed current scale and tasting culture through recent market guides and tea industry reporting."
+    },
+    {
+      "name": "Rongbaozhai",
+      "kind": "shop",
+      "area": "Liulichang, Xuanwu",
+      "why": "A centuries old paper, ink, and calligraphy shop that still runs its own woodblock printing workshop rather than outsourcing the craft. Worth a visit even if you buy nothing, since the printing process is often visible from the floor.",
+      "tag": "RAINY DAY",
+      "styles": [
+        "Museums"
+      ],
+      "hobbies": [
+        "museums",
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed current operation and in house printing workshop through heritage and cultural documentation sources."
+    },
+    {
+      "name": "Laoshe Teahouse",
+      "kind": "experience",
+      "area": "Near Qianmen and Dashilan, Dongcheng",
+      "why": "Named for the writer rather than founded by him, this is a nightly variety show of opera, acrobatics, and tea service built for visitors rather than a quiet neighborhood teahouse. Book the evening show rather than just dropping in for tea during the day.",
+      "tag": "BOOK AHEAD",
+      "styles": [
+        "Museums"
+      ],
+      "hobbies": [
+        "music",
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "evening",
+      "durationHours": 2,
+      "bookAhead": true,
+      "opener": false,
+      "evidence": "Confirmed current nightly show schedule and programming through the teahouse's own listings."
+    },
+    {
+      "name": "Beijing Enamel Factory",
+      "kind": "experience",
+      "area": "Chaoyang, eastern Beijing",
+      "why": "A state cloisonne workshop formed out of dozens of small private enamel factories, with a hands on session where you cut and inlay wire yourself rather than just watching. The factory floor tour showing the whole process is worth doing before the workshop rather than after.",
+      "tag": "BOOK AHEAD",
+      "styles": [
+        "Museums"
+      ],
+      "hobbies": [
+        "museums"
+      ],
+      "durability": "stable",
+      "priceBand": "mid",
+      "timeOfDay": "afternoon",
+      "durationHours": 2,
+      "bookAhead": true,
+      "opener": false,
+      "evidence": "Confirmed current workshop offerings and factory history through official Beijing cultural tourism sources."
+    },
+    {
+      "name": "Dadong Roast Duck",
+      "kind": "restaurant",
+      "area": "Nanxincang, Dongcheng, original location with branches across the city",
+      "why": "This is the place that reinvented Peking duck as a lighter, crisp skinned dish decades ago, and the original Nanxincang dining room is still the one worth seeking out over its many newer branches. Go for the duck alone and skip the sprawling modern menu that has grown up around it.",
+      "tag": "BOOK AHEAD",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "splurge",
+      "timeOfDay": "evening",
+      "durationHours": 1.5,
+      "bookAhead": true,
+      "evidence": "Confirmed founding history and current multi branch operation through Wikipedia, Baidu Baike, and recent Beijing dining guides.",
+      "opener": false
+    },
+    {
+      "name": "Liqun Roast Duck",
+      "kind": "restaurant",
+      "area": "Hutong off Zhengyi Road, Chongwenmen, Dongcheng",
+      "why": "Tucked so deep into a hutong that finding the door is half the ritual, this is the independent, family run counterpoint to the big duck chains, still roasted over open fruitwood ovens in a cramped courtyard dining room. Book ahead since seating is limited and word of mouth keeps it full.",
+      "tag": "BOOK AHEAD",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "mid",
+      "timeOfDay": "evening",
+      "durationHours": 1.5,
+      "bookAhead": true,
+      "evidence": "Confirmed current operation, hutong location, and independent single site status through recent travel guides and dining rankings.",
+      "opener": false
+    },
+    {
+      "name": "Siji Minfu Roast Duck",
+      "kind": "restaurant",
+      "area": "Nanchizi Street, Dongcheng, beside the Forbidden City's east gate",
+      "why": "The queue outside the Forbidden City branch is the giveaway that this modern duck chain has become a tourist rite of passage rather than a hidden favorite, but the bird itself still holds up against pricier names. Go right at opening or well after the lunch rush if the line looks discouraging.",
+      "tag": "MORNING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "mid",
+      "timeOfDay": "afternoon",
+      "durationHours": 1.25,
+      "bookAhead": false,
+      "evidence": "Confirmed founding date, multi branch chain status, and current Forbidden City location through recent restaurant review platforms.",
+      "opener": false
+    },
+    {
+      "name": "Nanmen Shuan Rou",
+      "kind": "restaurant",
+      "area": "Outside the south gate of the Temple of Heaven, Dongcheng",
+      "why": "Named for the gate it sits beside, this is the no frills hand sliced lamb hotpot locals default to when Donglaishun feels too polished, cooked the old way in a plain copper pot with sesame paste for dipping. Expect a wait on winter evenings, since that is when the broth actually earns its reputation.",
+      "tag": "EVENING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "evening",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "evidence": "Confirmed founding date, halal hotpot specialty, and current multi location operation through recent restaurant blogs and directories.",
+      "opener": false
+    },
+    {
+      "name": "Youyishun",
+      "kind": "restaurant",
+      "area": "Huangsi Avenue, Xicheng District",
+      "why": "A halal institution old enough to have outlasted most of its contemporaries, known as much for roasted mutton and sweet and sour fried lamb fillet as for its own version of Beijing hotpot. Come hungry for the wider Muslim banquet menu rather than just the duck or the pot.",
+      "tag": "EVENING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "evening",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "evidence": "Confirmed founding date and halal cuisine specialty through the Beijing municipal government's official time honored brands listing.",
+      "opener": false
+    },
+    {
+      "name": "Old Beijing Zhajiangmian Dawang",
+      "kind": "restaurant",
+      "area": "Xinglong Street, Chongwenmen, Dongcheng",
+      "why": "Worn wooden benches and a wall of toppings are the whole point here, a noodle hall built for the ritual of piling on cucumber, bean sprouts and radish rather than for atmosphere. Come hungry and expect to share a table with strangers at peak hours.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed current operation, menu, and location through recent Tripadvisor and Foursquare reviews spanning several years.",
+      "opener": false
+    },
+    {
+      "name": "Xian Lao Man",
+      "kind": "restaurant",
+      "area": "Multiple branches, including Gulou and Andingmen, Dongcheng",
+      "why": "The filling to wrapper ratio is the whole sales pitch, with a couple dozen dumpling fillings on offer alongside old Beijing home cooking rarely found outside someone's kitchen. The Gulou branch draws the most loyal crowd of regulars over the newer locations.",
+      "tag": "EVENING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "cheap",
+      "timeOfDay": "evening",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed multi branch current operation and dumpling reputation through recent travel platform reviews and local food guides.",
+      "opener": false
+    },
+    {
+      "name": "Hong Binlou",
+      "kind": "restaurant",
+      "area": "Xicheng District, near Xisi",
+      "why": "Originally a Tianjin name invited into the capital on the strength of its reputation, this remains the grand old dame of Beijing's halal restaurants, built around a whole lamb banquet recognized as a national culinary heritage. Reserve for the banquet menu rather than dropping in for a quick meal.",
+      "tag": "BOOK AHEAD",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "splurge",
+      "timeOfDay": "evening",
+      "durationHours": 2,
+      "bookAhead": true,
+      "evidence": "Confirmed founding history, Beijing branch origin, and heritage recognition through official Beijing tourism and travel guide coverage.",
+      "opener": false
+    },
+    {
+      "name": "Yueshengzhai",
+      "kind": "shop",
+      "area": "Qianmen area, Dongcheng, with branches around the city",
+      "why": "This is the sauced beef and mutton counter that predates almost everything else on this list, its production method itself recognized as a national heritage craft rather than just a recipe. Buy it to take away and eat cold, the way it has always been sold.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 0.5,
+      "bookAhead": false,
+      "evidence": "Confirmed Qing dynasty founding and national intangible heritage status through official time honored brand and heritage documentation.",
+      "opener": false
+    },
+    {
+      "name": "Xinyuanzhai",
+      "kind": "shop",
+      "area": "Liulichang and Chaoyangmen Outer Street area",
+      "why": "Sour plum juice with osmanthus is the one thing to buy here, a Qing court recipe that survived closure during wartime and the Cultural Revolution before being formally revived. Treat it as a drink stop on a Liulichang walk rather than a destination on its own.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 0.5,
+      "bookAhead": false,
+      "evidence": "Confirmed Qing dynasty origins, wartime closure, and formal revival history through official Beijing tourism heritage coverage.",
+      "opener": false
+    },
+    {
+      "name": "Kao Rou Wan",
+      "kind": "restaurant",
+      "area": "Near Xuanwumen, Xicheng District",
+      "why": "The oldest roast meat house in the city by a wide margin, built by a family that once sold charcoal and beef from carts before it ever had four walls. Ask for the tenderest cuts rather than whatever is cheapest, since the strict meat selection is the actual point of coming.",
+      "tag": "EVENING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "evening",
+      "durationHours": 1.25,
+      "bookAhead": false,
+      "evidence": "Confirmed founding date and status as Beijing's oldest roast meat restaurant through official Beijing tourism and heritage documentation.",
+      "opener": false
+    },
+    {
+      "name": "Huntun Hou",
+      "kind": "restaurant",
+      "area": "Multiple branches, including the Wangfujing area, Dongcheng",
+      "why": "The paper thin wrapper is the party trick everyone repeats about this old wonton chain, thin enough that newsprint text supposedly reads through it. Order the plain pork version first before trying the seasonal fillings, since the wrapper is what earned the reputation, not the broth.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 0.75,
+      "bookAhead": false,
+      "evidence": "Confirmed long standing reputation and current chain operation through official Beijing tourism coverage and travel guide reviews.",
+      "opener": false
+    },
+    {
+      "name": "Beixinqiao Luzhu Laodian",
+      "kind": "restaurant",
+      "area": "Beixinqiao, Dongcheng District",
+      "why": "Stewed offal and fried bread cut into diamonds sounds like an acquired taste and is exactly that, a dish invented so people who could not afford real pork could still get something rich and savory. This is the honest, no frills version rather than a tourist facing reinvention.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 0.75,
+      "bookAhead": false,
+      "evidence": "Confirmed time honored brand status and dish history through recent travel and food heritage coverage.",
+      "opener": false
+    },
+    {
+      "name": "Nanlaishun",
+      "kind": "restaurant",
+      "area": "Nancaiyuan Street, Xicheng District, formerly Xuanwu",
+      "why": "A halal snack hall old enough to predate the People's Republic, now spread across several floors and serving something like two hundred different old Beijing snacks under one roof. Go in with no plan and just point at whatever looks interesting on the trays.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed founding date and current three floor operation through official Beijing tourism and time honored brand coverage.",
+      "opener": false
+    },
+    {
+      "name": "Huguosi Snack Bar",
+      "kind": "restaurant",
+      "area": "Huguosi Street, Xicheng District",
+      "why": "Born out of a temple fair that used to fill this street with snack vendors before the temple itself came down, this state formalized shop is the closest thing to a museum of old Beijing snacks that still lets you eat the exhibits. Come for breakfast rather than dinner, since that is when most of the classic items are freshest.",
+      "tag": "MORNING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "morning",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed formal establishment by the Beijing municipal government and current multi location operation through official heritage and travel sources.",
+      "opener": false
+    },
+    {
+      "name": "Longfuxiang Snack Shop",
+      "kind": "restaurant",
+      "area": "North Dongsi Street, Dongcheng District",
+      "why": "This one grew out of a temple market rather than a single family recipe, folding in snacks favored by the imperial court alongside ordinary street food from across the old city. It moved locations in recent years, so check the current address before making a special trip.",
+      "tag": "MORNING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "morning",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed relocation, current address, and recertification as a Beijing heritage brand through municipal government sources.",
+      "opener": false
+    },
+    {
+      "name": "Fangshan Restaurant",
+      "kind": "restaurant",
+      "area": "Qiongdao Island, Beihai Park, Xicheng District",
+      "why": "Founded by chefs who once cooked for the Qing court, this is imperial cuisine served inside the actual imperial garden rather than a themed recreation elsewhere in the city. Combine it with a walk around the lake rather than treating it as a standalone meal, since the park itself is a separate stop.",
+      "tag": "BOOK AHEAD",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "splurge",
+      "timeOfDay": "afternoon",
+      "durationHours": 1.5,
+      "bookAhead": true,
+      "evidence": "Confirmed founding history, relocation within Beihai Park, and national heritage status through official Beijing tourism sources.",
+      "opener": false
+    },
+    {
+      "name": "Tan Family Cuisine",
+      "kind": "restaurant",
+      "area": "Beijing Hotel, Wangfujing area, Dongcheng",
+      "why": "What started as a private household banquet kept secret from outsiders is now under state management inside a historic hotel, still cooked to the same closely guarded recipes across generations of chefs. This is a splurge for a special occasion rather than a casual dinner.",
+      "tag": "BOOK AHEAD",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "splurge",
+      "timeOfDay": "evening",
+      "durationHours": 2,
+      "bookAhead": true,
+      "evidence": "Confirmed origin as a private family banquet, move to the Beijing Hotel, and current state group ownership through official heritage sources.",
+      "opener": false
+    },
+    {
+      "name": "Wangzhihe",
+      "kind": "shop",
+      "area": "Multiple shops citywide, flagship near Qianmen",
+      "why": "An accidental batch of moldy tofu long ago turned into one of the most divisive flavors in Beijing food, sold here in the same fermented form ever since. Try the smallest jar first before committing to a full meal built around it.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 0.5,
+      "bookAhead": false,
+      "evidence": "Confirmed Qing dynasty founding and origin story through Wikipedia and official Beijing tourism heritage coverage.",
+      "opener": false
+    },
+    {
+      "name": "Lao Ciqikou Douzhi Shop",
+      "kind": "restaurant",
+      "area": "Opposite the north gate of the Temple of Heaven, Dongcheng",
+      "why": "Fermented mung bean juice is the local test of whether you actually like Beijing food, sour and slightly funky in a way that either clicks immediately or never does. Pair it with the fried dough rings on the side menu rather than drinking it alone.",
+      "tag": "MORNING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "morning",
+      "durationHours": 0.75,
+      "bookAhead": false,
+      "evidence": "Confirmed location, specialty, and current listing in recent Beijing restaurant guides through multiple travel platforms.",
+      "opener": false
+    },
+    {
+      "name": "Guixiangcun",
+      "kind": "shop",
+      "area": "Xinjiekou South Street, Xicheng District",
+      "why": "Started by two former apprentices of the more famous Daoxiangcun, this pastry shop has been quietly competing with its old employer for over a century rather than folding into it. Go for the traditional pastries over the newer Jiangnan style sweets if you want the original point of the place.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 0.5,
+      "bookAhead": false,
+      "evidence": "Confirmed founding history and current Xicheng District location through Baidu Baike and recent travel sources.",
+      "opener": false
+    },
+    {
+      "name": "Fengzeyuan",
+      "kind": "restaurant",
+      "area": "Zhushikou area, Dongcheng and Xicheng border",
+      "why": "One of the old eight great restaurants of the capital, built around Shandong cooking rather than anything native to Beijing, with a scallion braised sea cucumber dish still cited as the reason to come. It was opened on a Mid Autumn evening long ago and the timing still feels fitting for a slow, formal meal.",
+      "tag": "BOOK AHEAD",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "splurge",
+      "timeOfDay": "evening",
+      "durationHours": 1.5,
+      "bookAhead": true,
+      "evidence": "Confirmed founding history and status among Beijing's historic eight great restaurants through Baidu Baike and heritage dining guides.",
+      "opener": false
+    },
+    {
+      "name": "Tongheju",
+      "kind": "restaurant",
+      "area": "Yuetan South Street, Xicheng District",
+      "why": "The oldest of the old eight great restaurants, its signboard reportedly written by a Qing prince's relative, still serving the same Shandong seafood dishes that once fed the capital's aristocracy. This is a Michelin listed name now, so expect prices and reservations to match.",
+      "tag": "BOOK AHEAD",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "splurge",
+      "timeOfDay": "evening",
+      "durationHours": 1.5,
+      "bookAhead": true,
+      "evidence": "Confirmed founding date and historic status through the Michelin Guide, the Beijing municipal government, and travel heritage sources.",
+      "opener": false
+    },
+    {
+      "name": "Najia Xiaoguan",
+      "kind": "restaurant",
+      "area": "Multiple branches, including near the 798 Art District and Xiangshan",
+      "why": "Built around Manchu court recipes rather than the Han Chinese dishes most Beijing restaurants lean on, with dish names carved onto wooden sticks instead of printed on a menu. The slow cooked ox rib soup is worth the reservation more than anything else on the table.",
+      "tag": "BOOK AHEAD",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "mid",
+      "timeOfDay": "evening",
+      "durationHours": 1.5,
+      "bookAhead": true,
+      "evidence": "Confirmed Manchu cuisine specialty and current multi branch operation through recent travel platform reviews and directories.",
+      "opener": false
+    },
+    {
+      "name": "Bai Nian Yi Li",
+      "kind": "shop",
+      "area": "Multiple branches across Beijing",
+      "why": "A century old bakery brand that treats fresh mooncakes as an everyday product rather than a boxed gift, which is the opposite approach from the fancier names around the Mid Autumn season. Buy them close to when you plan to eat them rather than stockpiling, since these are not built for long shelf life.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 0.5,
+      "bookAhead": false,
+      "evidence": "Confirmed founding date and mooncake specialty through recent food blog coverage and current restaurant platform listings.",
+      "opener": false
+    },
+    {
+      "name": "Jiumen Xiaochi",
+      "kind": "market",
+      "area": "Xiaoyou Hutong, off Gulou Xidajie, Houhai, Xicheng District",
+      "why": "This is a government relocated cluster of old Beijing snack vendors rather than a single kitchen, gathered under one roof after their original alley near Qianmen was demolished ahead of the Olympics. Buy a prepaid card at the door and graze across stalls instead of committing to one dish.",
+      "tag": "EVENING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "evening",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed relocation history and current Houhai location through official Beijing tourism coverage and recent food guides.",
+      "opener": false
+    },
+    {
+      "name": "Wuyutai",
+      "kind": "shop",
+      "area": "Multiple branches, flagship near Qianmen and Dongsi",
+      "why": "A native Beijing tea house rather than an import from elsewhere, built on its own jasmine tea recipe and recognized as intangible heritage well beyond just the city. Compare a cup here against Zhang Yiyuan to taste how differently two old Beijing tea lineages settled on the same idea.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 0.5,
+      "bookAhead": false,
+      "evidence": "Confirmed founding date and national and international heritage recognition through Baidu Baike and official Beijing tourism sources.",
+      "opener": false
+    },
+    {
+      "name": "Ditan Park Spring Festival Temple Fair",
+      "kind": "experience",
+      "area": "Ditan Park, Dongcheng District",
+      "why": "Held during the Spring Festival window on the lunar calendar rather than any fixed Western date, this recreates a Qing court earth worship ceremony alongside folk performances and a market of snacks from across the country. It draws huge crowds within just over a week each year, so treat it as a festival to brave rather than a quiet stroll.",
+      "tag": "DAY TRIP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food",
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "morning",
+      "durationHours": 3,
+      "bookAhead": false,
+      "evidence": "Confirmed recurring annual status and program details through official Beijing tourism and municipal government festival coverage.",
+      "opener": false
+    },
+    {
+      "name": "Shichahai Winter Ice Skating Season",
+      "kind": "experience",
+      "area": "Qianhai, Houhai and Xihai lakes, Shichahai, Xicheng District",
+      "why": "A tradition that traces back to Qing dynasty ice games performed for the imperial court, now open to anyone once the lakes freeze over each winter. Rent skates on site rather than bringing your own, since the rink setup changes slightly year to year.",
+      "tag": "CHEAP",
+      "styles": [
+        "Nature"
+      ],
+      "hobbies": [
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 2,
+      "bookAhead": false,
+      "evidence": "Confirmed historical origins and current seasonal operation through Beijing tourism and recent winter activity travel coverage.",
+      "opener": false
+    },
+    {
+      "name": "Beijing Autumn Hairy Crab Season",
+      "kind": "experience",
+      "area": "Citywide, concentrated in higher end restaurants and hotel dining rooms",
+      "why": "Beijing treats this as a serious seasonal event even though the best crabs are shipped in from lakes near Shanghai, with a well worn saying about female crabs peaking before the males later in the season. Look for limited seasonal tasting menus at hotel restaurants rather than expecting it on a regular menu.",
+      "tag": "EVENING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "splurge",
+      "timeOfDay": "evening",
+      "durationHours": 1.5,
+      "bookAhead": true,
+      "evidence": "Confirmed seasonal tradition and current restaurant promotions through recent Beijing dining and lifestyle publication coverage.",
+      "opener": false
+    }
+  ],
+  "coverage": {
+    "byStyle": {
+      "Food first": 43,
+      "Nature": 16,
+      "Museums": 15,
+      "Nightlife": 7,
+      "With kids": 4,
+      "no style chip": 0
+    },
+    "byPriceBand": {
+      "free": 10,
+      "cheap": 35,
+      "mid": 30,
+      "splurge": 7
+    },
+    "byDurability": {
+      "institution": 61,
+      "stable": 19,
+      "fragile": 2
+    },
+    "byKind": {
+      "museum": 4,
+      "day-trip": 1,
+      "trail": 1,
+      "park": 6,
+      "viewpoint": 1,
+      "sight": 6,
+      "neighbourhood": 9,
+      "restaurant": 29,
+      "shop": 9,
+      "bar": 5,
+      "experience": 8,
+      "market": 3
+    },
+    "byTimeOfDay": {
+      "morning": 19,
+      "afternoon": 30,
+      "any": 5,
+      "evening": 23,
+      "late": 5
+    },
+    "byTag": {
+      "MORNING": 16,
+      "DAY TRIP": 5,
+      "FREE": 8,
+      "RAINY DAY": 4,
+      "EVENING": 14,
+      "CHEAP": 18,
+      "LATE": 5,
+      "BOOK AHEAD": 12
+    },
+    "openers": 6,
+    "bookAhead": 18,
+    "total": 82
+  },
+  "thin": [
+    "Nightlife landed at seven verified venues instead of the target range because two AI-summarized leads turned out to be wrong on inspection, a Shanghai only bar surfaced under a Beijing search and a long closed cocktail bar was described as still thriving, and both were dropped rather than trusted",
+    "No single free standing lamb skewer stall could be confirmed as a durable named institution, so the old school grilled meat slot is covered by Kaorouji, which grills rather than skewers",
+    "Food expansion pass added thirty new entries after adversarial verification; Beijing still has no fine grained coverage of neighborhood level chuan'r stalls or informal night market vendors, since no single named stall could be confirmed durable enough to list by name."
+  ],
+  "dropped_note": "Dropped Wangfujing Snack Street as confirmed closed and redeveloped into a mall food court, dropped Dada, Yugong Yishan, Janes and Hooch, El Nido, and the original Fangjia Hutong bar cluster as confirmed shut down by relocation, closure, or the hutong facade campaign, and dropped Speak Low and Apothecary after adversarial verification showed one is a Shanghai only bar wrongly surfaced in a Beijing search and the other closed years ago despite an initial summary calling it still open. Food expansion pass dropped Baoyuan Jiaozi Wu after no source newer than the early twenty tens confirmed continued operation, dropped Afunti Restaurant after sources described a closure and relocation with no reliable current status, dropped Jiulongzhai for insufficient verifiable history beyond a product listing, and independently re-confirmed Wangfujing Snack Street as hollowed out by renovation rather than adding it again."
+}

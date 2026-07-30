@@ -1,0 +1,120 @@
+{
+  "park": "Rocky Mountain National Park",
+  "states": [
+    "Colorado"
+  ],
+  "checkedOn": "2026-07-29",
+  "overview": "Rocky Mountain National Park straddles the Continental Divide and packs an unusually high share of its terrain above 8,000-9,000 feet, including alpine tundra reached by the highest continuous paved road in the country. First-time visitors should plan around three things going in: a mandatory timed-entry reservation system in peak season, real altitude effects for anyone arriving from sea level, and a hard daily deadline to be off exposed ridgelines before afternoon thunderstorms roll in.",
+  "importantToKnow": [
+    "The park runs a two-permit timed-entry reservation system for the 2026 season (started May 22): a 'Timed Entry+ Bear Lake Road' permit covers the Bear Lake Road corridor plus the rest of the park for entry between 5am-6pm (through October 18, 2026), while a standard 'Timed Entry' permit covers everywhere except the Bear Lake Road corridor for entry between 9am-2pm (through October 13, 2026); entering before 5am, or outside the 9am-2pm window for the rest of the park, does not require a reservation.",
+    "Altitude sickness is a real risk here, not a formality: park elevations run from about 7,860 feet up to the 14,259-foot summit of Longs Peak, and studies cited by park-adjacent sources put mild AMS symptoms in as many as 1 in 5 visitors who travel straight from sea level to 8,000+ feet, regardless of fitness; spending a night in Estes Park (7,522 ft) or Denver first helps.",
+    "Afternoon thunderstorms are a documented, serious lightning hazard above treeline (roughly 10,000 feet here), and the standing local advice is to be off exposed ridges and summits well before early afternoon — many hikers and locals use 'below treeline by noon' as the rule of thumb.",
+    "Trail Ridge Road, the highest continuous paved highway in the US (topping out at 12,183 feet), has a short season: it opened for through-travel on May 29, 2026, and typically closes to through traffic by mid-October, so it is not a year-round way to see the park's high country.",
+    "Mid-July through early September is the most reliable window for snow-free trails above treeline and full Trail Ridge Road access; earlier-season hikes on the higher routes (Sky Pond, Chasm Lake, Longs Peak) can still hold snow and ice into early summer."
+  ],
+  "hikes": [
+    {
+      "name": "Sprague Lake Loop",
+      "trailhead": "Sprague Lake Trailhead",
+      "distanceMiles": 0.8,
+      "type": "loop",
+      "difficulty": "easy",
+      "elevationGainFeet": 20,
+      "estimatedTimeHours": 0.5,
+      "why": "The flattest, most accessible lake walk in the park — hard-packed gravel and boardwalk the whole way around, with a wheelchair-accessible fishing pier and strong Continental Divide views for almost no effort. It's the pick over Bear Lake specifically when that lot or shuttle line is jammed.",
+      "importantToKnow": "Sits on Bear Lake Road, so the Timed Entry+ Bear Lake Road permit applies in season (5am-6pm window); trailhead sits around 8,700 feet, mild enough that altitude is rarely an issue here.",
+      "evidence": "NPS accessible-trails description cross-checked against AllTrails aggregate data and independent trail guides, which agree on a sub-1-mile, near-flat loop."
+    },
+    {
+      "name": "Bear Lake Loop",
+      "trailhead": "Bear Lake Trailhead",
+      "distanceMiles": 0.7,
+      "type": "loop",
+      "difficulty": "easy",
+      "elevationGainFeet": 49,
+      "estimatedTimeHours": 0.5,
+      "why": "The single most popular short walk in the park and the jumping-off point for Dream Lake, Emerald Lake, and Alberta Falls — worth doing on its own for a low-effort look at Hallett Peak and Flattop Mountain reflected in the water.",
+      "importantToKnow": "Requires the Timed Entry+ Bear Lake Road permit in season; the trailhead lot regularly fills by mid-morning in summer, so the free park shuttle is the more reliable way in.",
+      "evidence": "NPS official trail distance table cross-checked against AllTrails aggregate data; both describe a short, nearly flat loop in the 0.5-0.7 mile range."
+    },
+    {
+      "name": "Alberta Falls",
+      "trailhead": "Glacier Gorge Trailhead",
+      "distanceMiles": 1.6,
+      "type": "out-and-back",
+      "difficulty": "easy",
+      "elevationGainFeet": 200,
+      "estimatedTimeHours": 1,
+      "why": "A quick, forgiving waterfall hike that works as a warm-up or a kid-friendly outing, and it also happens to be the first leg of the much longer Sky Pond trail — a good low-commitment preview of that route.",
+      "importantToKnow": "Glacier Gorge Trailhead is on the Bear Lake Road corridor, so the Timed Entry+ Bear Lake Road permit applies in season; parking here is extremely limited and the shuttle is the more dependable option.",
+      "evidence": "NPS official trailhead distance table (0.8 miles one-way) cross-checked against AllTrails and independent trail guides, which agree closely on distance and elevation gain."
+    },
+    {
+      "name": "Dream Lake",
+      "trailhead": "Bear Lake Trailhead",
+      "distanceMiles": 2.2,
+      "type": "out-and-back",
+      "difficulty": "moderate",
+      "elevationGainFeet": 425,
+      "estimatedTimeHours": 1.5,
+      "why": "A shorter, less crowded alternative to pushing all the way to Emerald Lake, with what many consider the single best classic view in the park — Hallett Peak framed over still water — for about half the climbing.",
+      "importantToKnow": "On the Bear Lake Road corridor, so the Timed Entry+ Bear Lake Road permit is required in season; the lake sits above 9,900 feet, so mild altitude effects are possible even on this shorter route.",
+      "evidence": "NPS official trailhead distance table and AllTrails both report 2.2 miles round trip with 425 feet of elevation gain — an exact match between sources."
+    },
+    {
+      "name": "Emerald Lake via Bear Lake",
+      "trailhead": "Bear Lake Trailhead",
+      "distanceMiles": 3.6,
+      "type": "out-and-back",
+      "difficulty": "moderate",
+      "elevationGainFeet": 605,
+      "estimatedTimeHours": 2.5,
+      "why": "The park's classic moderate hike — it strings together Nymph and Dream Lakes on the way to a dramatic cirque below Hallett Peak and Flattop Mountain, and stays short enough for most reasonably fit visitors coming straight from sea level.",
+      "importantToKnow": "Bear Lake Road corridor, so the Timed Entry+ Bear Lake Road permit is required in season; the trail crosses 10,000 feet, so pace it slowly and expect to feel the altitude on the last push to the lake.",
+      "evidence": "NPS official trailhead distance table (605 feet gain over 1.8 miles one-way) matches AllTrails' reported 3.6 miles / 605 feet almost exactly."
+    },
+    {
+      "name": "Sky Pond",
+      "trailhead": "Glacier Gorge Trailhead",
+      "distanceMiles": 9.8,
+      "type": "out-and-back",
+      "difficulty": "strenuous",
+      "elevationGainFeet": 1710,
+      "estimatedTimeHours": 6,
+      "why": "The best return-on-effort strenuous hike in the park: a hands-on scramble beside Timberline Falls leads to a glacially carved pond ringed by the Cathedral Spires, with a noticeably lighter crowd than the Bear Lake lakes despite the payoff.",
+      "importantToKnow": "On the Bear Lake Road corridor, so the Timed Entry+ Bear Lake Road permit applies in season; the final approach is above treeline with a short scramble near Timberline Falls, so start early to be off exposed terrain before early-afternoon storms build.",
+      "evidence": "NPS official trailhead distance table (4.9 miles one-way, 1,710 feet gain) cross-checked against AllTrails and independent trip reports, which put the hike at roughly 9.4-9.5 miles and 1,750-1,837 feet — a reasonably close match."
+    },
+    {
+      "name": "Chasm Lake",
+      "trailhead": "Longs Peak Trailhead",
+      "distanceMiles": 8.4,
+      "type": "out-and-back",
+      "difficulty": "strenuous",
+      "elevationGainFeet": 2360,
+      "estimatedTimeHours": 5,
+      "why": "A genuinely strenuous but non-technical hike that reaches the base of Longs Peak's East Face and the Diamond wall without needing any scrambling skill — the more honest choice for a fit hiker who wants Longs Peak's scenery without the Keyhole Route's exposure.",
+      "importantToKnow": "Longs Peak Trailhead is outside the Bear Lake Road corridor, so it's covered by the standard Timed Entry permit (required 9am-2pm in season); entering before 5am or before 9am avoids the reservation requirement. About two-thirds of the route is above treeline, so plan a dawn or earlier start.",
+      "evidence": "NPS official trailhead distance table (4.2 miles one-way, 2,360 feet gain) matches independent trail-guide figures of 8.2-8.4 miles round trip with 2,360 feet of gain almost exactly."
+    },
+    {
+      "name": "Longs Peak - Keyhole Route",
+      "trailhead": "Longs Peak Trailhead",
+      "distanceMiles": 14.5,
+      "type": "out-and-back",
+      "difficulty": "strenuous",
+      "elevationGainFeet": 5100,
+      "estimatedTimeHours": 12,
+      "why": "Included for completeness, but this is a mountaineering objective, not a day hike: a Class 3 scramble across exposed sections (the Ledges, Trough, Narrows, and Homestretch) where an unroped fall would likely be fatal, attempted only by parties with scrambling experience and a 2-3am alpine start.",
+      "importantToKnow": "Same trailhead and permit rules as Chasm Lake (standard Timed Entry, 9am-2pm, avoidable by entering earlier); nearly the entire upper route is above treeline, which is why almost all parties start in the middle of the night to be off the summit ridge before afternoon thunderstorms build.",
+      "evidence": "NPS's own trailhead distance table (8.0 miles one-way, 4,885 feet gain) and multiple independent mountaineering trip-report sources (commonly citing about 14.5 miles round trip and roughly 5,100 feet of gain) agree on the same order of magnitude, though exact figures vary depending on the precise line taken through the boulder field."
+    }
+  ],
+  "thin": [
+    "Bear Lake's exact loop distance varies by source (roughly 0.5-0.8 miles depending on where the measurement starts); treat the figure here as approximate rather than exact.",
+    "Longs Peak Keyhole Route mileage varies more than the other hikes in this file (sources range from about 14.5 to 16 miles depending on route line and measurement method) — the figures given are the most commonly cited consensus, not a single authoritative number.",
+    "Did not independently verify this week's snow/scramble conditions near Timberline Falls (Sky Pond) or the boulder field (Longs Peak); check the NPS trail conditions page before going.",
+    "The park's west side (Kawuneeche Valley, Grand Lake entrance) is not covered here — this file focuses on the more heavily visited east side (Bear Lake Road and Longs Peak corridors)."
+  ],
+  "dropped_note": "No hike was dropped after verification — all eight researched candidates had at least two roughly-agreeing sources and confirmed current-season access; other well-known trails (Bierstadt Lake, Deer Mountain, Cub Lake, Ouzel Falls) simply weren't researched for this file rather than excluded for failing a check."
+}

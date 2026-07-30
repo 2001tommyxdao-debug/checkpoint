@@ -1,0 +1,68 @@
+{
+  "city": "Rome",
+  "checkedOn": "2026-07-29",
+  "hotels": [
+    {
+      "name": "Hotel Ripa Roma",
+      "area": "Trastevere",
+      "priceBand": "budget",
+      "why": "Modern budget rooms with rooftop views in the lively Trastevere nightlife district.",
+      "bookAhead": false
+    },
+    {
+      "name": "Domus Giordano",
+      "area": "Prati",
+      "priceBand": "mid",
+      "why": "Polished, quiet base near the Vatican with strong guest ratings for the price.",
+      "bookAhead": false
+    },
+    {
+      "name": "Hotel Indigo Rome - St. George",
+      "area": "Centro Storico",
+      "priceBand": "mid",
+      "why": "Boutique historic-center property steps from Via Veneto.",
+      "bookAhead": false
+    },
+    {
+      "name": "Hassler Roma",
+      "area": "Spanish Steps",
+      "priceBand": "luxury",
+      "why": "Panoramic rooftop bar overlooking Rome's landmark skyline.",
+      "bookAhead": true
+    },
+    {
+      "name": "Bulgari Hotel Roma",
+      "area": "Near Trevi Fountain",
+      "priceBand": "luxury",
+      "why": "Sleek design hotel with a rooftop bar close to the fountain crowds.",
+      "bookAhead": false
+    },
+    {
+      "name": "The St. Regis Rome",
+      "area": "city centre",
+      "priceBand": "luxury",
+      "why": "Post-renovation showpiece; 5th-night-free math pushes past 1c.",
+      "bookAhead": true,
+      "priceEstimate": "$950-1,400/night (award-chart estimate, not live)",
+      "source": "marriott loyalty program award chart"
+    },
+    {
+      "name": "W Rome",
+      "area": "city centre",
+      "priceBand": "mid",
+      "why": "Solid Apr-Jun and Sep-Oct when Rome cash surges but points lag.",
+      "bookAhead": false,
+      "priceEstimate": "$500-800/night (award-chart estimate, not live)",
+      "source": "marriott loyalty program award chart"
+    },
+    {
+      "name": "Rome Cavalieri, Waldorf Astoria",
+      "area": "city centre",
+      "priceBand": "mid",
+      "why": "Hilltop resort above the Vatican with a 15-acre park; redeem May-Jun or September.",
+      "bookAhead": false,
+      "priceEstimate": "$500-900/night (award-chart estimate, not live)",
+      "source": "hilton loyalty program award chart"
+    }
+  ]
+}

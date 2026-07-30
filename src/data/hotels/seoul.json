@@ -1,0 +1,93 @@
+{
+  "city": "Seoul",
+  "checkedOn": "2026-07-29",
+  "hotels": [
+    {
+      "name": "Hotel28 Myeongdong",
+      "area": "Myeongdong",
+      "priceBand": "budget",
+      "why": "Compact, modern rooms right in the heart of the shopping district.",
+      "bookAhead": false
+    },
+    {
+      "name": "Mercure Ambassador Seoul Hongdae",
+      "area": "Hongdae",
+      "priceBand": "mid",
+      "why": "Stylish base near Hongdae's nightlife and street food scene.",
+      "bookAhead": false
+    },
+    {
+      "name": "Lotte City Hotel Myeongdong",
+      "area": "Myeongdong",
+      "priceBand": "mid",
+      "why": "Dependable mid-range chain steps from shopping and subway lines.",
+      "bookAhead": false
+    },
+    {
+      "name": "Fairmont Ambassador Seoul",
+      "area": "Yeouido",
+      "priceBand": "luxury",
+      "why": "Modern high-rise luxury with strong spa and dining facilities.",
+      "bookAhead": false
+    },
+    {
+      "name": "The Shilla Seoul",
+      "area": "Jangchung-dong/Namsan",
+      "priceBand": "luxury",
+      "why": "Korean luxury institution with a three-Michelin-star restaurant on site.",
+      "bookAhead": true
+    },
+    {
+      "name": "Park Hyatt Seoul",
+      "area": "Gangnam/COEX",
+      "priceBand": "luxury",
+      "why": "Minimalist high-floor rooms with a cloud-level infinity pool.",
+      "bookAhead": false
+    },
+    {
+      "name": "Josun Palace Seoul",
+      "area": "city centre",
+      "priceBand": "mid",
+      "why": "Seoul's top Bonvoy property; points only when cash spikes over $500.",
+      "bookAhead": false,
+      "priceEstimate": "$400-480/night (award-chart estimate, not live)",
+      "source": "marriott loyalty program award chart"
+    },
+    {
+      "name": "Westin Josun Seoul",
+      "area": "city centre",
+      "priceBand": "mid",
+      "why": "Historic flagship next to Deoksugung; 5th-night-free brings it near 0.8c.",
+      "bookAhead": false,
+      "priceEstimate": "$280-350/night (award-chart estimate, not live)",
+      "source": "marriott loyalty program award chart"
+    },
+    {
+      "name": "Four Points Josun Seoul Station",
+      "area": "city centre",
+      "priceBand": "budget",
+      "why": "Value play atop the KTX/airport-rail hub.",
+      "bookAhead": false,
+      "priceEstimate": "$130-170/night (award-chart estimate, not live)",
+      "source": "marriott loyalty program award chart"
+    },
+    {
+      "name": "Grand Hyatt Seoul",
+      "area": "city centre",
+      "priceBand": "mid",
+      "why": "Cat 5 - best on autumn foliage weekends; suite upgrades land often for Globalists.",
+      "bookAhead": false,
+      "priceEstimate": "$270/night (award-chart estimate, not live)",
+      "source": "hyatt loyalty program award chart"
+    },
+    {
+      "name": "Ramada Seoul Dongdaemun",
+      "area": "city centre",
+      "priceBand": "budget",
+      "why": "Flat-rate tier - book before the 15 Sep 2026 chart reshuffle locks in new pricing.",
+      "bookAhead": false,
+      "priceEstimate": "$110/night (award-chart estimate, not live)",
+      "source": "wyndham loyalty program award chart"
+    }
+  ]
+}

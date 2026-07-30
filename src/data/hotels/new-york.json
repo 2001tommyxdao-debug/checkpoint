@@ -1,0 +1,120 @@
+{
+  "city": "New York",
+  "checkedOn": "2026-07-29",
+  "hotels": [
+    {
+      "name": "The Mark",
+      "area": "Upper East Side",
+      "priceBand": "luxury",
+      "why": "Jacques Grange interiors half a block from Central Park, with a Jean-Georges restaurant.",
+      "bookAhead": true
+    },
+    {
+      "name": "Aman New York",
+      "area": "Midtown, Fifth Avenue",
+      "priceBand": "luxury",
+      "why": "Just 83 hushed rooms inside the Crown Building, one of the hardest reservations in the city.",
+      "bookAhead": true
+    },
+    {
+      "name": "The Evelyn NoMad",
+      "area": "NoMad",
+      "priceBand": "mid",
+      "why": "Restored early-1900s building blending historic character with modern comfort.",
+      "bookAhead": false
+    },
+    {
+      "name": "Moxy Lower East Side",
+      "area": "Lower East Side",
+      "priceBand": "mid",
+      "why": "Playful design and a rooftop bar in the nightlife-heavy LES.",
+      "bookAhead": false
+    },
+    {
+      "name": "Boro Hotel",
+      "area": "Long Island City",
+      "priceBand": "budget",
+      "why": "Larger-than-Manhattan rooms with skyline views, one subway stop from Midtown.",
+      "bookAhead": false
+    },
+    {
+      "name": "StayPineapple, an Artful Hotel",
+      "area": "Midtown",
+      "priceBand": "budget",
+      "why": "No-frills budget pick with a fun brand voice in a prime Manhattan location.",
+      "bookAhead": false
+    },
+    {
+      "name": "The St. Regis New York",
+      "area": "city centre",
+      "priceBand": "luxury",
+      "why": "Fifth Avenue flagship; holiday cash near $2k makes this the most reliable 1c+ NYC redemption.",
+      "bookAhead": true,
+      "priceEstimate": "$1,100-1,800/night (award-chart estimate, not live)",
+      "source": "marriott loyalty program award chart"
+    },
+    {
+      "name": "Marriott Marquis Times Square",
+      "area": "city centre",
+      "priceBand": "mid",
+      "why": "Points beat cash during UN Week and December compression.",
+      "bookAhead": false,
+      "priceEstimate": "$450-700/night (award-chart estimate, not live)",
+      "source": "marriott loyalty program award chart"
+    },
+    {
+      "name": "Moxy NYC Times Square",
+      "area": "city centre",
+      "priceBand": "budget",
+      "why": "Value floor with the Magic Hour rooftop; compressed weekends only.",
+      "bookAhead": false,
+      "priceEstimate": "$250-380/night (award-chart estimate, not live)",
+      "source": "marriott loyalty program award chart"
+    },
+    {
+      "name": "Waldorf Astoria New York",
+      "area": "city centre",
+      "priceBand": "luxury",
+      "why": "Post-restoration Park Avenue icon that held its rate flat through three devaluations - the best Free Night Cert target in North America.",
+      "bookAhead": true,
+      "priceEstimate": "$1,500-1,875/night (award-chart estimate, not live)",
+      "source": "hilton loyalty program award chart"
+    },
+    {
+      "name": "Hampton Inn Times Square South",
+      "area": "city centre",
+      "priceBand": "budget",
+      "why": "The value floor done right - free hot breakfast where breakfast costs $40.",
+      "bookAhead": false,
+      "priceEstimate": "$300-450/night (award-chart estimate, not live)",
+      "source": "hilton loyalty program award chart"
+    },
+    {
+      "name": "Park Hyatt New York",
+      "area": "city centre",
+      "priceBand": "luxury",
+      "why": "Billionaires' Row flagship with the largest standard rooms in Manhattan.",
+      "bookAhead": true,
+      "priceEstimate": "$1,500/night (award-chart estimate, not live)",
+      "source": "hyatt loyalty program award chart"
+    },
+    {
+      "name": "Hyatt Place NYC Times Square",
+      "area": "city centre",
+      "priceBand": "budget",
+      "why": "The classic free-night-cert play: a Cat 1-4 cert covers a Top-tier 25,000-point Manhattan night.",
+      "bookAhead": false,
+      "priceEstimate": "$400/night (award-chart estimate, not live)",
+      "source": "hyatt loyalty program award chart"
+    },
+    {
+      "name": "The New Yorker, A Wyndham Hotel",
+      "area": "city centre",
+      "priceBand": "mid",
+      "why": "Art-deco landmark by Madison Square Garden; peak-week Manhattan dates are where flat pricing pays.",
+      "bookAhead": false,
+      "priceEstimate": "$250-575/night (award-chart estimate, not live)",
+      "source": "wyndham loyalty program award chart"
+    }
+  ]
+}

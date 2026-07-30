@@ -1,0 +1,102 @@
+{
+  "city": "Los Angeles",
+  "checkedOn": "2026-07-29",
+  "hotels": [
+    {
+      "name": "Hotel Bel-Air",
+      "area": "Bel-Air",
+      "priceBand": "luxury",
+      "why": "Secluded canyon retreat with swan-filled gardens, the classic old-Hollywood hideaway.",
+      "bookAhead": true
+    },
+    {
+      "name": "Four Seasons Hotel Los Angeles at Beverly Hills",
+      "area": "Beverly Hills",
+      "priceBand": "luxury",
+      "why": "Rooftop pool and a prime Beverly Hills address for a polished, see-and-be-seen stay.",
+      "bookAhead": false
+    },
+    {
+      "name": "Kodō Hotel",
+      "area": "Arts District, DTLA",
+      "priceBand": "mid",
+      "why": "Restored century-old firehouse with Japanese-inspired minimalism, downtown's coolest new stay.",
+      "bookAhead": false
+    },
+    {
+      "name": "Hotel Angeleno",
+      "area": "Brentwood / West LA",
+      "priceBand": "mid",
+      "why": "Distinctive circular tower with panoramic canyon and freeway views, easy Westside access.",
+      "bookAhead": false
+    },
+    {
+      "name": "Inn at Venice Beach",
+      "area": "Venice",
+      "priceBand": "budget",
+      "why": "Courtyard hotel two blocks from the boardwalk, walkable to the beach and canals.",
+      "bookAhead": false
+    },
+    {
+      "name": "LAX Airport Marriott",
+      "area": "near LAX",
+      "priceBand": "budget",
+      "why": "Free shuttle and 24-hour room service make it a reliable budget base for early flights.",
+      "bookAhead": false
+    },
+    {
+      "name": "The Ritz-Carlton, Los Angeles",
+      "area": "city centre",
+      "priceBand": "mid",
+      "why": "Points spike less than cash on Crypto.com Arena event nights.",
+      "bookAhead": false,
+      "priceEstimate": "$450-650/night (award-chart estimate, not live)",
+      "source": "marriott loyalty program award chart"
+    },
+    {
+      "name": "JW Marriott LA Live",
+      "area": "city centre",
+      "priceBand": "mid",
+      "why": "Convention weeks send cash over $500 while points hold.",
+      "bookAhead": false,
+      "priceEstimate": "$330-450/night (award-chart estimate, not live)",
+      "source": "marriott loyalty program award chart"
+    },
+    {
+      "name": "Ritz-Carlton Marina del Rey",
+      "area": "Marina del Rey",
+      "priceBand": "mid",
+      "why": "Cheapest US Ritz points entry near a beach.",
+      "bookAhead": false,
+      "priceEstimate": "$400-550/night (award-chart estimate, not live)",
+      "source": "marriott loyalty program award chart"
+    },
+    {
+      "name": "JW Marriott Santa Monica",
+      "area": "Santa Monica",
+      "priceBand": "mid",
+      "why": "A block from the beach at half the points of true beachfront.",
+      "bookAhead": false,
+      "priceEstimate": "$400-550/night (award-chart estimate, not live)",
+      "source": "marriott loyalty program award chart"
+    },
+    {
+      "name": "Sheraton Grand Los Angeles",
+      "area": "city centre",
+      "priceBand": "budget",
+      "why": "Reliable low floor with club lounge.",
+      "bookAhead": false,
+      "priceEstimate": "$230-320/night (award-chart estimate, not live)",
+      "source": "marriott loyalty program award chart"
+    },
+    {
+      "name": "Waldorf Astoria Beverly Hills",
+      "area": "Beverly Hills",
+      "priceBand": "mid",
+      "why": "Reliably near 1c whenever it prices at or below 100k; generous Diamond suite upgrades.",
+      "bookAhead": false,
+      "priceEstimate": "$800-1,200/night (award-chart estimate, not live)",
+      "source": "hilton loyalty program award chart"
+    }
+  ]
+}

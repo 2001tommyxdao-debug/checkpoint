@@ -1,0 +1,108 @@
+{
+  "park": "Olympic National Park",
+  "states": [
+    "Washington"
+  ],
+  "checkedOn": "2026-07-29",
+  "overview": "Olympic is unusual among national parks for packing three completely different ecosystems into one place: temperate rainforest valleys, glaciated alpine terrain, and a wild Pacific coastline, none of which are connected by an interior road. First-time visitors should plan this as at least two or three separate day trips rather than one loop drive, and should expect rain gear, tide tables, and current-conditions checks to matter more here than in most parks.",
+  "importantToKnow": [
+    "The park has no interior road connecting its three zones — rainforest valleys (Hoh, Queets, Quinault), the alpine Hurricane Ridge area, and the coastal strip are each reached by separate spur roads off US-101, and driving between them (e.g., Hurricane Ridge to the Hoh Rain Forest) genuinely takes about 2.5 to 3 hours, so a single-day visit to more than one zone is a stretch.",
+    "The Hoh Rain Forest receives roughly 140-170 inches of precipitation a year, and rain gear and waterproof footwear are worth carrying even in July and August, since rain and mud are a possibility any month.",
+    "Coastal hikes have a genuine tide-timing hazard: several headlands and features (including Hole-in-the-Wall near Rialto Beach, and the headlands bounding Second Beach) are impassable at higher tides and have a real history of hikers getting cliffed-out or swept by incoming water; a current tide table is required, not optional, for any beach hike.",
+    "The original Hurricane Ridge Day Lodge/Visitor Center burned down in May 2023 during a renovation project; as of mid-2026 there is still no indoor visitor center at Hurricane Ridge, only temporary trailers with restrooms and a contact station, though full federal rebuild funding (roughly $80 million) has since been secured and reconstruction work is underway, with some construction impacts to meadow trails expected in July-August 2026.",
+    "As of this check (late July 2026), Mora Road beyond Mora Campground is closed for storm-damage repair through October 15, 2026, which cuts off vehicle, foot, and bike access to Rialto Beach and Hole-in-the-Wall for the remainder of summer and into fall.",
+    "Summer (June through August) is the most reliable season for weather and full road/trail access; late May-June and September-October offer thinner crowds, but higher-elevation trails around Hurricane Ridge and Sol Duc/High Divide commonly hold snow into early-to-mid July."
+  ],
+  "hikes": [
+    {
+      "name": "Hall of Mosses",
+      "trailhead": "Hoh Rain Forest Visitor Center",
+      "distanceMiles": 0.8,
+      "type": "loop",
+      "difficulty": "easy",
+      "elevationGainFeet": 100,
+      "estimatedTimeHours": 0.75,
+      "why": "This is the single best short introduction to the rainforest zone: a loop past moss-draped bigleaf maples and an iconic hanging-moss archway, all within a mile of the parking lot. It gives visitors the rainforest's signature look without needing a full-day commitment.",
+      "importantToKnow": "Boardwalk and packed-dirt loop, easy for most visitors; expect mud and rain gear to be useful any time of year, and note the Upper Hoh Road (the only vehicle access to this trailhead) reopened in May 2026 after a multi-month washout closure, so it's worth checking current road status before the drive.",
+      "evidence": "NPS official trail description cross-checked against Washington Trails Association and AllTrails aggregate data, which converge closely on the 0.8-mile loop distance and roughly 70-100 feet of elevation gain."
+    },
+    {
+      "name": "Hoh River Trail to Five Mile Island",
+      "trailhead": "Hoh River Trailhead, Hoh Rain Forest Visitor Center",
+      "distanceMiles": 10.2,
+      "type": "out-and-back",
+      "difficulty": "moderate",
+      "elevationGainFeet": 350,
+      "estimatedTimeHours": 6,
+      "why": "This is the classic rainforest day hike beyond the short nature loops: a nearly flat old-growth corridor along the milky, glacier-fed Hoh River with regular chances to see Roosevelt elk. Five Mile Island is chosen as the turnaround because it's a well-established, sunny lunch-spot destination rather than pushing toward the multi-day backpacking mileage further up-valley.",
+      "importantToKnow": "The trail itself gains very little elevation and has excellent tread, but expect wet, muddy conditions in the rainforest understory in any season; the trailhead currently requires the Upper Hoh Road, which only reopened in May 2026 after storm-washout repairs, and the park has been reporting long entrance-station wait times (1-2 hours) at the Hoh Visitor Center due to high visitation and limited parking.",
+      "evidence": "Washington Trails Association and The Mountaineers trail guides cross-checked against AllTrails aggregate data; sources agree the round trip is roughly 10.2-10.6 miles, though reported elevation gain ranges from about 200 to 480 feet depending on measurement method."
+    },
+    {
+      "name": "Hurricane Hill",
+      "trailhead": "Hurricane Hill Trailhead, 1.5 miles past the Hurricane Ridge Visitor Center site",
+      "distanceMiles": 3.2,
+      "type": "out-and-back",
+      "difficulty": "moderate",
+      "elevationGainFeet": 700,
+      "estimatedTimeHours": 2.5,
+      "why": "This is the signature alpine-zone hike: a paved former-road trail climbing to a panoramic summit view of the glaciated Olympic Mountains, the Strait of Juan de Fuca, and Vancouver Island on a clear day. It delivers the alpine payoff of Hurricane Ridge without needing a wilderness permit or overnight gear.",
+      "importantToKnow": "Paved for most of its length with real elevation gain near the top; the drive up Hurricane Ridge Road currently has no indoor visitor center since the 2023 fire (temporary restroom trailers only), and construction tied to the ongoing rebuild is expected to affect some meadow-area trails in July-August 2026, so check current conditions before heading up.",
+      "evidence": "NPS official trail page (1.6 miles one way, 700 feet of gain) cross-checked against AllTrails aggregate data, which reports a slightly longer distance (about 3.5 miles round trip) and higher elevation gain (roughly 800-825 feet), a common gap between official and crowd-sourced GPS measurements."
+    },
+    {
+      "name": "Sol Duc Falls to Deer Lake",
+      "trailhead": "Sol Duc Trailhead, end of Sol Duc Hot Springs Road",
+      "distanceMiles": 6.8,
+      "type": "out-and-back",
+      "difficulty": "strenuous",
+      "elevationGainFeet": 1950,
+      "estimatedTimeHours": 5,
+      "why": "This is the accessible day-hike portion of the longer High Divide/Seven Lakes Basin backcountry loop, climbing from old-growth forest and Sol Duc Falls up to a subalpine lake below the divide. It's chosen over the full High Divide Loop (an 18-22 mile wilderness-permit backpacking route with significant source disagreement on exact mileage) because it delivers a genuine alpine-adjacent payoff as a single strenuous day hike with no overnight permit required.",
+      "importantToKnow": "No overnight permit needed for a day hike to Deer Lake itself (permits and bear canisters are only required for camping beyond it); Sol Duc Road is closed seasonally in winter, and snow commonly lingers on this route into early-to-mid July, so early-season hikers should check current trail conditions.",
+      "evidence": "AllTrails aggregate data and an independent trail guide (10Adventures) roughly agree on elevation gain (about 1,950-1,985 feet) though they diverge more on total distance (about 6.2 to 7.4 miles round trip), likely reflecting different measured starting points at the Sol Duc trailhead."
+    },
+    {
+      "name": "Second Beach",
+      "trailhead": "Second Beach Trailhead, La Push Road",
+      "distanceMiles": 1.4,
+      "type": "out-and-back",
+      "difficulty": "easy",
+      "elevationGainFeet": 200,
+      "estimatedTimeHours": 1.5,
+      "why": "A short forested descent opens onto one of the coast zone's most scenic stretches of sand, sea stacks, and driftwood, making it the best low-effort introduction to Olympic's coastline. It's preferred over Rialto Beach/Hole-in-the-Wall right now simply because that trailhead is currently inaccessible.",
+      "importantToKnow": "The rocky headlands at both the north and south ends of the beach are impassable even at low tide and should not be climbed; a current tide table is recommended for anyone planning to explore beyond the main sandy stretch, since a rising tide against these features is a genuine life-safety hazard.",
+      "evidence": "NPS official trail page (0.7 miles one way, descending about 200 feet) cross-checked against independent hiking-guide sites reporting the same 1.4-mile round trip and elevation figure for the core trail-to-beach segment."
+    },
+    {
+      "name": "Ruby Beach",
+      "trailhead": "Ruby Beach parking area, US-101",
+      "distanceMiles": 1.1,
+      "type": "out-and-back",
+      "difficulty": "easy",
+      "elevationGainFeet": 55,
+      "estimatedTimeHours": 1,
+      "why": "A short, partially accessible path drops quickly to a beach dominated by Abbey Island's sea stack and driftwood-strewn sand, making it one of the easiest coastal payoffs in the park for a quick stop along US-101. It's a good pairing with a rainforest-zone visit since it sits along the same highway corridor.",
+      "importantToKnow": "The access path was rebuilt and repaved in 2022 and is the widest wheelchair-accessible beach access in the park, though it remains steep in sections; sneaker waves and strong rip currents are a real hazard here even when the water looks calm, so stay well back from the waterline and never turn your back on the ocean.",
+      "evidence": "NPS official visiting-Kalaloch-and-Ruby-Beach page cross-checked against AllTrails aggregate data, which report closely matching figures for the short access-and-beach-walk distance and elevation gain."
+    },
+    {
+      "name": "Third Beach",
+      "trailhead": "Third Beach Trailhead, La Push Road",
+      "distanceMiles": 2.8,
+      "type": "out-and-back",
+      "difficulty": "easy",
+      "elevationGainFeet": 280,
+      "estimatedTimeHours": 1.75,
+      "why": "A quieter, less-visited alternative to Second Beach that descends through forest to a long, driftwood-covered beach with a seasonal waterfall dropping straight onto the sand. It rounds out the coastal-zone picks with a slightly longer, slightly more remote option than Second or Ruby Beach.",
+      "importantToKnow": "The forested descent has some muddy, root-covered sections year-round; the beach itself is a backpacking corridor toward Taylor Point for those continuing further, but the out-and-back to Third Beach itself needs only standard park entry, and a tide table is still recommended for anyone walking the shoreline.",
+      "evidence": "The Mountaineers and AllTrails trail guides cross-checked against an independent hiking-route site, which agree closely on the 2.8-mile round trip and report elevation gain in the 270-280 foot range."
+    }
+  ],
+  "thin": [
+    "Elevation gain for Hurricane Hill, the Hoh River Trail to Five Mile Island, and Sol Duc Falls to Deer Lake varies more between sources than distance does, likely due to different GPS measurement methodology; the more conservative/official figure was used as the primary number in each case.",
+    "Current exact reopening date and scope of the rebuilt Hurricane Ridge Day Lodge could not be pinned to a specific 2026 completion date; the note here reflects confirmed funding and ongoing construction status as of this check, not a promised opening date.",
+    "Rialto Beach and Hole-in-the-Wall could not be verified as currently accessible (Mora Road is closed beyond the campground through October 15, 2026), so no trail-level stats for that hike are included even though it is one of the park's best-known coastal routes."
+  ],
+  "dropped_note": "Rialto Beach and Hole-in-the-Wall were dropped entirely: multiple 2026 news sources (local papers and an NPS-adjacent construction notice) confirm Mora Road is closed beyond Mora Campground for storm-damage repair from July 8 through October 15, 2026, cutting off all vehicle, foot, and bike access to that trailhead as of this check, so current access could not be confirmed and the hike was left out rather than described as if it were open."
+}

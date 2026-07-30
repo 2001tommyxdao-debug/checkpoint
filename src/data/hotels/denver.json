@@ -1,0 +1,41 @@
+{
+  "city": "Denver",
+  "checkedOn": "2026-07-29",
+  "hotels": [
+    {
+      "name": "The Brown Palace Hotel",
+      "area": "Downtown",
+      "priceBand": "luxury",
+      "why": "1892 Romanesque landmark with a stained-glass atrium, Denver's most iconic address.",
+      "bookAhead": false
+    },
+    {
+      "name": "Halcyon Hotel Cherry Creek",
+      "area": "Cherry Creek",
+      "priceBand": "mid",
+      "why": "Upscale boutique in the shopping-heavy Cherry Creek neighborhood with a rooftop pool.",
+      "bookAhead": false
+    },
+    {
+      "name": "Denver Marriott City Center",
+      "area": "Downtown",
+      "priceBand": "mid",
+      "why": "Reliable downtown high-rise steps from the 16th Street Mall.",
+      "bookAhead": false
+    },
+    {
+      "name": "Hyatt House Denver Downtown",
+      "area": "Downtown",
+      "priceBand": "budget",
+      "why": "All-suite stay with kitchenettes at a fair downtown rate.",
+      "bookAhead": false
+    },
+    {
+      "name": "Holiday Inn Express Denver Central - North",
+      "area": "Central Denver",
+      "priceBand": "budget",
+      "why": "No-frills chain reliability just north of downtown.",
+      "bookAhead": false
+    }
+  ]
+}

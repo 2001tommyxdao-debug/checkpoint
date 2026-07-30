@@ -1,0 +1,75 @@
+{
+  "city": "Da Nang",
+  "checkedOn": "2026-07-29",
+  "hotels": [
+    {
+      "name": "Shilla Monogram Danang",
+      "area": "Non Nuoc / My Khe",
+      "priceBand": "luxury",
+      "why": "Newer top-rated 5-star property with limited inventory relative to demand.",
+      "bookAhead": true
+    },
+    {
+      "name": "Pullman Danang Beach Resort",
+      "area": "My Khe Beach",
+      "priceBand": "luxury",
+      "why": "Resort-style beachfront stay with premium pools and amenities.",
+      "bookAhead": false
+    },
+    {
+      "name": "Hyatt Regency Danang Resort and Spa",
+      "area": "Non Nuoc",
+      "priceBand": "luxury",
+      "why": "Large family-friendly resort with multiple pools at the quieter southern end of the beach.",
+      "bookAhead": false
+    },
+    {
+      "name": "TMS Hotel Da Nang Beach",
+      "area": "My Khe Beach",
+      "priceBand": "mid",
+      "why": "Solid all-around balance of location, sea views, and facilities.",
+      "bookAhead": false
+    },
+    {
+      "name": "Mandila Beach Hotel",
+      "area": "My Khe Beach",
+      "priceBand": "mid",
+      "why": "Rooftop pool and a great location for the price.",
+      "bookAhead": false
+    },
+    {
+      "name": "Minh Boutique",
+      "area": "An Thuong",
+      "priceBand": "budget",
+      "why": "Affordable boutique stay that feels pricier than it is, near beach cafes and restaurants.",
+      "bookAhead": false
+    },
+    {
+      "name": "Hyatt Regency Danang Resort",
+      "area": "city centre",
+      "priceBand": "mid",
+      "why": "Cat 4 beachfront - strong in Jun to Aug peak; residences sleep 4+ for family redemptions.",
+      "bookAhead": false,
+      "priceEstimate": "$180/night (award-chart estimate, not live)",
+      "source": "hyatt loyalty program award chart"
+    },
+    {
+      "name": "InterContinental Danang Sun Peninsula",
+      "area": "city centre",
+      "priceBand": "mid",
+      "why": "Bill Bensley hillside resort; better on cash unless rates spike in high season.",
+      "bookAhead": false,
+      "priceEstimate": "$350-500/night (award-chart estimate, not live)",
+      "source": "ihg loyalty program award chart"
+    },
+    {
+      "name": "Hotel Royal Hoi An MGallery",
+      "area": "Hoi An",
+      "priceBand": "budget",
+      "why": "Riverside walk to the Old Town - cheapest per-night Accor burn in Asia.",
+      "bookAhead": false,
+      "priceEstimate": "$110/night (award-chart estimate, not live)",
+      "source": "accor loyalty program award chart"
+    }
+  ]
+}

@@ -1,0 +1,1923 @@
+{
+  "city": "Seattle",
+  "country": "United States",
+  "checkedOn": "2026-07-29",
+  "entries": [
+    {
+      "name": "Maneki",
+      "kind": "restaurant",
+      "area": "Japantown, Chinatown-International District",
+      "why": "This is the restaurant that survived the wartime removal of Japantown's community and rebuilt just a block from where it started, still guided by the family that has run it for generations. Sit in the tatami room if you can and order plainly, since the point here is continuity rather than novelty.",
+      "tag": "BOOK AHEAD",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "evening",
+      "durationHours": 1.5,
+      "bookAhead": true,
+      "evidence": "Confirmed through local news retrospectives and the nonprofit owner's own materials describing continuous family stewardship.",
+      "opener": true
+    },
+    {
+      "name": "Tai Tung",
+      "kind": "restaurant",
+      "area": "Chinatown-International District",
+      "why": "This is the neighborhood's oldest continuously running Chinese restaurant, still in the hands of the family that took it over generations back. Order the same combination plates the regulars have ordered for decades rather than chasing whatever is trending nearby.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "evening",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed via current restaurant review coverage and listing sites showing daily service at the same King Street address.",
+      "opener": false
+    },
+    {
+      "name": "Pike Place Market",
+      "kind": "market",
+      "area": "Downtown, at Pike Place",
+      "why": "This is the oldest continuously operating public market in the country and the reason half the other food stops on this list exist inside its arcades. Push past the tourist-facing front stalls into the lower levels, where the actual market keeps unfolding.",
+      "tag": "RAINY DAY",
+      "styles": [
+        "Food first",
+        "With kids"
+      ],
+      "hobbies": [
+        "food",
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "free",
+      "timeOfDay": "morning",
+      "durationHours": 2,
+      "bookAhead": false,
+      "evidence": "Confirmed through the market's own historical records and city archive documentation of unbroken operation since opening day.",
+      "opener": true
+    },
+    {
+      "name": "Pike Place Chowder",
+      "kind": "restaurant",
+      "area": "Pike Place Market, Post Alley",
+      "why": "This stall keeps winning national chowder competitions, which is a better reason to join the line than the market address alone. Get the clam chowder rather than anything fancier, since that is what built the reputation.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed through the business's own site and current review platforms showing both Seattle locations still serving.",
+      "opener": false
+    },
+    {
+      "name": "Ivar's Acres of Clams",
+      "kind": "restaurant",
+      "area": "Pier on the central waterfront",
+      "why": "A Seattle folksinger built this into the waterfront's fish and chips landmark, and it is still where locals send visitors before anywhere flashier along the water. The indoor dining room means the view survives even when the weather does not cooperate.",
+      "tag": "RAINY DAY",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "afternoon",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "evidence": "Confirmed through the company's own history pages and press coverage of the recent dining room expansion at Pier fifty four.",
+      "opener": false
+    },
+    {
+      "name": "Toshi's Teriyaki",
+      "kind": "restaurant",
+      "area": "Near the University District",
+      "why": "The founder is generally credited with popularizing the sweet grilled teriyaki plate that Seattle later exported everywhere, and his original shop set the template every strip mall version copies. Order the chicken beef combo plate, which is the dish that started it.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed through local food history reporting on the founder and current listings for the remaining Seattle-area locations.",
+      "opener": false
+    },
+    {
+      "name": "Pho Bac",
+      "kind": "restaurant",
+      "area": "Chinatown-International District",
+      "why": "A refugee family that started out selling American sandwiches switched to the one soup nobody else in the city was serving, and their children still run the business that resulted. This is the closest thing Seattle has to a founding family of pho.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed through regional magazine features on the founding family and current listings for the Rainier Valley and downtown locations.",
+      "opener": false
+    },
+    {
+      "name": "Le Panier",
+      "kind": "cafe",
+      "area": "Pike Place Market",
+      "why": "A homesick baker imported his crew straight from a Normandy baking school and the market has smelled like their baguettes ever since. Get something plain and flaky rather than the elaborate pastries, since the bread is the actual legacy.",
+      "tag": "MORNING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "morning",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed through the bakery's own anniversary posts and current daily hours listed on its official site.",
+      "opener": false
+    },
+    {
+      "name": "Dick's Drive-In",
+      "kind": "restaurant",
+      "area": "Wallingford, with sibling locations around the city",
+      "why": "This is the burger stand that taught the city what a Seattle drive in should look like, and the design has barely changed since the founder opened the original. Order at the walk up window and eat in the parking lot the way generations before you have.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first",
+        "With kids"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "late",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed through the company's own history page and continuous local news coverage of its founding anniversary.",
+      "opener": false
+    },
+    {
+      "name": "Espresso Vivace",
+      "kind": "cafe",
+      "area": "Capitol Hill",
+      "why": "A classically trained flutist turned Boeing engineer started pulling shots from a cart on this hill and ended up teaching the country how to pour latte art. Order a straight espresso before anything milky, since that is what the founder actually obsessed over.",
+      "tag": "MORNING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "morning",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed through the roaster's own history page and independent coffee industry profiles of its founder's influence.",
+      "opener": false
+    },
+    {
+      "name": "Jade Garden",
+      "kind": "restaurant",
+      "area": "Chinatown-International District",
+      "why": "Locals point here first when the conversation turns to dim sum in the district, and the cart service keeps a genuinely old format alive rather than plating everything to order. Go hungry and let the carts do the deciding.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "cheap",
+      "timeOfDay": "morning",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "evidence": "Confirmed through local broadcast coverage naming it a top dim sum pick and current restaurant listing sites.",
+      "opener": false
+    },
+    {
+      "name": "Beecher's Handmade Cheese",
+      "kind": "shop",
+      "area": "Pike Place Market",
+      "why": "The cheesemaking kitchen sits behind windows right on the market floor, so you watch the curd get worked while you wait for a sandwich. Skip the gift shop cheese and get the grilled cheese made with it instead.",
+      "tag": "RAINY DAY",
+      "styles": [
+        "Food first",
+        "With kids"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed through the company's own history pages and coverage describing the live cheesemaking demonstrations at this location.",
+      "opener": false
+    },
+    {
+      "name": "Salumi",
+      "kind": "restaurant",
+      "area": "Pioneer Square",
+      "why": "A retired quality control engineer taught himself to cure meat and turned a tiny deli into a genuine pilgrimage spot, and the ownership has since passed on twice without the cases changing much. Order whatever the counter recommends that day rather than picking off the menu yourself.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed through obituary and business coverage tracing the founder's career and the deli's subsequent changes in ownership.",
+      "opener": false
+    },
+    {
+      "name": "Marination Ma Kai",
+      "kind": "restaurant",
+      "area": "West Seattle, on Harbor Avenue",
+      "why": "Two friends started slinging Hawaiian Korean tacos out of a bright blue truck when that combination barely existed in the city, and the truck still parks alongside the restaurant it grew into. Eat on the deck facing the water if the weather allows, and get the spam sliders regardless.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed through local business retrospectives on the founders and current listing of the West Seattle waterfront location.",
+      "opener": false
+    },
+    {
+      "name": "Piroshky Piroshky",
+      "kind": "cafe",
+      "area": "Pike Place Market",
+      "why": "An immigrant family started this with almost nothing to invest and built a line that now stretches down the block most days. Get a savory hand pie rather than a sweet one, since that is the tradition the family actually brought with them.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "morning",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed through the bakery's own founding story and business award coverage of its longtime owner.",
+      "opener": false
+    },
+    {
+      "name": "Daily Dozen Doughnut Company",
+      "kind": "cafe",
+      "area": "Pike Place Market, Economy Building",
+      "why": "Two sisters started this stall and it has been run by the same owner for decades since, still cranking out bite sized doughnuts from the same machine visitors gather to watch. Get them hot in the paper bag rather than waiting for them to cool.",
+      "tag": "RAINY DAY",
+      "styles": [
+        "Food first",
+        "With kids"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "morning",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed through Pike Place Market's own vendor records and current listed hours for the Economy Building stall.",
+      "opener": false
+    },
+    {
+      "name": "Macrina Bakery",
+      "kind": "cafe",
+      "area": "Belltown",
+      "why": "A James Beard nominated baker opened this in a cramped Belltown storefront and it grew into the bread that shows up on menus across the city. Come for the morning bread rather than the now more corporate cafe menu that grew around it.",
+      "tag": "MORNING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "cheap",
+      "timeOfDay": "morning",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed through the bakery's own history and regional press coverage of its founder's career.",
+      "opener": false
+    },
+    {
+      "name": "Discovery Park",
+      "kind": "park",
+      "area": "Magnolia",
+      "why": "This is the city's largest park by a wide margin and the one place you can walk for hours without hitting a street. Head for the bluff trails toward the lighthouse rather than the meadows near the entrance, since that is where the sound and mountain views open up.",
+      "tag": "FREE",
+      "styles": [
+        "Nature",
+        "With kids"
+      ],
+      "hobbies": [
+        "hike",
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "free",
+      "timeOfDay": "morning",
+      "durationHours": 2,
+      "bookAhead": false,
+      "evidence": "Confirmed through the city parks department's own park data and current visitor guides describing trail mileage.",
+      "opener": true
+    },
+    {
+      "name": "Kerry Park",
+      "kind": "viewpoint",
+      "area": "Queen Anne",
+      "why": "This tiny gifted plot produces the skyline photo you have already seen a hundred times, needle and mountain and all. Go right at sunset rather than midday, since that is when the view actually earns the reputation.",
+      "tag": "FREE",
+      "styles": [
+        "Nature"
+      ],
+      "hobbies": [
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "free",
+      "timeOfDay": "evening",
+      "durationHours": 0.5,
+      "bookAhead": false,
+      "evidence": "Confirmed through city parks records on the original land gift and current visitor guides to the viewpoint.",
+      "opener": false
+    },
+    {
+      "name": "Washington Park Arboretum",
+      "kind": "park",
+      "area": "Madison Valley, on Union Bay",
+      "why": "A university and the city have jointly tended this collection since the Depression era, and it still functions as a working plant collection rather than a manicured show garden. Walk the loop trail rather than driving through, since the paths reveal plantings the road misses entirely.",
+      "tag": "RAINY DAY",
+      "styles": [
+        "Nature"
+      ],
+      "hobbies": [
+        "hike",
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "free",
+      "timeOfDay": "morning",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "evidence": "Confirmed through the university botanic garden's own history pages and city archive records on its founding.",
+      "opener": false
+    },
+    {
+      "name": "Gas Works Park",
+      "kind": "park",
+      "area": "Wallingford, on Lake Union",
+      "why": "The old gasification plant was left standing on purpose rather than demolished, so you picnic in the shadow of rusted cracking towers instead of a normal lawn. Climb the kite hill for the skyline view over the boats and seaplanes on the lake.",
+      "tag": "FREE",
+      "styles": [
+        "Nature",
+        "With kids"
+      ],
+      "hobbies": [
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "free",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed through the city landmark designation records and historical documentation of the park's industrial redesign.",
+      "opener": false
+    },
+    {
+      "name": "Alki Beach",
+      "kind": "park",
+      "area": "West Seattle",
+      "why": "This spit of sand is where the city's first settlers actually landed, and the beach still carries a resort feel from its early days as a summer getaway. Walk or bike the shoreline path rather than driving it, since parking near the point fills fast on any sunny afternoon.",
+      "tag": "FREE",
+      "styles": [
+        "Nature",
+        "With kids"
+      ],
+      "hobbies": [
+        "hike",
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "free",
+      "timeOfDay": "afternoon",
+      "durationHours": 2,
+      "bookAhead": false,
+      "evidence": "Confirmed through city parks department records and historical accounts of the site's founding settlement.",
+      "opener": false
+    },
+    {
+      "name": "Green Lake",
+      "kind": "park",
+      "area": "Green Lake",
+      "why": "The paved loop around the lake is the busiest car free path in the city, which tells you something about how locals actually use their weekends. Walk the outer loop rather than the inner one if you want fewer runners clipping your heels.",
+      "tag": "FREE",
+      "styles": [
+        "Nature",
+        "With kids"
+      ],
+      "hobbies": [
+        "hike"
+      ],
+      "durability": "institution",
+      "priceBand": "free",
+      "timeOfDay": "morning",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "evidence": "Confirmed through city parks and transportation department records describing loop usage and current path guidelines.",
+      "opener": false
+    },
+    {
+      "name": "Volunteer Park",
+      "kind": "park",
+      "area": "Capitol Hill",
+      "why": "This is the best preserved piece of the landscape firm's original city park system, complete with a Victorian glasshouse modeled on a London conservatory. Climb the water tower for a free skyline view most visitors never bother finding.",
+      "tag": "RAINY DAY",
+      "styles": [
+        "Nature",
+        "With kids"
+      ],
+      "hobbies": [
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "free",
+      "timeOfDay": "afternoon",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "evidence": "Confirmed through the Olmsted parks preservation group's records and the conservatory's own history documentation.",
+      "opener": false
+    },
+    {
+      "name": "Bainbridge Island Ferry",
+      "kind": "experience",
+      "area": "Colman Dock, downtown waterfront",
+      "why": "The state ferry system runs this crossing so often that it barely counts as planning, and walking on costs nothing heading back toward the city. Stand on the outer deck rather than staying inside, since the skyline view leaving the dock is the whole point.",
+      "tag": "FREE",
+      "styles": [
+        "Nature"
+      ],
+      "hobbies": [
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed through the state ferry system's own published schedule and current fare information.",
+      "opener": false
+    },
+    {
+      "name": "Rattlesnake Ledge",
+      "kind": "trail",
+      "area": "North Bend, a short drive east of the city",
+      "why": "This is the easiest genuine viewpoint hike within reach of the city, short enough to do in an afternoon without any real planning. Start early regardless, since the trailhead lot fills well before midday on any clear weekend.",
+      "tag": "DAY TRIP",
+      "styles": [
+        "Nature"
+      ],
+      "hobbies": [
+        "hike"
+      ],
+      "durability": "stable",
+      "priceBand": "free",
+      "timeOfDay": "morning",
+      "durationHours": 2.5,
+      "bookAhead": false,
+      "evidence": "Confirmed through hiking association trail guides listing distance and drive time from the city.",
+      "opener": false
+    },
+    {
+      "name": "Snoqualmie Falls",
+      "kind": "day-trip",
+      "area": "Snoqualmie, east of the city",
+      "why": "A short drive out of the city gets you to a waterfall taller than the one at Niagara, viewable from a platform that takes no effort at all. Pair it with lunch in the historic lodge overlooking the falls rather than rushing straight back.",
+      "tag": "DAY TRIP",
+      "styles": [
+        "Nature",
+        "With kids"
+      ],
+      "hobbies": [
+        "hike",
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "free",
+      "timeOfDay": "afternoon",
+      "durationHours": 3,
+      "bookAhead": false,
+      "evidence": "Confirmed through drive time calculators and current travel guides describing the falls as a common day trip route.",
+      "opener": false
+    },
+    {
+      "name": "Ballard Locks",
+      "kind": "sight",
+      "area": "Ballard",
+      "why": "Boats pass between salt water and fresh water here more often than at any other lock system in the country, and the viewing gallery lets you watch salmon climb the fish ladder built to compensate them for it. Time a visit around a boat passage rather than just the fish ladder, since both are free to watch.",
+      "tag": "FREE",
+      "styles": [
+        "Nature",
+        "With kids"
+      ],
+      "hobbies": [
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "free",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed through the Army Corps of Engineers' own facility records and current visitor hours for the fish ladder gallery.",
+      "opener": false
+    },
+    {
+      "name": "Golden Gardens Park",
+      "kind": "park",
+      "area": "Ballard",
+      "why": "This is one of the few sandy beaches in a city mostly ringed by rocky shoreline, with a mountain backdrop across the sound most beach towns would envy. Bring a fire pit permit if you plan to stay past sunset, since that is the local tradition here.",
+      "tag": "FREE",
+      "styles": [
+        "Nature",
+        "With kids"
+      ],
+      "hobbies": [
+        "hike",
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "free",
+      "timeOfDay": "evening",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "evidence": "Confirmed through city parks department records describing the beach and current seasonal operating hours.",
+      "opener": false
+    },
+    {
+      "name": "Seward Park",
+      "kind": "park",
+      "area": "Bailey Peninsula, on Lake Washington",
+      "why": "A pocket of old growth forest survived development here entirely by accident, and the trees inside it predate the city itself by centuries. Walk the interior forest trails rather than sticking to the paved loop, since that is where the truly old trees stand.",
+      "tag": "FREE",
+      "styles": [
+        "Nature"
+      ],
+      "hobbies": [
+        "hike",
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "free",
+      "timeOfDay": "morning",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "evidence": "Confirmed through a park conservancy's forest inventory documentation and city parks department historical records.",
+      "opener": false
+    },
+    {
+      "name": "Museum of Pop Culture",
+      "kind": "museum",
+      "area": "Seattle Center",
+      "why": "A tech billionaire's personal music obsession became a genuinely serious archive of Pacific Northwest music history, housed inside a building the architect designed to look half melted. Go for the grunge and hometown hero exhibits rather than the touring pop culture shows, since that is where the local history actually lives.",
+      "tag": "RAINY DAY",
+      "styles": [
+        "Museums",
+        "With kids"
+      ],
+      "hobbies": [
+        "museums",
+        "music"
+      ],
+      "durability": "stable",
+      "priceBand": "splurge",
+      "timeOfDay": "afternoon",
+      "durationHours": 2,
+      "bookAhead": false,
+      "evidence": "Confirmed through the museum's own anniversary materials and current visitor information on its exhibitions.",
+      "opener": false
+    },
+    {
+      "name": "Seattle Art Museum",
+      "kind": "museum",
+      "area": "Downtown",
+      "why": "This is the city's main encyclopedic art museum, expanded twice since it moved downtown and anchored by a towering hammering figure out front that has become a meeting point in its own right. Budget time for the Asian and Northwest Native galleries, which tend to get skipped in favor of the special exhibitions.",
+      "tag": "RAINY DAY",
+      "styles": [
+        "Museums"
+      ],
+      "hobbies": [
+        "museums"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "afternoon",
+      "durationHours": 2,
+      "bookAhead": false,
+      "evidence": "Confirmed through the museum's own institutional history pages and current visitor and admission information.",
+      "opener": false
+    },
+    {
+      "name": "Chihuly Garden and Glass",
+      "kind": "museum",
+      "area": "Seattle Center",
+      "why": "A homegrown glass artist got a permanent showcase built right beside the tower everyone already comes to see, and the garden setting lets his sculptures play against real plants rather than white walls. Go through the glasshouse last, since it is designed to be the finale rather than a stop along the way.",
+      "tag": "RAINY DAY",
+      "styles": [
+        "Museums",
+        "With kids"
+      ],
+      "hobbies": [
+        "museums",
+        "photo"
+      ],
+      "durability": "stable",
+      "priceBand": "splurge",
+      "timeOfDay": "afternoon",
+      "durationHours": 1.5,
+      "bookAhead": true,
+      "evidence": "Confirmed through the venue's own visitor information and current news coverage of its ongoing operation at Seattle Center.",
+      "opener": true
+    },
+    {
+      "name": "Museum of Flight",
+      "kind": "museum",
+      "area": "Boeing Field, south of downtown",
+      "why": "This is the largest independent air and space museum in the world and it sits right where much of the aviation it displays was actually built. Budget more time than you think, since the aircraft hangars alone can eat an entire afternoon.",
+      "tag": "RAINY DAY",
+      "styles": [
+        "Museums",
+        "With kids"
+      ],
+      "hobbies": [
+        "museums"
+      ],
+      "durability": "institution",
+      "priceBand": "splurge",
+      "timeOfDay": "afternoon",
+      "durationHours": 2.5,
+      "bookAhead": false,
+      "evidence": "Confirmed through the museum's own visitor statistics and current published hours and admission pricing.",
+      "opener": false
+    },
+    {
+      "name": "Wing Luke Museum",
+      "kind": "museum",
+      "area": "Chinatown-International District",
+      "why": "This is the only pan Asian Pacific American community museum in the country, housed in a former immigrant residence hotel that is itself part of the exhibit. Take the guided tour of the preserved historic rooms rather than only browsing the galleries, since that access requires a docent.",
+      "tag": "RAINY DAY",
+      "styles": [
+        "Museums"
+      ],
+      "hobbies": [
+        "museums"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "afternoon",
+      "durationHours": 2,
+      "bookAhead": false,
+      "evidence": "Confirmed through the museum's own institutional history and its status as a Smithsonian affiliate.",
+      "opener": false
+    },
+    {
+      "name": "Klondike Gold Rush National Historical Park",
+      "kind": "sight",
+      "area": "Pioneer Square, inside the former Cadillac Hotel",
+      "why": "This federal visitor center tells the story of how a gold rush a thousand miles north actually built modern Seattle, using stampeders' own journals rather than a dry timeline. The short film in the auditorium is worth catching on the half hour rather than skipping straight to the exhibits.",
+      "tag": "FREE",
+      "styles": [
+        "Museums",
+        "With kids"
+      ],
+      "hobbies": [
+        "museums"
+      ],
+      "durability": "institution",
+      "priceBand": "free",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed through the National Park Service's own site listing current hours and exhibit descriptions.",
+      "opener": false
+    },
+    {
+      "name": "Frye Art Museum",
+      "kind": "museum",
+      "area": "First Hill",
+      "why": "The founders left their collection to the city on the condition that it never charge admission, and that condition has held ever since. Come for the permanent European collection rather than only the rotating shows, since that is the part tied to the original gift.",
+      "tag": "FREE",
+      "styles": [
+        "Museums"
+      ],
+      "hobbies": [
+        "museums"
+      ],
+      "durability": "institution",
+      "priceBand": "free",
+      "timeOfDay": "afternoon",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "evidence": "Confirmed through the museum's own institutional history describing the founders' will and current admission policy.",
+      "opener": false
+    },
+    {
+      "name": "Burke Museum",
+      "kind": "museum",
+      "area": "University District, on the university campus",
+      "why": "This is the oldest museum in the state, and the newer building was designed to expose the working labs so you watch actual researchers handling specimens rather than only viewing finished displays. Go for the dinosaur and Northwest Native collections, which are the institution's real strength.",
+      "tag": "RAINY DAY",
+      "styles": [
+        "Museums",
+        "With kids"
+      ],
+      "hobbies": [
+        "museums"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "afternoon",
+      "durationHours": 2,
+      "bookAhead": false,
+      "evidence": "Confirmed through the museum's own founding history and current published hours and admission information.",
+      "opener": false
+    },
+    {
+      "name": "National Nordic Museum",
+      "kind": "museum",
+      "area": "Ballard",
+      "why": "This is the only museum in the country dedicated to the full span of Nordic history and culture, built in the neighborhood that absorbed generations of Scandinavian immigrants. The core exhibit walking through centuries of history rewards more time than the building's compact size suggests.",
+      "tag": "RAINY DAY",
+      "styles": [
+        "Museums"
+      ],
+      "hobbies": [
+        "museums"
+      ],
+      "durability": "stable",
+      "priceBand": "mid",
+      "timeOfDay": "afternoon",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "evidence": "Confirmed through the museum's own institutional history and its federally designated national status.",
+      "opener": false
+    },
+    {
+      "name": "Olympic Sculpture Park",
+      "kind": "park",
+      "area": "Belltown, on the waterfront",
+      "why": "The city's art museum maintains this outdoor sculpture ground year round without ever charging admission, which is unusual for a collection this serious. Walk it top down from the street toward the water, since the path was designed as a single descending sequence.",
+      "tag": "FREE",
+      "styles": [
+        "Nature",
+        "Museums"
+      ],
+      "hobbies": [
+        "museums",
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "free",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed through the museum's own visitor information describing free year round access to the sculpture park.",
+      "opener": false
+    },
+    {
+      "name": "Woodland Park Zoo",
+      "kind": "sight",
+      "area": "Phinney Ridge",
+      "why": "This zoo pioneered the naturalistic habitat design that most modern zoos now copy, replacing cages with something closer to the animals' actual terrain decades before that became standard practice. Go early to catch the animals most active before the afternoon crowds build.",
+      "tag": "RAINY DAY",
+      "styles": [
+        "With kids"
+      ],
+      "hobbies": [
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "splurge",
+      "timeOfDay": "morning",
+      "durationHours": 2.5,
+      "bookAhead": false,
+      "evidence": "Confirmed through the zoo's own institutional history describing its design innovations and current visitor information.",
+      "opener": false
+    },
+    {
+      "name": "The Crocodile",
+      "kind": "bar",
+      "area": "Belltown",
+      "why": "A young unknown band once opened a show here under a fake name for a few dollars a ticket before becoming one of the most famous acts in the world, and the club has kept booking rising local artists ever since. Check the calendar before you go, since the lineup rather than the room itself is the draw.",
+      "tag": "EVENING",
+      "styles": [
+        "Nightlife"
+      ],
+      "hobbies": [
+        "music"
+      ],
+      "durability": "stable",
+      "priceBand": "mid",
+      "timeOfDay": "evening",
+      "durationHours": 2,
+      "bookAhead": true,
+      "evidence": "Confirmed through oral history features on the venue and recent local news coverage of its current ownership.",
+      "opener": false
+    },
+    {
+      "name": "Central Saloon",
+      "kind": "bar",
+      "area": "Pioneer Square",
+      "why": "This is the oldest saloon in the city, opened only a few years after the great fire, and it hosted an early hometown band's first Seattle show before that band became one of the defining acts of a whole music movement. Come for a normal neighborhood beer as much as the history, since that is what the regulars actually treat it as.",
+      "tag": "EVENING",
+      "styles": [
+        "Nightlife"
+      ],
+      "hobbies": [
+        "music"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "evening",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "evidence": "Confirmed through local broadcast history features and the saloon's own published history of its founding.",
+      "opener": true
+    },
+    {
+      "name": "Dimitriou's Jazz Alley",
+      "kind": "bar",
+      "area": "Belltown",
+      "why": "The same family has booked this room since taking over a failing club decades ago, and it has grown into the West Coast's leading jazz stage in the process. Book ahead for a table near the stage, since the sightlines are part of what the venue is known for.",
+      "tag": "BOOK AHEAD",
+      "styles": [
+        "Nightlife"
+      ],
+      "hobbies": [
+        "music"
+      ],
+      "durability": "institution",
+      "priceBand": "splurge",
+      "timeOfDay": "evening",
+      "durationHours": 2,
+      "bookAhead": true,
+      "evidence": "Confirmed through regional press profiles of the family ownership and current listed performance schedules.",
+      "opener": false
+    },
+    {
+      "name": "Neumos",
+      "kind": "bar",
+      "area": "Capitol Hill",
+      "why": "This room has anchored the Pike and Pine music corridor since the era when the space first opened as a different club under different owners, and it survived that earlier club's closure to reopen under its current name. Check who is booked before committing, since the genre swings widely night to night.",
+      "tag": "EVENING",
+      "styles": [
+        "Nightlife"
+      ],
+      "hobbies": [
+        "music"
+      ],
+      "durability": "stable",
+      "priceBand": "mid",
+      "timeOfDay": "evening",
+      "durationHours": 2,
+      "bookAhead": true,
+      "evidence": "Confirmed through neighborhood news retrospectives marking the venue's anniversary and its own published history page.",
+      "opener": false
+    },
+    {
+      "name": "Capitol Hill Nightlife District",
+      "kind": "neighbourhood",
+      "area": "Capitol Hill, along the Pike and Pine corridor",
+      "why": "This strip has been the center of the city's nightlife and its gay and lesbian community for decades, dense enough that you can wander between a dozen bars without ever getting in a car. Start on the main corridor and let the side streets pull you off it, since the smaller rooms tend to be the better ones.",
+      "tag": "LATE",
+      "styles": [
+        "Nightlife"
+      ],
+      "hobbies": [
+        "music"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "late",
+      "durationHours": 3,
+      "bookAhead": false,
+      "evidence": "Confirmed through the neighborhood's own tourism association materials describing the district's bar and club density.",
+      "opener": false
+    },
+    {
+      "name": "The 5 Point Cafe",
+      "kind": "bar",
+      "area": "Belltown",
+      "why": "Two of the first legal bars in the city opened here right after prohibition ended, and this one has stayed open through ownership changes and a near collapse without ever really closing. Order breakfast at an odd hour if you can, since that is when the dive bar character shows through best.",
+      "tag": "LATE",
+      "styles": [
+        "Nightlife"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "late",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "evidence": "Confirmed through neighborhood history features and current ownership information published by the bar itself.",
+      "opener": false
+    },
+    {
+      "name": "Blue Moon Tavern",
+      "kind": "bar",
+      "area": "University District",
+      "why": "Beat poets and university professors caught up in the anti communist purges once made this their unofficial office, and the dive bar character has survived a fight over demolition and a change in ownership without losing its identity. Come for the literary ghosts as much as the beer selection.",
+      "tag": "EVENING",
+      "styles": [
+        "Nightlife"
+      ],
+      "hobbies": [
+        "music"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "evening",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "evidence": "Confirmed through historical society documentation and recent anniversary coverage of the tavern's ownership transition.",
+      "opener": false
+    },
+    {
+      "name": "Kells Irish Restaurant and Pub",
+      "kind": "bar",
+      "area": "Pike Place Market, in the Butterworth Building",
+      "why": "A family that left Northern Ireland during the Troubles built this pub inside the city's former mortuary building, and their son now runs the same room they opened generations ago. Ask about the building's past life if the history interests you, since the staff clearly enjoy telling it.",
+      "tag": "EVENING",
+      "styles": [
+        "Nightlife"
+      ],
+      "hobbies": [
+        "music"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "evening",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "evidence": "Confirmed through regional press features on the founding family and current information on the ongoing family ownership.",
+      "opener": false
+    },
+    {
+      "name": "Tractor Tavern",
+      "kind": "bar",
+      "area": "Ballard",
+      "why": "This room has spent decades championing the roots and Americana acts that bigger venues never booked, and the anniversary shows draw musicians who played here back when the club first opened. Get there early for a spot near the stage, since the room is smaller than the lineups suggest.",
+      "tag": "EVENING",
+      "styles": [
+        "Nightlife"
+      ],
+      "hobbies": [
+        "music"
+      ],
+      "durability": "stable",
+      "priceBand": "mid",
+      "timeOfDay": "evening",
+      "durationHours": 2,
+      "bookAhead": true,
+      "evidence": "Confirmed through a major regional newspaper's anniversary feature on the venue's history and current show calendar.",
+      "opener": false
+    },
+    {
+      "name": "Pike Place Fish Market Toss",
+      "kind": "experience",
+      "area": "Pike Place Market",
+      "why": "A crew started throwing fish between counters decades ago purely to save a walk, and the employees who eventually bought the business kept the tradition going as a genuine spectacle rather than a gimmick invented for tourists. Watch from the counter rather than the aisle behind it, since that is where the chants and the catches are easiest to follow.",
+      "tag": "FREE",
+      "styles": [
+        "With kids"
+      ],
+      "hobbies": [
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "free",
+      "timeOfDay": "morning",
+      "durationHours": 0.5,
+      "bookAhead": false,
+      "evidence": "Confirmed through a national magazine feature on the fishmongers and current reporting on the stall's employee ownership.",
+      "opener": false
+    },
+    {
+      "name": "Space Needle",
+      "kind": "sight",
+      "area": "Seattle Center",
+      "why": "This tower was built for a world's fair meant to showcase the future and it has stayed the city's defining silhouette ever since. Buy a timed ticket before you arrive, since the line without one can eat most of an afternoon.",
+      "tag": "BOOK AHEAD",
+      "styles": [
+        "With kids"
+      ],
+      "hobbies": [
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "splurge",
+      "timeOfDay": "afternoon",
+      "durationHours": 1.5,
+      "bookAhead": true,
+      "evidence": "Confirmed through the venue's own visitor information and current published ticketing and observation deck details.",
+      "opener": true
+    },
+    {
+      "name": "Bill Speidel's Underground Tour",
+      "kind": "experience",
+      "area": "Pioneer Square",
+      "why": "This guided walk beneath the sidewalks has been running for decades and remains the neighborhood's longest continuously operating attraction. Wear real shoes rather than anything delicate, since the underground passages are uneven and genuinely old.",
+      "tag": "BOOK AHEAD",
+      "styles": [
+        "With kids"
+      ],
+      "hobbies": [
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "afternoon",
+      "durationHours": 1.5,
+      "bookAhead": true,
+      "evidence": "Confirmed through the tour operator's own history page describing decades of continuous operation in Pioneer Square.",
+      "opener": false
+    },
+    {
+      "name": "Seattle Glassblowing Studio",
+      "kind": "experience",
+      "area": "Belltown",
+      "why": "A single family has run this hot shop since it opened decades ago, and the free live demonstrations let you watch a piece get formed without paying for a class. Time a visit for one of the scheduled demonstrations rather than dropping by at random, since the furnace is not always lit.",
+      "tag": "FREE",
+      "styles": [
+        "With kids"
+      ],
+      "hobbies": [
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "free",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed through the studio's own founding history and current information on its free demonstration schedule.",
+      "opener": false
+    },
+    {
+      "name": "Seattle Great Wheel",
+      "kind": "experience",
+      "area": "Central waterfront, on the pier",
+      "why": "Enclosed climate controlled gondolas mean this Ferris wheel runs regardless of the weather that usually discourages waterfront activities. Ride at dusk rather than midday, since the gondolas time the loop around sunset light over the sound.",
+      "tag": "RAINY DAY",
+      "styles": [
+        "With kids"
+      ],
+      "hobbies": [
+        "photo"
+      ],
+      "durability": "stable",
+      "priceBand": "mid",
+      "timeOfDay": "evening",
+      "durationHours": 0.5,
+      "bookAhead": false,
+      "evidence": "Confirmed through current visitor reviews and the operator's own published ride details for the waterfront attraction.",
+      "opener": false
+    },
+    {
+      "name": "Seattle Center Monorail",
+      "kind": "experience",
+      "area": "Connects downtown and Seattle Center",
+      "why": "This elevated line was built to ferry World's Fair crowds and never really stopped running afterward, making it one of the oldest continuously operating monorails anywhere. Ride it as transportation rather than a novelty, since that is genuinely the fastest way between downtown and the museums at the center.",
+      "tag": "CHEAP",
+      "styles": [
+        "With kids"
+      ],
+      "hobbies": [
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 0.5,
+      "bookAhead": false,
+      "evidence": "Confirmed through historical engineering records on its world's fair construction and current published operating schedule.",
+      "opener": false
+    },
+    {
+      "name": "Argosy Cruises Harbor Tour",
+      "kind": "experience",
+      "area": "Central waterfront",
+      "why": "A single water taxi captain built this into the region's main sightseeing cruise company, and the family run operation still narrates the same harbor his first boats covered generations ago. Take the shorter harbor route rather than the locks cruise if your time is tight, since it runs daily year round.",
+      "tag": "BOOK AHEAD",
+      "styles": [
+        "With kids"
+      ],
+      "hobbies": [
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": true,
+      "evidence": "Confirmed through the company's own founding history and current published cruise schedules and routes.",
+      "opener": false
+    },
+    {
+      "name": "Elliott Bay Book Company",
+      "kind": "shop",
+      "area": "Capitol Hill",
+      "why": "This independent bookstore has anchored the city's literary life since it opened, surviving a move out of its original Pioneer Square home and a recent change in ownership without losing its identity. Head downstairs to the reading room for events rather than only browsing the shelves.",
+      "tag": "RAINY DAY",
+      "styles": [
+        "Museums"
+      ],
+      "hobbies": [
+        "museums"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed through a trade publication's anniversary feature and current ownership information published by the store.",
+      "opener": false
+    },
+    {
+      "name": "Uwajimaya",
+      "kind": "shop",
+      "area": "Chinatown-International District",
+      "why": "A founder who started selling homemade fish cakes out of a truck built this into the region's essential Asian grocery, and the same family still runs it after rebuilding from the incarceration years that interrupted the business. Wander the food court and the aisles both, since the prepared food counter is as much a draw as the groceries.",
+      "tag": "RAINY DAY",
+      "styles": [
+        "Food first",
+        "With kids"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed through company history archives and regional press coverage of the founding family's continued ownership.",
+      "opener": false
+    },
+    {
+      "name": "Emmett Watson's Oyster Bar",
+      "kind": "restaurant",
+      "area": "Pike Place Market, Soames Dunn Building",
+      "why": "A newspaper columnist opened the city's first true oyster bar right inside the market, and his old partner's son still runs the same narrow counter today. Get a plate of oysters on the half shell rather than anything cooked, since raw and simple is the whole tradition here.",
+      "tag": "RAINY DAY",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed through the restaurant's own history page and a national culinary award citation for its enduring influence.",
+      "opener": false
+    },
+    {
+      "name": "Three Girls Bakery",
+      "kind": "cafe",
+      "area": "Pike Place Market, Sanitary Market Building",
+      "why": "This is the oldest continuously running business anywhere in the market, still turning out bread and sandwiches from the same lunch counter a family bought decades ago. Order from the counter rather than lingering over a menu, since the format has always been quick and plain.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "morning",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed through a regional newspaper's centennial feature and the market's own vendor history records.",
+      "opener": false
+    },
+    {
+      "name": "DeLaurenti Food & Wine",
+      "kind": "shop",
+      "area": "Pike Place Market, at the main entrance",
+      "why": "A young immigrant delivering bread met the grocer's daughter here, and the family that resulted has run this specialty shop since shortly after the war ended. Come for cheese cut to order and imported pantry staples rather than a quick bite, since browsing is the actual point.",
+      "tag": "RAINY DAY",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed through the shop's own published founding history and current business listings for its market entrance location.",
+      "opener": false
+    },
+    {
+      "name": "Mee Sum Pastry",
+      "kind": "cafe",
+      "area": "Pike Place Market",
+      "why": "A small family stall turned steamed buns into one of the market's most recognized snacks, and the barbecue pork version remains the one worth the wait. Eat it walking rather than looking for a seat, since that is how everyone actually takes it.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "cheap",
+      "timeOfDay": "morning",
+      "durationHours": 0.5,
+      "bookAhead": false,
+      "evidence": "Confirmed through a county proclamation marking the stall's anniversary and current television and print food coverage.",
+      "opener": false
+    },
+    {
+      "name": "Frank's Quality Produce",
+      "kind": "shop",
+      "area": "Pike Place Market, Corner Market Building",
+      "why": "An Italian farming family has kept a produce stall in this building across four generations, still stocking some vegetables grown on their own land rather than only wholesale. Look for whatever is genuinely in season rather than the flashiest display, since that is what the family actually built its name on.",
+      "tag": "RAINY DAY",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "morning",
+      "durationHours": 0.5,
+      "bookAhead": false,
+      "evidence": "Confirmed through the market's own anniversary feature on the family and current vendor listings for the stall.",
+      "opener": false
+    },
+    {
+      "name": "Jack's Fish Spot",
+      "kind": "shop",
+      "area": "Pike Place Market, Sanitary Market Building",
+      "why": "A former commercial fisherman traded the boats for a counter in the market and has sold whatever came in fresh from the same spot ever since. Get the fish and chips to go rather than the raw case if you just want a quick market lunch.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 0.5,
+      "bookAhead": false,
+      "evidence": "Confirmed through a historical society feature on the market's fishmongers and the shop's own published founding story.",
+      "opener": false
+    },
+    {
+      "name": "Chukar Cherries",
+      "kind": "shop",
+      "area": "Pike Place Market, Main Arcade",
+      "why": "An orchard family drives dried fruit in from an eastern Washington valley to sell under a market sign that once belonged to a butcher shop. Sample before you buy, since the chocolate covered versions are the ones that built the mail order business.",
+      "tag": "RAINY DAY",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 0.5,
+      "bookAhead": false,
+      "evidence": "Confirmed through the company's own founding history and current vendor listings for its market arcade shop.",
+      "opener": false
+    },
+    {
+      "name": "MarketSpice",
+      "kind": "shop",
+      "area": "Pike Place Market",
+      "why": "This tea and spice counter predates almost everything else currently trading in the market and still blends its own signature cinnamon orange tea on site. Buy it loose rather than bagged, since that is how the shop has always sold its best known blend.",
+      "tag": "RAINY DAY",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 0.5,
+      "bookAhead": false,
+      "evidence": "Confirmed through a major regional newspaper's centennial feature and the shop's own published founding history.",
+      "opener": false
+    },
+    {
+      "name": "Matt's in the Market",
+      "kind": "restaurant",
+      "area": "Pike Place Market, Corner Market Building",
+      "why": "A former fishmonger who spent years working the counters downstairs eventually bought this small upstairs dining room and now cooks whatever those same stalls are selling that morning. Book a window table if you can, since the view over the bay is half the reason regulars keep coming back.",
+      "tag": "BOOK AHEAD",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "mid",
+      "timeOfDay": "evening",
+      "durationHours": 1.5,
+      "bookAhead": true,
+      "evidence": "Confirmed through regional dining profiles of the current owner and current reservation listings for the market restaurant.",
+      "opener": false
+    },
+    {
+      "name": "Bush Garden",
+      "kind": "restaurant",
+      "area": "Chinatown-International District",
+      "why": "This Japanese restaurant was serving grilled teriyaki plates years before the shop credited with inventing Seattle style teriyaki ever opened, and it has kept its karaoke rooms running since long before that became a citywide trend. Come for a full dinner rather than a quick counter order, since the format here has always been sit down.",
+      "tag": "EVENING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "mid",
+      "timeOfDay": "evening",
+      "durationHours": 2,
+      "bookAhead": false,
+      "evidence": "Confirmed through a public history archive profile of the restaurant and current listings showing continued daily service.",
+      "opener": false
+    },
+    {
+      "name": "Tsue Chong Company",
+      "kind": "shop",
+      "area": "Chinatown-International District",
+      "why": "One family cranked fresh noodles by hand out of this shop for four generations before selling to a neighboring producer who kept the name and the noodles both going. This is a working factory rather than a sit down spot, so look for its noodles and fortune cookies on shelves and menus around the district instead of expecting a counter to order from.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 0.5,
+      "bookAhead": false,
+      "evidence": "Confirmed through a regional newspaper's centennial feature on the family business and coverage of its recent change in ownership.",
+      "opener": false
+    },
+    {
+      "name": "Kau Kau BBQ Market",
+      "kind": "restaurant",
+      "area": "Chinatown-International District",
+      "why": "A restaurateur tired of driving to Canada for decent Chinese barbecue opened his own house on King Street and it became the first of its kind in the city, later passing from his family to a longtime dishwasher who worked his way up over decades. Order the roast duck rather than anything else, since that is the dish generations of regulars keep coming back for.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed through a community newspaper's ownership transition feature and a major regional newspaper's review of its barbecue.",
+      "opener": false
+    },
+    {
+      "name": "Purple Dot Cafe",
+      "kind": "restaurant",
+      "area": "Chinatown-International District",
+      "why": "This Hong Kong style cafe kept its distinctive purple walls even as a new immigrant family took over and renovated around them, running the late night dim sum and noodle menu as their own way into the neighborhood. Come late if you want the full range of the menu, since the kitchen genuinely stays open into the small hours.",
+      "tag": "LATE",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "cheap",
+      "timeOfDay": "late",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed through neighborhood business profiles of the current owning family and current published late night hours.",
+      "opener": false
+    },
+    {
+      "name": "Yasuko's Teriyaki",
+      "kind": "restaurant",
+      "area": "Interbay, near Magnolia",
+      "why": "The first employee at the second shop opened by the man who popularized Seattle style teriyaki eventually bought a location of her own and built it into a small chain under her own name. Only one of those shops remains, so treat it as the direct link back to the original rather than a chain outpost.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed through food history reporting on the founder's connection to the original teriyaki shop and current listings for the remaining location.",
+      "opener": false
+    },
+    {
+      "name": "Cafe Allegro",
+      "kind": "cafe",
+      "area": "University District, in an alley off University Way",
+      "why": "This is generally credited as the first true espresso bar in the city, opened inside a former mortuary by a barista who later helped shape the coffee menu at a much bigger local chain. Order a straight espresso rather than anything blended, since that is the drink the place actually built its reputation on.",
+      "tag": "MORNING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "morning",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed through independent coffee history reporting on the founder and current published hours for the alley cafe.",
+      "opener": false
+    },
+    {
+      "name": "Ray's Boathouse",
+      "kind": "restaurant",
+      "area": "Ballard, on Shilshole Bay",
+      "why": "A bait shop and boat rental grew into the full service seafood restaurant now credited with helping popularize a prized summer salmon run decades ago, and later ownership has stayed close to the original team rather than passing to outsiders. Book a table by the window for sunset over the water, since that view is as much the draw as the salmon.",
+      "tag": "BOOK AHEAD",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "splurge",
+      "timeOfDay": "evening",
+      "durationHours": 1.5,
+      "bookAhead": true,
+      "evidence": "Confirmed through the restaurant's own anniversary materials and current published ownership and reservation information.",
+      "opener": false
+    },
+    {
+      "name": "Larsen's Bakery",
+      "kind": "cafe",
+      "area": "Ballard",
+      "why": "A Danish immigrant who trained in Copenhagen kitchens brought recipes found nowhere else in the country to this Ballard storefront and ran it himself for half a century before finally selling. Ask for the Scandinavian pastries by name rather than pointing at the case, since the staff clearly know the specialty items best.",
+      "tag": "MORNING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "cheap",
+      "timeOfDay": "morning",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed through neighborhood press coverage of the founder's retirement and current listings for the bakery's Ballard location.",
+      "opener": false
+    },
+    {
+      "name": "Hattie's Hat",
+      "kind": "bar",
+      "area": "Ballard",
+      "why": "This building has poured drinks since Ballard was still a rough fishing and logging town, and the ornate wooden back bar shipped in for the original grand opening is still standing behind the counter. Come for a plain breakfast or a beer under that same bar rather than anything trendy, since the room itself is the real draw.",
+      "tag": "LATE",
+      "styles": [
+        "Nightlife",
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "late",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "evidence": "Confirmed through architectural history records on the building and current listings for the restaurant's continued operation.",
+      "opener": false
+    },
+    {
+      "name": "Ballard Farmers Market",
+      "kind": "market",
+      "area": "Ballard, along Ballard Avenue",
+      "why": "This was the first neighborhood market in the city built to run every week of the year rather than only in summer, and it still sells exclusively from Washington growers along the same cobblestone stretch. Go early for the best selection, since the stalls thin out fast once the neighborhood brunch crowd arrives.",
+      "tag": "MORNING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "cheap",
+      "timeOfDay": "morning",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "evidence": "Confirmed through the market association's own founding history and current published weekly schedule.",
+      "opener": false
+    },
+    {
+      "name": "University District Farmers Market",
+      "kind": "market",
+      "area": "University District, along University Way",
+      "why": "This is the oldest farmers only market in the state, started when a handful of growers decided the city needed a market that barred resellers entirely. Come with cash and an appetite for produce rather than crafts, since growers rather than makers still fill most of the booths.",
+      "tag": "MORNING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "morning",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "evidence": "Confirmed through a regional magazine's anniversary feature and the market association's own founding history.",
+      "opener": false
+    },
+    {
+      "name": "Fremont Sunday Market",
+      "kind": "market",
+      "area": "Fremont",
+      "why": "A couple who fell for European street markets while living abroad built the city's oldest flea market from scratch under a bridge, and their son still runs the family business they eventually handed him. Wander for vintage finds and street food carts alike, since the mix is what sets it apart from the produce only markets elsewhere in the city.",
+      "tag": "MORNING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "morning",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "evidence": "Confirmed through the market's own founding history and coverage of the family ownership transition to the founders' son.",
+      "opener": false
+    },
+    {
+      "name": "Skillet",
+      "kind": "restaurant",
+      "area": "Capitol Hill, with locations around the city",
+      "why": "A single Airstream trailer slinging bacon jam burgers helped kick off the whole gourmet food truck movement in this city, and the diner it eventually grew into still keeps that same jam on every table. Order whatever comes with it rather than skipping the condiment, since that jar is genuinely what built the brand.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "mid",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed through the company's own anniversary blog post and current listings for its remaining restaurant locations.",
+      "opener": false
+    },
+    {
+      "name": "Where Ya At Matt",
+      "kind": "restaurant",
+      "area": "Lake City",
+      "why": "A cook who grew up on his mother and grandmother's New Orleans cooking raised the money to start his own truck with his father and grandfather, and the Creole soul food it served eventually earned it a permanent home. Get the gumbo if it is a cold day, since that is the dish regulars actually drive across town for.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed through a regional magazine profile of the founder and current listings for the restaurant's Lake City location.",
+      "opener": false
+    },
+    {
+      "name": "Pho Than Brothers",
+      "kind": "restaurant",
+      "area": "Ballard, with locations around the city",
+      "why": "Brothers running a family recipe built a whole restaurant around exactly two things, a bowl of pho and a cream puff for dessert, refusing to pad the menu with anything else. Stick to that original pairing rather than ordering around it, since narrowing the menu was always the entire idea.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed through the restaurant's own published history and current listings for its Ballard and other area locations.",
+      "opener": false
+    },
+    {
+      "name": "Salty's on Alki",
+      "kind": "restaurant",
+      "area": "West Seattle, on Harbor Avenue",
+      "why": "This waterfront grill has run its enormous weekend seafood buffet across the water from downtown for decades, piling Dungeness crab and oysters alongside a skyline view most restaurants would kill for. Go hungry and pace yourself, since the buffet format rewards patience over rushing the first plate.",
+      "tag": "BOOK AHEAD",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "splurge",
+      "timeOfDay": "morning",
+      "durationHours": 2,
+      "bookAhead": true,
+      "evidence": "Confirmed through the company's own founding history and current published information on its weekend seafood buffet.",
+      "opener": false
+    },
+    {
+      "name": "Voula's Offshore Cafe",
+      "kind": "restaurant",
+      "area": "North Lake Union, on Northlake Way",
+      "why": "A Greek immigrant who once fed the Alaska bound fishing fleet from this same boatyard diner still has her sons behind the counter today, folding gyros and dolma in alongside the usual eggs and pancakes. Come early on a weekend, since the wait for a table can stretch long once the boatyard regulars arrive.",
+      "tag": "MORNING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "morning",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed through the founder's own profile in local coverage and current listings for the diner's continued family ownership.",
+      "opener": false
+    },
+    {
+      "name": "Elliott's Oyster House",
+      "kind": "restaurant",
+      "area": "Central waterfront, on Pier fifty six",
+      "why": "This dining room has anchored the same historic waterfront pier for decades and built a national reputation for its oyster selection along the way. Ask what the raw bar is shucking that day rather than sticking to a fixed favorite, since the selection changes with what the boats bring in.",
+      "tag": "BOOK AHEAD",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "splurge",
+      "timeOfDay": "evening",
+      "durationHours": 1.5,
+      "bookAhead": true,
+      "evidence": "Confirmed through national food magazine recognition of the restaurant and current published information on its pier location.",
+      "opener": false
+    },
+    {
+      "name": "Oddfellows Cafe + Bar",
+      "kind": "cafe",
+      "area": "Capitol Hill, in the historic Oddfellows Hall",
+      "why": "A neighborhood bar owner and a young baker opened this inside a century old fraternal lodge hall and it became the kind of daytime living room regulars started treating as their own. Come for a slow weekend brunch rather than rushing through on a weeknight, since that is when the room shows its character best.",
+      "tag": "MORNING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "mid",
+      "timeOfDay": "morning",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "evidence": "Confirmed through neighborhood news coverage of the cafe's founding and its recent change in ownership.",
+      "opener": false
+    },
+    {
+      "name": "Bakery Nouveau",
+      "kind": "cafe",
+      "area": "West Seattle",
+      "why": "A world champion competitive baker took over a fading neighborhood bakery and turned it into a shop good enough to draw people from across the city for a croissant. Get something laminated rather than a cookie, since pastry technique is exactly what the founder is known for.",
+      "tag": "MORNING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "cheap",
+      "timeOfDay": "morning",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed through business profiles of the founder's competitive baking background and current listings for its original West Seattle shop.",
+      "opener": false
+    },
+    {
+      "name": "Fisherman's Terminal",
+      "kind": "sight",
+      "area": "Interbay, on Salmon Bay",
+      "why": "Hundreds of commercial boats based at this working terminal head north for Alaska each summer, and the neighborhood throws a fall festival to welcome the fleet home once salmon season wraps up. Walk the docks in early fall rather than midsummer if you want to actually see the boats tied up rather than empty slips.",
+      "tag": "FREE",
+      "styles": [
+        "Nature",
+        "Food first"
+      ],
+      "hobbies": [
+        "food",
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "free",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed through the port authority's own historical records and coverage of the terminal's annual fall homecoming festival.",
+      "opener": false
+    },
+    {
+      "name": "Salmon Days Festival",
+      "kind": "day-trip",
+      "area": "Issaquah, east of the city",
+      "why": "A small town chamber of commerce started this festival to mark the salmon run back up the local creek and it grew into one of the region's largest annual gatherings, complete with a hatchery barbecue that has run since the earliest years. Time a visit for when the fish are actually running rather than assuming the festival dates alone guarantee a good show, since salmon runs shift with the weather.",
+      "tag": "DAY TRIP",
+      "styles": [
+        "Nature",
+        "Food first"
+      ],
+      "hobbies": [
+        "food",
+        "hike"
+      ],
+      "durability": "institution",
+      "priceBand": "free",
+      "timeOfDay": "afternoon",
+      "durationHours": 3,
+      "bookAhead": false,
+      "evidence": "Confirmed through a historical society archive on the festival's founding and the host city's own current event information.",
+      "opener": false
+    },
+    {
+      "name": "Bumbershoot",
+      "kind": "experience",
+      "area": "Seattle Center",
+      "why": "This arts and music festival has run on the same Labor Day weekend grounds since the era of the World's Fair that built the site, surviving multiple ownership changes and at least one real hiatus along the way. Expect the lineup to swing across genres and disciplines rather than sticking to one sound, since that range has always been the festival's identity.",
+      "tag": "BOOK AHEAD",
+      "styles": [
+        "Nightlife"
+      ],
+      "hobbies": [
+        "music"
+      ],
+      "durability": "stable",
+      "priceBand": "mid",
+      "timeOfDay": "afternoon",
+      "durationHours": 3,
+      "bookAhead": true,
+      "evidence": "Confirmed through current entertainment press coverage of the festival's lineup announcements and producing organizations.",
+      "opener": false
+    }
+  ],
+  "coverage": {
+    "byStyle": {
+      "Food first": 49,
+      "Nature": 16,
+      "Museums": 11,
+      "Nightlife": 11,
+      "With kids": 26,
+      "no style chip": 0
+    },
+    "byPriceBand": {
+      "mid": 21,
+      "cheap": 41,
+      "free": 20,
+      "splurge": 9
+    },
+    "byDurability": {
+      "institution": 63,
+      "stable": 28,
+      "fragile": 0
+    },
+    "byKind": {
+      "restaurant": 23,
+      "market": 4,
+      "cafe": 11,
+      "shop": 9,
+      "park": 9,
+      "viewpoint": 1,
+      "experience": 8,
+      "trail": 1,
+      "day-trip": 2,
+      "sight": 5,
+      "museum": 8,
+      "bar": 9,
+      "neighbourhood": 1
+    },
+    "byTimeOfDay": {
+      "evening": 16,
+      "morning": 26,
+      "afternoon": 44,
+      "late": 5
+    },
+    "byTag": {
+      "BOOK AHEAD": 10,
+      "CHEAP": 19,
+      "RAINY DAY": 22,
+      "MORNING": 11,
+      "FREE": 15,
+      "DAY TRIP": 3,
+      "EVENING": 7,
+      "LATE": 4
+    },
+    "openers": 6,
+    "bookAhead": 14,
+    "total": 91
+  },
+  "thin": [
+    "Nightlife lineage beyond Capitol Hill and Belltown is thin: Ballard's Tractor Tavern is the only west-side pick, and Georgetown's bar history (Jules Maes Saloon) has a broken ownership lineage that kept it out of this pass.",
+    "Chinatown-International District dim sum beyond Jade Garden is thin on paper: both other candidates found in this pass, House of Hong and Harbor City Restaurant, had closed permanently by the time they were checked, and Purple Dot Cafe is the only other verified option still trading.",
+    "Snoqualmie and Rattlesnake Ledge cover the closest day-hike range well, but the Olympic Peninsula and Mount Rainier day-trip options were not researched at all given the time budget.",
+    "Georgetown and Beacon Hill food and drink institutions were not meaningfully researched this pass beyond the Jules Maes Saloon check, and likely have real history worth a dedicated look."
+  ],
+  "dropped_note": "Dropped Paseo (Caribbean sandwich shop) over a bankruptcy and wage-theft controversy in its ownership history that undercut an honest institution framing; dropped Comet Tavern as a grunge-era nightlife pick because it fully closed and reopened under unrelated new owners in twenty fourteen, breaking the continuous lineage the durability grade would have implied; dropped Pacific Science Center after sourcing turned up recent financial distress and a partial sale of the facility, which made a confident durability grade dishonest. This expansion pass additionally dropped: House of Hong, Harbor City Restaurant, and Duk Li Dim Sum (all confirmed permanently closed as candidate Chinatown-International District dim sum spots); Piecora's Pizza, Louie's Cuisine of China, the Continental Greek Restaurant, and Copper Gate Tavern (all confirmed permanently closed as candidate neighborhood institutions); Dilettante Chocolates (its original Capitol Hill shop closed in twenty seventeen, and its surviving locations sit outside Seattle proper); Jules Maes Saloon and Volunteer Park Cafe (both fully closed and reopened under unrelated new ownership and a changed concept, the same broken lineage that sank Comet Tavern, and Jules Maes would also have contradicted the existing Central Saloon oldest saloon claim); Full Tilt Ice Cream (fragmented into a wind down and a separately owned surviving location, too unsettled to grade honestly); and Kidd Valley and Molly Moon's, both skipped as candidates since one is a same parent company redundancy with the existing Ivar's entry and the other's founding neighborhood is Wallingford rather than the Capitol Hill angle being researched. Tamarind Tree and Green Leaf were verified as real, currently trading Vietnamese restaurants but were set aside in favor of Pho Than Brothers to avoid stacking three similar Vietnamese picks in one pass."
+}

@@ -1,0 +1,48 @@
+{
+  "city": "Minneapolis",
+  "checkedOn": "2026-07-29",
+  "hotels": [
+    {
+      "name": "Four Seasons Hotel Minneapolis",
+      "area": "Downtown",
+      "priceBand": "luxury",
+      "why": "Full-service spa and indoor/outdoor pool right in the heart of downtown.",
+      "bookAhead": false
+    },
+    {
+      "name": "The Marquette Hotel",
+      "area": "Downtown",
+      "priceBand": "luxury",
+      "why": "Skyway-connected historic tower, easy to reach downtown without stepping outside in winter.",
+      "bookAhead": false
+    },
+    {
+      "name": "Graduate Minneapolis",
+      "area": "near University of Minnesota",
+      "priceBand": "mid",
+      "why": "Quirky campus-themed design with a rooftop bar overlooking the Mississippi River.",
+      "bookAhead": false
+    },
+    {
+      "name": "DoubleTree by Hilton Minneapolis - Park Place",
+      "area": "West End / Park Place",
+      "priceBand": "mid",
+      "why": "Elegant, warm-toned rooms that are popular with business travelers.",
+      "bookAhead": false
+    },
+    {
+      "name": "Hampton Inn & Suites Minneapolis University Area",
+      "area": "Dinkytown / University area",
+      "priceBand": "budget",
+      "why": "Straightforward budget base near the U of M campus.",
+      "bookAhead": false
+    },
+    {
+      "name": "Cambria Hotel Minneapolis Downtown",
+      "area": "Downtown",
+      "priceBand": "budget",
+      "why": "Modern budget-friendly option a few blocks from Target Center and Nicollet Mall.",
+      "bookAhead": false
+    }
+  ]
+}

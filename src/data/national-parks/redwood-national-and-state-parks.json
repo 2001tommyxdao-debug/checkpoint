@@ -1,0 +1,96 @@
+{
+  "park": "Redwood National and State Parks",
+  "states": [
+    "California"
+  ],
+  "checkedOn": "2026-07-29",
+  "overview": "Redwood is actually four parks in one: Redwood National Park plus three California state parks (Del Norte Coast, Jedediah Smith, and Prairie Creek Redwoods) managed jointly along a roughly 40-mile stretch of the far Northern California coast. It has the tallest trees on Earth, and unlike Yosemite or Yellowstone it doesn't have a dramatic seasonal shutdown — most groves and trails are accessible year-round, though a few specific spots have their own permit or access rules worth checking before you go.",
+  "importantToKnow": [
+    "This is a jointly managed complex, not a single simple park: Redwood National Park is federal, while Del Norte Coast, Jedediah Smith, and Prairie Creek Redwoods are California state parks, so entrance fees, campground reservations, and some rules differ depending on which section you're in.",
+    "Coastal fog is a constant, normal climate feature here, not a rare event — summer mornings are routinely damp and foggy before burning off by afternoon, and the redwoods rely on that fog for a meaningful share of their water supply during the dry season.",
+    "Roosevelt elk are a real and fairly reliable wildlife-viewing draw, especially at Elk Meadow, Elk Prairie, and along the Newton B. Drury Scenic Parkway, but they're wild animals in open meadows, not a guaranteed sighting, and NPS asks visitors to keep distance.",
+    "Tall Trees Grove currently requires a free online reservation year-round (booked up to 180 days ahead or as a day-before half-day slot), which sends you a gate code by email to unlock the access road to the trailhead.",
+    "Fern Canyon and Gold Bluffs Beach require an online reservation plus a day-use fee for vehicle access via Davison Road from May 15 through September 15; outside that window no reservation is needed, and Fern Canyon can also be reached without any reservation by hiking in on the James Irvine Trail from the Prairie Creek Visitor Center.",
+    "There's no single best season the way there is at high-elevation parks — the redwood groves and most trails are hikeable all year, so the main planning variables are fog/rain (heavier November-March) and the seasonal reservation windows above rather than snow or road closures."
+  ],
+  "hikes": [
+    {
+      "name": "Lady Bird Johnson Grove",
+      "trailhead": "Lady Bird Johnson Grove Trailhead, off Bald Hills Road",
+      "distanceMiles": 1.4,
+      "type": "loop",
+      "difficulty": "easy",
+      "elevationGainFeet": 100,
+      "estimatedTimeHours": 0.75,
+      "why": "This is the classic first-old-growth-grove walk in the park: a short loop through mixed redwood and conifer forest that doesn't require choosing between the state and national park sections. It's an easy way to get the cathedral-forest feeling without a long drive or a long hike.",
+      "importantToKnow": "Partially paved but with some real slopes, so it's not fully accessible for mobility aids; the grove sits at about 1,200 feet and is often fog-bound, so bring a layer even on a warm-looking day.",
+      "evidence": "NPS official park hiking page cross-checked against AllTrails and independent trail-guide aggregate data, which converge on roughly 1.4-1.5 miles and about 100 feet of elevation change for an easy loop."
+    },
+    {
+      "name": "Simpson-Reed Grove Trail",
+      "trailhead": "Simpson-Reed Grove Trailhead, Howland Hill Road, Jedediah Smith Redwoods State Park",
+      "distanceMiles": 0.9,
+      "type": "loop",
+      "difficulty": "easy",
+      "elevationGainFeet": 80,
+      "estimatedTimeHours": 0.33,
+      "why": "This is the pick for the northern, Jedediah Smith section of the complex, where the redwoods grow denser and the understory is thick with ferns and nurse logs. It's a good stop for anyone driving the unpaved Howland Hill Road corridor rather than backtracking to the coastal groves.",
+      "importantToKnow": "Flat, short, and easy underfoot, but the access road (Howland Hill Road) is narrow and unpaved, so allow extra driving time; fog and drip from the canopy make the trail damp most mornings.",
+      "evidence": "NPS official trail listing cross-checked against AllTrails aggregate data, both agreeing on a short easy loop under a mile with roughly 20 minutes of walking time."
+    },
+    {
+      "name": "Trillium Falls Trail",
+      "trailhead": "Elk Meadow day-use area, Davison Road",
+      "distanceMiles": 2.7,
+      "type": "loop",
+      "difficulty": "moderate",
+      "elevationGainFeet": 400,
+      "estimatedTimeHours": 1.25,
+      "why": "This loop pairs two of the park's best-known draws in one outing: a strong chance of seeing Roosevelt elk right at the trailhead parking area, plus a short waterfall destination if you don't want the full loop. It's a good middle option between the flat grove walks and the longer coastal hikes.",
+      "importantToKnow": "The trail has real, if moderate, climbing (gravel and root-crossed tread, roughly 5-10% grade), and the elk at Elk Meadow are wild animals, not guaranteed to be present or approachable, so keep distance if you see them.",
+      "evidence": "NPS official trail description cross-checked against AllTrails aggregate data; sources agree on a loop of roughly 2.7 miles, though reported elevation gain ranges from about 200 feet (to the falls turnaround) to around 400-430 feet for the full loop."
+    },
+    {
+      "name": "Fern Canyon Loop",
+      "trailhead": "Fern Canyon Trailhead, Gold Bluffs Beach, Prairie Creek Redwoods State Park",
+      "distanceMiles": 1.1,
+      "type": "loop",
+      "difficulty": "easy",
+      "elevationGainFeet": 150,
+      "estimatedTimeHours": 0.5,
+      "why": "This short lollipop loop through a fern-draped 50-foot canyon is one of the most visually distinctive short walks in the park and a frequent film location. It's chosen over a longer approach hike for visitors who just want the canyon itself rather than a half-day commitment.",
+      "importantToKnow": "Expect to cross the creek and get your feet wet (seasonal footbridges are typically in place June-October only); vehicle access via Davison Road to Gold Bluffs Beach requires an online reservation plus a day-use fee from May 15 through September 15, with no reservation needed the rest of the year.",
+      "evidence": "NPS official trail and permits pages cross-checked against Redwood Parks Conservancy and AllTrails aggregate data, which agree on roughly 1.1-1.2 miles and 125-150 feet of elevation gain for the canyon loop."
+    },
+    {
+      "name": "James Irvine Trail to Fern Canyon",
+      "trailhead": "James Irvine Trailhead, Prairie Creek Visitor Center",
+      "distanceMiles": 10.4,
+      "type": "out-and-back",
+      "difficulty": "moderate",
+      "elevationGainFeet": 1400,
+      "estimatedTimeHours": 4.5,
+      "why": "This is the way to reach Fern Canyon on foot, through old-growth redwood forest transitioning into coastal spruce forest, without needing a permit or the seasonal Gold Bluffs Beach vehicle reservation. It's chosen over the short canyon loop alone for visitors who want a full day in the Prairie Creek section.",
+      "importantToKnow": "No permit is required to hike this trail to Fern Canyon, unlike the Gold Bluffs Beach vehicle access; a longer loop return via the Miners Ridge Trail is also possible for those who don't want to retrace their steps, and NPS describes it as one of the park's longer day hikes at up to 4-8 hours depending on the route taken.",
+      "evidence": "NPS official trail page (4.5 miles one-way) cross-checked against AllTrails aggregate data (10.4 miles out-and-back, 1,400 feet of gain), which agree closely on the one-way distance to Fern Canyon."
+    },
+    {
+      "name": "Tall Trees Grove Trail",
+      "trailhead": "Tall Trees Trailhead, Tall Trees Access Road",
+      "distanceMiles": 4.5,
+      "type": "loop",
+      "difficulty": "strenuous",
+      "elevationGainFeet": 800,
+      "estimatedTimeHours": 3,
+      "why": "This trail reaches one of the park's most famous old-growth groves, historically home to some of the tallest trees ever measured, via a steep descent into the Redwood Creek drainage and a loop within the grove itself. It's included over more accessible groves for visitors specifically chasing the tallest-trees experience and willing to plan ahead for the permit.",
+      "importantToKnow": "A free reservation is currently required year-round to get the gate code for the access road and to park at the trailhead (book up to 180 days ahead, or as a day-before half-day slot); the trail drops about 800 feet in the first 1.5 miles, meaning a steep climb back out, and the drive alone includes several miles of dirt road.",
+      "evidence": "NPS official permits page cross-checked against AllTrails and Redwood Parks Conservancy trail data, which agree the round trip is roughly 3.7-4.5 miles with 777-800 feet of elevation change, differences likely reflecting whether the internal grove loop is included."
+    }
+  ],
+  "thin": [
+    "Boy Scout Tree Trail (Jedediah Smith Redwoods) was researched but dropped from this file because sources disagreed too widely on distance (reported anywhere from 2.6 to 5.9 miles depending on whether Fern Falls and/or the Boy Scout Tree side trip were included), so it isn't covered here despite being a popular hike.",
+    "Coastal Trail segments (Del Norte Coast section) were not independently verified for this file and are not included; a future pass could add a specific, verifiable segment for coastal-bluff hiking coverage.",
+    "Exact current visitor-center hours and campground status were not verified as part of this hike-focused pass."
+  ],
+  "dropped_note": "Boy Scout Tree Trail was dropped after an adversarial check because distance figures across sources varied too widely (2.6 to 5.9 miles) to confidently cross-verify, not because the trail itself is closed."
+}

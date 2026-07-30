@@ -1,0 +1,48 @@
+{
+  "city": "Atlanta",
+  "checkedOn": "2026-07-29",
+  "hotels": [
+    {
+      "name": "Waldorf Astoria Atlanta Buckhead",
+      "area": "Buckhead",
+      "priceBand": "luxury",
+      "why": "Upscale Buckhead high-rise with a full spa and polished Southern-luxury service.",
+      "bookAhead": false
+    },
+    {
+      "name": "Signia by Hilton Atlanta",
+      "area": "Downtown",
+      "priceBand": "luxury",
+      "why": "Modern convention-district tower, handy for downtown sights and the World Congress Center.",
+      "bookAhead": false
+    },
+    {
+      "name": "Hotel Clermont",
+      "area": "Poncey-Highland",
+      "priceBand": "mid",
+      "why": "Renovated 1920s motor hotel with a lively rooftop bar and quirky character.",
+      "bookAhead": false
+    },
+    {
+      "name": "The Ellis Hotel",
+      "area": "Downtown",
+      "priceBand": "mid",
+      "why": "Boutique Autograph Collection stay a short walk from Peachtree Street sights.",
+      "bookAhead": false
+    },
+    {
+      "name": "Moxy Atlanta Midtown",
+      "area": "Midtown",
+      "priceBand": "budget",
+      "why": "Stylish budget pick near the tech corridor and Piedmont Park.",
+      "bookAhead": false
+    },
+    {
+      "name": "Highland Inn",
+      "area": "Poncey-Highland",
+      "priceBand": "budget",
+      "why": "No-frills, wallet-friendly base in a walkable arts and nightlife district.",
+      "bookAhead": false
+    }
+  ]
+}

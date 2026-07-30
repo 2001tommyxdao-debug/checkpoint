@@ -1,0 +1,95 @@
+{
+  "park": "Death Valley National Park",
+  "states": [
+    "California",
+    "Nevada"
+  ],
+  "checkedOn": "2026-07-29",
+  "overview": "Death Valley is a vast desert park spanning eastern California and a sliver of Nevada, home to Badwater Basin (282 feet below sea level, the lowest point in North America) and the record for the hottest air temperature ever measured on Earth (134.1F at Furnace Creek in July 1913). First-time visitors should know this is a landscape of genuine extremes: most low-elevation hikes are only safe fall through spring, and repeated flash floods in 2022-2025 have left several park roads closed for extended repair, so trailhead access should be checked right before a visit rather than assumed.",
+  "importantToKnow": [
+    "Summer temperatures in the low valley regularly exceed 120F, and Death Valley holds the record for the hottest air temperature ever recorded on Earth (134.1F at Furnace Creek, July 10, 1913); most hikes below about 3,000 feet elevation are a genuine heat-illness and heat-death risk from roughly May through September, and are best treated as fall-through-spring activities instead.",
+    "Repeated flash floods in 2022, August 2023 (Hurricane Hilary), and again in fall 2025 caused major washouts across the park's road network; some routes, including Titus Canyon Road, the Scotty's Castle/Bonnie Clare Road, and Darwin Falls Road, remain closed into 2026 or later for repair, so check nps.gov/deva/planyourvisit/conditions.htm for current road status before driving to any trailhead in this file.",
+    "Badwater Basin, at 282 feet below sea level, is the lowest point in North America - a short walk from the parking area puts you on the floor of what was once a Pleistocene-era lake.",
+    "Even outside summer, carry far more water than feels necessary - NPS guidance is at least one gallon per person per day in cool weather, more in warm weather - since none of the hikes in this file have a reliable water source.",
+    "The best overall season for hiking the valley floor is October through April; only high-elevation trails such as Telescope Peak remain reasonably cool in summer, and those instead carry snow and ice risk in winter."
+  ],
+  "hikes": [
+    {
+      "name": "Badwater Basin Salt Flats",
+      "trailhead": "Badwater Basin parking area, Badwater Road",
+      "distanceMiles": 1.6,
+      "type": "out-and-back",
+      "difficulty": "easy",
+      "elevationGainFeet": 0,
+      "estimatedTimeHours": 0.75,
+      "why": "This is the single most iconic short walk in the park - a flat stroll out onto the salt flats at the literal lowest point in North America, with almost no physical effort required. It beats other easy options for a first stop because the boardwalk and salt-polygon views are accessible to nearly any visitor.",
+      "importantToKnow": "There is zero shade for the entire walk and the white salt surface reflects heat back up at you, so this is one of the more dangerous 'easy' walks in summer despite the flat terrain; stay on the worn path and do not step on the fragile salt polygons further out.",
+      "evidence": "NPS official trail description cross-checked against AllTrails aggregate trail data and multiple independent trip-report guides, which agree on a roughly 1.5-2 mile round trip to reach the best salt-polygon views."
+    },
+    {
+      "name": "Zabriskie Point",
+      "trailhead": "Zabriskie Point parking area, CA-190",
+      "distanceMiles": 0.3,
+      "type": "out-and-back",
+      "difficulty": "easy",
+      "elevationGainFeet": 49,
+      "estimatedTimeHours": 0.5,
+      "why": "A short paved walk up a hill delivers one of Death Valley's most photographed views - golden badlands and Manly Beacon - for almost no effort, making it the easiest high-payoff viewpoint in the park.",
+      "importantToKnow": "The path is paved but has a short, somewhat steep grade with no shade; it is popular at sunrise and sunset when the badlands light up gold, and gets crowded accordingly.",
+      "evidence": "NPS official park page cross-checked against AllTrails aggregate trail stats, which agree closely on the short out-and-back distance and modest elevation gain."
+    },
+    {
+      "name": "Natural Bridge",
+      "trailhead": "Natural Bridge Road (unpaved, off Badwater Road)",
+      "distanceMiles": 1,
+      "type": "out-and-back",
+      "difficulty": "easy",
+      "elevationGainFeet": 86,
+      "estimatedTimeHours": 0.75,
+      "why": "A short wash walk leads to one of the park's few natural rock bridges and ends at a dry waterfall, giving an easy geology payoff without committing to a longer canyon hike.",
+      "importantToKnow": "The route follows a rocky, uneven wash bed with no maintained trail surface and no shade; the unpaved access road can be rough after storms. Some hikers continue past the bridge toward the dry falls, which stretches the walk closer to 1.5-2 miles - this entry uses the NPS-defined standard route to the bridge itself.",
+      "evidence": "NPS official trail page (round trip length and elevation gain) cross-checked against AllTrails aggregate data and an independent hiking-guide site, which describe a longer variant of the same route if hikers continue past the bridge."
+    },
+    {
+      "name": "Golden Canyon to Red Cathedral",
+      "trailhead": "Golden Canyon Trailhead, Badwater Road",
+      "distanceMiles": 3,
+      "type": "out-and-back",
+      "difficulty": "moderate",
+      "elevationGainFeet": 577,
+      "estimatedTimeHours": 1.75,
+      "why": "This is Death Valley's signature canyon hike, threading a corridor of golden badlands walls up to the fluted red amphitheater of Red Cathedral. It's chosen over the full Gower Gulch loop because the out-and-back to Red Cathedral is shorter, better signed, and easier to time around the heat.",
+      "importantToKnow": "There is no shade anywhere in the canyon and minor scrambling over short rock ledges is required near the end; this hike is genuinely dangerous outside the cool season and should be started early in the morning even in spring and fall.",
+      "evidence": "NPS official trail page cross-checked against AllTrails aggregate data and several independent trip-report blogs, all of which agree closely on the 3-mile round trip and roughly 570-580 feet of gain."
+    },
+    {
+      "name": "Mosaic Canyon",
+      "trailhead": "Mosaic Canyon Road (unpaved, off CA-190 near Stovepipe Wells)",
+      "distanceMiles": 4,
+      "type": "out-and-back",
+      "difficulty": "moderate",
+      "elevationGainFeet": 1200,
+      "estimatedTimeHours": 2.75,
+      "why": "This canyon has polished marble narrows and colorful breccia walls that make it the best near-Stovepipe-Wells hike, and it's a good next step up from Golden Canyon for hikers wanting more elevation gain and a narrower canyon.",
+      "importantToKnow": "The 2.3-mile access road is unpaved and best driven slowly; inside the canyon there is no shade, and a roughly 20-foot dryfall partway up is not meant to be climbed directly - backtrack a short distance and use the footpath up the west wall instead.",
+      "evidence": "NPS official trail page cross-checked against AllTrails aggregate data and independent hiking guides, which agree on the 4-mile round trip and roughly 1,200 feet of elevation gain."
+    },
+    {
+      "name": "Telescope Peak",
+      "trailhead": "Mahogany Flat Campground, end of Upper Wildrose/Emigrant Canyon Road",
+      "distanceMiles": 14,
+      "type": "out-and-back",
+      "difficulty": "strenuous",
+      "elevationGainFeet": 3000,
+      "estimatedTimeHours": 7,
+      "why": "This is the only way to stand on the park's highest point (11,049 feet) and look down at Badwater Basin nearly two vertical miles below - a contrast in elevation extremes that no other hike in the park offers.",
+      "importantToKnow": "The access road to the trailhead requires a high-clearance vehicle for the final stretch to Charcoal Kilns and 4x4 for the last 1.5 miles to Mahogany Flat itself (this road was closed for extended flood repair and has only recently reopened); the trail has no water source, can hold snow and ice well into spring, and is a full-day undertaking best started at first light.",
+      "evidence": "NPS official trail page cross-checked against AllTrails aggregate trail data, which agree closely on the 14-mile round trip and roughly 3,000 feet of elevation gain, along with current NPS road-status reporting on Wildrose-area access."
+    }
+  ],
+  "thin": [
+    "Distance and elevation figures for Natural Bridge and Badwater Basin vary noticeably between sources depending on how far hikers continue past the official NPS-defined endpoint; the figures used here match the NPS standard route rather than the longer variants some trip reports describe.",
+    "Road and trailhead status was checked against the most recent NPS conditions page and news releases found via search rather than a live site visit; conditions in this park change quickly after storms and should be reconfirmed close to any actual trip."
+  ],
+  "dropped_note": "Dropped a Titus Canyon narrows hike and any Scotty's Castle-area trail because both access roads were confirmed closed for flood-recovery work with no near-term reopening date; also skipped the full Golden Canyon-Gower Gulch-Zabriskie loop variant in favor of the shorter, more precisely documented Golden Canyon to Red Cathedral out-and-back."
+}

@@ -1,0 +1,48 @@
+{
+  "city": "Nashville",
+  "checkedOn": "2026-07-29",
+  "hotels": [
+    {
+      "name": "The Hermitage Hotel",
+      "area": "Downtown",
+      "priceBand": "luxury",
+      "why": "Nashville's grand historic hotel with a Beaux-Arts lobby steps from the State Capitol.",
+      "bookAhead": true
+    },
+    {
+      "name": "Thompson Nashville",
+      "area": "The Gulch",
+      "priceBand": "luxury",
+      "why": "Rooftop bar with skyline views in the trendy, walkable Gulch district.",
+      "bookAhead": false
+    },
+    {
+      "name": "Noelle Nashville Downtown",
+      "area": "Downtown",
+      "priceBand": "mid",
+      "why": "Restored 1930s bank building blending vintage character with a design-forward lobby bar.",
+      "bookAhead": false
+    },
+    {
+      "name": "Graduate Nashville",
+      "area": "Midtown / Vanderbilt",
+      "priceBand": "mid",
+      "why": "Country-music-memorabilia theme near Vanderbilt with a rooftop bar, quieter than Broadway.",
+      "bookAhead": false
+    },
+    {
+      "name": "Motif Nashville",
+      "area": "Music Row",
+      "priceBand": "budget",
+      "why": "Straightforward budget stay on Music Row, close to downtown without downtown prices.",
+      "bookAhead": false
+    },
+    {
+      "name": "Sheraton Nashville Music City",
+      "area": "near Nashville Airport",
+      "priceBand": "budget",
+      "why": "Outdoor pool and airport shuttle make it a useful budget base near the terminal.",
+      "bookAhead": false
+    }
+  ]
+}

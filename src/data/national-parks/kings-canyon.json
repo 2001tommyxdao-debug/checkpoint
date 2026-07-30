@@ -1,0 +1,95 @@
+{
+  "park": "Kings Canyon National Park",
+  "states": [
+    "California"
+  ],
+  "checkedOn": "2026-07-29",
+  "overview": "Kings Canyon is managed jointly with neighboring Sequoia National Park but has its own identity: a glacially-carved canyon deep enough to rival the Grand Canyon, the giant sequoias of Grant Grove, and a genuinely remote Sierra high country. First-time visitors should know the park splits into two very different halves — the easy, year-round Grant Grove area and the seasonal, road-accessible Cedar Grove canyon floor — and that the two are connected by a long, winding mountain drive, not a quick hop.",
+  "importantToKnow": [
+    "The General Grant Tree is reached by a short, fully paved 0.5-mile loop from Grant Grove Village that is open year-round; NPS notes the trail has steep-enough sections that it is not officially designated wheelchair-accessible despite the paving.",
+    "The Kings Canyon Scenic Byway (Highway 180) into Cedar Grove is seasonal: it typically closes in mid-November and reopens the fourth Friday of April, and NPS confirms it is open for the current 2026 season, though unplanned weather closures are possible.",
+    "The 2021 KNP Complex Fire burned into the southwest portion of Redwood Mountain Grove (killing many mature sequoias and destroying a historic cabin) and pushed right up to Grant Grove's perimeter, though firefighters held the line there; as of the current season NPS reports only about 2.5 miles of trail remain maintained in the Redwood Canyon area due to fire-related tree hazards, while the Grant Grove and Cedar Grove trails covered in this file are confirmed open.",
+    "Kings Canyon's high country is genuinely remote: the Rae Lakes area of the backcountry sits above 10,500 feet, sees cumulative elevation changes of roughly 9,000 feet on multi-day routes, and requires a quota-limited wilderness permit — it is not accessible as a single day hike, which is why it is not included below.",
+    "Best season is roughly June through September; even then, several Cedar Grove trailheads are unreachable until the seasonal byway opens for the year, so trip timing has to account for both weather and the road status.",
+    "Kings Canyon reaches about 8,200 feet deep versus the Grand Canyon's roughly 6,000 feet, but its floor was widened and flattened by glaciers rather than cut sheer by a river, so it looks and feels different from the Arizona canyon it's often compared to."
+  ],
+  "hikes": [
+    {
+      "name": "General Grant Tree Trail",
+      "trailhead": "General Grant Tree parking area, Grant Grove Village",
+      "distanceMiles": 0.5,
+      "type": "loop",
+      "difficulty": "easy",
+      "elevationGainFeet": 50,
+      "estimatedTimeHours": 0.5,
+      "why": "This is the single must-do walk in the park: a fully paved loop to the General Grant Tree, the second-largest tree on Earth by volume and the nation's official Christmas Tree, passing the Fallen Monarch and historic Gamlin Cabin along the way.",
+      "importantToKnow": "Open year-round via Grant Grove, which (unlike Cedar Grove) does not have a seasonal road closure; the pavement is gentle but has grades steep enough that NPS does not officially call it wheelchair-accessible.",
+      "evidence": "NPS official park page on the General Grant Tree cross-checked against AllTrails aggregate trail data and a hiking-guide site for distance and elevation."
+    },
+    {
+      "name": "Roaring River Falls",
+      "trailhead": "Roaring River Falls trailhead, Highway 180 about 3 miles east of Cedar Grove Village",
+      "distanceMiles": 0.3,
+      "type": "out-and-back",
+      "difficulty": "easy",
+      "elevationGainFeet": 40,
+      "estimatedTimeHours": 0.5,
+      "why": "A five-minute paved walk to a powerful, photogenic granite-chute waterfall — the easiest payoff-to-effort ratio of any stop in Cedar Grove, good for families or a quick add-on to a Zumwalt Meadow visit.",
+      "importantToKnow": "Only reachable when the Cedar Grove seasonal road is open (currently open for 2026); trail is paved and nearly level, but rocks near the pool are slick — NPS and multiple trail guides warn against approaching the water's edge.",
+      "evidence": "NPS official trailhead page cross-checked against AllTrails aggregate data and an independent trail-guide site for distance and elevation."
+    },
+    {
+      "name": "Zumwalt Meadow Trail",
+      "trailhead": "Zumwalt Meadow trailhead, Highway 180 about 4.5 miles east of Cedar Grove Village",
+      "distanceMiles": 2,
+      "type": "out-and-back",
+      "difficulty": "easy",
+      "elevationGainFeet": 150,
+      "estimatedTimeHours": 1,
+      "why": "The classic flat riverside walk under Cedar Grove's granite walls, with the best easy-access meadow and canyon-wall views in the whole park.",
+      "importantToKnow": "This used to be a full loop, but the river-crossing section has been closed since flood damage and a bridge restoration project is ongoing into 2026, so it currently hikes as an out-and-back rather than a loop; only open when the seasonal Cedar Grove road is open.",
+      "evidence": "NPS official trail overview page cross-checked against multiple AllTrails listings and recent trip-report sites confirming the current out-and-back configuration."
+    },
+    {
+      "name": "Buena Vista Peak",
+      "trailhead": "Buena Vista Peak trailhead, Generals Highway across from Kings Canyon Overlook, about 6 miles south of Grant Grove",
+      "distanceMiles": 2,
+      "type": "out-and-back",
+      "difficulty": "moderate",
+      "elevationGainFeet": 400,
+      "estimatedTimeHours": 1.5,
+      "why": "A short granite-dome summit that delivers an outsized view over the Redwood Mountain sequoia grove and the Sierra crest, without the seasonal-road dependency that limits most of the Cedar Grove hikes.",
+      "importantToKnow": "In the Grant Grove District, so it's accessible whenever Generals Highway is open, independent of the Cedar Grove seasonal closure; NPS recommends summer or fall since winter and early spring bring ice and deep snow near the summit.",
+      "evidence": "NPS official trail page cross-checked against AllTrails aggregate distance and elevation data and a dedicated hiking-guide site."
+    },
+    {
+      "name": "Mist Falls",
+      "trailhead": "Road's End trailhead, Cedar Grove",
+      "distanceMiles": 8,
+      "type": "out-and-back",
+      "difficulty": "strenuous",
+      "elevationGainFeet": 900,
+      "estimatedTimeHours": 4,
+      "why": "The benchmark canyon-floor day hike from Road's End: miles of flat riverside walking followed by a steep final push to one of the Sierra's biggest-volume waterfalls, giving a real sense of scale for the canyon without needing an overnight permit.",
+      "importantToKnow": "Only reachable when Road's End and the Cedar Grove seasonal road are open; no wilderness permit is needed for this as a day hike, but the rocks at the falls are slick with spray and have caused serious falls.",
+      "evidence": "NPS official trail and park-place pages cross-checked against AllTrails aggregate data and an independent day-hike guide site for distance, elevation, and time."
+    },
+    {
+      "name": "Cedar Grove Overlook via Hotel Creek Trail",
+      "trailhead": "Hotel Creek trailhead near Cedar Grove Lodge, Cedar Grove Village",
+      "distanceMiles": 4.6,
+      "type": "out-and-back",
+      "difficulty": "strenuous",
+      "estimatedTimeHours": 3.5,
+      "elevationGainFeet": 1400,
+      "why": "The best short, from-the-valley-floor view of just how deep and wide Kings Canyon really is — steep switchbacks trade shade for a payoff overlook that puts the Grand-Canyon comparison in perspective.",
+      "importantToKnow": "Fully exposed to sun with no shade and significant elevation gain packed into a short distance; only reachable when the Cedar Grove seasonal road is open, and best done in the morning before it gets hot.",
+      "evidence": "AllTrails aggregate trail data cross-checked against a National Parks Traveler day-hike guide and an independent Southwest hiking-guide site, which broadly agree on distance and gain."
+    }
+  ],
+  "thin": [
+    "Elevation-gain figures for a couple of hikes (Zumwalt Meadow, Cedar Grove Overlook) vary by 200-400 feet across sources depending on measurement method; the values used here fall within the range all sources agree on.",
+    "The exact current round-trip mileage for Zumwalt Meadow depends on how the ongoing 2026 bridge restoration is progressing; the out-and-back distance used here may shift once the loop reopens."
+  ],
+  "dropped_note": "Dropped the Rae Lakes Loop and any high-country day-hike segment because it's a 43+ mile multi-day route requiring a quota-limited wilderness permit with no verifiable standalone single-day trail distinct from the Mist Falls hike already included, and dropped Redwood Canyon grove trails because NPS confirms only about 2.5 miles remain maintained post-KNP Complex Fire with no reliable current per-trail stats to cross-check."
+}

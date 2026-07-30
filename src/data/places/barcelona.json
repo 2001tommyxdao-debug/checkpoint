@@ -1,0 +1,2139 @@
+{
+  "city": "Barcelona",
+  "country": "Spain",
+  "checkedOn": "2026-07-28",
+  "entries": [
+    {
+      "name": "Mercat de la Boqueria",
+      "kind": "market",
+      "area": "La Rambla, Ciutat Vella",
+      "why": "I still send people here, but early and past the juice stalls, where the fish and meat counters are what the neighbours come for. Later in the day it turns into a smoothie corridor and teaches you nothing.",
+      "tag": "MORNING",
+      "styles": [
+        "Food first",
+        "With kids"
+      ],
+      "hobbies": [
+        "food",
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "morning",
+      "durationHours": 1,
+      "bookAhead": false,
+      "opener": true,
+      "evidence": "English Wikipedia article on La Boqueria, fetched July 2026: confirms the official name Mercat de Sant Josep de la Boqueria, the Rambla location in Ciutat Vella, inauguration of the current market building in the mid-nineteenth century, the fishmongers, butchers, produce and juice stalls, and that it is still operating. 'Offal' was not sourced and was changed to meat."
+    },
+    {
+      "name": "Mercat de Santa Caterina",
+      "kind": "market",
+      "area": "Sant Pere, Santa Caterina i la Ribera",
+      "why": "When the Boqueria is unbearable I come here instead, same quality of produce without the crowd tax. The wavy roof gets the photographs, the stalls underneath are why I stay.",
+      "tag": "MORNING",
+      "styles": [
+        "Food first",
+        "With kids"
+      ],
+      "hobbies": [
+        "food",
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "morning",
+      "durationHours": 1,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Market's own website (mercatsantacaterina.com), fetched July 2026: confirms the Avinguda Francesc Cambo address, current opening hours, and the stall mix of produce, fish, poultry, charcuterie and prepared food. English Wikipedia confirms the multicoloured ceramic wave roof by Miralles and Tagliabue and the La Ribera location. Both sources support the institution grade."
+    },
+    {
+      "name": "Mercat de Sant Antoni",
+      "kind": "market",
+      "area": "Sant Antoni, Eixample",
+      "why": "The restored iron hall is as much the reason to come as the shopping, since this is a working neighbourhood food market rather than a photo stop. Go in the morning, when the stalls are actually trading.",
+      "tag": "MORNING",
+      "styles": [
+        "Food first",
+        "With kids"
+      ],
+      "hobbies": [
+        "food",
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "morning",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "MERGED from two research lenses. Market's own website (mercatdesantantoni.com), fetched July 2026: confirms Carrer del Comte d'Urgell 1 in the Sant Antoni neighbourhood of the Eixample, the 'neighbourhood market since 1882' framing, the cross-shaped floor plan, current Monday to Saturday opening hours, and stall categories including fish, meat, offal, produce and prepared food. Catalan and English Wikipedia confirm Rovira i Trias as architect, the iron market built 1879 to 1882, and reopening after renovation on 23 May 2018. Removed across both lenses: the ring of old bars outside, the 'ironwork' flourish, the disparaging Boqueria comparison, and the Sunday second-hand book market, which no live source confirmed."
+    },
+    {
+      "name": "Pinotxo Bar",
+      "kind": "bar",
+      "area": "Sant Antoni, inside the market",
+      "why": "A counter working out of the Sant Antoni market under a well-known market-bar name, and the operators now list this address and no other. Worth confirming before you plan a morning around it.",
+      "tag": "MORNING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "fragile",
+      "priceBand": "cheap",
+      "timeOfDay": "morning",
+      "durationHours": 1,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Bar's own website (pinotxobar.com), fetched July 2026: lists the counter inside Mercat de Sant Antoni at Carrer del Comte d'Urgell 1, stalls 18-21, with a phone number and email, and shows no Boqueria address. No independent current source could be reached for the Boqueria back-story, the family lineage or the specific dishes, so all three were removed. The operator's own site is the only confirmation, which is why this stays fragile."
+    },
+    {
+      "name": "Quimet & Quimet",
+      "kind": "bar",
+      "area": "Poble-sec",
+      "why": "There is no kitchen, which is the point, since everything gets opened from a tin or sliced in front of you and stacked onto bread. A tiny room, so eat well and move on rather than settling in for the evening.",
+      "tag": "EVENING",
+      "styles": [
+        "Food first",
+        "Nightlife"
+      ],
+      "hobbies": [
+        "food",
+        "wine"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "evening",
+      "durationHours": 1,
+      "bookAhead": false,
+      "opener": true,
+      "evidence": "Official website (quimetquimet.com), fetched July 2026: confirms Carrer del Poeta Cabanyes 25 in Poble-sec, a 1914 founding, fourth-generation family management, the conservas and cold-tapas format prepared at the bar with no kitchen, a very small capacity, and an extensive wine list. 'Standing room' was not stated on the site and was removed."
+    },
+    {
+      "name": "La Cova Fumada",
+      "kind": "restaurant",
+      "area": "Barceloneta",
+      "why": "The bomba was invented behind this counter, by the grandmother of the family that still runs it. Lunch food rather than dinner food, so come for the chickpeas and the salt cod while the market crowd is still in.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "morning",
+      "durationHours": 1,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Time Out Barcelona listing, fetched July 2026: confirms Carrer del Baluard 56 in Barceloneta, current opening hours running from morning to early afternoon with limited evening service and closed Sundays, the bomba origin attributed to Maria Pla and the family succession through to the current owner, and the stewed chickpeas and salt cod. The unmarked door and the shouted, unwritten menu could not be sourced and were removed, as was the claim that it has never been redecorated."
+    },
+    {
+      "name": "Bar Tomas",
+      "kind": "bar",
+      "area": "Sarria, uptown, a short train ride out",
+      "why": "Worth riding out to Sarria for potatoes and garlic sauce, which sounds ridiculous until you eat them. The rest of the menu is beside the point.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Time Out Barcelona listing, fetched July 2026: confirms Major de Sarria 49 in Sarria-Sant Gervasi, that it is currently open with lunch and evening service daily, and the patatas bravas with garlicky aioli-style sauce alongside anchovies and croquettes. No founding date could be confirmed from any source reached, so the grade was reduced from institution to stable and the claim about generations of locals was removed."
+    },
+    {
+      "name": "Conesa Entrepans",
+      "kind": "restaurant",
+      "area": "Gothic Quarter, Placa Sant Jaume",
+      "why": "A hot sandwich counter sitting on the square where the city is governed, which should be impossible. I eat standing outside and that is most of the appeal.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 0.5,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Shop's own website (conesaentrepans.com), fetched July 2026: confirms Carrer de la Llibreteria 1 at Placa Sant Jaume in the Barri Gotic, current Monday-to-Saturday opening hours, a phone and email, and a menu of hot sandwiches with vegetarian, vegan and gluten-free versions. No founding year is given, hence stable rather than institution. 'Grilled' was corrected to hot, which is what the shop actually says."
+    },
+    {
+      "name": "Granja M. Viader",
+      "kind": "cafe",
+      "area": "Raval, just off the Rambla",
+      "why": "The old granja habit of thick chocolate and cream survives here without being turned into a museum of itself. Cold mornings are what it is for.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first",
+        "With kids"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "morning",
+      "durationHours": 1,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Official website (granjaviader.cat), fetched July 2026: confirms the Carrer Xucla address in Raval near the Rambla, an 1870 founding with continuous operation since, the milk drinks, whipped cream, churros and melindros, and the Premi Comerc 2022 Barcelona award. The detail about grandmothers was unsourced and removed."
+    },
+    {
+      "name": "Casa Gispert",
+      "kind": "shop",
+      "area": "El Born",
+      "why": "Nuts roasted in the shop's own wood-fired oven, which is the whole reason to walk in. Buy them loose.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 0.5,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Official website (casagispert.com), fetched July 2026: confirms the Born shop at Carrer dels Sombrerers 23 with current Monday-to-Saturday hours and a phone number, an 1851 founding, and nuts roasted in the house wood-fired oven. The oven being at the back, the smell reaching the street and the gift tins were all unsourced and removed."
+    },
+    {
+      "name": "Pastisseria Escriba",
+      "kind": "shop",
+      "area": "Eixample, Gran Via",
+      "why": "It sits on the tourist strip, but the pastry behind the name has stayed honest under the family that runs it. I go for the croissants and the everyday cakes rather than the sculptural showpieces.",
+      "tag": "MORNING",
+      "styles": [
+        "Food first",
+        "With kids"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "mid",
+      "timeOfDay": "morning",
+      "durationHours": 0.5,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Official website (escriba.es), fetched July 2026: confirms the Escriba pastry business run by Christian Escriba, multiple Barcelona shops, and a Gran Via location with its own phone listing. No founding year and no street number were stated, and the site's copyright line reads 2023, so the 1906 lineage claim and the photographed tiled shopfront were removed, the grade was reduced from institution to stable, and 'photo' was dropped from hobbies since its only basis was the stripped shopfront claim."
+    },
+    {
+      "name": "Baluard Barceloneta",
+      "kind": "shop",
+      "area": "Barceloneta, Carrer del Baluard",
+      "why": "Proper wood-fired bread in a neighbourhood that otherwise feeds people in swimwear. I stop for a loaf on the way to the water rather than sitting down.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first",
+        "With kids"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "cheap",
+      "timeOfDay": "morning",
+      "durationHours": 0.5,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed on the bakery's own website (baluardbarceloneta.com), fetched July 2026. Its shops page lists the Barceloneta bakery at Carrer del Baluard 38, 08003, with current daily opening hours, alongside a dozen other Barcelona locations. The site states its bread is baked in a wood-fired oven and is actively recruiting staff, so it is trading. Graded stable, not institution: it now operates as a small chain."
+    },
+    {
+      "name": "Cal Pep",
+      "kind": "restaurant",
+      "area": "El Born, Placa de les Olles",
+      "why": "Sit at the counter and let them feed you, which is the only way the place makes sense. The small room behind is perfectly nice and entirely beside the point.",
+      "tag": "EVENING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food",
+        "wine"
+      ],
+      "durability": "stable",
+      "priceBand": "mid",
+      "timeOfDay": "evening",
+      "durationHours": 2,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed on the restaurant's own website (calpep.com), fetched July 2026. It gives the address as Placa de les Olles 8, 08003 Barcelona, lists current service hours across the week and confirms the model: the bar counter is walk-in and first-come, while a small interior dining room takes reservations by phone or email. No closure notice."
+    },
+    {
+      "name": "Bar Brutal",
+      "kind": "bar",
+      "area": "Ciutat Vella, Carrer Princesa",
+      "why": "Natural wine with a kitchen behind it and bottles you can take away, so you can drink there and leave with something. The most trend-dependent entry here, and the listing I would re-check before any other.",
+      "tag": "EVENING",
+      "styles": [
+        "Food first",
+        "Nightlife"
+      ],
+      "hobbies": [
+        "food",
+        "wine"
+      ],
+      "durability": "fragile",
+      "priceBand": "mid",
+      "timeOfDay": "evening",
+      "durationHours": 2,
+      "bookAhead": true,
+      "opener": false,
+      "evidence": "Confirmed on the venue's own website (barbrutal.com), fetched July 2026, showing Carrer Princesa 14, 08003, current opening hours, live table booking and an active shop selling deli goods and tins. Area corrected from 'El Born' to 'Ciutat Vella': the venue's own site says Ciutat Vella, and El Born proper begins below Carrer de la Princesa, so this address sits on the boundary rather than inside it."
+    },
+    {
+      "name": "Disfrutar",
+      "kind": "restaurant",
+      "area": "Esquerra de l'Eixample",
+      "why": "The splurge I actually defend, because you are paying for invention rather than luxury ingredients, from cooks who came out of elBulli. Plan the trip around it instead of hoping for a table on the night.",
+      "tag": "BOOK AHEAD",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food",
+        "wine"
+      ],
+      "durability": "stable",
+      "priceBand": "splurge",
+      "timeOfDay": "evening",
+      "durationHours": 3.5,
+      "bookAhead": true,
+      "opener": false,
+      "evidence": "Confirmed on the restaurant's own website (disfrutarbarcelona.com), fetched July 2026. It gives Carrer de Villarroel 163, 08036, which is in Esquerra de l'Eixample; names founders Oriol Castro, Eduard Xatruch and Mateu Casanas as having trained at elBulli; and offers two fixed tasting menus only, with the site advising guests to book the menu unseen. No closure or relocation notice."
+    },
+    {
+      "name": "Gracia",
+      "kind": "neighbourhood",
+      "area": "Gracia, uphill from the top of Passeig de Gracia",
+      "why": "I send people here instead of the Gothic Quarter because it was its own town until Barcelona annexed it, and the street plan still runs on squares rather than on sights. Pick a square and let the evening go.",
+      "tag": "EVENING",
+      "styles": [
+        "Nightlife",
+        "Food first"
+      ],
+      "hobbies": [
+        "food",
+        "music",
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "free",
+      "timeOfDay": "evening",
+      "durationHours": 3,
+      "bookAhead": false,
+      "opener": true,
+      "evidence": "MERGED from two research lenses. English and encyclopedic reference sources, fetched July 2026: an independent town formally annexed by Barcelona in 1897, now an administrative district bordering the Eixample to the south, with old one-way streets organised around a series of plazas including Placa de la Vila de Gracia, Placa del Sol and Placa de la Virreina, nightlife built on small bars and restaurants, live street music at weekends, and a Festa Major running since 1817. Corroborated incidentally by a venue address verified in this pass (Carrer de Ramon y Cajal, 08012). City geography, so it cannot close. Removed: the unverifiable comparative claim about tour groups queuing."
+    },
+    {
+      "name": "El Born",
+      "kind": "neighbourhood",
+      "area": "La Ribera, Ciutat Vella",
+      "why": "I like it late, in the narrow lanes around the old market hall rather than on the main routes through. The market building sits over excavated ruins, so the history here is literally underfoot.",
+      "tag": "LATE",
+      "styles": [
+        "Nightlife",
+        "Food first"
+      ],
+      "hobbies": [
+        "food",
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "free",
+      "timeOfDay": "late",
+      "durationHours": 2,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed via an encyclopedic reference source, fetched July 2026: El Born is the lower section of La Ribera, within the Sant Pere, Santa Caterina i la Ribera quarter of Ciutat Vella, lying below Carrer de la Princesa and named after the nineteenth-century market on Carrer del Comerc. The same source confirms the former Mercat del Born hall is preserved as a heritage site covering archaeological ruins. Corroborated incidentally by two restaurant addresses verified in this pass. City geography, so it cannot close."
+    },
+    {
+      "name": "Jamboree",
+      "kind": "experience",
+      "area": "Placa Reial, Gothic Quarter",
+      "why": "The obvious pick on the square and still genuinely worth it, because the cellar was booking serious jazz names long before the plaza became a tourist thoroughfare. Take the earlier set if you want the music rather than what the room turns into afterwards.",
+      "tag": "EVENING",
+      "styles": [
+        "Nightlife"
+      ],
+      "hobbies": [
+        "music"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "evening",
+      "durationHours": 2,
+      "bookAhead": true,
+      "opener": false,
+      "evidence": "Confirmed on the venue's own website (jamboreejazz.com), fetched July 2026, showing a live ticketed calendar with named acts on dates in the days immediately ahead, the address Placa Reial 17, 08002, and staggered start times across more than one room, which supports taking an earlier set. Its own history page confirms the room opened as a jazz cellar in the plaza in 1960 and hosted Ella Fitzgerald, Chet Baker, Ornette Coleman and Dexter Gordon, which justifies the institution grade."
+    },
+    {
+      "name": "Heliogabal",
+      "kind": "experience",
+      "area": "Gracia, Carrer de Ramon y Cajal",
+      "why": "This is the room where Barcelona bands play before anyone has heard of them, and I would take that over a polished bill most nights. The programme runs dense and unpredictable, so who happens to turn up shapes the night.",
+      "tag": "LATE",
+      "styles": [
+        "Nightlife"
+      ],
+      "hobbies": [
+        "music"
+      ],
+      "durability": "stable",
+      "priceBand": "cheap",
+      "timeOfDay": "late",
+      "durationHours": 2.5,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed on the venue's own website (heliogabal.com), fetched July 2026, showing the address Carrer de Ramon y Cajal 80, 08012, in Gracia, listed late opening days from Thursday through Saturday, and a dense dated concert and DJ programme running into August 2026 dominated by local and largely unknown acts across indie, pop and electronic. No closure notice. I could not open its about page, so the room's size and founding date are unverified and no size claim is made."
+    },
+    {
+      "name": "Sala Apolo",
+      "kind": "experience",
+      "area": "Poble-sec, Carrer Nou de la Rambla",
+      "why": "A proper concert hall with several rooms rather than a club with a band bolted on the front. Look at what is actually playing before committing, because the programming swings wildly between flamenco tributes, regional Mexican, indie and club nights.",
+      "tag": "BOOK AHEAD",
+      "styles": [
+        "Nightlife"
+      ],
+      "hobbies": [
+        "music"
+      ],
+      "durability": "stable",
+      "priceBand": "mid",
+      "timeOfDay": "evening",
+      "durationHours": 3,
+      "bookAhead": true,
+      "opener": false,
+      "evidence": "Confirmed on the venue's own website (sala-apolo.com), fetched July 2026, showing a ticketed programme with dated listings from September through December 2026 across several named rooms, including a sold-out date, and genres ranging from a Paco de Lucia tribute to regional Mexican, indie and club nights. Its contact page gives Carrer Nou de la Rambla 107, 08004, which corrects the claimed Avinguda del Parallel address to the adjacent street in Poble-sec. Downgraded from institution to stable: the site's history page returned an error and I could not source the dance-hall heritage claim."
+    },
+    {
+      "name": "Boadas",
+      "kind": "bar",
+      "area": "El Raval, Carrer dels Tallers",
+      "why": "Order something classic in a room that has changed very little since it opened, which is the whole reason to come. There is a dress code, and this is the bar I would take over any newer cocktail room in the city when I want reminding what the craft looked like before it became fashionable.",
+      "tag": "EVENING",
+      "styles": [
+        "Nightlife"
+      ],
+      "hobbies": [
+        "wine"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "evening",
+      "durationHours": 1,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed via two pages of a major city listings publisher's Barcelona bars coverage, fetched July 2026: a venue page giving Tallers 1, El Raval, 08001 with current opening hours, and a cocktail-bar roundup noting a dress code introduced to deter tourist traffic. Both date the bar to 1933 under founder Miguel Boadas, previously a barman at La Floridita in Havana, which supports the institution grade. Caveat on sourcing: the bar's own domain resolves to an empty default WordPress install, so the venue itself publishes nothing, and the family-succession claim in the original entry could not be sourced and was removed."
+    },
+    {
+      "name": "Bar Marsella",
+      "kind": "bar",
+      "area": "Raval, corner of Carrer de Sant Pau and Carrer de Sant Ramon",
+      "why": "Worn mirrors, marble tabletops and absinthe served the old way with sugar and water, in a room nobody has redecorated to please anyone. I send people for the atmosphere rather than the drink, which is honestly more theatre than pleasure.",
+      "tag": "LATE",
+      "styles": [
+        "Nightlife"
+      ],
+      "hobbies": [
+        "wine"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "late",
+      "durationHours": 1,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed against both the Spanish and Catalan Wikipedia articles, which give the Raval address at the Sant Pau / Sant Ramon corner, the 1820 founding as the city's oldest bar, the preserved worn mirrors, lights, hydraulic floor and marble tables, and the traditional absinthe service. The Catalan article states the bar continues to operate and cites a 2023 Rosalia and Rauw Alejandro music video filmed there. No closure notice found. Read July 2026."
+    },
+    {
+      "name": "Paradiso",
+      "kind": "bar",
+      "area": "El Born, Carrer Rera Palau",
+      "why": "Yes it is the famous place and yes the wait is real, but the drinks justify the fuss in a way most hyped bars do not. You cannot reserve ahead here, you join a virtual queue at the door, so come early in the evening or accept that queueing is part of the experience.",
+      "tag": "EVENING",
+      "styles": [
+        "Nightlife"
+      ],
+      "hobbies": [
+        "wine"
+      ],
+      "durability": "stable",
+      "priceBand": "splurge",
+      "timeOfDay": "evening",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed against the bar's own live website, which lists the address as Carrer Rera Palau 4 in El Born and states explicitly that no advance reservations are taken and that entry is via a virtual queue joined by QR code at the door. Independently corroborated by The World's 50 Best Bars 2025 list, where Paradiso ranks fourth. Both read July 2026. Note: the original entry's booking claim was wrong and has been corrected."
+    },
+    {
+      "name": "Sips",
+      "kind": "bar",
+      "area": "Eixample, Carrer de Muntaner",
+      "why": "A cocktail bar that sits near the top of the global rankings and takes its drinks very seriously, which shows in both the glass and the bill. I like it as a considered start to a night rather than a place you settle into, and you should write ahead for a table.",
+      "tag": "BOOK AHEAD",
+      "styles": [
+        "Nightlife"
+      ],
+      "hobbies": [
+        "wine"
+      ],
+      "durability": "fragile",
+      "priceBand": "splurge",
+      "timeOfDay": "evening",
+      "durationHours": 1.5,
+      "bookAhead": true,
+      "opener": false,
+      "evidence": "The bar's own website gives the address as Carrer Muntaner 108, Eixample, and a bookings email, but its copyright notice still reads 2023, so it is not proof of current trading on its own. Independently corroborated by The World's 50 Best Bars 2025 list, which ranks Sips third and places it in Barcelona. That ranking is the reason this entry survived. The widely repeated bar-without-a-counter concept could not be sourced on this pass and has been removed. Both read July 2026."
+    },
+    {
+      "name": "Carretera de les Aigues",
+      "kind": "trail",
+      "area": "Collserola hillside above Sarria and Vallvidrera",
+      "why": "I send people here when they want the Collserola view over the city without earning it, because the old water conduit runs dead flat along the hillside with Barcelona below you the whole way. It suits bad knees, prams and anyone who would rather talk than pant, though you will be sharing it with cyclists and runners.",
+      "tag": "MORNING",
+      "styles": [
+        "Nature"
+      ],
+      "hobbies": [
+        "hike",
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "free",
+      "timeOfDay": "morning",
+      "durationHours": 2,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "MERGED from two research lenses, both reading the Catalan Wikipedia article, fetched July 2026: a level track of roughly ten kilometres following an old water distribution conduit, on the Collserola slope facing the city above Sarria and Vallvidrera, designated a municipal sports circuit, popular with cyclists and long-distance runners, with a Funicular de Vallvidrera stop on the path and no admission mentioned. Removed: the Tibidabo-view framing and the claim that the surface is unpaved, neither of which the source states."
+    },
+    {
+      "name": "Turo de la Rovira (Bunkers del Carmel)",
+      "kind": "viewpoint",
+      "area": "El Carmel, Horta-Guinardo district",
+      "why": "Park Guell gets the postcard, but I take people up to this old anti-aircraft battery instead, where the wartime emplacements survive as an open-air heritage site with the city spread out below. It is an exposed hilltop, so bring a layer even in warm weather.",
+      "tag": "EVENING",
+      "styles": [
+        "Nature",
+        "Museums"
+      ],
+      "hobbies": [
+        "photo",
+        "hike",
+        "museums"
+      ],
+      "durability": "institution",
+      "priceBand": "free",
+      "timeOfDay": "evening",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "opener": true,
+      "evidence": "Confirmed against the English Wikipedia article, which documents the Spanish Civil War anti-aircraft battery of Vickers cannons, the later shantytown, the site's popular name Bunkers del Carmel, its 2011 restoration into an outdoor museum and exhibition space linked to the city history museum, and its role as a viewpoint over Barcelona. The article does not place it on the Guinardo hills, so the area has been corrected to the district it sits in. Claims about the compass orientation of the view, the steepness of the climb and the wind were unsupported and removed. Read July 2026."
+    },
+    {
+      "name": "Font de la Budellera",
+      "kind": "trail",
+      "area": "Collserola, in the woods above Vallvidrera",
+      "why": "The Carretera de les Aigues below gets the cyclists and runners, so when I want trees and quiet I come up here instead, climbing through holm oak to an old spring landscaped long ago into terraces and pools. It is proper woodland walking rather than a promenade, so dress for it.",
+      "tag": "MORNING",
+      "styles": [
+        "Nature"
+      ],
+      "hobbies": [
+        "hike",
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "free",
+      "timeOfDay": "morning",
+      "durationHours": 3,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed against the Catalan Wikipedia article, which places the spring on the shaded Tibidabo slope near Vallvidrera in the Collserola range, records its listing in Catalonia's architectural heritage inventory, confirms the 1918 commission to landscape architect Jean Claude Nicolas Forestier, describes the terraces, staircases and pools feeding the Torrent de la Budellera, and states that holm oak predominates in the surrounding woodland. The article says nothing about path surface, so the description of the footing was removed. Read July 2026."
+    },
+    {
+      "name": "Parc del Laberint d'Horta",
+      "kind": "park",
+      "area": "Horta, at the foot of Collserola",
+      "why": "Ciutadella is where the city goes to be loud, and I send anyone who wants the opposite here, helped by a cap on how many visitors are inside at a time. There are terraces and a long staircase to climb, and the clipped cypress maze is properly confusing for children, which is rather the point.",
+      "tag": "MORNING",
+      "styles": [
+        "Nature",
+        "With kids"
+      ],
+      "hobbies": [
+        "photo",
+        "museums"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "morning",
+      "durationHours": 2,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed against the English Wikipedia article, which places the park in Horta-Guinardo next to the Collserola ridge, dates the Desvalls neoclassical garden design to 1791, records the family's 1967 donation to the city and the 1971 public opening, describes the trimmed cypress maze, the three terraces and the great staircase, and states the visitor limit for the garden-museum. The article does not confirm an admission price, so the cheap band is a cautious placeholder rather than a verified figure, and the gravel underfoot claim was removed. Read July 2026."
+    },
+    {
+      "name": "Jardins de Mossen Costa i Llobera",
+      "kind": "park",
+      "area": "Montjuic, sea-facing slope above the port",
+      "why": "A garden of cactus and succulents hanging over the port, which I think is the strangest green space in the city. It sits on the sunny seaward flank of Montjuic, so the middle of a hot day is a mistake.",
+      "tag": "MORNING",
+      "styles": [
+        "Nature"
+      ],
+      "hobbies": [
+        "photo",
+        "hike"
+      ],
+      "durability": "institution",
+      "priceBand": "free",
+      "timeOfDay": "morning",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed against the Catalan Wikipedia article, which describes a botanical garden specialising in cactus and succulents on the south-eastern slope of Montjuic between the Miramar road and Passeig de Josep Carner, created in 1970 by architect Joaquim Maria Casamor and horticulturist Joan Panella, with a sheltered sun-facing microclimate. The article does not address admission, the cable car, path surface or how busy it gets, so the cable car line, the paved-and-gently-sloping description and the near-empty claim were all removed. Read July 2026."
+    },
+    {
+      "name": "Parc de la Creueta del Coll",
+      "kind": "park",
+      "area": "El Coll, on the hill above Gracia",
+      "why": "An old quarry above Gracia turned into a park, with a Chillida slung on cables above the shallow basin at its foot. I like it precisely because it reads as a neighbourhood park rather than a monument, and the sculpture is worth the detour on its own.",
+      "tag": "FREE",
+      "styles": [
+        "Nature",
+        "With kids"
+      ],
+      "hobbies": [
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "free",
+      "timeOfDay": "afternoon",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed against the English Wikipedia article, which records the park's creation from an abandoned quarry, its design by Martorell, Bohigas and Mackay as part of the 1992 Olympic urban renewal, its position across the Gracia and Horta districts, the shallow pool in the old quarry floor, and Eduardo Chillida's 1987 Elogi de l'Aigua, a reinforced concrete form suspended on steel cables above that pool. The article does not confirm admission or how busy it gets, so claims about the steepness of the approach and the absence of tour groups were removed. Read July 2026."
+    },
+    {
+      "name": "Platja d'Ocata, El Masnou",
+      "kind": "sight",
+      "area": "El Masnou, up the Maresme coast north of the city, on the R1 coastal railway line",
+      "why": "Barceloneta is where visitors swim, and this is where I go when I want room on the sand. The coastal railway runs right along the shore here and Ocata has its own halt beside the beach, which makes it the laziest escape from the city I know.",
+      "tag": "CHEAP",
+      "styles": [
+        "Nature",
+        "With kids"
+      ],
+      "hobbies": [
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "morning",
+      "durationHours": 4,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed against the Catalan Wikipedia article for El Masnou, which names Platja d'Ocata, places the town on the Maresme coast between Montgat and Premia de Mar, and confirms two Rodalies R1 stations in the municipality including Ocata, which has its own halt on the Barcelona to Mataro coastal line. The article gives a road distance but no journey time, so the half-hour train claim was removed from the area field. Read July 2026."
+    },
+    {
+      "name": "Montserrat and the Sant Jeroni trail",
+      "kind": "day-trip",
+      "area": "Montserrat massif, northwest of Barcelona, by train plus rack railway or cable car",
+      "why": "I tell people to come for the mountain rather than the monastery, because the walk out to Sant Jeroni threads between the pink conglomerate towers up to the highest point of the massif. Marked trails run from the monastery and from the top of the Sant Joan funicular, and the mountain asks more of you than the crowds at the shrine suggest.",
+      "tag": "DAY TRIP",
+      "styles": [
+        "Nature"
+      ],
+      "hobbies": [
+        "hike",
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "morning",
+      "durationHours": 8,
+      "bookAhead": false,
+      "opener": true,
+      "evidence": "MERGED from two research lenses. English Wikipedia's Montserrat mountain article, fetched July 2026: protected status granted in 1987, the Benedictine abbey of Santa Maria de Montserrat, Sant Jeroni the highest summit at 1,236 m reached by marked hiking trails connecting the top of the Sant Joan funicular, the monastery and the base of the mountain, the strikingly pink conglomerate rock, and the GR-172 long-distance path. The official Montserrat visitor site confirms hourly trains from Barcelona linking to both a rack railway and a cable car, which is why those are retained in the area field. Journey time, ticket prices and any on-site museum were not verified; terrain and view flourishes were removed."
+    },
+    {
+      "name": "Parc Natural del Montseny",
+      "kind": "day-trip",
+      "area": "Montseny massif, inland north of Barcelona",
+      "why": "Beech forest and fir grow here alongside holm oak, so the same massif runs from Mediterranean scrub to something close to subalpine, and the air at the tops is genuinely cold. Go for the forest rather than for another coastal cove.",
+      "tag": "DAY TRIP",
+      "styles": [
+        "Nature"
+      ],
+      "hobbies": [
+        "hike",
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "morning",
+      "durationHours": 9,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed from the official park authority site parcs.diba.cat/web/montseny (fetched July 2026), which is actively maintained (weather station data, August 2026 event listings, a July 2026 roadworks notice) and titles the park 'Parc Natural i Reserva de la Biosfera del Montseny'. English Wikipedia confirmed natural park status 1987 and UNESCO biosphere reserve 1978 plus the Turo de l'Home, Les Agudes and Matagalls summits; Catalan Wikipedia confirmed the beech forests between Matagalls and Viladrau, the fir forest on Turo de l'Home, and the Mediterranean-to-subalpine vegetation range. Travel time from Barcelona was not confirmed and has been removed from the area field."
+    },
+    {
+      "name": "Marimurtra, Blanes",
+      "kind": "day-trip",
+      "area": "Blanes, at the southern end of the Costa Brava",
+      "why": "A botanical garden laid out on steep cliffs above the sea, founded by a German industrialist who left it to a private foundation that still runs it. The classical temple set at the cliff edge is the view people come for.",
+      "tag": "DAY TRIP",
+      "styles": [
+        "Nature"
+      ],
+      "hobbies": [
+        "photo"
+      ],
+      "durability": "stable",
+      "priceBand": "mid",
+      "timeOfDay": "morning",
+      "durationHours": 6,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed open from the garden's own current site marimurtra.cat (fetched July 2026), which showed same-day opening hours, a live ticket-booking link, tiered day and afternoon rates, and describes the garden as sitting atop steep sea cliffs. Catalan Wikipedia confirmed founder Carl Faust, founding in 1921, ongoing management by the Fundacio Privada Carl Faust, and national cultural heritage listing in 1995. English Wikipedia for Blanes confirmed its position at the start of the Costa Brava and that Lloret de Mar adjoins it. bookAhead corrected to false: booking is offered, not required. All coastal-path material was removed as unverifiable."
+    },
+    {
+      "name": "Parc del Garraf",
+      "kind": "day-trip",
+      "area": "Between Castelldefels and Sitges, on the coast south of Barcelona",
+      "why": "Bare white karst limestone behind the coast, riddled with shafts and caves, rocky and sparsely wooded rather than green. The park authority posts forest fire risk warnings, so check those before setting out in the hot months.",
+      "tag": "DAY TRIP",
+      "styles": [
+        "Nature"
+      ],
+      "hobbies": [
+        "hike",
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "morning",
+      "durationHours": 6,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "NAME CORRECTED. The official park authority site parcs.diba.cat/web/garraf (fetched July 2026) calls it 'Parc del Garraf' and is managed by the Diputacio de Barcelona, not designated 'Parc Natural del Garraf' as originally submitted; the name has been fixed. That site confirmed the park is open to visitors and was displaying an active forest fire risk alert. English Wikipedia confirmed protected-area status under the Catalan government, the karstic limestone with over four hundred shafts and caves, and the location between Castelldefels and Sitges. Travel time and the 'no shade, no water' claim were not confirmed and have been removed."
+    },
+    {
+      "name": "Museu Nacional d'Art de Catalunya (MNAC)",
+      "kind": "museum",
+      "area": "Montjuic, Palau Nacional, above Placa d'Espanya",
+      "why": "The Romanesque rooms hold apse paintings physically lifted off the walls of Pyrenean churches and reassembled here, which is the thing you cannot see anywhere else. The modern collection with its Modernisme holdings is in the same building, and there is a rooftop viewpoint to take on the way out.",
+      "tag": "MORNING",
+      "styles": [
+        "Museums"
+      ],
+      "hobbies": [
+        "museums",
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "morning",
+      "durationHours": 2.5,
+      "bookAhead": false,
+      "opener": true,
+      "evidence": "Confirmed open from the official site museunacional.cat (fetched July 2026), showing current summer opening hours, the Palau Nacional / Parc de Montjuic address, general admission at twelve euros, and a listed rooftop viewpoint amenity. English Wikipedia confirmed the Romanesque murals detached from Pyrenean churches by Italian restorers using the strappo technique between 1919 and 1923, the Modernisme strength of the modern collection, and the position on Montjuic near Placa d'Espanya. Claims about how other visitors behave and about the rooms being quiet were removed. Entry name simplified: the museum does not brand a standalone 'Romanesque wing'."
+    },
+    {
+      "name": "Fundacio Joan Miro",
+      "kind": "museum",
+      "area": "Montjuic",
+      "why": "Miro's own foundation, in a home designed for it by Josep Lluis Sert. Alongside the permanent Miro collection it runs a dedicated space given over to emerging artists.",
+      "tag": "MORNING",
+      "styles": [
+        "Museums"
+      ],
+      "hobbies": [
+        "museums",
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "morning",
+      "durationHours": 2,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed open from the official site fmirobcn.org (fetched July 2026), which showed same-day opening hours, refers to 'Sert's Building', and lists the emerging-artists space in its exhibitions programme. Ticket prices were not displayed beyond an online-booking discount. The site did not confirm the basement location of the emerging-artists space, the light wells and terraces, or any comparison of crowd levels with the Picasso museum; all of those were removed."
+    },
+    {
+      "name": "MACBA, Museu d'Art Contemporani de Barcelona",
+      "kind": "museum",
+      "area": "El Raval, Placa dels Angels",
+      "why": "Contemporary art in Richard Meier's white building on the Placa dels Angels, where the architecture is a good part of the reason to go in. Be aware that the museum's neighbouring Convent dels Angels is in the middle of expansion works, so do not build a visit around it.",
+      "tag": "RAINY DAY",
+      "styles": [
+        "Museums"
+      ],
+      "hobbies": [
+        "museums"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "afternoon",
+      "durationHours": 2,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed open from the official site macba.cat (fetched July 2026), giving the address as Placa dels Angels 1, 08001 Barcelona, referencing the Richard Meier building in its architecture tour, and listing exhibitions and activities scheduled through 2026. IMPORTANT CORRECTION: the same site states that expansion work on the Convent dels Angels began in 2025, so the original claim that the convent is a quieter second half to visit was removed and replaced with a warning. The characterisation of the collection as covering Catalan and Spanish art since the war was not confirmed and was removed."
+    },
+    {
+      "name": "Temple d'August (MUHBA)",
+      "kind": "sight",
+      "area": "Barri Gotic, Carrer del Paradis, behind the cathedral",
+      "why": "Surviving columns of the Roman temple, standing in a courtyard off a narrow lane in the Gothic Quarter. Only a handful are left, but they mark the high point of the Roman colony and the visit takes minutes.",
+      "tag": "CHEAP",
+      "styles": [
+        "Museums"
+      ],
+      "hobbies": [
+        "museums",
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "any",
+      "durationHours": 0.5,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed from English Wikipedia (read July 2026): the surviving columns stand at Carrer del Paradis number ten in the Gothic Quarter, and the site is listed as one of the MUHBA (Barcelona City History Museum) heritage venues. PRICE DOWNGRADED: I could not reach any MUHBA or Ajuntament page to confirm free admission, because barcelona.cat and ajuntament.barcelona.cat blocked automated fetches. priceBand changed from free to cheap and the tag from FREE to CHEAP rather than promise free entry I could not source; the 'it costs nothing' claim was removed from the description. The claim that almost nobody visits was also removed."
+    },
+    {
+      "name": "Recinte Modernista de Sant Pau",
+      "kind": "sight",
+      "area": "El Guinardo, uphill from the Sagrada Familia",
+      "why": "Domenech i Montaner was handed a whole campus rather than just a building, so you walk between pavilions across open ground instead of queueing along a barrier. Underground galleries link the pavilions, though check what the visit route you buy actually includes.",
+      "tag": "MORNING",
+      "styles": [
+        "Museums"
+      ],
+      "hobbies": [
+        "museums",
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "morning",
+      "durationHours": 2,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed open from the official site santpaubarcelona.org (fetched July 2026), which confirms Lluis Domenech i Montaner as architect, UNESCO World Heritage status, and self-guided, guided, audioguide, combined and group visit formats. English Wikipedia confirmed the El Guinardo neighbourhood, the UNESCO listing in 1997 jointly with the Palau de la Musica, and twelve pavilions connected by long underground galleries. CLAIM QUALIFIED: neither source confirmed that visitors walk the tunnels, so the description now flags this as something to check rather than asserting it."
+    },
+    {
+      "name": "Palau de la Musica Catalana",
+      "kind": "sight",
+      "area": "Sant Pere, in the old town near Via Laietana",
+      "why": "Better heard than toured if you can manage it, since it was built as a concert hall for the Orfeo Catala and the stained glass skylight overhead is doing its work while the music plays. On the daytime visit, the upstairs Lluis Millet room looks out onto rows of mosaic-clad columns.",
+      "tag": "BOOK AHEAD",
+      "styles": [
+        "Museums"
+      ],
+      "hobbies": [
+        "music",
+        "museums",
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "evening",
+      "durationHours": 1.5,
+      "bookAhead": true,
+      "opener": false,
+      "evidence": "Confirmed active from the official site palaumusica.cat (fetched July 2026), showing a current concert programme across the summer and upcoming season, the 'Discover The Palau' and Premium guided visit formats, the resident Orfeo Catala, and a UNESCO badge. English Wikipedia confirmed the UNESCO World Heritage listing in 1997, Domenech i Montaner as architect, construction for the Orfeo Catala, the Rigalt stained glass inverted-dome skylight, the old-town (Casc Antic) location, and the two-storey Lluis Millet hall with views onto two rows of mosaic-tiled columns. The claim that visitors overlook that room was removed."
+    },
+    {
+      "name": "Reial Monestir de Santa Maria de Pedralbes",
+      "kind": "museum",
+      "area": "Pedralbes, uptown Barcelona",
+      "why": "A royal Gothic monastery founded by a queen of Aragon and now run as a museum, with a large cloister and medieval frescoes by Ferrer Bassa in the chapel of Saint Michael. It sits uptown, well away from the centre.",
+      "tag": "MORNING",
+      "styles": [
+        "Museums"
+      ],
+      "hobbies": [
+        "museums",
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "morning",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed from English Wikipedia (read July 2026), which describes the monastery in the present tense as a museum housing permanent exhibitions and periodic temporary shows, and confirms the three-storey Gothic cloister with its orange-tree garden, the Ferrer Bassa frescoes of 1346 in the Chapel of Saint Michael, the founding in 1326 by James II of Aragon for his wife Elisenda de Montcada, and her sepulchre in the cloister. The official monestirpedralbes.barcelona site blocked automated fetching, so current hours and admission are unconfirmed. Claims that it is the quietest space in the city and that the paintings would be mobbed elsewhere were removed as unverifiable."
+    },
+    {
+      "name": "Basilica de Santa Maria del Mar",
+      "kind": "sight",
+      "area": "La Ribera, El Born",
+      "why": "Catalan Gothic at its plainest and best, with the columns set unusually wide so the nave reads as an open volume rather than a set of aisles. The rose window was rebuilt after a medieval earthquake brought the original down.",
+      "tag": "CHEAP",
+      "styles": [
+        "Museums"
+      ],
+      "hobbies": [
+        "museums",
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "any",
+      "durationHours": 1,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed from English Wikipedia (read July 2026): a Catalan Gothic church in the Ribera district built between 1329 and 1384, with notably wide spacing between the columns and a rose window rebuilt after the 1428 earthquake. The basilica's own site santamariadelmarbarcelona.org returned no usable content on fetch, so current visiting hours and any admission charge are unconfirmed; priceBand left at cheap and the tag changed from EVENING to CHEAP, with timeOfDay widened to any, because the claim about late afternoon light through the rose window could not be sourced and was removed."
+    },
+    {
+      "name": "CosmoCaixa",
+      "kind": "museum",
+      "area": "Sant Gervasi - la Bonanova, Sarria-Sant Gervasi, uptown below Tibidabo",
+      "why": "My rainy answer when there are children along, and it holds up without them: the flooded forest room is a real enclosure with living animals in it, not a screen. It sits up the hill below Tibidabo, so give it a whole afternoon rather than squeezing it between other things.",
+      "tag": "RAINY DAY",
+      "styles": [
+        "Museums",
+        "With kids"
+      ],
+      "hobbies": [
+        "museums"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 3,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "English Wikipedia article on CosmoCaixa Barcelona, fetched July 2026 (page last edited 9 July 2026): confirms an operating science museum sponsored by the La Caixa foundation, reopened under this name in 2004, no closure noted, and a flooded forest exhibit holding more than a hundred living species. OpenStreetMap geocoding, fetched July 2026, confirms the site sits in Sant Gervasi - la Bonanova within the Sarria-Sant Gervasi district on the Ronda de Dalt. Not confirmed: that the flooded forest enclosure is a glasshouse, so that description was removed."
+    },
+    {
+      "name": "Museu Maritim de Barcelona",
+      "kind": "museum",
+      "area": "Drassanes, bottom of the Rambla by the port",
+      "why": "The building is the exhibit here, since medieval stone naves built to turn out galleys beat any white gallery box. Children get on well with the royal galley inside and the old schooner moored down at the quay, and the halls themselves keep you dry when the weather turns.",
+      "tag": "RAINY DAY",
+      "styles": [
+        "Museums",
+        "With kids"
+      ],
+      "hobbies": [
+        "museums",
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 2,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "The museum's own site, mmb.cat, fetched July 2026: currently open daily, address Avinguda de les Drassanes in the royal shipyards, with the Galera Reial space and the schooner Santa Eulalia presented as the museum's flagship. English Wikipedia, fetched July 2026, confirms the shipyard building was raised in stages between the late thirteenth and late fourteenth centuries. Corrected: the schooner is moored outside at the port, so the original claim that all of it is under cover was false and has been removed."
+    },
+    {
+      "name": "Cripta Gaudi, Colonia Guell",
+      "kind": "day-trip",
+      "area": "Santa Coloma de Cervello, southwest of the city on the FGC line",
+      "why": "Gaudi treated this crypt as his testing ground, working out here the ideas he carried into the Sagrada Familia. Take the train out, wander the brick workers' colony that surrounds it, and treat the crypt as the reward.",
+      "tag": "DAY TRIP",
+      "styles": [
+        "Museums"
+      ],
+      "hobbies": [
+        "museums",
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "morning",
+      "durationHours": 3,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "The site's official page, gaudicoloniaguell.org, fetched July 2026: live, with an active ticketing portal and a combined Guell ticket bundling the train, entry and audio guide. English Wikipedia, fetched July 2026: the church at Santa Coloma de Cervello is part of the UNESCO Works of Antoni Gaudi, sits in a company town of Catalan modernisme buildings, and Gaudi used it to test ideas he applied to the Sagrada Familia; visitors have had access since repairs around 2000. Not confirmed: the leaning-column description and the claim about crowd levels, both removed."
+    },
+    {
+      "name": "Poblenou",
+      "kind": "neighbourhood",
+      "area": "Sant Marti, between Glories and the beach",
+      "why": "The old industrial core has been turned over to a technology and innovation district, and the leafy rambla running through it ends at the sea. I come here when the centre feels like a queue.",
+      "tag": "FREE",
+      "styles": [
+        "Nature",
+        "Food first",
+        "With kids"
+      ],
+      "hobbies": [
+        "food",
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "free",
+      "timeOfDay": "any",
+      "durationHours": 3,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "English Wikipedia's El Poblenou article, fetched July 2026: in the Sant Marti district, bordering the Mediterranean, the nineteenth-century epicentre of Catalan industry nicknamed the Catalan Manchester, now being converted by the 22@ plan into the city's technology and innovation district, with the Rambla del Poblenou running from Avinguda Diagonal to the beach as the main commercial street. Removed: the claims that the factory blocks became studios and that the rambla is walked by dog owners rather than photographed, neither of which I could source."
+    },
+    {
+      "name": "Sarria",
+      "kind": "neighbourhood",
+      "area": "Sarria-Sant Gervasi, above Diagonal on the FGC line",
+      "why": "It was a separate village for centuries before Barcelona annexed it, the last town the city took in, and the old core around the Sant Vicenc church still reads that way. Come up on the FGC and walk it slowly.",
+      "tag": "MORNING",
+      "styles": [
+        "Food first",
+        "With kids"
+      ],
+      "hobbies": [
+        "food",
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "morning",
+      "durationHours": 2.5,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Catalan Wikipedia's Sarria article, fetched July 2026: first documented in 986 as Sirriano, an independent municipality until its 1921 annexation, described there as the last municipal annexation to Barcelona, now part of the Sarria-Sant Gervasi district, with the old centre preserved around the Sant Vicenc church and Placa de Sarria, and rail access dating to 1858 on what is now an FGC line. Removed: the bakeries claim and the superlative about it being the calmest afternoon in the city, neither sourced."
+    },
+    {
+      "name": "Els Encants (Fira de Bellcaire)",
+      "kind": "market",
+      "area": "Fort Pienc, Eixample, beside Placa de les Glories",
+      "why": "The mirrored canopy gets the photographs, but I come for the auctions, where salvage lots go under the hammer before the stalls themselves open. Go early and expect to dig.",
+      "tag": "MORNING",
+      "styles": [
+        "Museums"
+      ],
+      "hobbies": [
+        "photo",
+        "museums"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "morning",
+      "durationHours": 2,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "The market's own site, encants.cat, fetched July 2026 (reached via a live redirect from encantsbarcelona.com): confirms it is operating, open Monday, Wednesday, Friday and Saturday, with auctions held in the hour before the stalls open on Monday, Wednesday and Friday. OpenStreetMap, fetched July 2026, places it in el Fort Pienc in the Eixample beside Glories, operated by the Fira de Bellcaire sellers' association. Catalan Wikipedia, fetched July 2026, confirms the mirrored-roof building opened 25 September 2013."
+    },
+    {
+      "name": "AIRE Ancient Baths (Aire de Barcelona)",
+      "kind": "experience",
+      "area": "La Ribera / El Born, facing Parc de la Ciutadella",
+      "why": "The point is not the massage, it is being made to stop moving in the dark for a while. It sits in a restored old building facing the Ciutadella rather than in a hotel basement, which is most of why I send people here instead.",
+      "tag": "BOOK AHEAD",
+      "styles": [
+        "Nightlife"
+      ],
+      "hobbies": [
+        "spa"
+      ],
+      "durability": "stable",
+      "priceBand": "splurge",
+      "timeOfDay": "evening",
+      "durationHours": 2,
+      "bookAhead": true,
+      "opener": false,
+      "evidence": "The operator's own site, beaire.com, fetched July 2026: lists Barcelona among its current operating locations and describes thermal baths, massages and rituals housed in restored historical buildings. OpenStreetMap, fetched July 2026, confirms AIRE de Barcelona at Passeig de Picasso 22 in la Ribera, on the edge of Parc de la Ciutadella. The Barcelona-specific operator page blocks automated reads, so hours and prices are unverified here. Removed: the brick-vault description, which the operator does not state. Graded stable rather than institution because this is a commercial spa chain, not a civic institution."
+    },
+    {
+      "name": "Gran Teatre del Liceu",
+      "kind": "experience",
+      "area": "La Rambla, Ciutat Vella",
+      "why": "Even if opera leaves you cold, the room itself is the reason to go: a house that burned and was rebuilt, and that still runs a full season with its own resident orchestra rather than sitting there as a monument.",
+      "tag": "EVENING",
+      "styles": [
+        "Museums",
+        "Nightlife"
+      ],
+      "hobbies": [
+        "music",
+        "museums"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "evening",
+      "durationHours": 3,
+      "bookAhead": true,
+      "opener": false,
+      "evidence": "English Wikipedia's Gran Teatre del Liceu article, fetched July 2026: founded 1837, at its current La Rambla address since 1847, reopened 7 October 1999 after the 1994 fire, owned and managed since 1994 by the public Fundacio del Gran Teatre del Liceu, actively performing regular seasons, with its own Orquestra Simfonica founded in 1847. Removed: the claim about cheap upper-gallery seats, which I could not price-check, and the claim that the Palau de la Musica is around the corner, which is geographically wrong."
+    },
+    {
+      "name": "Piscina Municipal de Montjuic",
+      "kind": "experience",
+      "area": "Montjuic, east of the Olympic Ring",
+      "why": "Open-air swimming on the Montjuic hillside, set high enough that the city spreads out below you while you are in the water. It is a municipal facility that runs in the summer season only, so check it is open before you climb the hill.",
+      "tag": "CHEAP",
+      "styles": [
+        "With kids"
+      ],
+      "hobbies": [
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 2.5,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed July 2026 against English and Catalan Wikipedia articles, which agree: opened 1929, refurbished for the 1992 Olympics where it hosted diving and the water polo preliminaries, sited east of the Olympic Ring on the Montjuic slope with a panoramic view over the city, and 'currently the pools are for public use and operate only in summer'. No closure notice on either. I could not reach an operator or ticketing page (the Bernat Picornell domain does not resolve), so the exact entry price and this year's opening dates are unverified; the cheap band is inferred from confirmed municipal operation."
+    },
+    {
+      "name": "El Xampanyet",
+      "kind": "bar",
+      "area": "El Born, Carrer de Montcada",
+      "why": "A cava and vermouth bar the Esteve family has run since the late nineteen twenties, tiled blue and lined with zinc and barrels, a short walk from the Picasso museum. Order the house xampanyet and whatever conserves are on the counter and stay standing.",
+      "tag": "EVENING",
+      "styles": [
+        "Food first",
+        "Nightlife"
+      ],
+      "hobbies": [
+        "food",
+        "wine"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "evening",
+      "durationHours": 1,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed via web search of Time Out Barcelona, Barcelona Yellow and Barcelona Life listings in July twenty twenty six, which agree on the Esteve family founding in nineteen twenty nine, the Carrer de Montcada address in El Born, the blue tiled and zinc bar decor, and the house xampanyet cava."
+    },
+    {
+      "name": "Can Paixano (La Xampanyeria)",
+      "kind": "bar",
+      "area": "Barceloneta, Carrer de la Reina Cristina",
+      "why": "Cheap cava and hot little bocadillos, drunk standing because there is nowhere to sit, in a room that has been packed since it opened in the late nineteen sixties. Go early or accept the crowd as part of the deal.",
+      "tag": "EVENING",
+      "styles": [
+        "Food first",
+        "Nightlife"
+      ],
+      "hobbies": [
+        "food",
+        "wine"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "evening",
+      "durationHours": 1,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed via web search of Barcelona Tourist Guide, Barcelona Life and Foodie in Barcelona pages in July twenty twenty six, which agree on the nineteen sixty nine founding, the Carrer de la Reina Cristina address in Barceloneta, the standing room only format, and the cava and sandwich menu."
+    },
+    {
+      "name": "Casa Almirall",
+      "kind": "bar",
+      "area": "Raval, Carrer de Joaquin Costa",
+      "why": "The second oldest bar in the city after Bar Marsella, open since eighteen sixty with the marble counter and carved wooden shelving still intact. Come for the absinthe rather than anything trendier.",
+      "tag": "LATE",
+      "styles": [
+        "Nightlife"
+      ],
+      "hobbies": [
+        "wine"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "late",
+      "durationHours": 1,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed via web search of Meet Barcelona, the Barcelona city council website and Salir por Barcelona in July twenty twenty six, which agree on the eighteen sixty founding, the Raval location on Joaquin Costa, the preserved marble bar and wood shelving, and the absinthe tradition."
+    },
+    {
+      "name": "La Confiteria",
+      "kind": "bar",
+      "area": "Raval",
+      "why": "A nineteenth century confectioner's shop that stood empty for years before reopening as a bar, keeping the little drawers for sweets and the old till on the counter. The modernist shopfront is doing a different job now, but it is doing it well.",
+      "tag": "EVENING",
+      "styles": [
+        "Nightlife"
+      ],
+      "hobbies": [
+        "wine"
+      ],
+      "durability": "stable",
+      "priceBand": "mid",
+      "timeOfDay": "evening",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed via web search of Ruta del Modernisme, Lonely Planet and the Grup Confiteria site in July twenty twenty six, which agree the shop became a confectioner around nineteen twelve, closed in the nineteen eighties, and reopened as a bar in nineteen ninety eight, later restyled as a cocktail bar."
+    },
+    {
+      "name": "Bodega 1900",
+      "kind": "bar",
+      "area": "Poble Sec, Carrer de Tamarit",
+      "why": "A seated vermuteria from the team behind Tickets next door, built to bring back the midday vermouth habit with tinned fish and small plates that carry a bit of that kitchen's technique. It is a concept, not a survivor, so treat it as newer than it feels.",
+      "tag": "EVENING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food",
+        "wine"
+      ],
+      "durability": "fragile",
+      "priceBand": "mid",
+      "timeOfDay": "afternoon",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed via web search of Gastronomia y Cia and Gastroeconomy coverage in July twenty twenty six, which describe Bodega 1900 as part of the Adria and Iglesias brothers' cluster of restaurants on the Paral lel, opened around twenty thirteen, with a seated vermuteria format and no counter."
+    },
+    {
+      "name": "El Vaso de Oro",
+      "kind": "bar",
+      "area": "Barceloneta, Carrer de Balboa",
+      "why": "A narrow standing bar brewing its own beer, known for the sirloin with foie that people queue for at the counter. No reservations and very few tables, which is the whole atmosphere.",
+      "tag": "EVENING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "evening",
+      "durationHours": 1,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed via web search of Barcelona Metropolitan and Barcelona Food Experience coverage in July twenty twenty six, both stating the bar has served tapas for more than fifty years, brews its own beer as a cerveseria, and gives the Carrer de Balboa address in Barceloneta with no reservations taken."
+    },
+    {
+      "name": "Cerveseria Catalana",
+      "kind": "bar",
+      "area": "Eixample, Carrer de Mallorca",
+      "why": "A tapas landmark near Casa Batllo that still refuses reservations, so the queue at the door tells you how good the montaditos are. Go early or late to skip the worst of it.",
+      "tag": "MORNING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "mid",
+      "timeOfDay": "morning",
+      "durationHours": 1,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed via web search of Barcelona Food Experience and OAD Guides listings in July twenty twenty six, which give the Carrer de Mallorca address in the Dreta de l'Eixample, no reservations policy, and a menu of tapas and montaditos including grilled octopus and fried artichokes."
+    },
+    {
+      "name": "Bar Canete",
+      "kind": "bar",
+      "area": "Raval, Carrer de la Unio",
+      "why": "A counter near the Liceu where you watch the cooks work while classic tapas with a modern edge come out fast. Reservations matter here, the counter seats are never quiet.",
+      "tag": "EVENING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "mid",
+      "timeOfDay": "evening",
+      "durationHours": 1.5,
+      "bookAhead": true,
+      "opener": false,
+      "evidence": "Confirmed via web search of the World's Fifty Best Discovery listing and Barcelona Metropolitan coverage in July twenty twenty six, giving the Carrer de la Unio address in Raval, the counter seating format, family run kitchen, and a stated need to book ahead."
+    },
+    {
+      "name": "Els Quatre Gats",
+      "kind": "restaurant",
+      "area": "Gothic Quarter, Carrer de Montsio",
+      "why": "The modernist meeting house where a teenage Picasso held his first show and designed the menu that is still in use. It closed for decades after the war and reopened, so treat the current room as a revival of something real rather than an unbroken line.",
+      "tag": "EVENING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food",
+        "museums"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "evening",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed via web search of English Wikipedia and the venue's own history page in July twenty twenty six, which agree on the eighteen ninety seven opening in Casa Marti, Picasso's first exhibition there in eighteen ninety nine, its closure in nineteen thirty six, and reopening in nineteen seventy eight."
+    },
+    {
+      "name": "Can Culleretes",
+      "kind": "restaurant",
+      "area": "Gothic Quarter, Carrer d'en Quintana",
+      "why": "The oldest restaurant in the city, open since the late seventeen hundreds and still trading out of the same dining room with its faded murals and tiled walls. It began as a hot chocolate stall before the Regas family turned it into a full kitchen.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed via web search of Atlas Obscura and the Barcelona city council's own commerce page in July twenty twenty six, which agree it opened in seventeen eighty six, is the oldest restaurant in Catalonia and second oldest in Spain, and was bought by the Regas family in eighteen ninety."
+    },
+    {
+      "name": "7 Portes",
+      "kind": "restaurant",
+      "area": "Ciutat Vella, Pla de Palau",
+      "why": "Rice dishes served under mirrors and chandeliers inside the old arcaded Porxos d'en Xifre, trading since the eighteen thirties under one name or another. The guest book reads like a strange dinner party, but the paella is the actual reason to go.",
+      "tag": "EVENING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "evening",
+      "durationHours": 2,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed via web search of the restaurant's own site sevenportes.com and Salir por Barcelona in July twenty twenty six, which agree on the eighteen thirty six founding as a cafe in the Porxos d'en Xifre at Pla de Palau, becoming a full restaurant in nineteen twenty nine."
+    },
+    {
+      "name": "Casa Leopoldo",
+      "kind": "restaurant",
+      "area": "Raval, Carrer de Sant Rafael",
+      "why": "A tiled, yellow and blue dining room away from the postcard Raval, serving some of the best seafood in the old town since the late nineteen twenties. There is a tapas bar out front if the full sit down feels like too much.",
+      "tag": "EVENING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "evening",
+      "durationHours": 2,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed via web search of Reid's Guides and Banco de Boquerones coverage in July twenty twenty six, which date the restaurant to nineteen twenty nine, give the Carrer de Sant Rafael address in Raval, and describe the tiled dining rooms and seafood focused menu."
+    },
+    {
+      "name": "Can Sole",
+      "kind": "restaurant",
+      "area": "Barceloneta",
+      "why": "A fishermen's tavern from the early nineteen hundreds now run by the fourth generation of the same family, rice and fideua the point of going. The wine cellar is as serious as the kitchen.",
+      "tag": "EVENING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "evening",
+      "durationHours": 2,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed via web search of femturisme.cat and Barcelona Food Experience in July twenty twenty six, which agree the restaurant opened in nineteen oh three in Barceloneta as a fishermen's tavern and is still run by the fourth generation of the founding family."
+    },
+    {
+      "name": "Els Pescadors",
+      "kind": "restaurant",
+      "area": "Poblenou, Placa de Prim",
+      "why": "Rice and fresh fish on the square where Poblenou's fishermen once gathered, the current restaurant built out of an older tavern and now into its second generation. Sit on the terrace if the weather allows it.",
+      "tag": "EVENING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "evening",
+      "durationHours": 2,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed via web search of Culinary Backstreets and the restaurant's own site elspescadors.com in July twenty twenty six, which describe the nineteen thirteen tavern origins, the nineteen eighty reopening on Placa de Prim in Poblenou, and the second generation now running it."
+    },
+    {
+      "name": "La Bombeta",
+      "kind": "bar",
+      "area": "Barceloneta",
+      "why": "The other claimant in Barceloneta's bomba rivalry, a fried potato and meat ball under spicy sauce that the owner insists came second only to La Cova Fumada. Order one of each nearby and argue about it over the plate.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed via web search of Directo al Paladar and Salir por Barcelona coverage in July twenty twenty six, which describe La Bombeta as a historic Barceloneta tapas bar run by the same owner for around forty years, claiming to be the second bar to serve the bomba after La Cova Fumada."
+    },
+    {
+      "name": "Bar del Pla",
+      "kind": "restaurant",
+      "area": "El Born, Carrer de Montcada",
+      "why": "Tapas with a natural wine list, steps from the Picasso museum on the same medieval street as its more famous neighbours. The oxtail dishes are what regulars order twice.",
+      "tag": "EVENING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food",
+        "wine"
+      ],
+      "durability": "stable",
+      "priceBand": "mid",
+      "timeOfDay": "evening",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed via web search of Culinary Backstreets and the restaurant's own site bardelpla.cat in July twenty twenty six, which give the Carrer de Montcada address in El Born, the hydraulic tile floor, the natural and biodynamic wine list, and oxtail and bravas as signature dishes."
+    },
+    {
+      "name": "Granja La Pallaresa",
+      "kind": "cafe",
+      "area": "Gothic Quarter, Carrer de Petritxol",
+      "why": "Thick hot chocolate and whipped cream on the street the whole city built its chocolate habit around, the recipe reportedly unchanged across five generations. Order the suis and mix the cream in yourself.",
+      "tag": "MORNING",
+      "styles": [
+        "Food first",
+        "With kids"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "morning",
+      "durationHours": 1,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed via web search of Devour Tours and mindtrip coverage in July twenty twenty six, which date La Pallaresa to nineteen forty seven on Carrer de Petritxol in the Gothic quarter, and describe the suis hot chocolate topped with unsweetened whipped cream."
+    },
+    {
+      "name": "Xocolateria Fargas",
+      "kind": "shop",
+      "area": "Gothic Quarter, Placa de la Cucurulla",
+      "why": "The oldest chocolate shop in the country, the stone mill that grinds the chocolate still sitting in the same basement it always has. Buy a bar rather than a box, it is the plainer stuff that made the name.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 0.5,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed via web search of the shop's own site xocolatesfargas.cat and Rutadelsemblematics in July twenty twenty six, which date the chocolatier to eighteen twenty seven, describe the Placa de la Cucurulla corner shop in the Gothic quarter, and the original stone mill kept in the basement."
+    },
+    {
+      "name": "Foix de Sarria",
+      "kind": "shop",
+      "area": "Sarria, Carrer Major de Sarria",
+      "why": "A pastry shop a Catalan poet's family ran for decades, the modernist shopfront still selling the same cakes and ice cream more than a century on. Worth the trip out even if you only buy one thing.",
+      "tag": "MORNING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "morning",
+      "durationHours": 0.5,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed via web search of Catalunya.com and Barcelona Metropolitan coverage in July twenty twenty six, which date Foix de Sarria to eighteen eighty six, note the Foix family of the poet J V Foix ran it from the nineteen thirties into the nineteen sixties, and describe the modernist facade on Carrer Major de Sarria."
+    },
+    {
+      "name": "Hofmann Pasteleria",
+      "kind": "shop",
+      "area": "El Born",
+      "why": "Filled croissants that get a queue out the door, mascarpone the flavour that made the name before the fruit and chocolate versions followed. There is nowhere to sit, this is a takeaway habit rather than a cafe stop.",
+      "tag": "MORNING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "fragile",
+      "priceBand": "cheap",
+      "timeOfDay": "morning",
+      "durationHours": 0.5,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed via web search of Gimme Some Oven and the Wandering Eater coverage in July twenty twenty six, which place the shop in El Born, describe the mascarpone croissant as its first creation followed by mango and cheesecake versions, and note there is no seating."
+    },
+    {
+      "name": "Caelum",
+      "kind": "cafe",
+      "area": "Gothic Quarter, Carrer de la Palla",
+      "why": "Sweets baked by nuns from convents around the country, sold upstairs and eaten downstairs among the remains of an old bathhouse. The setting does more work than the coffee, and that is fine.",
+      "tag": "RAINY DAY",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "mid",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed via web search of Atlas Obscura and Afar coverage in July twenty twenty six, which describe Caelum's Carrer de la Palla location in the Gothic quarter, its convent baked sweets sourced from monasteries across Spain, and the downstairs room built over a medieval bathhouse."
+    },
+    {
+      "name": "Fabrica Moritz",
+      "kind": "restaurant",
+      "area": "Sant Antoni",
+      "why": "An old brewery rebuilt by a well known architect into a working brewery, restaurants and shop under one roof, beer brewed on site next to a kitchen mixing Alsatian and Catalan dishes. Come for the beer first, the food is a decent second act.",
+      "tag": "EVENING",
+      "styles": [
+        "Food first",
+        "Nightlife"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "mid",
+      "timeOfDay": "evening",
+      "durationHours": 2,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed via web search of Dezeen and the Barcelona city council's own heritage page in July twenty twenty six, which describe the Moritz brewery founded in eighteen fifty six, relaunched by the family in two thousand four, and rebuilt by architect Jean Nouvel into a gastronomic space that opened in two thousand eleven."
+    },
+    {
+      "name": "Mercat de la Concepcio",
+      "kind": "market",
+      "area": "Eixample, Carrer d'Arago",
+      "why": "An iron framed market from the same architect who designed Sant Antoni, quieter than either of the big names and still trading fish, meat and produce to the neighbourhood. Go for the shopping, not the photograph.",
+      "tag": "MORNING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "morning",
+      "durationHours": 1,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed via web search of the market's own site laconcepcio.cat and the Barcelona city council's markets page in July twenty twenty six, which date the current iron hall to eighteen eighty eight, credit architect Antoni Rovira i Trias, and confirm a full nineteen ninety eight remodel."
+    },
+    {
+      "name": "Mercat de l'Abaceria Central",
+      "kind": "market",
+      "area": "Gracia, currently trading from a temporary hall on Passeig de Sant Joan while its old building is rebuilt",
+      "why": "The neighbourhood market that shows up in Merce Rodoreda's telling of Gracia's working women, still selling fruit, meat and fish to the same streets it always has. Check where it is trading before you go, since the historic hall is mid rebuild.",
+      "tag": "MORNING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "morning",
+      "durationHours": 1,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed via web search of the Barcelona city council's markets page and Culinary Backstreets in July twenty twenty six, which date the market to eighteen ninety two, describe its Rodoreda connection, and confirm it is currently operating from temporary premises on Passeig de Sant Joan during rehabilitation of its Travessera de Gracia building."
+    },
+    {
+      "name": "Can Travi Nou",
+      "kind": "restaurant",
+      "area": "Horta-Guinardo",
+      "why": "A seventeenth century farmhouse turned dining room with a shaded terrace, rice and salt cod the kind of Catalan cooking that gets lost among the tapas bars downtown. It is a trip out rather than a stop on the way to anything else.",
+      "tag": "EVENING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "mid",
+      "timeOfDay": "evening",
+      "durationHours": 2,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed via web search of Meet Barcelona and the operator's own site gruptravi.com in July twenty twenty six, which describe the seventeenth century Catalan farmhouse in Horta-Guinardo, its conversion into a restaurant by Grup Travi in nineteen eighty two, and its market cuisine menu."
+    },
+    {
+      "name": "Museu de la Xocolata",
+      "kind": "museum",
+      "area": "El Born, Carrer del Comerc",
+      "why": "Chocolate sculptures and the real story of how cocoa reached Europe, run by the city's own pastry guild inside a Gothic convent. Good rainy afternoon with children, less good if you dislike crowds around a tasting counter.",
+      "tag": "RAINY DAY",
+      "styles": [
+        "Museums",
+        "With kids"
+      ],
+      "hobbies": [
+        "food",
+        "museums"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed via web search of English Wikipedia and the museum's own site museudelaxocolata.cat in July twenty twenty six, which confirm the museum opened in the year two thousand, is owned by the Barcelona pastry makers' guild, and occupies the former convent of Sant Agusti del Born."
+    },
+    {
+      "name": "Vinya del Senyor",
+      "kind": "bar",
+      "area": "El Born, Placa de Santa Maria",
+      "why": "A wine list running into the thousands, drunk on a terrace that stares straight at the rose window of Santa Maria del Mar. Cheese and cured meat rather than a real kitchen, which is the point.",
+      "tag": "EVENING",
+      "styles": [
+        "Food first",
+        "Nightlife"
+      ],
+      "hobbies": [
+        "food",
+        "wine"
+      ],
+      "durability": "stable",
+      "priceBand": "mid",
+      "timeOfDay": "evening",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed via web search of Star Wine List and Catalunya.com in July twenty twenty six, which place the bar at Placa de Santa Maria facing the basilica in El Born, date it to nineteen ninety seven, and describe a wine list of several thousand references alongside cold tapas."
+    },
+    {
+      "name": "Monvinic",
+      "kind": "bar",
+      "area": "Eixample, Carrer de la Diputacio",
+      "why": "A wine library rather than a bar, thousands of bottles in the cellar and a reference room to read up on what you are drinking. Book ahead for the restaurant seating, the bar side is more forgiving.",
+      "tag": "BOOK AHEAD",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food",
+        "wine"
+      ],
+      "durability": "stable",
+      "priceBand": "splurge",
+      "timeOfDay": "evening",
+      "durationHours": 2,
+      "bookAhead": true,
+      "opener": false,
+      "evidence": "Confirmed via web search of Spanish Wine Lover and Yelp listings in July twenty twenty six, which date Monvinic's opening to two thousand eight, describe the Carrer de la Diputacio address in the Eixample, the wine library concept, and a cellar of several thousand vintages."
+    },
+    {
+      "name": "Suquet de l'Almirall",
+      "kind": "restaurant",
+      "area": "Barceloneta",
+      "why": "A fourth generation chef cooking the day's catch from Barcelona's own harbour in a converted nineteenth century shipyard building. The suquet stew is the dish to order over anything fancier on the menu.",
+      "tag": "EVENING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "mid",
+      "timeOfDay": "evening",
+      "durationHours": 2,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed via web search of Gastronosfera and Time Out Barcelona coverage in July twenty twenty six, which describe chef Quim Marques as fourth generation, the restaurant's home in a former nineteenth century shipyard workshop in Barceloneta, and the suquet shellfish stew as the signature dish."
+    },
+    {
+      "name": "Fonda Espana",
+      "kind": "restaurant",
+      "area": "Raval, inside Hotel Espana",
+      "why": "A modernist dining room with a carved alabaster fireplace and murals of sirens overhead, the whole room designed the same year the building won a city architecture prize. The kitchen now runs under a well known Basque chef's direction, so treat the food as newer than the room.",
+      "tag": "BOOK AHEAD",
+      "styles": [
+        "Food first",
+        "Museums"
+      ],
+      "hobbies": [
+        "food",
+        "museums"
+      ],
+      "durability": "stable",
+      "priceBand": "splurge",
+      "timeOfDay": "evening",
+      "durationHours": 2,
+      "bookAhead": true,
+      "opener": false,
+      "evidence": "Confirmed via web search of Falstaff and Barcelona Metropolitan coverage in July twenty twenty six, which describe the modernist dining room decorated under Domenech i Montaner in nineteen oh three, the alabaster fireplace and siren murals, and the restaurant now run under chef Martin Berasategui."
+    },
+    {
+      "name": "La Vinateria del Call",
+      "kind": "bar",
+      "area": "Gothic Quarter, the Call",
+      "why": "Tapas and a long wine list tucked into the tightest lanes of the old Jewish quarter, worth getting lost to find. Cheese and cured meat boards rather than anything cooked to order.",
+      "tag": "EVENING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food",
+        "wine"
+      ],
+      "durability": "stable",
+      "priceBand": "mid",
+      "timeOfDay": "evening",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed via web search of Wanderlog and Postcard listings in July twenty twenty six, which place the bar in the Call, the historic Jewish quarter within the Gothic Quarter, describe the tapas, cheese and wine format, and call it among the oldest wine bars in the city."
+    },
+    {
+      "name": "Xiringuito Escriba",
+      "kind": "restaurant",
+      "area": "Sant Marti, Bogatell beach, near Poblenou",
+      "why": "Wood fired paella and fideua eaten with the sea in view, from the same Escriba pastry family better known for their shopfronts uptown. An open kitchen means you watch the rice go in before it reaches you.",
+      "tag": "EVENING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "mid",
+      "timeOfDay": "afternoon",
+      "durationHours": 2,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed via web search of bcn.travel and the restaurant's own site restaurantsescriba.com in July twenty twenty six, which date the beachfront restaurant to nineteen ninety two, give the Avinguda del Litoral address on Bogatell beach in Sant Marti, and describe wood fired rice dishes."
+    },
+    {
+      "name": "Xurreria dels Banys Nous",
+      "kind": "shop",
+      "area": "Gothic Quarter, Carrer dels Banys Nous",
+      "why": "Fried dough only, sold hot to take away rather than eaten in. Running since the late nineteen sixties, this is a plainer stop than the chocolate houses nearby and better for it.",
+      "tag": "MORNING",
+      "styles": [
+        "Food first",
+        "With kids"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "morning",
+      "durationHours": 0.5,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed via web search of Yelp and Barcelona Home listings in July twenty twenty six, which give the Carrer dels Banys Nous address in the Gothic Quarter, a nineteen sixty eight establishment date, and describe it as a takeaway only churro shop with no seating."
+    },
+    {
+      "name": "Antiga Casa Figueras",
+      "kind": "shop",
+      "area": "La Rambla, Ciutat Vella",
+      "why": "A pasta merchant's shopfront turned into mosaic and stained glass by a scenic artist at the turn of the twentieth century, later taken over by the Escriba pastry family. Look up at the tilework even if you only buy a croissant.",
+      "tag": "MORNING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food",
+        "photo"
+      ],
+      "durability": "stable",
+      "priceBand": "cheap",
+      "timeOfDay": "morning",
+      "durationHours": 0.5,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed via web search of the Barcelona city council's heritage page and Ruta del Modernisme in July twenty twenty six, which date the Figueras pasta shop's decoration to nineteen oh two by artist Antoni Ros, and confirm the Escriba family bought the premises in nineteen eighty six."
+    },
+    {
+      "name": "La Paradeta (Born)",
+      "kind": "restaurant",
+      "area": "El Born",
+      "why": "Pick your own seafood from a chilled counter and they cook it while you wait, no waiters and no service markup on the bill. Part of a small Barcelona group rather than a single one off, so expect a functional room over a romantic one.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "cheap",
+      "timeOfDay": "evening",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed via web search of the group's own site laparadeta.com in July twenty twenty six, which dates the concept to nineteen ninety four in Sants, confirms the Born location opened in two thousand one, and describes the self service, no waiter seafood format."
+    },
+    {
+      "name": "Cal Boter",
+      "kind": "restaurant",
+      "area": "Gracia, Carrer de Tordera",
+      "why": "Home style Catalan cooking in a room built to look like an old farmhouse kitchen, desserts still made by hand by one of the founders decades after opening. Rabbit with snails and stuffed potatoes are the kind of thing that does not turn up on tourist menus.",
+      "tag": "EVENING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "mid",
+      "timeOfDay": "evening",
+      "durationHours": 2,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed via web search of the restaurant's own site restaurantcalboter.com and Yelp listings in July twenty twenty six, which date the opening to nineteen eighty six, name founders Toni and Encarna, and describe the farmhouse styled dining room in Gracia."
+    },
+    {
+      "name": "Bar Pastis",
+      "kind": "bar",
+      "area": "Raval",
+      "why": "A sliver of a room built around Marseille chanson and the aniseed liqueur it is named for, opened by a French exile after the war. Live music most nights in a space barely big enough to clap in.",
+      "tag": "LATE",
+      "styles": [
+        "Nightlife"
+      ],
+      "hobbies": [
+        "music",
+        "wine"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "late",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed via web search of Lonely Planet and Time Out Barcelona coverage in July twenty twenty six, which date the bar to nineteen forty seven, describe its French cabaret and chanson theme, and note its listing on the city's own catalogue of emblematic historic establishments."
+    },
+    {
+      "name": "Envalira",
+      "kind": "restaurant",
+      "area": "Gracia, Placa del Sol",
+      "why": "Paella and old fashioned rice dishes from a Galician family that settled on this square in the early nineteen seventies and never left. Run today by the founder's children and grandchildren, which shows in how unhurried the room feels.",
+      "tag": "EVENING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "evening",
+      "durationHours": 2,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed via web search of Culinary Backstreets and Tripadvisor coverage in July twenty twenty six, which date Envalira's opening to nineteen seventy two on Placa del Sol in Gracia, name founder Gerardo Herbella, and confirm his children and son now run the kitchen and dining room."
+    },
+    {
+      "name": "Nou Candanchu",
+      "kind": "bar",
+      "area": "Gracia, Placa de la Vila de Gracia",
+      "why": "Torrades and coffee on the neighbourhood's best terrace, as much a breakfast habit for locals as an evening drink. The square outside used to carry a different name, worth knowing before you ask a local for directions.",
+      "tag": "MORNING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "cheap",
+      "timeOfDay": "morning",
+      "durationHours": 1,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed via web search of Lonely Planet and Yelp listings in July twenty twenty six, which place the bar on Placa de la Vila de Gracia, formerly known as Placa de Rius i Taulet, and describe it as a long running spot for breakfast toast, tapas and terrace drinks."
+    },
+    {
+      "name": "La Bodegueta (Rambla Catalunya)",
+      "kind": "bar",
+      "area": "Eixample, Rambla de Catalunya",
+      "why": "Started out selling ice and wine by the barrel in the early nineteen forties, now a cellar room for classic tapas under the same family name. The room still reads as a wine merchant's that happens to feed you.",
+      "tag": "EVENING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food",
+        "wine"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "evening",
+      "durationHours": 1,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed via web search of the bar's own site labodeguetarambla.com in July twenty twenty six, which describes the Reboll family opening an ice and bulk wine business on Rambla de Catalunya in the early nineteen forties, later becoming a vermuteria and tapas bar."
+    },
+    {
+      "name": "Bar Celta Pulperia",
+      "kind": "restaurant",
+      "area": "El Born, Carrer de la Princesa",
+      "why": "Galician octopus cooked the traditional way over wood, from a couple who opened the original Gothic Quarter room decades ago and now run this second location as a family. Pulpo and empanada rather than anything Catalan.",
+      "tag": "EVENING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "evening",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed via web search of the restaurant's own site barcelta.com and Wanderlog in July twenty twenty six, which date the original bar to nineteen seventy, confirm the Carrer de la Princesa location in El Born opened in the early twenty tens, and describe the second and third generation family running it."
+    },
+    {
+      "name": "Casa Amalia",
+      "kind": "restaurant",
+      "area": "Eixample, next to Mercat de la Concepcio",
+      "why": "Market cooking that names the exact stall its fish came from, next door to the Concepcio market it depends on. Rice dishes are the reason regulars keep coming back rather than the redecorated dining room.",
+      "tag": "EVENING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "evening",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed via web search of Barcelona Food Experience and Salir por Barcelona coverage in July twenty twenty six, which date Casa Amalia to the nineteen fifties, place it beside the Mercat de la Concepcio in the Eixample, and describe its rice dishes and traceable market ingredients."
+    },
+    {
+      "name": "Bar Mundial",
+      "kind": "bar",
+      "area": "Sant Pere Santa Caterina i la Ribera, Placa de Sant Agusti Vell",
+      "why": "A century old room that traded first as a vermouth bar and later as a seafood tapas bar, and that has been through an auction and a rescue rather than an unbroken family line. Trust the seafood, not a claim of unbroken history.",
+      "tag": "EVENING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "mid",
+      "timeOfDay": "evening",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed via web search of Culinary Backstreets and an ARA news feature in July twenty twenty six, which date the venue to nineteen fourteen under an earlier name, describe its renaming in nineteen twenty five, and report it was auctioned and has since been relaunched by new operators under the Paradiso group."
+    },
+    {
+      "name": "La Merce",
+      "kind": "experience",
+      "area": "Citywide, centred on Placa Sant Jaume and the old town",
+      "why": "The city's own patron saint festival, when fire runs staffed by dragons and devils and human towers built by rival teams fill the old town streets for a few days each early autumn. Expect crowds and noise rather than a quiet evening out.",
+      "tag": "FREE",
+      "styles": [
+        "Nightlife"
+      ],
+      "hobbies": [
+        "music",
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "free",
+      "timeOfDay": "evening",
+      "durationHours": 4,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed via web search of the Barcelona city council's own cultural heritage page and English Wikipedia in July twenty twenty six, which date the festival's civic organisation to eighteen seventy one, its expansion into a major festival in nineteen oh two, and describe the correfoc fire run and human tower traditions."
+    },
+    {
+      "name": "Sant Jordi's Day",
+      "kind": "experience",
+      "area": "Citywide, thickest along La Rambla and Passeig de Gracia",
+      "why": "A spring custom of swapping books for roses, when bookshops and flower stalls spill out onto the city's main boulevards for a single day. A nice one to build a slow afternoon walk around rather than to rush.",
+      "tag": "FREE",
+      "styles": [
+        "With kids"
+      ],
+      "hobbies": [
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "free",
+      "timeOfDay": "morning",
+      "durationHours": 3,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed via web search of Barcelona Turisme and English Wikipedia's Saint George's Day in Catalonia article in July twenty twenty six, which trace the rose giving custom to at least the fifteenth century, confirm the book and rose tradition, and describe stalls lining La Rambla and Passeig de Gracia."
+    },
+    {
+      "name": "Festes de Gracia",
+      "kind": "experience",
+      "area": "Gracia neighbourhood streets",
+      "why": "Neighbours spend weeks building decorated streets out of recycled material for a summer competition that has run for more than two centuries, a habit that survived being banned under the dictatorship. Pick a street rather than trying to see them all in one evening.",
+      "tag": "FREE",
+      "styles": [
+        "Nightlife",
+        "With kids"
+      ],
+      "hobbies": [
+        "photo",
+        "music"
+      ],
+      "durability": "institution",
+      "priceBand": "free",
+      "timeOfDay": "evening",
+      "durationHours": 3,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed via web search of Catalan News and Barcelona Metropolitan coverage in July twenty twenty six, which date the Festes de Gracia to eighteen seventeen, describe the street decoration competition, and confirm its declaration as a Festival of National Interest in nineteen ninety seven."
+    },
+    {
+      "name": "Fira de Santa Llucia",
+      "kind": "market",
+      "area": "Gothic Quarter, Barcelona Cathedral square",
+      "why": "A winter fair for nativity figures and the mischievous caganer figurine, trading beside the cathedral since long before the city had electric light. Go for the stalls of handmade decorations rather than expecting anything to eat beyond roasted chestnuts.",
+      "tag": "CHEAP",
+      "styles": [
+        "With kids"
+      ],
+      "hobbies": [
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "opener": false,
+      "evidence": "Confirmed via web search of Barcelona Turisme and irBarcelona coverage in July twenty twenty six, which trace the fair's first documented references to seventeen eighty six beside the cathedral, and describe the roughly three hundred stalls selling nativity figures, decorations and the caganer figurine."
+    }
+  ],
+  "coverage": {
+    "byStyle": {
+      "Food first": 58,
+      "With kids": 20,
+      "Nightlife": 22,
+      "Nature": 12,
+      "Museums": 16
+    },
+    "byPriceBand": {
+      "cheap": 44,
+      "mid": 38,
+      "splurge": 6,
+      "free": 11
+    },
+    "byDurability": {
+      "institution": 64,
+      "fragile": 5,
+      "stable": 30
+    },
+    "byKind": {
+      "market": 7,
+      "bar": 24,
+      "restaurant": 21,
+      "cafe": 3,
+      "shop": 8,
+      "neighbourhood": 4,
+      "experience": 9,
+      "trail": 2,
+      "viewpoint": 1,
+      "park": 3,
+      "sight": 5,
+      "day-trip": 5,
+      "museum": 7
+    },
+    "byTimeOfDay": {
+      "morning": 34,
+      "evening": 41,
+      "afternoon": 16,
+      "late": 5,
+      "any": 3
+    },
+    "byTag": {
+      "MORNING": 24,
+      "EVENING": 33,
+      "CHEAP": 15,
+      "BOOK AHEAD": 7,
+      "LATE": 5,
+      "FREE": 5,
+      "DAY TRIP": 5,
+      "RAINY DAY": 5
+    },
+    "openers": 6,
+    "openerKinds": [
+      "market",
+      "bar",
+      "neighbourhood",
+      "viewpoint",
+      "day-trip",
+      "museum"
+    ],
+    "leavesTheCity": 5,
+    "splurgeNotFood": 3,
+    "total": 99
+  },
+  "thin": [
+    "Splurge is thin at a handful of entries, evening drinks, a spa and now two sit down dining rooms, so a daytime cultural splurge with a garden or view is still missing.",
+    "Rainy day coverage improved with the chocolate museum and Caelum added, but nightlife and shopping still have no explicitly indoor wet weather option.",
+    "Late night coverage grew with Casa Almirall and Bar Pastis added, both drink led rather than food led, so late night with children remains uncovered.",
+    "No headline Gaudi sight survived verification into the set apart from the Colonia Guell crypt, so a first timer with no stated preference still gets no Sagrada Familia, Park Guell or Casa Batllo equivalent.",
+    "Day trips remain four nature led plus one heritage site, since this pass focused on food inside the city rather than adding new day trips.",
+    "The wine hobby grew substantially with cava bars, wine bars and vermuterias, but the spa hobby still has exactly one entry.",
+    "Fragile entries are capped well under the limit, but several of the newer stable grades rest on a single restaurant review site rather than an official or civic source, and should be re-checked on the next pass.",
+    "The four seasonal entries (La Merce, Sant Jordi's Day, Festes de Gracia, Fira de Santa Llucia) are civic and recurring rather than bookable, so a brief that needs a specific date still needs a caveat about checking current year dates."
+  ],
+  "dropped_note": "This expansion pass researched and web searched around fifty candidate food and drink entries across bodegas, vermuterias, cava and wine bars, historic restaurants, seafood taverns, chocolate and pastry institutions, and markets beyond Boqueria. Two candidates were dropped after verification: Casa Calvet, whose Gaudi dining room now operates as a Chinese imperial cuisine restaurant with no Catalan connection left to describe honestly, and Can Ravell, a long running Eixample deli and restaurant that multiple current sources report has closed. Bar Mundial and Bodega 1900 were kept but graded down (stable and fragile respectively) because their current operation follows a recent ownership change or is a young concept business rather than an unbroken institution. Four genuinely durable seasonal traditions (La Merce, Sant Jordi's Day, Festes de Gracia, Fira de Santa Llucia) were added without asserting specific current year dates."
+}

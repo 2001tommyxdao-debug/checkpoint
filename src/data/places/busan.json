@@ -1,0 +1,1736 @@
+{
+  "city": "Busan",
+  "country": "South Korea",
+  "checkedOn": "2026-07-29",
+  "entries": [
+    {
+      "name": "Jagalchi Market",
+      "kind": "market",
+      "area": "Nampo-dong, Jung-gu waterfront",
+      "why": "This is the market every other Busan seafood spot gets compared to, with tanks of live catch on the ground floor and cook it upstairs restaurants on the second so you never have to leave. Go for the working morning atmosphere rather than the touristed evening crowds if you want to see it as fishmongers do.",
+      "tag": "MORNING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food",
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "morning",
+      "durationHours": 2,
+      "bookAhead": false,
+      "evidence": "Confirmed current and operating through Visit Busan official tourism site and recent traveler reviews from this year.",
+      "opener": true
+    },
+    {
+      "name": "Gukje Market",
+      "kind": "market",
+      "area": "Nampo-dong, Jung-gu",
+      "why": "Started as a black market after the Korean War and never lost that improvised, everything-under-one-roof feeling, from army surplus to secondhand electronics to street snacks. Pair it with the alley behind it rather than treating it as a single lane, since the side streets are where the actual bargains sit.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food",
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "evidence": "Verified via Visit Busan and current Tripadvisor and restaurant guru listings describing normal operating hours.",
+      "opener": false
+    },
+    {
+      "name": "Bupyeong Kkangtong Market",
+      "kind": "market",
+      "area": "Bupyeong-dong, Jung-gu, beside Gukje Market",
+      "why": "Korea's first permanent night market turns from a daytime goods market into a street food strip once the sun goes down, so time your visit for evening rather than assuming it looks the same all day. Fish cake, cold noodles, and egg hotteok stalls line the lane, and the crowd is as much local as tourist.",
+      "tag": "EVENING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "evening",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "evidence": "Confirmed via Visit Busan official listing and multiple recent travel guides describing current night hours.",
+      "opener": false
+    },
+    {
+      "name": "Haeundae Traditional Market",
+      "kind": "market",
+      "area": "Haeundae-gu, near Haeundae Station",
+      "why": "Locals call the far end sea eel alley for a reason, and it is the cheapest way to eat well anywhere near the beach without sitting down at a beachfront restaurant. Go in the late afternoon when the grills are going and skip straight past the souvenir stalls near the entrance.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Verified through current travel blog write ups and Tripadvisor reviews confirming ongoing daily operation.",
+      "opener": false
+    },
+    {
+      "name": "Gijang Market",
+      "kind": "market",
+      "area": "Gijang-gun, Busan",
+      "why": "This is where Busan restaurants actually source their crab, so prices run lower than anywhere closer to the city center and the selection changes with the season. Arrive early for the widest choice and expect to haggle a little, since that is simply how the stalls operate.",
+      "tag": "MORNING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "morning",
+      "durationHours": 2,
+      "bookAhead": false,
+      "evidence": "Confirmed operating and unchanged in location through recent travel guides and the official Visit Busan page.",
+      "opener": false
+    },
+    {
+      "name": "Gaegeum Milmyeon",
+      "kind": "restaurant",
+      "area": "Seomyeon and Gaegeum-dong, Busanjin-gu",
+      "why": "Milmyeon is a Busan specific noodle rather than a regional version of naengmyeon, and this is one of the handful of shops locals actually argue about. Order the bibim style if you want the chewier, spicier version and the mul style if you would rather it arrive cold in broth.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Verified via current Tripadvisor and restaurant guru listings describing multiple still open branches this year.",
+      "opener": false
+    },
+    {
+      "name": "Choryang Milmyeon",
+      "kind": "restaurant",
+      "area": "near Busan Station, Dong-gu",
+      "why": "This branch sits close enough to the station that it works as a first or last meal in the city, which is exactly how most people end up finding it. The broth leans lighter than some of the more famous milmyeon shops, which is either the appeal or the drawback depending on what you came for.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed current address and hours through recent travel guide and restaurant directory listings this year.",
+      "opener": false
+    },
+    {
+      "name": "Dongnae Halmae Pajeon",
+      "kind": "restaurant",
+      "area": "Myeongnyun-dong, Dongnae-gu",
+      "why": "Dongnae pajeon is a thicker, more savory seafood pancake than the version most people know, and this restaurant is credited as the place that kept the recipe alive across generations. The sauce is red pepper paste and vinegar rather than the usual soy dip, which changes the dish more than you would expect.",
+      "tag": "RAINY DAY",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed through Visit Busan listing and hapskorea feature describing the restaurant across four generations.",
+      "opener": false
+    },
+    {
+      "name": "Haeundae Amso Galbijip",
+      "kind": "restaurant",
+      "area": "Jung-dong, Haeundae-gu",
+      "why": "This is the splurge grilled beef dinner near the beach that locals send visitors to rather than anything closer to the sand, and the potato noodle course after the meat is not optional in spirit even if it is on the menu. Expect a wait during peak dinner hours and book if you can.",
+      "tag": "BOOK AHEAD",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "splurge",
+      "timeOfDay": "evening",
+      "durationHours": 1.5,
+      "bookAhead": true,
+      "evidence": "Confirmed via current Tripadvisor listings and Korean travel blogs noting continued operation into this year.",
+      "opener": false
+    },
+    {
+      "name": "Geumsu Bokguk",
+      "kind": "restaurant",
+      "area": "Haeundae-gu",
+      "why": "Pufferfish soup sounds like the kind of thing you order once for the story, but this is the restaurant credited with introducing the dish to the country in the first place, which is why it earned a spot in the Michelin guide. Order the soup version before the stew if this is your first time with the fish.",
+      "tag": "RAINY DAY",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "any",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Verified via Michelin Guide South Korea listing and multiple current travel articles confirming ongoing service.",
+      "opener": false
+    },
+    {
+      "name": "Samjin Eomuk",
+      "kind": "shop",
+      "area": "Yeongdo-gu, near Bongnae Market",
+      "why": "This is Busan's oldest fish cake maker, and the shop still runs an observable production line beneath the counter so you can watch the cakes get made before you buy a box. The upstairs museum floor is worth the extra few minutes even if you only came for a snack.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed via Visit Busan listing and multiple current travel articles describing the working factory and museum.",
+      "opener": false
+    },
+    {
+      "name": "Millak Raw Fish Town",
+      "kind": "market",
+      "area": "Millak-dong, Suyeong-gu, north end of Gwangalli Beach",
+      "why": "Buy your fish on the ground floor and carry it upstairs to have it sliced and served with a beach view, which is the whole appeal over a normal sit down sashimi restaurant. Ask which floor has space before you commit to your fish, since the upper floors fill first on weekend evenings.",
+      "tag": "EVENING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "evening",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "evidence": "Confirmed operating via current travel guides and Visit Busan pages describing the ground floor market and dining.",
+      "opener": false
+    },
+    {
+      "name": "Momos Coffee",
+      "kind": "cafe",
+      "area": "Suyeong-gu main branch, with additional branches in Yeongdo and Haeundae",
+      "why": "This is the Busan coffee brand that actually wins international brewing competitions rather than just claiming to be specialty, and the main branch near the old hot spring station is where the roasting happens. Newer branches trade some of that workshop feel for a nicer view.",
+      "tag": "MORNING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "cheap",
+      "timeOfDay": "morning",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed current operating hours and branch locations through recent Tripadvisor and Visit Busan listings.",
+      "opener": false
+    },
+    {
+      "name": "Jeonpo Cafe Street",
+      "kind": "neighbourhood",
+      "area": "Jeonpo-dong, Busanjin-gu, near Seomyeon",
+      "why": "A former warehouse district turned into Busan's densest run of specialty cafes and dessert spots, which means the buildings themselves are half the reason to walk through even if you skip the coffee. Weekday visits are quieter, since weekends bring queues at the better known spots.",
+      "tag": "RAINY DAY",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food",
+        "photo"
+      ],
+      "durability": "stable",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "evidence": "Confirmed current through Visit Korea listing and recent blog coverage describing the street as still active.",
+      "opener": false
+    },
+    {
+      "name": "BIFF Square Ssiat Hotteok",
+      "kind": "restaurant",
+      "area": "Nampo-dong, Jung-gu",
+      "why": "The Busan version of hotteok stuffs the syrup pancake with sunflower and pumpkin seeds instead of leaving it plain, and the stall in BIFF Square is the one that shows up in every food documentary about the dish. Eat it standing at the counter rather than carrying it off, since it is best straight out of the oil.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 0.5,
+      "bookAhead": false,
+      "evidence": "Verified through Visit Korea and multiple current food blog accounts of the stall still operating in the square.",
+      "opener": false
+    },
+    {
+      "name": "Busan Chinatown and Texas Street",
+      "kind": "neighbourhood",
+      "area": "Choryang-dong, Dong-gu, opposite Busan Station",
+      "why": "Two adjoining strips with completely different histories sit side by side here, one built by Chinese traders when the port first opened and the other named for the American soldiers who used to pass through. Walk both rather than just one, since the contrast is the actual point of the visit.",
+      "tag": "RAINY DAY",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food",
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed current via Wanderlog and travel guide sources describing the adjoining districts near Busan Station.",
+      "opener": false
+    },
+    {
+      "name": "Seomyeon Dwaeji Gukbap Alley",
+      "kind": "neighbourhood",
+      "area": "Seomyeon-ro, Busanjin-gu",
+      "why": "An entire alley of shops selling the same pork and rice soup in slightly different styles, which makes it a good place to compare rather than commit to a single famous name. Go with an empty stomach and expect steam pouring out of every doorway before you even step inside.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed via current travel guru and hapskorea coverage describing the alley as an ongoing food destination.",
+      "opener": false
+    },
+    {
+      "name": "Songjeong Samdae Gukbap",
+      "kind": "restaurant",
+      "area": "Seomyeon food alley, Busanjin-gu, despite the name not Songjeong Beach",
+      "why": "The name points toward Songjeong Beach but the restaurant has always traded from the Seomyeon food alley, so do not go looking for it near the sand. Three generations of the same family have run it, and that continuity shows in how settled the menu feels.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed address and generational history through ktriptips and current travel guide listings this year.",
+      "opener": false
+    },
+    {
+      "name": "Ssangdungi Dwaeji Gukbap",
+      "kind": "restaurant",
+      "area": "Daeyeon-dong, Nam-gu, near Daeyeon Station",
+      "why": "This is arguably the single most popular pork soup restaurant in the city, popular enough that it opened a second branch nearby rather than expanding the original. The area is Daeyeon-dong in Nam-gu, not Seomyeon, despite how often it gets lumped in with the other gukbap spots there.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed correct Nam-gu location and second branch through wanderboat and tripadvisor listings this year.",
+      "opener": false
+    },
+    {
+      "name": "B and C Bakery",
+      "kind": "cafe",
+      "area": "Nampo-dong, Jung-gu, with a branch near Busan Station",
+      "why": "A Busan bakery brand old enough that the manju and cream puffs are still made the original way rather than updated for trend, and the injeolmi cream bread has become the thing people specifically travel here for. The upstairs floor doubles as a casual restaurant if you want more than a snack.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed current branches and menu through trazy and wanderlog listings describing ongoing daily operation.",
+      "opener": false
+    },
+    {
+      "name": "Igidae Coastal Walk",
+      "kind": "trail",
+      "area": "Nam-gu, from Igidae Dongsaengmal to Oryukdo Sunrise Park",
+      "why": "A coastal path over volcanic rock formations that feels far more remote than its location inside the city limits would suggest, with the skyline of Haeundae visible across the water for most of the walk. Start early if you want the quieter stretch near the sunrise park end before the crowds arrive.",
+      "tag": "MORNING",
+      "styles": [
+        "Nature"
+      ],
+      "hobbies": [
+        "hike",
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "free",
+      "timeOfDay": "morning",
+      "durationHours": 2.5,
+      "bookAhead": false,
+      "evidence": "Confirmed current trail condition and recent construction detour through alltrails reviews from this year.",
+      "opener": true
+    },
+    {
+      "name": "Taejongdae",
+      "kind": "park",
+      "area": "Yeongdo-gu, southern tip of Yeongdo Island",
+      "why": "Cliffs on three sides of a single point make this the most dramatic coastal park near the city center, and the small train around the loop means the distance is no excuse to skip it. The lighthouse at the far end dates back over a century and is worth the extra walk out.",
+      "tag": "FREE",
+      "styles": [
+        "Nature",
+        "With kids"
+      ],
+      "hobbies": [
+        "hike",
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "free",
+      "timeOfDay": "afternoon",
+      "durationHours": 2,
+      "bookAhead": false,
+      "evidence": "Confirmed current park operation and train service through tripadvisor and wikipedia sources this year.",
+      "opener": true
+    },
+    {
+      "name": "Haeundae Beach",
+      "kind": "sight",
+      "area": "Haeundae-gu",
+      "why": "This is the beach every Busan visit gets measured against, ringed by hotels and cafes rather than left wild, which is exactly the point if you want convenience over solitude. Go for a walk along the promenade even outside swimming season, since the crowd and the lights carry the place year round.",
+      "tag": "FREE",
+      "styles": [
+        "Nature",
+        "With kids"
+      ],
+      "hobbies": [
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "free",
+      "timeOfDay": "afternoon",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "evidence": "Confirmed current beach conditions and facilities through Visit Busan and recent traveler write ups this year.",
+      "opener": false
+    },
+    {
+      "name": "Gwangalli Beach",
+      "kind": "sight",
+      "area": "Suyeong-gu",
+      "why": "Shorter and calmer than Haeundae, with the lit up Gwangan Bridge as a backdrop that makes this the better evening beach rather than the better swimming one. Come for sunset and stay for the view once the bridge lights come on rather than treating it as a daytime destination.",
+      "tag": "EVENING",
+      "styles": [
+        "Nature"
+      ],
+      "hobbies": [
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "free",
+      "timeOfDay": "evening",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "evidence": "Confirmed current beach schedule and bridge lighting through Visit Busan and recent travel guide sources.",
+      "opener": true
+    },
+    {
+      "name": "Songdo Skywalk and Cable Car",
+      "kind": "experience",
+      "area": "Seo-gu, between Songdo Beach and Amnam Park",
+      "why": "The cable car crosses open water rather than land, which is what makes the short ride feel longer than it actually is, and the glass floor cabins are worth the upgrade if heights do not bother you. Pair it with the skywalk out over the water near the beach side station rather than doing just one or the other.",
+      "tag": "RAINY DAY",
+      "styles": [
+        "Nature",
+        "With kids"
+      ],
+      "hobbies": [
+        "photo"
+      ],
+      "durability": "stable",
+      "priceBand": "mid",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed current operation and ticketing through klook and visitbusanpass listings from this year.",
+      "opener": false
+    },
+    {
+      "name": "Oryukdo Skywalk",
+      "kind": "viewpoint",
+      "area": "Nam-gu, Oryukdo Sunrise Park",
+      "why": "A short glass floored platform out over a cliff edge rather than a long attraction, which is exactly why it works as a quick stop rather than a destination in itself. Wear shoe covers as required and go on a clear day, since the islands it is named for disappear in haze.",
+      "tag": "FREE",
+      "styles": [
+        "Nature",
+        "With kids"
+      ],
+      "hobbies": [
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "free",
+      "timeOfDay": "afternoon",
+      "durationHours": 0.5,
+      "bookAhead": false,
+      "evidence": "Confirmed free entry and current condition through tripadvisor and trip dot com listings this year.",
+      "opener": false
+    },
+    {
+      "name": "Beomeosa Forest Hike",
+      "kind": "trail",
+      "area": "Geumjeong-gu, slopes of Geumjeongsan",
+      "why": "The walk in through pine and wisteria forest is as much the point as the temple itself, which is one of the oldest and most important in the country. Go slowly rather than rushing to the fortress trail above it, since the temple grounds reward lingering.",
+      "tag": "MORNING",
+      "styles": [
+        "Nature",
+        "Museums"
+      ],
+      "hobbies": [
+        "hike",
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "free",
+      "timeOfDay": "morning",
+      "durationHours": 2,
+      "bookAhead": false,
+      "evidence": "Confirmed current access and temple operation through alltrails and recent travel blog accounts this year.",
+      "opener": false
+    },
+    {
+      "name": "Geumjeongsan Fortress Wall Hike",
+      "kind": "trail",
+      "area": "Geumjeong-gu, ridge above Beomeosa",
+      "why": "This is the largest mountain fortress wall in the country, built to defend the region and still walkable gate to gate along the ridge line above the city. Start from Beomeosa and finish at the cable car near the hot spring town if the full ridge feels like too much in one go.",
+      "tag": "FREE",
+      "styles": [
+        "Nature"
+      ],
+      "hobbies": [
+        "hike",
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "free",
+      "timeOfDay": "morning",
+      "durationHours": 4,
+      "bookAhead": false,
+      "evidence": "Confirmed current trail route and fortress condition through alltrails and recent hiking blog reports.",
+      "opener": false
+    },
+    {
+      "name": "Dadaepo Beach",
+      "kind": "sight",
+      "area": "Saha-gu, where the Nakdong River meets the sea",
+      "why": "The widest, flattest beach near the city and the best one for watching the sun actually set into the water rather than behind a hill, since it faces west instead of south. The fountain show at the entrance is a bonus rather than the reason to come.",
+      "tag": "EVENING",
+      "styles": [
+        "Nature",
+        "With kids"
+      ],
+      "hobbies": [
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "free",
+      "timeOfDay": "evening",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "evidence": "Confirmed current fountain schedule and beach access through Visit Busan and recent travel articles this year.",
+      "opener": false
+    },
+    {
+      "name": "Gyeongju Day Trip",
+      "kind": "day-trip",
+      "area": "Ancient Silla capital, reachable from Busan Station",
+      "why": "The high speed train makes this closer in practice than it looks on a map, though the historic core sits well outside the train station itself so plan on a local bus or taxi at the far end. Come for the burial mounds and the lake pavilion rather than trying to cover the whole ancient capital in a single day.",
+      "tag": "DAY TRIP",
+      "styles": [
+        "Nature",
+        "Museums"
+      ],
+      "hobbies": [
+        "hike",
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "any",
+      "durationHours": 6,
+      "bookAhead": false,
+      "evidence": "Confirmed current train schedule and travel time through trip dot com and korea trains listings this year.",
+      "opener": false
+    },
+    {
+      "name": "Tongyeong Day Trip",
+      "kind": "day-trip",
+      "area": "Coastal city west of Busan, reachable by intercity bus",
+      "why": "A working port city with a cable car and a cliffside village mural district rather than a manufactured tourist stop, and the express bus from the western terminal makes it a genuinely comfortable day out rather than a rushed one. Bring cash for the local market once you arrive.",
+      "tag": "DAY TRIP",
+      "styles": [
+        "Nature"
+      ],
+      "hobbies": [
+        "hike",
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "any",
+      "durationHours": 7,
+      "bookAhead": false,
+      "evidence": "Confirmed current bus schedule and travel time through rome2rio and seoul travel pass listings this year.",
+      "opener": false
+    },
+    {
+      "name": "Geoje Island Day Trip",
+      "kind": "day-trip",
+      "area": "Island south west of Busan, connected by bridge and tunnel",
+      "why": "Close enough that the express bus from the western terminal makes it feel like a long afternoon rather than a full expedition, and the coastline out toward Windy Hill is a different kind of scenery than anything inside the city. Rent a car for the day if you want to reach more than one corner of the island.",
+      "tag": "DAY TRIP",
+      "styles": [
+        "Nature"
+      ],
+      "hobbies": [
+        "hike",
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "any",
+      "durationHours": 6,
+      "bookAhead": false,
+      "evidence": "Confirmed current express bus travel time through creatrip and mileasia travel guides published this year.",
+      "opener": false
+    },
+    {
+      "name": "Haedong Yonggungsa",
+      "kind": "sight",
+      "area": "Gijang-gun, seaside near Songjeong",
+      "why": "Most temples in the country sit deep in the mountains, which makes this seaside version genuinely unusual rather than just scenic. Go at opening time for the quiet version of the place, since the steps down to the water get crowded fast once the tour buses arrive.",
+      "tag": "MORNING",
+      "styles": [
+        "Museums",
+        "Nature"
+      ],
+      "hobbies": [
+        "museums",
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "free",
+      "timeOfDay": "morning",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "evidence": "Confirmed current opening hours and access route through kkday and recent travel blog accounts this year.",
+      "opener": false
+    },
+    {
+      "name": "Busan Museum",
+      "kind": "museum",
+      "area": "Nam-gu, near UN Memorial Cemetery",
+      "why": "A straightforward, free run through the region's history from prehistory onward, which makes it a useful place to go before rather than after visiting the older sites around the city. It is not flashy, and that is fine, since the exhibits do the work rather than the building.",
+      "tag": "FREE",
+      "styles": [
+        "Museums"
+      ],
+      "hobbies": [
+        "museums"
+      ],
+      "durability": "institution",
+      "priceBand": "free",
+      "timeOfDay": "afternoon",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "evidence": "Confirmed free admission and current operation through tripadvisor listings and regional museum directories.",
+      "opener": false
+    },
+    {
+      "name": "Busan Modern and Contemporary History Museum",
+      "kind": "museum",
+      "area": "Jung-gu, former Bank of Korea building",
+      "why": "Housed in a colonial era bank building that is itself part of the exhibit, this museum covers the port city's history through occupation, war, and recovery with more nuance than the name suggests. Free entry and an audio tour make it an easy add to a Nampo dong afternoon.",
+      "tag": "FREE",
+      "styles": [
+        "Museums"
+      ],
+      "hobbies": [
+        "museums"
+      ],
+      "durability": "institution",
+      "priceBand": "free",
+      "timeOfDay": "afternoon",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "evidence": "Confirmed current exhibitions and free admission through hapskorea and official busan dot go dot kr releases.",
+      "opener": false
+    },
+    {
+      "name": "Gamcheon Culture Village",
+      "kind": "neighbourhood",
+      "area": "Saha-gu, hillside above Busan Harbor",
+      "why": "A former refugee settlement turned into a painted hillside village of narrow lanes and small galleries, which draws comparisons to Mediterranean towns even though the history behind it is much harder won. Go early or late in the day if you want the photographs without quite so many other people in them.",
+      "tag": "RAINY DAY",
+      "styles": [
+        "Museums",
+        "With kids"
+      ],
+      "hobbies": [
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "free",
+      "timeOfDay": "afternoon",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "evidence": "Confirmed current visitor conditions through recent tripadvisor reviews and travel blog accounts this year.",
+      "opener": true
+    },
+    {
+      "name": "UN Memorial Cemetery",
+      "kind": "sight",
+      "area": "Nam-gu, near Busan Museum",
+      "why": "The only cemetery of its kind anywhere, holding the graves of soldiers from many nations who died defending the country during the Korean War, and the grounds are kept with a quiet formality that most tourist sites do not attempt. Free to enter, and worth the couple of hours it asks for.",
+      "tag": "FREE",
+      "styles": [
+        "Museums"
+      ],
+      "hobbies": [
+        "museums",
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "free",
+      "timeOfDay": "afternoon",
+      "durationHours": 2,
+      "bookAhead": false,
+      "evidence": "Confirmed current free access and annual ceremony through stars and stripes and busan dot go dot kr sources.",
+      "opener": false
+    },
+    {
+      "name": "Dongnae Eupseong Fortress Site",
+      "kind": "sight",
+      "area": "Dongnae-gu",
+      "why": "A walled town site rebuilt after the fortress fell defending the city at the very start of the Japanese invasions centuries ago, and it sits quietly in the middle of a modern residential district rather than being cordoned off as a museum piece. Come for the gates rather than expecting an intact walled city.",
+      "tag": "FREE",
+      "styles": [
+        "Museums"
+      ],
+      "hobbies": [
+        "museums",
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "free",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed current restoration status through wikipedia and gpsmycity historical accounts of the fortress site.",
+      "opener": false
+    },
+    {
+      "name": "Busan Citizens Park",
+      "kind": "park",
+      "area": "Busanjin-gu, former military base site",
+      "why": "Built over what used to be a foreign army base, the park keeps a history center on the grounds so the site does not just erase what was there before it became green space. It is a genuinely large park for a dense city, with room to actually walk rather than just pass through.",
+      "tag": "FREE",
+      "styles": [
+        "Nature",
+        "With kids"
+      ],
+      "hobbies": [
+        "hike"
+      ],
+      "durability": "institution",
+      "priceBand": "free",
+      "timeOfDay": "morning",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "evidence": "Confirmed current park facilities and history center through wikipedia and hapskorea site descriptions.",
+      "opener": false
+    },
+    {
+      "name": "Busan Cinema Center",
+      "kind": "sight",
+      "area": "Centum City, Haeundae-gu",
+      "why": "The permanent home of the city's film festival, built with an enormous cantilevered roof that is as much the attraction as whatever is screening inside it. Visit outside festival season for the architecture alone, since the building is open and walkable year round.",
+      "tag": "RAINY DAY",
+      "styles": [
+        "Museums"
+      ],
+      "hobbies": [
+        "museums",
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "free",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed as the continuing main venue through official biff dot kr festival site details for the coming edition.",
+      "opener": false
+    },
+    {
+      "name": "Gwangalli Beach Bar Strip",
+      "kind": "neighbourhood",
+      "area": "Suyeong-gu, beachfront facing Gwangan Bridge",
+      "why": "Cocktail bars and craft beer spots line the sand here with floor to ceiling windows aimed at the lit up bridge, which makes this the beach to choose for a night out rather than a swim. Go for sunset and let the evening run long, since the strip only gets busier after dark.",
+      "tag": "EVENING",
+      "styles": [
+        "Nightlife"
+      ],
+      "hobbies": [],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "evening",
+      "durationHours": 2,
+      "bookAhead": false,
+      "evidence": "Confirmed current bar strip activity through korea times coverage and recent travel guide accounts this year.",
+      "opener": false
+    },
+    {
+      "name": "Seomyeon Pub and Club Street",
+      "kind": "neighbourhood",
+      "area": "Busanjin-gu, around Seomyeon Station",
+      "why": "This is the district that plays the same role in Busan that Hongdae plays in Seoul, a dense grid of clubs, karaoke rooms, and late night food stalls around the main station. Nothing much gets going before mid evening, so plan a late dinner rather than an early one.",
+      "tag": "LATE",
+      "styles": [
+        "Nightlife"
+      ],
+      "hobbies": [
+        "music"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "late",
+      "durationHours": 3,
+      "bookAhead": false,
+      "evidence": "Confirmed current venue lineup through evendo and wirelessgate nightlife guides published this year.",
+      "opener": true
+    },
+    {
+      "name": "Kyungsung and Pukyong University Nightlife",
+      "kind": "neighbourhood",
+      "area": "Nam-gu, around Kyungsung University Pukyong National University Station",
+      "why": "Three universities packed close together means a nightlife district built for students rather than tourists, cheaper and less polished than Seomyeon or Haeundae but with more live music tucked into basements. Weekend nights are when it actually fills up, so a weekday visit will feel much quieter.",
+      "tag": "CHEAP",
+      "styles": [
+        "Nightlife"
+      ],
+      "hobbies": [
+        "music"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "late",
+      "durationHours": 2.5,
+      "bookAhead": false,
+      "evidence": "Confirmed current venue mix through tcb atlas and trazy district guides describing the area this year.",
+      "opener": false
+    },
+    {
+      "name": "Haeundae Nightlife Strip",
+      "kind": "neighbourhood",
+      "area": "Gunam-ro, Haeundae-gu",
+      "why": "The pedestrian road behind the beach fills with restaurants, bars, and lounges once the sun goes down, and the scene here leans more toward tourists and expats than the university districts do. New lounge venues keep opening along it each season, so ask around for whatever is currently drawing the crowd.",
+      "tag": "EVENING",
+      "styles": [
+        "Nightlife"
+      ],
+      "hobbies": [],
+      "durability": "stable",
+      "priceBand": "mid",
+      "timeOfDay": "evening",
+      "durationHours": 2,
+      "bookAhead": false,
+      "evidence": "Confirmed current venue openings through korea times coverage of the district published this year.",
+      "opener": false
+    },
+    {
+      "name": "Club Monk",
+      "kind": "bar",
+      "area": "Kyungsung University area, Nam-gu",
+      "why": "A basement jazz club named after Thelonious Monk that has been running live sets nearly every night since the late nineteen nineties, which makes it one of the genuine long timers in the university district. Rock and Latin nights occasionally break up the jazz program, so check what is on before you go.",
+      "tag": "LATE",
+      "styles": [
+        "Nightlife"
+      ],
+      "hobbies": [
+        "music"
+      ],
+      "durability": "stable",
+      "priceBand": "mid",
+      "timeOfDay": "late",
+      "durationHours": 2,
+      "bookAhead": false,
+      "evidence": "Confirmed continued operation through trazy listings and korea times coverage of long running Busan music venues.",
+      "opener": false
+    },
+    {
+      "name": "Fuzzy Navel",
+      "kind": "bar",
+      "area": "Haeundae Beach front, Haeundae-gu",
+      "why": "A long running expat friendly bar right on the sand that has kept its regulars through a menu refresh toward more local flavors, sports on the screens, and a terrace view most beachfront bars charge more for. It is the easy default when you want a drink without overthinking where to go.",
+      "tag": "EVENING",
+      "styles": [
+        "Nightlife"
+      ],
+      "hobbies": [],
+      "durability": "stable",
+      "priceBand": "mid",
+      "timeOfDay": "evening",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "evidence": "Confirmed current menu and terrace operation through evendo and tripadvisor reviews from this year.",
+      "opener": false
+    },
+    {
+      "name": "Vinyl Underground",
+      "kind": "bar",
+      "area": "Kyungsung University area, Nam-gu",
+      "why": "A basement live music bar open since the early two thousands, which puts it among the longest continuously running venues in the city, with a rotating mix of rock, jazz, and hip hop on weekend nights. Go on a weekend rather than a weekday, since that is when the bookings actually happen.",
+      "tag": "LATE",
+      "styles": [
+        "Nightlife"
+      ],
+      "hobbies": [
+        "music"
+      ],
+      "durability": "stable",
+      "priceBand": "mid",
+      "timeOfDay": "late",
+      "durationHours": 2,
+      "bookAhead": false,
+      "evidence": "Confirmed as one of the city's longest running live venues through wanderlog and culture trip coverage this year.",
+      "opener": false
+    },
+    {
+      "name": "Spa Land Centum City",
+      "kind": "experience",
+      "area": "Haeundae-gu, inside Shinsegae Centum City",
+      "why": "A jjimjilbang built at department store scale, with dozens of themed saunas and genuine hot spring water pumped up from deep underground rather than just heated tap water. Set aside a half day rather than an hour, since the point is to move slowly between rooms rather than rush through.",
+      "tag": "RAINY DAY",
+      "styles": [
+        "With kids"
+      ],
+      "hobbies": [
+        "spa"
+      ],
+      "durability": "stable",
+      "priceBand": "splurge",
+      "timeOfDay": "any",
+      "durationHours": 3,
+      "bookAhead": false,
+      "evidence": "Confirmed current admission pricing and operating hours through klook and headout ticketing pages this year.",
+      "opener": false
+    },
+    {
+      "name": "Gijang Haenyeo Village",
+      "kind": "experience",
+      "area": "Daebyeon-ri, Gijang-gun",
+      "why": "Women divers have sold their catch straight off the boats here for half a century, and the restaurants lining the port grew out of what used to be plastic tubs at the water's edge. Point at what looks freshest rather than ordering off a fixed menu, since that is closer to how the place actually works.",
+      "tag": "MORNING",
+      "styles": [
+        "Food first",
+        "Nature"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "mid",
+      "timeOfDay": "morning",
+      "durationHours": 2,
+      "bookAhead": false,
+      "evidence": "Confirmed continued half century operation through korea times and south china morning post features this year.",
+      "opener": false
+    },
+    {
+      "name": "Taejongdae Cruise",
+      "kind": "experience",
+      "area": "Departs near Jagalchi, loops past Songdo and Taejongdae",
+      "why": "A short loop past the cliffs and lighthouse at Taejongdae from the water rather than the clifftop path, which shows the rock formations from an angle the walking trail cannot match. Check the schedule before you go, since sailings are reduced in winter and the boat does not run on its weekly rest day.",
+      "tag": "RAINY DAY",
+      "styles": [
+        "Nature"
+      ],
+      "hobbies": [
+        "photo"
+      ],
+      "durability": "stable",
+      "priceBand": "mid",
+      "timeOfDay": "afternoon",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "evidence": "Confirmed current sailing schedule and route through seoulknows and visit busan cruise listings this year.",
+      "opener": false
+    },
+    {
+      "name": "Beomeosa Temple Stay",
+      "kind": "experience",
+      "area": "Geumjeong-gu, Beomeosa Temple grounds",
+      "why": "An overnight program of meditation, a traditional service, and forest walks at one of the country's most important temples, offered only on select weekend nights rather than as a daily drop in option. A reduced program exists specifically for visitors from outside the country, so ask about it directly when you book.",
+      "tag": "BOOK AHEAD",
+      "styles": [
+        "Museums",
+        "Nature"
+      ],
+      "hobbies": [
+        "museums"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "evening",
+      "durationHours": 16,
+      "bookAhead": true,
+      "evidence": "Confirmed current program structure and foreigner rate through nickkembel travel blog and ciee accounts this year.",
+      "opener": false
+    },
+    {
+      "name": "Haeundae Mipo to Oryukdo Ferry Cruise",
+      "kind": "experience",
+      "area": "Departs from Mipo, Haeundae-gu",
+      "why": "A short sightseeing run out past the six rocky islets that gave Busan its most recognizable postcard image, with a second nightly version that swaps the islands for a floodlit bridge instead. Go for the sunset departure if you want both the islands and the evening light in the same trip.",
+      "tag": "EVENING",
+      "styles": [
+        "Nature",
+        "With kids"
+      ],
+      "hobbies": [
+        "photo"
+      ],
+      "durability": "stable",
+      "priceBand": "mid",
+      "timeOfDay": "evening",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed current ferry schedule and route through koreatodo and busan for ninety one days travel accounts.",
+      "opener": false
+    },
+    {
+      "name": "Bupyeong Jokbal Alley",
+      "kind": "neighbourhood",
+      "area": "Bupyeong-dong, Jung-gu, beside Gukje Market",
+      "why": "This is where Busan's chilled pig trotter salad was invented, not just another place that happens to serve it. Order the version tossed with mustard and vegetables rather than the plain sliced style you can get anywhere.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "evening",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "evidence": "Verified through Korean tourism board and market history writeups describing the alley's decades old trotter salad specialty.",
+      "opener": false
+    },
+    {
+      "name": "Hapcheon Gukbapjip",
+      "kind": "restaurant",
+      "area": "Yongho-dong, Nam-gu",
+      "why": "A Michelin Bib Gourmand pick that still feels like a neighbourhood canteen full of regulars rather than a destination restaurant. The kitchen's whole approach is stripping any gamey edge from the pork so the broth reads clean instead of heavy.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed via the Michelin Guide Busan listing plus independent Korean dining review sites showing current hours and status.",
+      "opener": false
+    },
+    {
+      "name": "60-Year Traditional Grandma's Gukbap",
+      "kind": "restaurant",
+      "area": "Beomil-dong, Dong-gu, near Beomil Station",
+      "why": "Locals call this narrow alley the gukbap mecca and this is the shop that gave it the reputation, running since not long after the war. The broth stays surprisingly clear rather than milky, so you can see the bottom of the bowl and still taste how deep the flavour goes.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Verified through a regional cultural archive entry and Korean food media documenting the shop's founding era and clear broth style.",
+      "opener": false
+    },
+    {
+      "name": "Gukje Milmyeon",
+      "kind": "restaurant",
+      "area": "Yeonje-gu, near Gyodae Station",
+      "why": "One of the three shops locals actually mean when they argue about Busan's best milmyeon, and the only one of that original trio still trading at its own name and address. The beef broth runs deeper than the icier versions tourists usually get pointed toward.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed through multiple Korean dining aggregator listings and blog reviews citing its long run at the same address.",
+      "opener": false
+    },
+    {
+      "name": "Naeho Naengmyeon",
+      "kind": "restaurant",
+      "area": "Uam-dong, Nam-gu",
+      "why": "Refugees from the north reopened their noodle shop here after the war and this is now one of the oldest running restaurants in the country, credited as the place that first sold milmyeon at all. Order the bibim style if you want to see why Busan claims this dish as its own rather than just a wartime cousin of Pyongyang naengmyeon.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Verified through Wikipedia, a Korean newspaper long running restaurant feature, and city government tourism writeups on its founding history.",
+      "opener": false
+    },
+    {
+      "name": "Mido Eomuk",
+      "kind": "shop",
+      "area": "Bupyeong Kkangtong Market, Jung-gu",
+      "why": "The queue at this counter has long outlasted whichever trend was popular that year, and it is usually the longest line in the whole market. Try the grilled or steamed styles here rather than only the fried version most stalls default to.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed via Korean lifestyle magazine coverage and market history writeups naming it among Busan's oldest fish cake makers.",
+      "opener": false
+    },
+    {
+      "name": "Goraesa Eomuk Bujeon Main Branch",
+      "kind": "shop",
+      "area": "Bujeon Market, Busanjin-gu, Seomyeon",
+      "why": "This company has been at the fish cake business since well before it became a tourist souvenir, and the flagship store now doubles as a small history exhibit and cafe. Go for the version made without flour filler if you want to taste what set it apart from cheaper competitors.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Verified through Korean dining platforms and the company's own long operating history reported in local business coverage.",
+      "opener": false
+    },
+    {
+      "name": "Busan Myeongmul Hoetjip",
+      "kind": "restaurant",
+      "area": "Jagalchi Market, Jung-gu",
+      "why": "This shop has been slicing fish at Jagalchi since well before the market became a tourist stop, and it only works with large flounder and sea bream rather than whatever is cheapest that morning. The set meal walks you through several courses instead of just a plate of raw fish and a side of soup.",
+      "tag": "MORNING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "morning",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "evidence": "Confirmed through Korean dining aggregator profiles and reviews citing its long decades of continuous operation at Jagalchi.",
+      "opener": false
+    },
+    {
+      "name": "Baekgudang Bakery",
+      "kind": "cafe",
+      "area": "Jungang-dong, Jung-gu, near the 40 Steps",
+      "why": "This is the oldest bakery in the city and the one Busan's own tourism office points to first when naming its heritage bread shops. The corn filled croissant bread is the thing regulars actually queue for, not the fancier looking pastries up front.",
+      "tag": "MORNING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "morning",
+      "durationHours": 0.5,
+      "bookAhead": false,
+      "evidence": "Confirmed via Busan city government tourism articles and dining platforms naming it the city's oldest operating bakery.",
+      "opener": false
+    },
+    {
+      "name": "Sinbalwon",
+      "kind": "shop",
+      "area": "Choryang-dong, Dong-gu, at the entrance to Chinatown near Busan Station",
+      "why": "Three generations of the same Chinese descended family have run this counter at the edge of Chinatown, selling dumplings and old style buns rather than the noodle dishes the neighbourhood is usually known for. The meat dumplings are the reason people wait outside before it even opens.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Verified through Korean dining platforms and blog reviews confirming current hours and its multi generation family history.",
+      "opener": false
+    },
+    {
+      "name": "Wonjo Dongnae Pajeon",
+      "kind": "restaurant",
+      "area": "Near the Dongnae-gu Office, Dongnae-gu",
+      "why": "A big zelkova tree out front has marked this spot for as long as anyone can remember, and it claims the original recipe for the thick, seafood heavy pancake the district is named for. Come hungry since a single order here easily covers a table of four.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "mid",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed through Korean encyclopedia entries and dining site listings describing its landmark tree and original recipe claim.",
+      "opener": false
+    },
+    {
+      "name": "Somunnan Dongnae Pajeon",
+      "kind": "restaurant",
+      "area": "In front of Geumgang Park, Dongnae-gu",
+      "why": "This one built its name on national television rather than word of mouth alone, piling squid, shrimp and mussels into the batter alongside the usual pork and egg. Dip each bite in the vinegar chili sauce rather than eating it plain the way newcomers often do.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "mid",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Verified through Korean cooking show references and independent dining review coverage of its Geumgang Park location.",
+      "opener": false
+    },
+    {
+      "name": "Brown Hands Baekje Cafe",
+      "kind": "cafe",
+      "area": "Choryang-dong, Dong-gu, near Busan Station",
+      "why": "The building started life as Busan's first modern private hospital before cycling through a restaurant, a Japanese officer's residence, a consulate and a wedding hall, and it still carries the scars of a fire from decades ago. Sit on the ground floor under the old arched windows rather than treating it as just another photogenic coffee stop.",
+      "tag": "RAINY DAY",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food",
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed through Busan city government heritage articles describing the registered cultural property building and its history.",
+      "opener": false
+    },
+    {
+      "name": "OPS Bakery",
+      "kind": "cafe",
+      "area": "Namcheon-dong, Suyeong-gu, with a Haeundae branch",
+      "why": "Locals rank this alongside the city's oldest bakeries even though it started decades later, mostly because the founder refused to use frozen dough on principle. The cream filled pastries are the reason people carry boxes of this home rather than the plainer breads at the front counter.",
+      "tag": "MORNING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "mid",
+      "timeOfDay": "morning",
+      "durationHours": 0.5,
+      "bookAhead": false,
+      "evidence": "Verified through Busan city government bakery features and a regional encyclopedia entry on the founder and opening date.",
+      "opener": false
+    },
+    {
+      "name": "Namcheon-dong Bread Village",
+      "kind": "neighbourhood",
+      "area": "Namcheon-dong, Suyeong-gu, near Gwangalli Beach",
+      "why": "Locals nicknamed this a bread village after independent bakeries kept opening in the alleys behind the cherry blossom street until it became a genuine pilgrimage stop. Wander past the newer shops to find the old neighbourhood bakeries that were feeding this block long before anyone coined the nickname.",
+      "tag": "MORNING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "cheap",
+      "timeOfDay": "morning",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "evidence": "Confirmed through Busan district government bakery maps and independent travel writeups describing the neighbourhood's bakery density.",
+      "opener": false
+    },
+    {
+      "name": "Wonjo Bibim Dangmyeon",
+      "kind": "restaurant",
+      "area": "Gukje Market food alley, Jung-gu",
+      "why": "War refugee traders in this market once ate this cheap glass noodle dish to get through the day, and this stall carries that history rather than treating it as just another market snack. Ask for it extra spicy the way the original recipe was seasoned.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 0.5,
+      "bookAhead": false,
+      "evidence": "Verified through Korean dining platforms and a cultural archive story describing the dish's wartime market origins.",
+      "opener": false
+    },
+    {
+      "name": "18-Beon Wandang",
+      "kind": "restaurant",
+      "area": "Bosu-dong, Jung-gu",
+      "why": "A returnee from Japan started selling this dish from a food cart near the old bridge after liberation, and this family run counter says it is the reason wonton soup exists as a Busan specialty at all. The wrappers are rolled thin enough that you can see the filling through them, unlike the thicker dumplings served elsewhere.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed through a regional cultural archive entry and multiple Korean dining sites describing its founding story and current branches.",
+      "opener": false
+    },
+    {
+      "name": "Jagalchi Yanggopchang Alley",
+      "kind": "neighbourhood",
+      "area": "Near Jagalchi Station Exit 10, Jung-gu",
+      "why": "Grilled tripe shops have lined up here for so long that the subway exit itself opens straight onto the alley. Pick a spot doing charcoal grilling over a gas burner if you want the smokier version regulars actually prefer.",
+      "tag": "EVENING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "evening",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "evidence": "Verified through Korean tourism site descriptions of the alley's location and long standing concentration of tripe restaurants.",
+      "opener": false
+    },
+    {
+      "name": "Jobang Nakji Alley",
+      "kind": "restaurant",
+      "area": "Beomil-dong, Dong-gu",
+      "why": "Textile factory workers ate this style of stir fried octopus in front of the old mill here for decades, which is why locals still call the dish by the factory's nickname rather than its plain name. This particular grandmother's shop is credited as the one that started the whole alley, and it skips the usual gochujang for a milder chili base.",
+      "tag": "EVENING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "evening",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed through a regional cultural archive story documenting the dish's industrial origin and this shop's founding role.",
+      "opener": false
+    },
+    {
+      "name": "Wonhyangjae",
+      "kind": "restaurant",
+      "area": "Choryang-dong Chinatown, Dong-gu",
+      "why": "This overseas Chinese family has been frying the same dry style black bean noodles next door to Chinatown's dumpling institution for longer than most of the neighbourhood's newer restaurants have existed. Order it with the crisped fried egg on top the way regulars do rather than plain.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed through Korean dining aggregator listings citing its long decades of operation next to Sinbalwon in Chinatown.",
+      "opener": false
+    },
+    {
+      "name": "Bupyeong Market Porridge Alley",
+      "kind": "market",
+      "area": "Bupyeong-dong, Jung-gu, within Bupyeong Market",
+      "why": "Vendors here started ladling out cheap porridge to feed hungry refugees during the war and never really stopped, so the alley now spans everything from pumpkin and mung bean porridge to abalone versions for special occasions. It sits inside the same market as the more famous fish cake and canned goods stalls but pulls an older, quieter crowd.",
+      "tag": "MORNING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "morning",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Verified through a regional cultural archive entry and a Korean newspaper market feature on the porridge alley's wartime origins.",
+      "opener": false
+    },
+    {
+      "name": "Suyeong Dwaeji Gukbap",
+      "kind": "restaurant",
+      "area": "Suyeong-gu, near Suyeong Station and Gwangan Beach",
+      "why": "Most Busan gukbap arguments split between clear broth and milky broth camps, and this is the shop locals point to as the standard bearer for the milky style. The leg bones get simmered for hours until the smell disappears entirely, which is the whole point of doing it this way.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed through a television food show feature and Korean dining platform listings showing recent operating status.",
+      "opener": false
+    },
+    {
+      "name": "Yeonhap Hoetjip",
+      "kind": "restaurant",
+      "area": "Namcheon-dong, Suyeong-gu",
+      "why": "Three generations in, this family run counter still slices its raw fish lengthwise into long strands meant to be eaten like noodles rather than the usual flat cuts. Call ahead since the small room fills up even on weekdays and they age each fish for half a day before it reaches the table.",
+      "tag": "BOOK AHEAD",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "evening",
+      "durationHours": 1.5,
+      "bookAhead": true,
+      "evidence": "Verified through Korean dining platforms listing current phone reservation requirements and its multi generation family history.",
+      "opener": false
+    },
+    {
+      "name": "1969 Buwondong Kalguksu",
+      "kind": "restaurant",
+      "area": "Jung-gu, at the corner where Jagalchi Market meets Gukje Market",
+      "why": "A recent Michelin Guide Busan selection sitting right at the seam between the city's two most famous markets, known for handmade noodles and a broth built from whatever oysters, mussels and clams looked best that morning. It trades on the same neighbourhood energy as its market neighbours rather than dressing itself up as fine dining.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed through the Michelin Guide's own Busan region restaurant listing and independent Korean dining site reviews.",
+      "opener": false
+    },
+    {
+      "name": "Geumjeongsanseong Makgeolli Village",
+      "kind": "restaurant",
+      "area": "Geumseong-dong, Geumjeong-gu, inside the Geumjeongsanseong fortress walls",
+      "why": "Fortress builders centuries ago drank this cloudy rice wine to get through the labour, and the village brewery up on the mountain still foot treads the fermentation starter the old way rather than using modern shortcuts. Pair a bowl with the local grilled goat rather than treating it as just a drink to bring home.",
+      "tag": "DAY TRIP",
+      "styles": [
+        "Food first",
+        "Nature"
+      ],
+      "hobbies": [
+        "food",
+        "hike"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "afternoon",
+      "durationHours": 2,
+      "bookAhead": false,
+      "evidence": "Confirmed through a regional cultural encyclopedia entry and Busan tourism board articles on the fortress village brewery's history.",
+      "opener": false
+    },
+    {
+      "name": "Chowon Bokguk",
+      "kind": "restaurant",
+      "area": "Daeyeon-dong, Nam-gu, near Kyungsung University",
+      "why": "This pufferfish soup restaurant is infamous nationally as the site of a wiretapped political scandal from the early nineties, which briefly made it the most talked about restaurant in the country. Order the soup the traditional way, plain and clear, rather than the spicier stew version some newer shops push.",
+      "tag": "MORNING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "morning",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Verified through a Korean encyclopedia entry on the scandal and current dining platform listings confirming ongoing operation.",
+      "opener": false
+    },
+    {
+      "name": "Daeseong Milmyeon",
+      "kind": "restaurant",
+      "area": "Bosu-dong, Jung-gu",
+      "why": "This shop has quietly served both milmyeon and cold buckwheat noodles from the same small counter for decades, without ever chasing the fame of the bigger name milmyeon houses across town. It has turned up on a Korean television show about masters of their craft more than once, which is usually how outsiders first hear about it.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "cheap",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed through Korean dining platforms and a television feature citing its long decades of continuous operation.",
+      "opener": false
+    },
+    {
+      "name": "BIFF Square Theater District",
+      "kind": "neighbourhood",
+      "area": "Nampo-dong, Jung-gu",
+      "why": "Theatres started clustering here not long after liberation and the district lent its name to the city's film festival once that festival began, though the big premieres later moved out to the newer Haeundae venue. What is left is a walkable strip of handprint plaques from visiting filmmakers, old cinema fronts and the street food stalls that have always fed the crowds between screenings.",
+      "tag": "EVENING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food",
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "evening",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "evidence": "Verified through Busan city government cultural heritage articles describing the district's theatre history and current street life.",
+      "opener": false
+    },
+    {
+      "name": "Busan Sea Festival Beaches",
+      "kind": "experience",
+      "area": "Across Haeundae, Gwangalli, Dadaepo, Songdo and Songjeong beaches",
+      "why": "Every summer the city spreads a run of beach parties, pool events and evening shows across its five main beaches, with Haeundae drawing the daytime crowd and Gwangalli taking over after dark. Treat it as a season rather than a single date, since the exact program shifts from year to year.",
+      "tag": "FREE",
+      "styles": [
+        "Food first",
+        "Nightlife"
+      ],
+      "hobbies": [
+        "food",
+        "music"
+      ],
+      "durability": "stable",
+      "priceBand": "free",
+      "timeOfDay": "evening",
+      "durationHours": 3,
+      "bookAhead": false,
+      "evidence": "Confirmed through Busan city government press releases and tourism board pages describing the recurring summer beach festival.",
+      "opener": false
+    },
+    {
+      "name": "Daebyeon Port Anchovy Season",
+      "kind": "market",
+      "area": "Daebyeon Port, Gijang-eup, Gijang-gun",
+      "why": "This working port turns into the country's biggest stage for fresh anchovy in spring, when boats haul in the catch and the harbourfront fills with free tastings and flash auctions. It is worth timing a visit for that stretch of the calendar rather than assuming any given day will have the same energy.",
+      "tag": "DAY TRIP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "free",
+      "timeOfDay": "morning",
+      "durationHours": 2,
+      "bookAhead": false,
+      "evidence": "Verified through Gijang county government festival pages describing the annual spring anchovy season at Daebyeon Port.",
+      "opener": false
+    }
+  ],
+  "coverage": {
+    "byStyle": {
+      "Food first": 51,
+      "Nature": 19,
+      "Museums": 10,
+      "Nightlife": 8,
+      "With kids": 9,
+      "no style chip": 0
+    },
+    "byPriceBand": {
+      "free": 18,
+      "cheap": 37,
+      "mid": 25,
+      "splurge": 2
+    },
+    "byDurability": {
+      "institution": 58,
+      "stable": 24,
+      "fragile": 0
+    },
+    "byKind": {
+      "market": 8,
+      "restaurant": 25,
+      "shop": 4,
+      "cafe": 5,
+      "neighbourhood": 12,
+      "trail": 3,
+      "park": 2,
+      "sight": 7,
+      "experience": 7,
+      "viewpoint": 1,
+      "day-trip": 3,
+      "museum": 2,
+      "bar": 3
+    },
+    "byTimeOfDay": {
+      "morning": 16,
+      "afternoon": 41,
+      "evening": 16,
+      "any": 5,
+      "late": 4
+    },
+    "byTag": {
+      "MORNING": 13,
+      "EVENING": 11,
+      "LATE": 3,
+      "FREE": 10,
+      "BOOK AHEAD": 3,
+      "RAINY DAY": 10,
+      "DAY TRIP": 5,
+      "CHEAP": 27
+    },
+    "openers": 6,
+    "bookAhead": 3,
+    "total": 82
+  },
+  "thin": [
+    "Nightlife landed at eight entries rather than the eight to twelve target, since further candidates such as Thursday Party or Wolfhound could not be verified beyond thin aggregator blurbs with enough independent confirmation to grade their track record honestly.",
+    "Experiences landed at seven entries rather than the eight to twelve target, since a diving or fishing village experience beyond the Gijang haenyeo dining format and a second reputable market cooking or food tour operator with a genuine multi year track record could not be verified within the search budget."
+  ],
+  "dropped_note": "Busan Museum of Modern Art was dropped after verification showed it closed for a multi year renovation with a planned reopening only in the fall of this year, so current status could not be confirmed as trading; a specific market cooking and food tour product led by a single named guide was dropped since no independent source confirmed a durable business behind it beyond one tour listing; Galmaetgil trail was folded into the Igidae Coastal Walk entry rather than listed separately since its coastal section five is the same physical trail; a newly opened Gwangalli bar was dropped as too young to grade honestly. In this food expansion pass, Busan style flat dumplings were skipped entirely after verification showed the dish is no longer sold anywhere in the city despite historical fame; a claimed Busan gwamegi dried fish tradition was skipped since search results consistently tie that specialty to Pohang rather than Busan; a specific old fried chicken shop and several agujjim monkfish stew candidates were skipped since only thin rating aggregator pages, not independent confirmation of a durable multi year track record, could be found; Bupyeong Market yukhoe raw beef alley was searched for but could not be independently confirmed to exist as a named institution, so it was left out; a specific yukhoe alley and a second ssiat hotteok vendor beyond the existing BIFF Square entry were skipped since the named candidates all clustered in the same block already covered by that entry rather than offering a genuinely distinct location."
+}

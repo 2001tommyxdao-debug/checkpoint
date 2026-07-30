@@ -1,0 +1,48 @@
+{
+  "city": "Mexico City",
+  "checkedOn": "2026-07-29",
+  "hotels": [
+    {
+      "name": "Las Alcobas",
+      "area": "Polanco",
+      "priceBand": "luxury",
+      "why": "Relais & Châteaux property on Presidente Masaryk with rooftop dining in the embassy district.",
+      "bookAhead": false
+    },
+    {
+      "name": "Ignacia Guest House",
+      "area": "Roma Norte",
+      "priceBand": "luxury",
+      "why": "Colorful nine-suite mansion, an intimate alternative to the big luxury chains.",
+      "bookAhead": true
+    },
+    {
+      "name": "Círculo Mexicano",
+      "area": "Centro Histórico",
+      "priceBand": "mid",
+      "why": "Converted 19th-century building blocks from the Zócalo, minimalist design with a rooftop terrace.",
+      "bookAhead": false
+    },
+    {
+      "name": "Hotel Carlota",
+      "area": "Juárez",
+      "priceBand": "mid",
+      "why": "Midcentury-modern pool bar popular with a design crowd, walkable to Roma and Condesa.",
+      "bookAhead": false
+    },
+    {
+      "name": "Hotel Bonn",
+      "area": "Zona Rosa",
+      "priceBand": "budget",
+      "why": "Straightforward 4-star with a jacuzzi and housekeeping at a low nightly rate.",
+      "bookAhead": false
+    },
+    {
+      "name": "Hotel Novo Coopa",
+      "area": "Coapa",
+      "priceBand": "budget",
+      "why": "No-frills budget pick near Galerias Coapa for value-focused stays.",
+      "bookAhead": false
+    }
+  ]
+}

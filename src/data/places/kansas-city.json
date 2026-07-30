@@ -1,0 +1,1097 @@
+{
+  "city": "Kansas City",
+  "country": "United States",
+  "checkedOn": "2026-07-29",
+  "entries": [
+    {
+      "name": "Arthur Bryant's Barbeque",
+      "kind": "restaurant",
+      "area": "East Side, near downtown",
+      "why": "This is the original counter where Kansas City barbecue built its reputation, and I still send visitors to the same East Side room rather than newer outposts trading on the name after other branded locations closed. Order the burnt ends and eat standing at the counter if you want the full effect.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "any",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Verified through recent restaurant review listings and the restaurant's own site confirming the original Brooklyn Avenue location remains open while other branded locations have closed.",
+      "opener": true
+    },
+    {
+      "name": "Gates Bar-B-Q",
+      "kind": "restaurant",
+      "area": "Midtown",
+      "why": "Gates built its name on the ritual greeting shouted the moment you walk in, and the family still runs several counters around town rather than just one flagship. I go for the sauce heat that other Kansas City spots tend to play safer with.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "any",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed current Kansas City, Missouri locations and hours through restaurant review aggregators and the company's own locations page.",
+      "opener": false
+    },
+    {
+      "name": "Fiorella's Jack Stack Barbecue",
+      "kind": "restaurant",
+      "area": "Crossroads Arts District",
+      "why": "Jack Stack treats barbecue as a sit down dinner with tablecloths and a wine list, which sets it apart from the counter service places across town. The Freight House location inside the old railroad building gives the smoked meat a proper stage.",
+      "tag": "BOOK AHEAD",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "evening",
+      "durationHours": 1.5,
+      "bookAhead": true,
+      "evidence": "Confirmed open locations including the Freight House and Country Club Plaza sites through review sites and the restaurant's own location listings.",
+      "opener": false
+    },
+    {
+      "name": "LC's Bar-B-Q",
+      "kind": "restaurant",
+      "area": "East Side",
+      "why": "LC's keeps to one modest room on the east side rather than chasing the chain expansion some of its rivals took on. The burnt ends here have a devoted following that rarely shows up on out of town best of lists.",
+      "tag": "CHEAP",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "any",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed current hours and operating status through recent restaurant review platforms and the restaurant's own website.",
+      "opener": false
+    },
+    {
+      "name": "Q39",
+      "kind": "restaurant",
+      "area": "Midtown",
+      "why": "This place came along later than the old guard barbecue counters, and the wood fire grill work alongside the smoker gives the menu range the classic joints do not chase. Reserve ahead since the midtown room fills fast on weekend nights.",
+      "tag": "BOOK AHEAD",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "mid",
+      "timeOfDay": "evening",
+      "durationHours": 1.5,
+      "bookAhead": true,
+      "evidence": "Confirmed current midtown location, hours, and reservation policy through the restaurant's own site and recent listings.",
+      "opener": false
+    },
+    {
+      "name": "Stroud's Oak Ridge Manor",
+      "kind": "restaurant",
+      "area": "Northland",
+      "why": "The older Stroud's locations closed over the years, so the Oak Ridge Manor room built inside a restored log cabin in the Northland is the one still carrying the pan fried chicken tradition forward. Skip the boneless options and order it the old way, on the bone with pan gravy.",
+      "tag": "EVENING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "evening",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "evidence": "Confirmed the Oak Ridge Manor location remains operating through recent restaurant listings after other Stroud's locations closed.",
+      "opener": false
+    },
+    {
+      "name": "Golden Ox",
+      "kind": "restaurant",
+      "area": "West Bottoms",
+      "why": "The Golden Ox closed for several years after the stockyards trade dried up, then reopened under new owners inside the same Livestock Exchange Building room. I like knowing the steak comes from the same address that fed generations of cattle traders, not a themed replica somewhere else.",
+      "tag": "BOOK AHEAD",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "splurge",
+      "timeOfDay": "evening",
+      "durationHours": 2,
+      "bookAhead": true,
+      "evidence": "Confirmed the restaurant's closure and later reopening under new ownership through local food journalism and the restaurant's own history page.",
+      "opener": false
+    },
+    {
+      "name": "Town Topic",
+      "kind": "restaurant",
+      "area": "Crossroads Arts District",
+      "why": "Town Topic has been flipping burgers on the same downtown corner since long before the Crossroads Arts District grew up around it, and the diner never bothered updating the counter seating to match. Go late when the griddle crowd is at its most honest.",
+      "tag": "LATE",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "late",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed continuous operation and current hours through recent news coverage and restaurant review platforms.",
+      "opener": false
+    },
+    {
+      "name": "Winstead's",
+      "kind": "restaurant",
+      "area": "Country Club Plaza area",
+      "why": "Winstead's steakburgers near the Plaza are a different animal from the drive through chains that copied the format decades later, cooked to order on a flat top rather than frozen and reheated. I prefer it to the newer retro diners because this one never actually left.",
+      "tag": "LATE",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "late",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed the Plaza area location remains open and operating through recent restaurant review sources.",
+      "opener": false
+    },
+    {
+      "name": "McLain's Bakery",
+      "kind": "cafe",
+      "area": "Waldo",
+      "why": "McLain's started in the Waldo neighborhood and still bakes from that same corner rather than centralizing production the way larger chains do. The doughnuts disappear early, so this is a morning stop, not an afternoon one.",
+      "tag": "MORNING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "morning",
+      "durationHours": 0.5,
+      "bookAhead": false,
+      "evidence": "Confirmed the bakery's history and current Waldo neighborhood location through the bakery's own site and local food journalism.",
+      "opener": false
+    },
+    {
+      "name": "Garozzo's Ristorante",
+      "kind": "restaurant",
+      "area": "Columbus Park",
+      "why": "Garozzo's sits in Columbus Park, the old Italian neighborhood locals still call the North End, rather than the newer Italian spots that opened without that address behind them. Order the chicken spiedini, the dish the kitchen is actually known for.",
+      "tag": "EVENING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "evening",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "evidence": "Confirmed the restaurant's continuous operation in Columbus Park since its opening through local news coverage and restaurant listings.",
+      "opener": false
+    },
+    {
+      "name": "Yoli Tortilleria",
+      "kind": "shop",
+      "area": "Westside",
+      "why": "Yoli mills its own corn for tortillas out of the Westside neighborhood rather than buying them in, which is the detail that earned it national recognition ahead of the many taquerias nearby. Stop at the retail counter for tortillas to take home rather than expecting a full sit down meal.",
+      "tag": "MORNING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "cheap",
+      "timeOfDay": "morning",
+      "durationHours": 0.5,
+      "bookAhead": false,
+      "evidence": "Confirmed the business's Westside retail location and its national bakery award recognition through food journalism coverage.",
+      "opener": false
+    },
+    {
+      "name": "City Market",
+      "kind": "market",
+      "area": "River Market",
+      "why": "City Market has run as a public market on this spot since well before the surrounding lofts and restaurants filled in around it. Weekend mornings are when the stalls are actually full, weekdays are much quieter.",
+      "tag": "MORNING",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "morning",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "evidence": "Confirmed the market's continuous operation, weekend farmers market schedule, and River Market location through the market's own site and recent listings.",
+      "opener": true
+    },
+    {
+      "name": "Elixir Soda Fountain",
+      "kind": "cafe",
+      "area": "Historic Northeast",
+      "why": "The soda fountain sitting inside the restored Corinthian Hall mansion is a genuine antique fixture rather than a themed replica, now serving both ice cream and cocktails downstairs from the museum galleries. Pair it with the free museum admission upstairs rather than treating it as a separate stop.",
+      "tag": "RAINY DAY",
+      "styles": [
+        "Food first",
+        "Museums"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "mid",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed through news coverage of the Kansas City Museum's restoration and the museum's own visitor information page.",
+      "opener": false
+    },
+    {
+      "name": "Fritz's Railroad Restaurant",
+      "kind": "restaurant",
+      "area": "Crown Center",
+      "why": "Fritz's still delivers burgers by a model train running on overhead track, a gimmick that has outlasted plenty of Kansas City novelty restaurants that tried something similar. Call in the order through the tableside phone rather than waving down a server.",
+      "tag": "RAINY DAY",
+      "styles": [
+        "Food first",
+        "With kids"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed continuous operation of the Crown Center location through the restaurant's own site and recent restaurant review coverage.",
+      "opener": false
+    },
+    {
+      "name": "Loose Park",
+      "kind": "park",
+      "area": "Country Club Plaza area",
+      "why": "Loose Park sits on what was once a Civil War battlefield before it became a donated municipal rose garden, which gives the grounds more history than the average city park. Go in late spring when the roses are at their fullest rather than midsummer.",
+      "tag": "FREE",
+      "styles": [
+        "Nature"
+      ],
+      "hobbies": [
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "free",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed the park's donated history and rose garden status through the parks department and local historical sources.",
+      "opener": true
+    },
+    {
+      "name": "Swope Park",
+      "kind": "park",
+      "area": "South Kansas City",
+      "why": "Swope Park is more than twice the size of the parks most visitors expect from a midwestern city, and it holds the zoo, a golf course, and an amphitheater rather than just open lawn. Pick one corner of the park to focus on rather than trying to see all of it in a single visit.",
+      "tag": "FREE",
+      "styles": [
+        "Nature",
+        "With kids"
+      ],
+      "hobbies": [
+        "hike"
+      ],
+      "durability": "institution",
+      "priceBand": "free",
+      "timeOfDay": "afternoon",
+      "durationHours": 2,
+      "bookAhead": false,
+      "evidence": "Confirmed the park's size and amenities through the parks department and recent visitor guides.",
+      "opener": false
+    },
+    {
+      "name": "Kansas City Zoo & Aquarium",
+      "kind": "sight",
+      "area": "Swope Park, South Kansas City",
+      "why": "The zoo built a large new aquarium wing recently, which puts it a step ahead of the older exhibit style some regional zoos never updated. Plan for a full outing since the grounds inside Swope Park are large enough to tire out small kids fast.",
+      "tag": "BOOK AHEAD",
+      "styles": [
+        "Nature",
+        "With kids"
+      ],
+      "hobbies": [
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "morning",
+      "durationHours": 3,
+      "bookAhead": true,
+      "evidence": "Confirmed the zoo's aquarium expansion and current operating hours through the zoo's own site and recent visitor reviews.",
+      "opener": false
+    },
+    {
+      "name": "Lakeside Nature Center",
+      "kind": "park",
+      "area": "Swope Park, South Kansas City",
+      "why": "Lakeside takes in injured native wildlife rather than importing exotic animals for display, so what you see here reflects what actually lives around Kansas City. It sits inside Swope Park but keeps its own separate hours from the zoo next door.",
+      "tag": "FREE",
+      "styles": [
+        "Nature",
+        "With kids"
+      ],
+      "hobbies": [
+        "hike"
+      ],
+      "durability": "stable",
+      "priceBand": "free",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed the center's wildlife rehabilitation mission and current hours through the parks department and local news coverage.",
+      "opener": false
+    },
+    {
+      "name": "J.C. Nichols Memorial Fountain",
+      "kind": "sight",
+      "area": "Country Club Plaza",
+      "why": "The bronze horses here were carved in Paris and shipped in after a Long Island estate fire, so this fountain has a stranger history than most of the Plaza's other water features. It photographs best in the late afternoon light rather than midday.",
+      "tag": "FREE",
+      "styles": [
+        "Nature"
+      ],
+      "hobbies": [
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "free",
+      "timeOfDay": "afternoon",
+      "durationHours": 0.5,
+      "bookAhead": false,
+      "evidence": "Confirmed the fountain's Paris origin and Long Island estate history through local historical sources and the City of Fountains organization.",
+      "opener": false
+    },
+    {
+      "name": "Ilus W. Davis Park & Fountain",
+      "kind": "park",
+      "area": "Downtown",
+      "why": "This downtown park skips the ornamental European statuary most Kansas City fountains borrow from and instead uses a plain reflecting pool that catches the surrounding government buildings. It is a quieter fountain stop than the ones on the Plaza, without the crowds.",
+      "tag": "FREE",
+      "styles": [
+        "Nature"
+      ],
+      "hobbies": [
+        "photo"
+      ],
+      "durability": "stable",
+      "priceBand": "free",
+      "timeOfDay": "afternoon",
+      "durationHours": 0.5,
+      "bookAhead": false,
+      "evidence": "Confirmed the park's design, features, and downtown location through the parks department and local historical archives.",
+      "opener": false
+    },
+    {
+      "name": "Riverfront Heritage Trail",
+      "kind": "trail",
+      "area": "River Market and Downtown riverfront",
+      "why": "The trail links both sides of the state line along the river rather than staying confined to one neighborhood, passing historical markers most driving tourists never see. Start near City Market so you end the walk close to food rather than far from it.",
+      "tag": "MORNING",
+      "styles": [
+        "Nature"
+      ],
+      "hobbies": [
+        "hike"
+      ],
+      "durability": "stable",
+      "priceBand": "free",
+      "timeOfDay": "morning",
+      "durationHours": 2,
+      "bookAhead": false,
+      "evidence": "Confirmed the trail's route, length, and river market access through the trail organization's own site and local biking advocacy coverage.",
+      "opener": false
+    },
+    {
+      "name": "Burr Oak Woods Conservation Area",
+      "kind": "trail",
+      "area": "Blue Springs, a short drive from Kansas City",
+      "why": "Burr Oak Woods sits a short drive out toward Blue Springs and gives a real Missouri conservation area experience with limestone outcrops and restored prairie, rather than a manicured city park pretending at wilderness. The nature center inside keeps separate hours from the trails themselves, so check both before heading out.",
+      "tag": "DAY TRIP",
+      "styles": [
+        "Nature"
+      ],
+      "hobbies": [
+        "hike"
+      ],
+      "durability": "institution",
+      "priceBand": "free",
+      "timeOfDay": "afternoon",
+      "durationHours": 2,
+      "bookAhead": false,
+      "evidence": "Confirmed the conservation area's trails, nature center hours, and location through the Missouri Department of Conservation's own site.",
+      "opener": false
+    },
+    {
+      "name": "Weston, Missouri",
+      "kind": "day-trip",
+      "area": "Weston, north of Kansas City",
+      "why": "Weston is a short drive north and its whole downtown sits on the historic register, which is more concentrated history than most Kansas City day trips offer. Combine a winery visit with a walk through the old storefronts rather than choosing one over the other.",
+      "tag": "DAY TRIP",
+      "styles": [
+        "Nature"
+      ],
+      "hobbies": [
+        "wine"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "afternoon",
+      "durationHours": 4,
+      "bookAhead": false,
+      "evidence": "Confirmed the town's historic district status, drive time, and winery options through regional travel guides and the tourism board's own coverage.",
+      "opener": false
+    },
+    {
+      "name": "Ward Parkway",
+      "kind": "sight",
+      "area": "Southwest Kansas City boulevard corridor",
+      "why": "Ward Parkway strings together fountains and mansions along a long stretch that grew out of the original park and boulevard plan, so driving or biking it covers more of that design history than any single park does alone. The sea horse fountain partway down is worth the stop even if you are just passing through.",
+      "tag": "FREE",
+      "styles": [
+        "Nature"
+      ],
+      "hobbies": [
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "free",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed the boulevard's history, fountains, and planning recognition through the parks department and the American Planning Association's own listing.",
+      "opener": false
+    },
+    {
+      "name": "Ewing and Muriel Kauffman Memorial Garden",
+      "kind": "park",
+      "area": "Rockhill, near the Nelson-Atkins",
+      "why": "This garden stays smaller and quieter than the Plaza fountains crowd, tucked behind the Kauffman Foundation rather than along a shopping strip. The bronze sculptures scattered through the plantings are worth slowing down for rather than rushing past.",
+      "tag": "FREE",
+      "styles": [
+        "Nature"
+      ],
+      "hobbies": [
+        "photo"
+      ],
+      "durability": "stable",
+      "priceBand": "free",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed the garden's free admission, hours, and location through the Kauffman Foundation's own site and local gardening organization coverage.",
+      "opener": false
+    },
+    {
+      "name": "Nelson-Atkins Museum of Art",
+      "kind": "museum",
+      "area": "Rockhill",
+      "why": "The Nelson Atkins holds free general admission for a collection this size, which is not something most encyclopedic art museums of its caliber still offer. Save the shuttlecocks on the lawn for last since the surrounding grounds are part of the visit, not just a photo stop.",
+      "tag": "FREE",
+      "styles": [
+        "Museums"
+      ],
+      "hobbies": [
+        "museums",
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "free",
+      "timeOfDay": "afternoon",
+      "durationHours": 2,
+      "bookAhead": false,
+      "evidence": "Confirmed the museum's free general admission policy and current hours through the museum's own visitor information page.",
+      "opener": true
+    },
+    {
+      "name": "National WWI Museum and Memorial",
+      "kind": "museum",
+      "area": "Downtown, near Crown Center",
+      "why": "This is the officially designated national museum for the war, holding a wider collection of the period than any other American museum attempts. Ride the elevator up the tower first for the view, then work through the galleries afterward rather than saving the tower for last.",
+      "tag": "RAINY DAY",
+      "styles": [
+        "Museums"
+      ],
+      "hobbies": [
+        "museums"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "afternoon",
+      "durationHours": 2,
+      "bookAhead": false,
+      "evidence": "Confirmed the museum's official congressional designation and collection scope through the museum's own site and historical coverage.",
+      "opener": true
+    },
+    {
+      "name": "American Jazz Museum",
+      "kind": "museum",
+      "area": "Historic Jazz District",
+      "why": "The museum sits inside the same historic district where Kansas City jazz actually developed, rather than telling that story from somewhere disconnected from it. Pair the galleries with a stop at the attached jazz club on the nights it opens rather than treating the museum as a standalone visit.",
+      "tag": "RAINY DAY",
+      "styles": [
+        "Museums",
+        "Nightlife"
+      ],
+      "hobbies": [
+        "museums",
+        "music"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "afternoon",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "evidence": "Confirmed the museum's location, programming, and continuous operation through the museum's own site and recent visitor reviews.",
+      "opener": false
+    },
+    {
+      "name": "Negro Leagues Baseball Museum",
+      "kind": "museum",
+      "area": "Historic Jazz District",
+      "why": "This is the only national museum dedicated to that history, built and staffed with the direct involvement of the players and organizers it documents rather than assembled after the fact by outsiders. Go slow through the recreated ballfield room at the center rather than rushing past it toward the exit.",
+      "tag": "RAINY DAY",
+      "styles": [
+        "Museums"
+      ],
+      "hobbies": [
+        "museums"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "afternoon",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "evidence": "Confirmed the museum's founding history, mission, and current location through the museum's own site and civil rights heritage coverage.",
+      "opener": false
+    },
+    {
+      "name": "Union Station",
+      "kind": "sight",
+      "area": "Crown Center area",
+      "why": "Union Station survived a period sitting empty and nearly demolished before its restoration, which gives the beaux arts hall more weight than a building that never faced that risk. Wander the halls even if you are not booked into Science City or one of the other paid attractions inside.",
+      "tag": "RAINY DAY",
+      "styles": [
+        "Museums",
+        "With kids"
+      ],
+      "hobbies": [
+        "museums"
+      ],
+      "durability": "institution",
+      "priceBand": "free",
+      "timeOfDay": "afternoon",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "evidence": "Confirmed the station's closure, near demolition, and later restoration through historical archives and the station's own history page.",
+      "opener": false
+    },
+    {
+      "name": "Kansas City Museum",
+      "kind": "museum",
+      "area": "Historic Northeast",
+      "why": "The mansion housing this museum spent years closed for restoration before reopening, so the building itself is as much the exhibit as anything inside the galleries. General admission stays free, which is unusual for a restoration this extensive.",
+      "tag": "FREE",
+      "styles": [
+        "Museums"
+      ],
+      "hobbies": [
+        "museums"
+      ],
+      "durability": "stable",
+      "priceBand": "free",
+      "timeOfDay": "afternoon",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "evidence": "Confirmed the museum's restoration timeline, reopening, and free admission through public radio coverage and the museum's own visitor page.",
+      "opener": false
+    },
+    {
+      "name": "National Museum of Toys and Miniatures",
+      "kind": "museum",
+      "area": "University area",
+      "why": "This collection sits on the university campus rather than downtown with the other major museums, which keeps it quieter than its size deserves. The miniatures galleries reward slow looking more than a quick walk through would suggest.",
+      "tag": "RAINY DAY",
+      "styles": [
+        "Museums",
+        "With kids"
+      ],
+      "hobbies": [
+        "museums"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "afternoon",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "evidence": "Confirmed the museum's campus location, renovation history, and current operating status through the museum's own site and encyclopedia references.",
+      "opener": false
+    },
+    {
+      "name": "Folly Theater",
+      "kind": "sight",
+      "area": "Downtown",
+      "why": "The Folly is the oldest surviving theater in the city and it only exists today because a preservation campaign stopped its demolition. Check the schedule before visiting since the building runs mostly on performance nights rather than daytime tours.",
+      "tag": "EVENING",
+      "styles": [
+        "Museums"
+      ],
+      "hobbies": [
+        "music"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "evening",
+      "durationHours": 2,
+      "bookAhead": true,
+      "evidence": "Confirmed the theater's near demolition, preservation, and current operation through the theater's own history page and historic register listings.",
+      "opener": false
+    },
+    {
+      "name": "Kauffman Center for the Performing Arts",
+      "kind": "sight",
+      "area": "Downtown",
+      "why": "The building itself, designed by a well known architect, draws as many visitors for its curved glass hall as the symphony and opera performances inside it do. Book tickets ahead for a show rather than expecting a casual walk in, since the resident companies here sell out regularly.",
+      "tag": "EVENING",
+      "styles": [
+        "Museums"
+      ],
+      "hobbies": [
+        "music"
+      ],
+      "durability": "stable",
+      "priceBand": "splurge",
+      "timeOfDay": "evening",
+      "durationHours": 2.5,
+      "bookAhead": true,
+      "evidence": "Confirmed the center's architect, resident companies, and opening through the center's own site and performing arts coverage.",
+      "opener": false
+    },
+    {
+      "name": "Gem Theater",
+      "kind": "sight",
+      "area": "Historic Jazz District",
+      "why": "The Gem was a movie palace before it was restored into a performance space, and it now anchors the same historic jazz district as the museums nearby rather than standing apart from them. Check what is booked before making a special trip, since the schedule is not nightly.",
+      "tag": "EVENING",
+      "styles": [
+        "Museums",
+        "Nightlife"
+      ],
+      "hobbies": [
+        "music"
+      ],
+      "durability": "stable",
+      "priceBand": "mid",
+      "timeOfDay": "evening",
+      "durationHours": 2,
+      "bookAhead": false,
+      "evidence": "Confirmed the theater's restoration, current programming, and jazz district location through the American Jazz Museum's own site and local venue listings.",
+      "opener": false
+    },
+    {
+      "name": "Kelly's Westport Inn",
+      "kind": "bar",
+      "area": "Westport",
+      "why": "Kelly's operates out of one of the oldest standing buildings in the city, a trading post before it was ever a bar, which gives it a claim none of the newer Westport bars around it can match. Go for the rooftop deck rather than the ground floor crowd if you want a quieter version of the same history.",
+      "tag": "LATE",
+      "styles": [
+        "Nightlife"
+      ],
+      "hobbies": [
+        "music"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "late",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "evidence": "Confirmed the building's origin, bar history, and current operating hours through the National Trust for Historic Preservation and local news coverage.",
+      "opener": false
+    },
+    {
+      "name": "Boulevard Brewing Company",
+      "kind": "bar",
+      "area": "Crossroads Arts District",
+      "why": "Boulevard grew into the largest specialty brewer in the region long before the current wave of Kansas City taprooms opened, and the daily tours actually walk you through a working production brewery rather than a tasting room bolted onto an office. Book the tour ahead since it runs several times a day and does sell out.",
+      "tag": "BOOK AHEAD",
+      "styles": [
+        "Nightlife"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "mid",
+      "timeOfDay": "afternoon",
+      "durationHours": 1.5,
+      "bookAhead": true,
+      "evidence": "Confirmed the brewery's tour schedule, beer hall hours, and current operating status through the brewery's own site.",
+      "opener": false
+    },
+    {
+      "name": "Knuckleheads Saloon",
+      "kind": "bar",
+      "area": "East Bottoms",
+      "why": "Knuckleheads runs several stages out of a former railroad boarding house rather than a single room, which lets it book blues and roots acts alongside bigger touring names on the same night. Check which stage has the show you want before arriving, since the property is larger than it looks from the street.",
+      "tag": "EVENING",
+      "styles": [
+        "Nightlife"
+      ],
+      "hobbies": [
+        "music"
+      ],
+      "durability": "stable",
+      "priceBand": "mid",
+      "timeOfDay": "evening",
+      "durationHours": 2,
+      "bookAhead": false,
+      "evidence": "Confirmed the venue's history, stage layout, and current booking schedule through the venue's own site and touring act listings.",
+      "opener": false
+    },
+    {
+      "name": "The Peanut",
+      "kind": "bar",
+      "area": "South Plaza and Downtown",
+      "why": "The Peanut started as a pharmacy that ran a speakeasy through prohibition before it ever became a bar under its current name, which is a longer and stranger history than its wing menu lets on. The original Main Street room has more of that history than the newer branch locations around town.",
+      "tag": "LATE",
+      "styles": [
+        "Nightlife"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "institution",
+      "priceBand": "cheap",
+      "timeOfDay": "late",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed the bar's prohibition era origin and multiple current locations through local food journalism and recent restaurant listings.",
+      "opener": false
+    },
+    {
+      "name": "Tom's Town Distilling Co",
+      "kind": "bar",
+      "area": "Crossroads Arts District",
+      "why": "Tom's Town takes its name from the political boss who kept Kansas City wide open during prohibition, and the basement speakeasy underneath the tasting room plays directly on that history rather than inventing a generic theme. Take the distillery tour before settling in downstairs rather than skipping straight to the cocktails.",
+      "tag": "EVENING",
+      "styles": [
+        "Nightlife"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "mid",
+      "timeOfDay": "evening",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "evidence": "Confirmed the distillery's history, downtown location, and speakeasy offering through the distillery's own site and regional spirits coverage.",
+      "opener": false
+    },
+    {
+      "name": "The Blue Room",
+      "kind": "bar",
+      "area": "Historic Jazz District",
+      "why": "The Blue Room sits inside the jazz museum building itself, so the club and the history it is telling share the same room rather than being separated into a gift shop version of the real thing. It only opens select nights of the week, so check before planning an evening around it.",
+      "tag": "LATE",
+      "styles": [
+        "Nightlife",
+        "Museums"
+      ],
+      "hobbies": [
+        "music"
+      ],
+      "durability": "stable",
+      "priceBand": "mid",
+      "timeOfDay": "late",
+      "durationHours": 1.5,
+      "bookAhead": false,
+      "evidence": "Confirmed the club's location within the museum complex and its limited weekly schedule through the museum's own site.",
+      "opener": false
+    },
+    {
+      "name": "Westport",
+      "kind": "neighbourhood",
+      "area": "Westport",
+      "why": "Westport predates the rest of Kansas City's nightlife districts by decades, having grown up as a trading post stop before downtown existed in its current form. Treat it as a whole evening rather than one bar, since the district rewards wandering between rooms.",
+      "tag": "EVENING",
+      "styles": [
+        "Nightlife"
+      ],
+      "hobbies": [
+        "music"
+      ],
+      "durability": "institution",
+      "priceBand": "free",
+      "timeOfDay": "evening",
+      "durationHours": 2,
+      "bookAhead": false,
+      "evidence": "Confirmed the neighborhood's founding history and current nightlife density through the district's own organization and recent local coverage.",
+      "opener": false
+    },
+    {
+      "name": "Country Club Plaza",
+      "kind": "neighbourhood",
+      "area": "Country Club Plaza",
+      "why": "The Plaza copied the plazas of Spanish cities closely enough that it became the first shopping center of its kind built for cars in the country, which is a stranger origin than the boutiques currently lining it suggest. Walk it for the towers and tile work rather than just the storefronts.",
+      "tag": "FREE",
+      "styles": [],
+      "hobbies": [
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "free",
+      "timeOfDay": "afternoon",
+      "durationHours": 2,
+      "bookAhead": false,
+      "evidence": "Confirmed the district's Spanish architectural inspiration and historic first shopping center status through architectural history sources.",
+      "opener": true
+    },
+    {
+      "name": "Kansas City Fountain Tours",
+      "kind": "experience",
+      "area": "Country Club Plaza and Downtown",
+      "why": "A guide walking you through the fountains explains the design history behind them in a way that just wandering the Plaza on your own will not surface. Book the streetcar version if you want the tour to cover more of downtown than the Plaza alone.",
+      "tag": "BOOK AHEAD",
+      "styles": [],
+      "hobbies": [
+        "photo"
+      ],
+      "durability": "stable",
+      "priceBand": "mid",
+      "timeOfDay": "morning",
+      "durationHours": 1.5,
+      "bookAhead": true,
+      "evidence": "Confirmed the tour company's current offerings and route options through the company's own site and recent visitor reviews.",
+      "opener": false
+    },
+    {
+      "name": "Hallmark Visitors Center",
+      "kind": "experience",
+      "area": "Crown Center",
+      "why": "Kansas City is still the headquarters city for the country's largest greeting card company, and this free center inside Crown Center shows the actual production side of that business rather than just selling cards. The bow making machine demonstration is worth timing your visit around.",
+      "tag": "FREE",
+      "styles": [
+        "With kids"
+      ],
+      "hobbies": [
+        "museums"
+      ],
+      "durability": "institution",
+      "priceBand": "free",
+      "timeOfDay": "afternoon",
+      "durationHours": 1,
+      "bookAhead": false,
+      "evidence": "Confirmed the center's free admission, current hours, and Crown Center location through the company's own corporate site.",
+      "opener": false
+    },
+    {
+      "name": "Kauffman Stadium Tour",
+      "kind": "experience",
+      "area": "Truman Sports Complex",
+      "why": "The stadium tour gets you into the dugout and press box areas that regular game tickets never reach, which is a different experience from just attending a game. Book ahead since tour times are limited and fill up faster on weekends.",
+      "tag": "BOOK AHEAD",
+      "styles": [
+        "With kids"
+      ],
+      "hobbies": [
+        "photo"
+      ],
+      "durability": "stable",
+      "priceBand": "mid",
+      "timeOfDay": "morning",
+      "durationHours": 1.5,
+      "bookAhead": true,
+      "evidence": "Confirmed the tour's current offerings, stops, and booking process through the team's own official site.",
+      "opener": false
+    },
+    {
+      "name": "Arrowhead Stadium Tour",
+      "kind": "experience",
+      "area": "Truman Sports Complex",
+      "why": "The tour covers the locker room and broadcast areas rather than just the seating bowl most ticket holders see on a game day. Reserve a spot ahead of time since the stadium only runs tours on non game days with limited slots.",
+      "tag": "BOOK AHEAD",
+      "styles": [
+        "With kids"
+      ],
+      "hobbies": [
+        "photo"
+      ],
+      "durability": "stable",
+      "priceBand": "mid",
+      "timeOfDay": "morning",
+      "durationHours": 1.5,
+      "bookAhead": true,
+      "evidence": "Confirmed the tour's current stops, schedule, and booking requirement through the team's own official site.",
+      "opener": false
+    },
+    {
+      "name": "Worlds of Fun",
+      "kind": "experience",
+      "area": "Northeast Kansas City",
+      "why": "Worlds of Fun has run continuously since the early nineteen seventies even through a recent change in ownership, which is longer than most regional theme parks manage without closing entirely. Pair it with the attached water park next door if you are making a full day of it.",
+      "tag": "BOOK AHEAD",
+      "styles": [
+        "With kids"
+      ],
+      "hobbies": [
+        "photo"
+      ],
+      "durability": "institution",
+      "priceBand": "splurge",
+      "timeOfDay": "morning",
+      "durationHours": 5,
+      "bookAhead": true,
+      "evidence": "Confirmed the park's operating status, recent ownership change, and combined water park through the park's own site and recent travel coverage.",
+      "opener": false
+    },
+    {
+      "name": "Science City at Union Station",
+      "kind": "experience",
+      "area": "Crown Center area",
+      "why": "Science City turns part of the old train station into hands on exhibits and a planetarium, which is a very different use of the building than the paid tours of the station's history next door. It works well as a rainy day plan since almost everything sits indoors.",
+      "tag": "RAINY DAY",
+      "styles": [
+        "Museums",
+        "With kids"
+      ],
+      "hobbies": [
+        "museums"
+      ],
+      "durability": "stable",
+      "priceBand": "mid",
+      "timeOfDay": "afternoon",
+      "durationHours": 2,
+      "bookAhead": false,
+      "evidence": "Confirmed the exhibit's current hours, features, and Union Station location through the attraction's own site and recent visitor reviews.",
+      "opener": false
+    },
+    {
+      "name": "Kansas City Barbecue Tour",
+      "kind": "experience",
+      "area": "Citywide, multiple stops",
+      "why": "This tour stops at several barbecue counters in one outing rather than leaving you to guess which single spot to commit to on a short visit. Come hungry and skip breakfast, since the stops add up fast.",
+      "tag": "BOOK AHEAD",
+      "styles": [
+        "Food first"
+      ],
+      "hobbies": [
+        "food"
+      ],
+      "durability": "stable",
+      "priceBand": "mid",
+      "timeOfDay": "afternoon",
+      "durationHours": 3,
+      "bookAhead": true,
+      "evidence": "Confirmed the tour company's current route, stops, and reservation process through the company's own site.",
+      "opener": false
+    }
+  ],
+  "coverage": {
+    "byStyle": {
+      "Food first": 16,
+      "Nature": 11,
+      "Museums": 13,
+      "Nightlife": 9,
+      "With kids": 11,
+      "no style chip": 2
+    },
+    "byPriceBand": {
+      "cheap": 10,
+      "mid": 23,
+      "splurge": 3,
+      "free": 15
+    },
+    "byDurability": {
+      "institution": 32,
+      "stable": 19
+    },
+    "byKind": {
+      "restaurant": 11,
+      "cafe": 2,
+      "shop": 1,
+      "market": 1,
+      "park": 5,
+      "sight": 7,
+      "trail": 2,
+      "day-trip": 1,
+      "museum": 6,
+      "bar": 6,
+      "neighbourhood": 2,
+      "experience": 7
+    },
+    "byTimeOfDay": {
+      "any": 3,
+      "evening": 11,
+      "late": 5,
+      "morning": 9,
+      "afternoon": 23
+    },
+    "byTag": {
+      "CHEAP": 3,
+      "BOOK AHEAD": 10,
+      "EVENING": 8,
+      "LATE": 5,
+      "MORNING": 4,
+      "RAINY DAY": 8,
+      "FREE": 11,
+      "DAY TRIP": 2
+    },
+    "openers": 6,
+    "bookAhead": 12,
+    "total": 51
+  },
+  "thin": [
+    "Nightlife landed at seven entries rather than the roughly eleven targeted: Green Lady Lounge was dropped after confirming it has been closed since a rooftop fire in mid twenty twenty six with no confirmed reopening date, and the shared web search budget ran out before a replacement multi decade jazz club or additional dive bar could be verified.",
+    "Culture landed at ten entries rather than the roughly twelve targeted for the same search budget reason, after the Arabia Steamboat Museum was dropped for its announced closure.",
+    "Three of the eleven nature entries (Swope Park, Kansas City Zoo & Aquarium, Lakeside Nature Center) all sit inside the same park, which is accurate but means the nature lens leans on one location more than is ideal.",
+    "Burr Oak Woods Conservation Area is a short drive into Blue Springs, Missouri rather than inside Kansas City proper; it is included and labeled honestly because the brief asked for a genuine nearby conservation area and this was the one verified as still operating and free."
+  ],
+  "dropped_note": "Dropped Joe's Kansas City Bar-B-Que because every current location (the original gas station, Olathe, and Leawood) verified as being in Kansas, not Missouri. Dropped Plaza III The Steakhouse and Hereford House because their only remaining locations are outside Kansas City, Missouri proper or confirmed closed (Plaza III's Overland Park relocation shows closed on current listings; Hereford House now operates only in Shawnee, Kansas and Independence, Missouri). Dropped the Arabia Steamboat Museum despite currently being open because it has a publicly announced closure date later this year. Dropped Green Lady Lounge, Manifesto, Californos, McCoy's Public House, and Ca Va, all strong-sounding nightlife candidates that verification showed are either closed outright or closed for repairs with no confirmed reopening date as of the check date."
+}
